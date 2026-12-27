@@ -1,0 +1,3 @@
+Egyszerre több szót kapsz. Minden szóról önálló, teljes szócikket írj, az `entries` listában, a bemenet sorrendjében; a `strong` mezőbe a bővített Strong-számot írd, H nélkül.
+
+Az előfordulások a héber szöveg versszámozását követik. A szócikk ezeknek a helyeknek feleljen meg: tulajdonnévnél vedd számba az összes ott említett, így nevezett fontosabb személyt vagy helyet. A jelentések magyarázatában példaként csak olyan verset idézz, amelyben a szó valóban előfordul. A gyököt kötőjelek és pontozás nélkül írd (ברא). A könyvek rövidítése a szokásos katolikus forma legyen (Ter, Kiv, MTörv, 1Mak, Zsolt).
