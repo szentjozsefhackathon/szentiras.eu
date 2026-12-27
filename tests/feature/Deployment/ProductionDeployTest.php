@@ -204,6 +204,66 @@ class ProductionDeployTest extends TestCase
         }
     }
 
+    public function test_hebrew_dictionary_deployment_syncs_one_model_to_s3_then_loads_it_on_production(): void
+    {
+        $projectDirectory = dirname(__DIR__, 3);
+        $filesystem = new Filesystem;
+        $temporaryDirectory = sys_get_temp_dir().'/hebrew-dictionary-deploy-'.bin2hex(random_bytes(8));
+        $binaryDirectory = $temporaryDirectory.'/bin';
+        $sourceDirectory = $temporaryDirectory.'/hebrew';
+        $commandLog = $temporaryDirectory.'/commands.log';
+        $deployConfig = $temporaryDirectory.'/.env.deploy';
+
+        try {
+            $filesystem->mkdir([$binaryDirectory, $sourceDirectory]);
+            $filesystem->dumpFile($sourceDirectory.'/1254a_test-model.json', '{}');
+            $filesystem->dumpFile(
+                $deployConfig,
+                implode("\n", [
+                    'AWS_PROFILE=test-profile',
+                    'DEPLOY_SERVER=example.test',
+                    'DEPLOY_PORT=2222',
+                    'DEPLOY_USER=deployer',
+                    'DEPLOY_REMOTE_PATH=/srv/szentiras',
+                    'SSH_KEY_PATH='.$temporaryDirectory.'/missing-key',
+                    'VERSE_ANALYSIS_BUCKET=test-bucket',
+                    '',
+                ])
+            );
+
+            foreach (['aws', 'ssh'] as $command) {
+                $filesystem->dumpFile(
+                    $binaryDirectory.'/'.$command,
+                    "#!/usr/bin/env bash\nprintf '{$command}:%s\\n' \"\$*\" >> \"\$COMMAND_LOG\"\n"
+                );
+                $filesystem->chmod($binaryDirectory.'/'.$command, 0755);
+            }
+
+            $environment = [
+                'PATH' => $binaryDirectory.':'.getenv('PATH'),
+                'COMMAND_LOG' => $commandLog,
+                'DEPLOY_CONFIG_FILE' => $deployConfig,
+                'HEBREW_DICTIONARY_SOURCE_DIRECTORY' => $sourceDirectory,
+            ];
+            $script = ['bash', $projectDirectory.'/deploy-hebrew-dictionary.sh'];
+
+            $process = new Process($script, $projectDirectory, [...$environment, 'HEBREW_DICTIONARY_MODEL' => 'other-model']);
+            $process->run();
+            self::assertSame(1, $process->getExitCode());
+            self::assertFileDoesNotExist($commandLog);
+
+            $process = new Process($script, $projectDirectory, [...$environment, 'HEBREW_DICTIONARY_MODEL' => 'test-model']);
+            $process->run();
+            self::assertSame(0, $process->getExitCode(), $process->getErrorOutput().$process->getOutput());
+            self::assertSame([
+                "aws:--profile test-profile s3 sync {$sourceDirectory}/ s3://test-bucket/translation/hebrew/ --exclude * --include *_test-model.json",
+                'ssh:-p 2222 deployer@example.test cd /srv/szentiras && docker compose -f docker-compose.prod.yml --env-file .env.prod exec -T app php artisan szentiras:generate-hebrew-word-translations --source=s3 --model=test-model --no-interaction',
+            ], file($commandLog, FILE_IGNORE_NEW_LINES));
+        } finally {
+            $filesystem->remove($temporaryDirectory);
+        }
+    }
+
     /**
      * @param  list<string>  $manifestPaths
      */

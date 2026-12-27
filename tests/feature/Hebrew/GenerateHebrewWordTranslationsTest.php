@@ -139,6 +139,20 @@ class GenerateHebrewWordTranslationsTest extends TestCase
         $this->assertCount(0, $notGenerated->meanings);
     }
 
+    public function test_words_without_an_entry_are_skipped_when_loading_from_s3(): void
+    {
+        Storage::fake('s3', ['throw' => true]);
+        HebrewWord::factory()->create(['strong' => '7225', 'verse_count' => 50]);
+        $word = HebrewWord::factory()->create(['strong' => '1254a', 'verse_count' => 5]);
+        Storage::disk('s3')->put('translation/hebrew/1254a_test-model.json', json_encode(self::ENTRY));
+
+        $this->artisan('szentiras:generate-hebrew-word-translations', ['--source' => 's3'])
+            ->expectsOutputToContain('Loaded 1 word(s), 1 have no generated entry yet.')
+            ->assertSuccessful();
+
+        $this->assertSame('test-model', $word->refresh()->source);
+    }
+
     public function test_an_unknown_source_is_refused(): void
     {
         $this->artisan('szentiras:generate-hebrew-word-translations', ['--source' => 'ftp'])->assertFailed();

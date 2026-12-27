@@ -10,6 +10,8 @@ use Throwable;
 
 class GenerateHebrewWordTranslations extends Command
 {
+    private const DIRECTORY = 'translation/hebrew';
+
     /**
      * @var string
      */
@@ -90,15 +92,19 @@ class GenerateHebrewWordTranslations extends Command
     }
 
     /**
+     * The files are listed first, because reading a missing one from S3 throws an exception.
+     *
      * @param  iterable<HebrewWord>  $hebrewWords
      */
     private function load(iterable $hebrewWords, HebrewWordTranslationService $translationService, string $model, string $disk): int
     {
+        $generatedPaths = array_flip(Storage::disk($disk)->files(self::DIRECTORY));
         $loaded = 0;
         $missing = 0;
 
         foreach ($hebrewWords as $hebrewWord) {
-            $translation = json_decode((string) Storage::disk($disk)->get($this->path($hebrewWord, $model)), true);
+            $path = $this->path($hebrewWord, $model);
+            $translation = isset($generatedPaths[$path]) ? json_decode((string) Storage::disk($disk)->get($path), true) : null;
             if (! is_array($translation)) {
                 $missing++;
 
@@ -115,6 +121,6 @@ class GenerateHebrewWordTranslations extends Command
 
     private function path(HebrewWord $hebrewWord, string $model): string
     {
-        return "translation/hebrew/{$hebrewWord->strong}_{$model}.json";
+        return self::DIRECTORY."/{$hebrewWord->strong}_{$model}.json";
     }
 }
