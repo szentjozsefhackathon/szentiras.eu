@@ -9,17 +9,19 @@ use SzentirasHu\Service\Greek\GreekReadingCourse;
 class GreekReadingController extends Controller
 {
     /**
-     * The first lesson of the Greek course, which teaches the letters from John 1:1-2.
+     * A lesson of the Greek course, which teaches reading from the text of the New Testament itself.
      */
-    public function index(GreekReadingCourse $course): View
+    public function show(GreekReadingCourse $course, int $number = 1): View
     {
+        $lesson = $course->lesson($number);
+        abort_if($lesson === null, 404);
+
         return view('greekText.reading', [
-            'words' => $course->words(),
-            'verses' => $course->verses(),
-            'steps' => $course->steps(),
-            'alone' => $course->aloneStep(),
-            'gifts' => $course->gifts(),
-            'teaser' => 'Görög olvasólecke kezdőknek: az első betűk és szavak János evangéliumának első két verséből.',
+            'number' => $number,
+            'lesson' => $lesson,
+            'letters' => $course->lettersUpTo($number),
+            'lessonNumbers' => $course->numbers(),
+            'teaser' => $lesson['teaser'],
         ]);
     }
 }

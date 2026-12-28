@@ -2,22 +2,14 @@ import { pickVoice } from '../readAloud.js';
 
 const SPEECH_RATE = 0.75;
 /**
- * Readings that the voice needs in another spelling: the alpha sounds like a short "á", and some Hungarian
- * voices read "ton" and "theon" as English words. Without the "h" the theta loses its aspiration, which
- * only a recording can give back.
+ * Readings that the voice needs in another spelling: some Hungarian voices take "ton" for an English word
+ * and spell out "to", and the chi of Christ is hardly aspirated.
  */
-const SPEECH_SPELLING = {
-    ton: 'tonn',
-    theon: 'teon',
-    theosz: 'teosz',
-    arkhé: 'árkhé',
-    agapé: 'ágápé',
-    khrisztosz: 'krisztosz',
-};
+const SPEECH_SPELLING = { to: 'tó', ton: 'tonn', khrisztosz: 'krisztosz' };
 const QUIZ_CHOICES = 4;
-const PROGRESS_KEY = 'greekReadingStep';
 
 const lesson = document.getElementById('greekReading');
+const progressKey = `greekReadingStep-${lesson.dataset.lesson}`;
 const words = [...lesson.querySelectorAll('.greekReadingWord')];
 const steps = [...lesson.querySelectorAll('.greekReadingStep')];
 const status = document.getElementById('greekReadingStatus');
@@ -30,7 +22,15 @@ let currentStep = 0;
 let hunt = null;
 
 const splitForms = (value) => (value ? value.split(' ') : []);
-const toSpeech = (reading) => reading.replace(/\p{L}+/gu, (word) => SPEECH_SPELLING[word] ?? word);
+
+/**
+ * The spelling for the voice: the alpha sounds like a short "á", except in "au". The "th" makes some voices
+ * read the word as English, so the theta loses its aspiration, which only a recording can give back.
+ */
+const toSpeech = (reading) => reading.replace(
+    /\p{L}+/gu,
+    (word) => SPEECH_SPELLING[word] ?? word.replace(/a(?!u)/g, 'á').replace(/th/g, 't'),
+);
 
 /* Speech: the browser reads the Hungarian spelling of the Greek words with a Hungarian voice. */
 
@@ -190,7 +190,7 @@ function learnWordsOf(step) {
 
 function saveProgress() {
     try {
-        localStorage.setItem(PROGRESS_KEY, String(currentStep));
+        localStorage.setItem(progressKey, String(currentStep));
     } catch {
         /* Without storage the lesson simply starts from the beginning next time. */
     }
@@ -198,7 +198,7 @@ function saveProgress() {
 
 function loadProgress() {
     try {
-        const saved = Number.parseInt(localStorage.getItem(PROGRESS_KEY) ?? '0', 10);
+        const saved = Number.parseInt(localStorage.getItem(progressKey) ?? '0', 10);
         return Number.isInteger(saved) ? Math.min(Math.max(saved, 0), steps.length - 1) : 0;
     } catch {
         return 0;
@@ -309,7 +309,9 @@ function startQuiz(container, letters) {
 
 function initQuiz() {
     const container = document.getElementById('greekReadingQuiz');
-    const letters = [...lesson.querySelectorAll('.greekReadingLetter')].map(({ dataset }) => ({ sign: dataset.sign, answer: dataset.answer }));
+    const list = document.getElementById('greekReadingQuizLetters');
+    list.hidden = true;
+    const letters = [...list.querySelectorAll('.greekReadingLetter')].map(({ dataset }) => ({ sign: dataset.sign, answer: dataset.answer }));
     container.hidden = false;
     container.querySelector('button').addEventListener('click', () => startQuiz(container, letters));
 }

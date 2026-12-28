@@ -1,0 +1,9 @@
+{# Expects: forms = list of word keys, words = the words of the lesson by key #}
+{% if forms is not empty %}
+    <dl class="greekReadingMeanings">
+        {% for form in forms %}
+            <dt class="greekReadingText" lang="grc">{{ words[form].text }}</dt>
+            <dd><strong>{{ words[form].reading }}</strong> – {{ words[form].meaning }}</dd>
+        {% endfor %}
+    </dl>
+{% endif %}

@@ -1,6 +1,6 @@
-{# Expects: letters = list of {sign, name, sound} #}
+{# Expects: letters = list of {sign, name, sound}, isQuiz = the script asks these and hides the list #}
 {% if letters is not empty %}
-    <div class="greekReadingLetters">
+    <div class="greekReadingLetters"{% if isQuiz|default(false) %} id="greekReadingQuizLetters"{% endif %}>
         {% for letter in letters %}
             <div class="greekReadingLetter" data-sign="{{ letter.sign }}" data-answer="{{ letter.sound }}">
                 <span class="greekReadingText" lang="grc">{{ letter.sign }}</span>

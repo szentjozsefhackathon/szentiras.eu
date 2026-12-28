@@ -3,6 +3,7 @@
 namespace SzentirasHu\Test;
 
 use Normalizer;
+use PHPUnit\Framework\Attributes\DataProvider;
 use SzentirasHu\Service\Greek\GreekReadingCourse;
 use SzentirasHu\Test\Common\FastDatabaseTestCase;
 
@@ -29,76 +30,99 @@ class GreekReadingTest extends FastDatabaseTestCase
     }
 
     /**
-     * @return list<string>
+     * @return iterable<string, array{int}>
      */
-    private function formsOfThePassage(): array
+    public static function lessonNumbers(): iterable
     {
-        return array_column(array_merge(...array_merge(...(new GreekReadingCourse())->verses())), 'form');
+        foreach ((new GreekReadingCourse())->numbers() as $number) {
+            yield "lesson {$number}" => [$number];
+        }
     }
 
-    public function test_the_lesson_shows_the_passage_and_stays_out_of_the_search_engines(): void
+    /**
+     * @return list<string>
+     */
+    private function formsOfThePassage(int $number): array
+    {
+        return array_column(array_merge(...array_merge(...array_values((new GreekReadingCourse())->lesson($number)['verses']))), 'form');
+    }
+
+    public function test_the_first_lesson_shows_the_passage_and_stays_out_of_the_search_engines(): void
     {
         $this->get('/gorog-olvasas')
             ->assertOk()
             ->assertHeader('X-Robots-Tag', 'noindex')
-            ->assertSee('<h1 class="h2">Görög olvasólecke</h1>', false)
+            ->assertSee('<h1 class="h2">Kezdetben volt az Ige</h1>', false)
             ->assertSee('data-form="arche"', false)
             ->assertSee('Οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν Θεόν.')
             ->assertSee('hútosz én en arkhé prosz ton theon')
-            ->assertSee('Ὁ Θεὸς ἀγάπη ἐστίν');
+            ->assertSee('Θεὸ<mark>ς</mark> ἦν', false)
+            ->assertSee('Következő: 2. alkalom')
+            ->assertDontSee('Emlékszel?');
     }
 
-    public function test_every_phrase_uses_only_the_letters_already_learned(): void
+    public function test_the_second_lesson_starts_with_the_text_of_the_first(): void
+    {
+        $this->get('/gorog-olvasas/2')
+            ->assertOk()
+            ->assertSee('1. Emlékszel?')
+            ->assertSee('Előző: 1. alkalom')
+            ->assertSee('az eddigi 20 betűt')
+            ->assertSee('data-form="skotia_dat"', false);
+    }
+
+    public function test_a_missing_lesson_is_not_found(): void
+    {
+        $this->get('/gorog-olvasas/99')->assertNotFound();
+        $this->get('/gorog-olvasas/0')->assertNotFound();
+    }
+
+    #[DataProvider('lessonNumbers')]
+    public function test_every_phrase_uses_only_the_letters_already_learned(int $number): void
     {
         $course = new GreekReadingCourse();
-        $learned = [];
+        $lesson = $course->lesson($number);
+        $learned = $this->signsOf($course->lettersUpTo($number - 1));
 
-        foreach ($course->steps() as $step) {
+        foreach ($lesson['steps'] as $step) {
             $learned = array_merge($learned, $this->signsOf($step['letters']));
-            $this->assertSame([], array_diff($this->lettersOf($step['phrase']['text']), $learned), $step['title']);
+            $texts = implode(' ', [$step['phrase']['text'] ?? '', ...array_map(fn (string $form): string => $lesson['words'][$form]['text'], $step['words'])]);
+            $this->assertSame([], array_diff($this->lettersOf($texts), $learned), $step['title']);
         }
 
-        $learned = array_merge($learned, $this->signsOf($course->aloneStep()['letters']));
-        $this->assertSame([], array_diff($this->lettersOf($course->aloneStep()['phrase']['text']), $learned));
-        foreach ($course->gifts() as $gift) {
+        $learned = array_merge($learned, $this->signsOf($lesson['alone']['letters']));
+        $this->assertSame([], array_diff($this->lettersOf($lesson['alone']['phrase']['text']), $learned));
+        foreach ($lesson['gifts'] as $gift) {
             $this->assertSame([], array_diff($this->lettersOf($gift['text']), $learned), $gift['text']);
         }
-        $this->assertCount(16, $learned);
         $this->assertSame($learned, array_unique($learned));
     }
 
-    public function test_every_letter_has_its_own_answer_in_the_quiz(): void
+    #[DataProvider('lessonNumbers')]
+    public function test_every_letter_has_its_own_answer_in_the_quiz(int $number): void
     {
-        $course = new GreekReadingCourse();
-        $letters = array_merge(array_merge(...array_column($course->steps(), 'letters')), $course->aloneStep()['letters']);
-        $sounds = array_column($letters, 'sound');
+        $sounds = array_column((new GreekReadingCourse())->lettersUpTo($number), 'sound');
 
         $this->assertSame($sounds, array_unique($sounds));
     }
 
-    public function test_every_word_of_the_passage_is_taught_once_and_can_be_found(): void
+    #[DataProvider('lessonNumbers')]
+    public function test_every_word_of_the_passage_is_taught_once(int $number): void
     {
-        $course = new GreekReadingCourse();
-        $forms = $this->formsOfThePassage();
-        $taught = array_merge(array_merge(...array_column($course->steps(), 'words')), [$course->aloneStep()['word']]);
+        $lesson = (new GreekReadingCourse())->lesson($number);
+        $taught = array_merge(array_merge(...array_column($lesson['steps'], 'words')), $lesson['alone']['words']);
 
-        $this->assertEqualsCanonicalizing(array_keys($course->words()), $taught);
-        $this->assertEqualsCanonicalizing(array_keys($course->words()), array_unique($forms));
-        foreach ($course->steps() as $step) {
-            $this->assertSame([], array_diff($step['hunt'], $forms), $step['title']);
-        }
+        $this->assertEqualsCanonicalizing(array_keys($lesson['words']), $taught);
+        $this->assertEqualsCanonicalizing(array_keys($lesson['words']), array_unique($this->formsOfThePassage($number)));
     }
 
-    public function test_the_tasks_state_the_right_number_of_words(): void
+    #[DataProvider('lessonNumbers')]
+    public function test_the_hunts_find_as_many_words_as_the_tasks_state(int $number): void
     {
-        $counts = array_count_values($this->formsOfThePassage());
+        $forms = $this->formsOfThePassage($number);
 
-        $this->assertSame(3, $counts['logos']);
-        $this->assertSame(3, $counts['ho']);
-        $this->assertSame(4, $counts['was']);
-        $this->assertSame(2, $counts['kai']);
-        $this->assertSame(3, $counts['theos'] + $counts['theon']);
-        $this->assertSame(6, $counts['pros'] + $counts['ton'] + $counts['theon']);
-        $this->assertSame(2, $counts['arche']);
+        foreach ((new GreekReadingCourse())->lesson($number)['steps'] as $step) {
+            $this->assertCount($step['count'], array_intersect($forms, $step['hunt']), $step['title']);
+        }
     }
 }

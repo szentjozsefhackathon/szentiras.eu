@@ -310,8 +310,9 @@ Route::prefix('api/media')->middleware('editor')->group(function () {
 Route::get('/gorog-szotar', [GreekDictionaryController::class, 'index'])->name('greekDictionary.index');
 Route::get('/gorog-szotar/filter', [GreekDictionaryController::class, 'filter'])->name('greekDictionary.filter')->middleware('noindex');
 
-/** A trial lesson: not linked from anywhere and kept out of the search engines. */
-Route::get('/gorog-olvasas', [GreekReadingController::class, 'index'])->name('greekReading.index')->middleware('noindex');
+/** Trial lessons: not linked from anywhere and kept out of the search engines. */
+Route::get('/gorog-olvasas/{number?}', [GreekReadingController::class, 'show'])->name('greekReading.show')->middleware('noindex')
+    ->where('number', '[1-9]\d?');
 
 Route::get('/GNT/verse-analysis/{gepi}', GreekVerseAnalysisController::class)
     ->name('greekVerseAnalysis.show')
