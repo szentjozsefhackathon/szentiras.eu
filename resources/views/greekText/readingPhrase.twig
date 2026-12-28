@@ -1,0 +1,13 @@
+{#
+  A Greek phrase to be read by the learner; the solution opens on click, also without JavaScript.
+  Expects: phrase = {text, reading, meaning, source?}
+#}
+<div class="greekReadingPhrase">
+    <p class="greekReadingText mb-1" lang="grc">{{ phrase.text }}</p>
+    <details>
+        <summary>Megoldás</summary>
+        <strong>{{ phrase.reading }}</strong><br>
+        {{ phrase.meaning }}{% if phrase.source is defined %} <span class="small text-body-secondary">({{ phrase.source }})</span>{% endif %}
+    </details>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-speech="{{ phrase.reading }}" hidden><i class="bi bi-volume-up-fill"></i> Meghallgatom</button>
+</div>

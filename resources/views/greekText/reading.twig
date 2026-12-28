@@ -1,0 +1,200 @@
+{% extends "layout" %}
+
+{% set pageTitle = 'Görög nyelvlecke: ' ~ lesson.title %}
+{% set words = lesson.words %}
+{% set isFirst = number == 1 %}
+
+{% block canonical %}<link rel="canonical" href="{{ route('greekReading.show', number) }}" />{% endblock %}
+
+{% block meta %}
+    <meta name="robots" content="noindex">
+    <meta property="og:url" content="{{ route('greekReading.show', number) }}">
+    <meta property="og:title" content="{{ pageTitle }}">
+    <meta property="og:description" content="{{ teaser }}">
+    <meta property="og:image" content="{{ asset('img/biblia.jpg') }}">
+{% endblock %}
+
+{% block extraHead %}
+    {{ vite('resources/assets/css/greekReading.css')|raw }}
+{% endblock %}
+
+{% block content %}
+
+<div class="greekReading" id="greekReading" data-lesson="{{ number }}">
+
+    <h1 class="h2">{{ lesson.title }}</h1>
+    <p class="text-body-secondary mb-2">Görög nyelvlecke, {{ number }}. alkalom · {{ lesson.reference }}</p>
+    <p>{{ lesson.intro }}</p>
+
+    <section class="card mb-3 greekReadingPassage" aria-label="{{ lesson.reference }} görögül">
+        <div class="card-body">
+            {% for verse, phrases in lesson.verses %}
+                <p class="greekReadingText greekReadingVerse mb-1" lang="grc">
+                    <span class="greekReadingNumber" lang="hu">{{ verse }}</span>
+                    {% for phrase in phrases %}
+                        <span class="greekReadingBreath">
+                            {% for token in phrase %}
+                                <span class="greekReadingWord" data-form="{{ token.form }}" data-reading="{{ words[token.form].reading }}" data-meaning="{{ words[token.form].meaning }}">{{ token.text }}</span>
+                            {% endfor %}
+                        </span>
+                    {% endfor %}
+                </p>
+            {% endfor %}
+            <div class="d-flex flex-wrap align-items-center gap-2 mt-2">
+                <button type="button" class="btn btn-sm btn-primary" id="greekReadingListen" hidden><i class="bi bi-volume-up-fill"></i> <span>Meghallgatom</span></button>
+                <span class="small" id="greekReadingStatus" role="status"></span>
+            </div>
+        </div>
+    </section>
+
+    <p class="alert alert-warning" id="greekReadingNoVoice" hidden>
+        Ez a böngésző nem tud magyar hangon felolvasni, ezért a lecke itt néma. Az olvasatokat a megoldásoknál találod.
+    </p>
+
+    {% set step = 0 %}
+    {% if lesson.recall %}
+        {% set step = step + 1 %}
+        <section class="card mb-3 greekReadingStep">
+            <div class="card-body">
+                <h2 class="h5 card-title">{{ step }}. Emlékszel?</h2>
+                <p>Ez az előző alkalom szövege. Olvasd el hangosan, és mondd el magyarul!</p>
+                {% include 'greekText.readingPhrase' with {'phrase': lesson.recall} %}
+            </div>
+        </section>
+    {% endif %}
+
+    {% set step = step + 1 %}
+    <section class="card mb-3 greekReadingStep">
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ step }}. Hallgasd!</h2>
+            <p>{{ lesson.listen }}</p>
+            <ol>
+                <li>Hallgasd meg egyszer úgy, hogy csak figyelsz.</li>
+                <li>Hallgasd meg újra, és kövesd a szemeddel.</li>
+                <li>Harmadszorra mondd vele halkan.</li>
+            </ol>
+            <p class="mb-0 text-body-secondary">A hang egyelőre gépi, próbafelvétel.</p>
+        </div>
+    </section>
+
+    {% for hunt in lesson.steps %}
+        {% set step = step + 1 %}
+        <section class="card mb-3 greekReadingStep" data-hunt="{{ hunt.hunt|join(' ') }}" data-learned="{{ hunt.words|join(' ') }}">
+            <div class="card-body">
+                <h2 class="h5 card-title">{{ step }}. {{ hunt.title }}</h2>
+                <p>{{ hunt.task }}</p>
+                <p class="greekReadingHunt" hidden>
+                    <span class="greekReadingFeedback" role="status"></span>
+                    <button type="button" class="btn btn-sm btn-link greekReadingGiveUp">Megmutatom</button>
+                </p>
+                <div class="greekReadingReveal">
+                    {% include 'greekText.readingMeanings' with {'forms': hunt.words} %}
+                    {% include 'greekText.readingLetters' with {'letters': hunt.letters} %}
+                    <ul>
+                        {% for note in hunt.notes %}<li>{{ note }}</li>{% endfor %}
+                    </ul>
+                    {% if hunt.phrase %}
+                        <h3 class="h6">Olvasd el hangosan, és mondd el magyarul!</h3>
+                        {% include 'greekText.readingPhrase' with {'phrase': hunt.phrase} %}
+                    {% endif %}
+                </div>
+            </div>
+        </section>
+    {% endfor %}
+
+    {% set step = step + 1 %}
+    <section class="card mb-3 greekReadingStep">
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ step }}. Vedd észre!</h2>
+            {% for example in lesson.notice.examples %}
+                <p class="greekReadingText" lang="grc">
+                    {%- for part in example|split('*') %}{% if loop.index is even %}<mark>{{ part }}</mark>{% else %}{{ part }}{% endif %}{% endfor -%}
+                </p>
+            {% endfor %}
+            <p>{{ lesson.notice.question }}</p>
+            <details>
+                <summary>Mit vettem észre?</summary>
+                {% for paragraph in lesson.notice.answer %}<p>{{ paragraph }}</p>{% endfor %}
+            </details>
+        </div>
+    </section>
+
+    {% set step = step + 1 %}
+    <section class="card mb-3 greekReadingStep" data-learned="{{ lesson.alone.words|join(' ') }}">
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ step }}. Egyedül</h2>
+            <p>{{ lesson.alone.task }}</p>
+            {% include 'greekText.readingMeanings' with {'forms': lesson.alone.words} %}
+            {% include 'greekText.readingLetters' with {'letters': lesson.alone.letters} %}
+            <p>Olvasd el hangosan az egész verset, és mondd el magyarul. Csak utána nézd meg a megoldást.</p>
+            {% include 'greekText.readingPhrase' with {'phrase': lesson.alone.phrase} %}
+        </div>
+    </section>
+
+    {% set step = step + 1 %}
+    <section class="card mb-3 greekReadingStep" data-has-questions>
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ step }}. Válaszolj görögül!</h2>
+            <p>Keresd meg a választ fent, a görög szövegben!</p>
+            {% for item in lesson.questions %}
+                <div class="greekReadingQuestion" data-accept="{{ item.accept|join(' ') }}">
+                    <p class="mb-1"><strong>{{ item.question }}</strong></p>
+                    <div class="greekReadingAnswer">{% include 'greekText.readingPhrase' with {'phrase': item.phrase} %}</div>
+                </div>
+            {% endfor %}
+            <p class="greekReadingHunt" hidden>
+                <span class="greekReadingFeedback" role="status"></span>
+                <button type="button" class="btn btn-sm btn-link greekReadingGiveUp">Megmutatom</button>
+            </p>
+        </div>
+    </section>
+
+    {% set step = step + 1 %}
+    <section class="card mb-3 greekReadingStep">
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ step }}. Ajándék</h2>
+            <p>Ezeket itt még nem láttad, mégis el tudod olvasni őket. Minden betűjük ismerős.</p>
+            {% for gift in lesson.gifts %}
+                {% include 'greekText.readingPhrase' with {'phrase': gift} %}
+            {% endfor %}
+            <p class="mb-0">Most hallgasd meg még egyszer fent az egész szöveget. Már olvasva követed.</p>
+        </div>
+    </section>
+
+    {% set step = step + 1 %}
+    <section class="card mb-3 greekReadingStep">
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ step }}. Gyakorló</h2>
+            <p>Ha van kedved, ismételd át, amit eddig tanultál.</p>
+            <div class="greekReadingQuiz" data-noun="szóból" data-question="Mit jelent?" hidden>
+                <button type="button" class="btn btn-sm btn-outline-primary">Szavak</button>
+                {% for word in learnedWords %}<span class="greekReadingQuizItem" data-sign="{{ word.text }}" data-answer="{{ word.meaning }}" hidden></span>{% endfor %}
+            </div>
+            <div class="greekReadingQuiz mt-3" data-noun="betűből" data-question="Hogyan hangzik?" hidden>
+                <button type="button" class="btn btn-sm btn-outline-primary">Betűk</button>
+                {% for letter in letters %}<span class="greekReadingQuizItem" data-sign="{{ letter.sign }}" data-answer="{{ letter.sound }}" hidden></span>{% endfor %}
+            </div>
+            {% if number + 1 in lessonNumbers %}
+                <p class="mt-3 mb-0"><a class="btn btn-primary" href="{{ route('greekReading.show', number + 1) }}">Következő: {{ number + 1 }}. alkalom</a></p>
+            {% endif %}
+        </div>
+    </section>
+
+    <div class="d-flex flex-wrap gap-2 mb-3" id="greekReadingControls" hidden>
+        <button type="button" class="btn btn-primary" id="greekReadingNext">Tovább</button>
+        <button type="button" class="btn btn-link" id="greekReadingRestart">Elölről kezdem</button>
+    </div>
+
+    {% if not isFirst %}
+        <p><a href="{{ route('greekReading.show', number - 1) }}">Előző: {{ number - 1 }}. alkalom</a></p>
+    {% endif %}
+
+    <p class="small text-body-secondary">
+        A görög szöveg forrása: <a href="https://github.com/eliranwong/OpenGNT">OpenGNT</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu" rel="license">CC BY-SA 4.0</a>.
+    </p>
+</div>
+
+{% endblock %}
+
+{% set js=['pages/greekReading'] %}
