@@ -154,6 +154,24 @@ class PericopePageTest extends FastDatabaseTestCase
         $this->get('/TESTTRANS/Ter50')->assertOk()->assertDontSee('picture-banner', false);
     }
 
+    public function test_a_chapter_with_its_own_picture_page_starts_with_the_large_picture(): void
+    {
+        $passage = $this->createPericope(['reference' => 'Ter 2']);
+        $banner = '<a href="'.route('famousPassages.show', 'pihenes').'" class="picture-banner">';
+
+        $this->get('/TESTTRANS/Ter2')
+            ->assertOk()
+            ->assertSeeInOrder([$banner, 'fetchpriority="high"', 'A pihenés', '<sup>3</sup>'], false)
+            ->assertDontSee('picture-banner-small', false);
+        $this->get('/TESTTRANS/Ter2,3-4')
+            ->assertOk()
+            ->assertSee('class="picture-banner picture-banner-small"', false)
+            ->assertDontSee('fetchpriority="high"', false);
+
+        $passage->update(['reference' => 'Ter 2,3-4']);
+        $this->get('/TESTTRANS/Ter2')->assertOk()->assertSee($banner, false);
+    }
+
     public function test_part_of_the_passage_leads_to_the_picture_page_without_redirecting(): void
     {
         $this->createPericope();

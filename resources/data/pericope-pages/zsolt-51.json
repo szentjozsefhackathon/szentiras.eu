@@ -1,0 +1,117 @@
+{
+    "name": "51. zsoltár",
+    "alternative_names": [
+        "Miserere",
+        "Könyörülj rajtam, Istenem"
+    ],
+    "reference": "Zsolt 51",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "palma-natan",
+            "reference": "2Sám 12,7",
+            "excerpt": "Magad vagy ez az ember!"
+        },
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "berry-david-bunbanata",
+            "reference": "Zsolt 51,3"
+        },
+        {
+            "placement": "after",
+            "picture": "parizsi-zsoltaros-david",
+            "heading": "Dávid és Nátán",
+            "body": "A 10. századi görög zsoltároskönyv két jelenetet fest egymás mellé: Nátán a trónon ülő Dávid előtt áll, jobbra lent a király a földre borul.\nA jobb felső nőalak mellett a felirat: metanoia, azaz megtérés.",
+            "reference": "2Sám 12,13",
+            "excerpt": "Vétkeztem az Úr ellen!"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "50. vagy 51. zsoltár",
+            "body": "A héber számozás szerint az 51., a Vulgata számozása szerint az 50. zsoltár. A hét bűnbánati zsoltár egyike."
+        },
+        {
+            "kind": "fact",
+            "title": "Péntek reggel",
+            "body": "A zsolozsmában péntekenként a reggeli dicséret zsoltára."
+        },
+        {
+            "kind": "quotation",
+            "title": "Nátán Dávid előtt",
+            "verse": "51,2",
+            "phrase": "Nátán próféta",
+            "reference": "2Sám 12,9"
+        },
+        {
+            "kind": "fact",
+            "title": "Miserere",
+            "verse": "51,3",
+            "phrase": "Könyörülj rajtam",
+            "body": "A zsoltár latin nevét az első szaváról kapta: Miserere mei, Deus. Gregorio Allegri 1638 körül zenésítette meg a Sixtus-kápolna kórusának, a nagyheti szertartásokra."
+        },
+        {
+            "kind": "quotation",
+            "title": "Pál apostol idézi",
+            "verse": "51,6",
+            "phrase": "Te igazságosan ítélkezel",
+            "reference": "Róm 3,4"
+        },
+        {
+            "kind": "fact",
+            "title": "Izsóp",
+            "verse": "51,9",
+            "phrase": "izsóppal",
+            "body": "Illatos cserje, kötegével vért vagy vizet hintettek a tisztulási szertartásokon. A legtöbben a szíriai majoránnával (Origanum syriacum) azonosítják.",
+            "reference": "Szám 19,18",
+            "picture": "izsop"
+        },
+        {
+            "kind": "quotation",
+            "title": "Fehér, mint a hó",
+            "verse": "51,9",
+            "phrase": "a hónál fehérebb leszek",
+            "reference": "Iz 1,18",
+            "excerpt": "Ha olyanok volnának is bűneitek, mint a skarlát, fehérek lesznek, mint a hó"
+        },
+        {
+            "kind": "quotation",
+            "title": "Új szív",
+            "verse": "51,12",
+            "phrase": "új szívet",
+            "reference": "Ez 36,26"
+        },
+        {
+            "kind": "fact",
+            "title": "A zsolozsma kezdete",
+            "verse": "51,17",
+            "phrase": "Nyisd meg, Uram, ajkamat",
+            "body": "Az egyház napi zsolozsmája ezzel a mondattal kezdődik."
+        },
+        {
+            "kind": "quotation",
+            "title": "Nem az áldozat",
+            "verse": "51,18",
+            "phrase": "Az áldozatok nem szereznek neked",
+            "reference": "Oz 6,6"
+        },
+        {
+            "kind": "quotation",
+            "title": "Jeruzsálem falai",
+            "verse": "51,20",
+            "phrase": "építsd fel újra Jeruzsálem falait",
+            "reference": "Neh 2,17"
+        },
+        {
+            "kind": "fact",
+            "title": "Oltár",
+            "verse": "51,21",
+            "phrase": "oltárodra",
+            "body": "Ókori izraeli oltár Beér-Sevából, négy sarkán szarvakkal. Köveit szétszedve, egy raktár falába beépítve találták meg.",
+            "picture": "beer-seva-oltar"
+        }
+    ]
+}

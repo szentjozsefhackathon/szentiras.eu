@@ -1,0 +1,80 @@
+{
+    "name": "Az irgalmas szamaritánus",
+    "alternative_names": [
+        "Az irgalmas szamaritánus példabeszéde"
+    ],
+    "reference": "Lk 10,25-37",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "van-gogh-szamaritanus",
+            "reference": "Lk 10,33",
+            "excerpt": "Amikor meglátta, megesett rajta a szíve."
+        },
+        {
+            "placement": "after",
+            "picture": "rossano-szamaritanus",
+            "heading": "A rossanói kódex",
+            "body": "A 6. századi miniatúrán a szamaritánus maga Krisztus: keresztes dicsfénye van. Jobbra a fogadóst fizeti ki.",
+            "reference": "Lk 10,35",
+            "excerpt": "elővett két dénárt, odaadta a fogadósnak"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "quotation",
+            "title": "Mózes ötödik könyvében",
+            "verse": "10,27",
+            "phrase": "Szeresd Uradat, Istenedet",
+            "reference": "MTörv 6,5"
+        },
+        {
+            "kind": "quotation",
+            "title": "Leviták könyvében",
+            "verse": "10,27",
+            "phrase": "felebarátodat pedig, mint saját magadat",
+            "reference": "Lev 19,18",
+            "excerpt": "Szeresd embertársadat úgy, mint magadat."
+        },
+        {
+            "kind": "fact",
+            "title": "Lefelé Jerikóba",
+            "verse": "10,30",
+            "phrase": "Jeruzsálemből Jerikóba ment",
+            "body": "Jeruzsálem mintegy 750 méterrel a tenger szintje fölött van, Jerikó 250 méterrel alatta. Az út hossza körülbelül 25 kilométer.",
+            "picture": "jeriko-ut-legifoto"
+        },
+        {
+            "kind": "quotation",
+            "title": "A papokról",
+            "verse": "10,31",
+            "phrase": "egy pap",
+            "reference": "Lev 21,1",
+            "excerpt": "Senki közületek ne tegye magát tisztátalanná övéinek holttestével"
+        },
+        {
+            "kind": "quotation",
+            "title": "Szamária lakói",
+            "verse": "10,33",
+            "phrase": "egy szamariainak",
+            "reference": "2Kir 17,24"
+        },
+        {
+            "kind": "quotation",
+            "title": "Zsidók és szamáriaiak",
+            "verse": "10,33",
+            "phrase": "megesett rajta a szíve",
+            "reference": "Jn 4,9",
+            "excerpt": "A zsidók ugyanis nem érintkeztek a szamáriaiakkal."
+        },
+        {
+            "kind": "fact",
+            "title": "Két dénár",
+            "verse": "10,35",
+            "phrase": "két dénárt",
+            "body": "Egy dénár egy napszámos napi bére volt.",
+            "reference": "Mt 20,2"
+        }
+    ]
+}

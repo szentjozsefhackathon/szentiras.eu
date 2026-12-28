@@ -1,0 +1,74 @@
+{
+    "name": "Ne félj, mert megváltalak",
+    "alternative_names": [
+        "Neveden szólítalak"
+    ],
+    "reference": "Iz 43,1-7",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "top",
+            "picture": "ajvazovszkij-kilencedik-hullam",
+            "reference": "Iz 43,2",
+            "excerpt": "Ha tengereken kelsz át, veled leszek"
+        },
+        {
+            "placement": "after",
+            "picture": "ajvazovszkij-voros-tenger",
+            "heading": "Átkelés a tengeren",
+            "reference": "Kiv 14,22",
+            "excerpt": "Izrael fiai a száraz tengerfenéken vonultak át"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "A fogság idején",
+            "body": "Izajás könyvének 40–55. fejezetét a kutatók többsége a babiloni fogság végére teszi, a Kr. e. 6. századra."
+        },
+        {
+            "kind": "quotation",
+            "title": "Képmás",
+            "verse": "43,1",
+            "phrase": "a teremtőd",
+            "reference": "Ter 1,27"
+        },
+        {
+            "kind": "quotation",
+            "title": "A tenyeremen",
+            "verse": "43,1",
+            "phrase": "neveden szólítalak",
+            "reference": "Iz 49,16"
+        },
+        {
+            "kind": "quotation",
+            "title": "A tüzes kemence",
+            "verse": "43,2",
+            "phrase": "a láng nem perzsel meg",
+            "reference": "Dán 3,50",
+            "excerpt": "Őket a tűz egyáltalán nem érte, nem sértette és nem háborgatta.",
+            "picture": "priscilla-tuzes-kemence"
+        },
+        {
+            "kind": "fact",
+            "title": "Kus és Szeba",
+            "verse": "43,3",
+            "phrase": "Kust és Szebát",
+            "body": "Kus az Egyiptomtól délre fekvő Núbia. Szebát szintén ezen a vidéken keresik."
+        },
+        {
+            "kind": "quotation",
+            "title": "Ne félj",
+            "verse": "43,5",
+            "phrase": "Ne félj hát, mert veled vagyok",
+            "reference": "Iz 41,10"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az ég határáról",
+            "verse": "43,5",
+            "phrase": "összegyűjtelek napnyugatról",
+            "reference": "MTörv 30,3-4"
+        }
+    ]
+}

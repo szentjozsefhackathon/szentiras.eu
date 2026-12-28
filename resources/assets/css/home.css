@@ -246,6 +246,30 @@
     margin-top: 0.9rem;
 }
 
+/* Reading without a picture page for today: the painting fills the card, which is as tall as the
+   search card beside it, and the controls stand at the bottom. */
+.home-card-read:not(.has-today) .home-card-picture img {
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 30%;
+    -webkit-mask-image: none;
+    mask-image: none;
+}
+
+.home-card-read:not(.has-today) .home-card-body {
+    justify-content: flex-end;
+    background: linear-gradient(
+        to top,
+        rgb(var(--ground) / 0.94),
+        rgb(var(--ground) / 0.8) 8rem,
+        transparent 18rem
+    );
+}
+
+.home-card-read:not(.has-today) .home-card-credit {
+    margin-top: 0;
+}
+
 /* Today's reading with pictures */
 .home-card-read.has-today .home-card-body {
     padding-top: 1.1rem;

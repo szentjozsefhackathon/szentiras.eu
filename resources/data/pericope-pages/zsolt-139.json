@@ -1,0 +1,67 @@
+{
+    "name": "139. zsoltár",
+    "alternative_names": [
+        "Uram, te megvizsgálsz és ismersz engem"
+    ],
+    "reference": "Zsolt 139",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "van-gogh-rhone",
+            "reference": "Zsolt 139,12",
+            "excerpt": "az éj világos neked, mint a nappal"
+        },
+        {
+            "placement": "after",
+            "picture": "friedrich-szerzetes",
+            "heading": "A parton",
+            "body": "Friedrich képén egyetlen ember áll a tenger és az ég előtt.",
+            "reference": "Zsolt 139,7",
+            "excerpt": "Hová futhatnék lelked elől?"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "138. vagy 139. zsoltár",
+            "body": "A héber számozás szerint a 139., a Vulgata számozása szerint a 138. zsoltár."
+        },
+        {
+            "kind": "quotation",
+            "title": "Jónás menekülése",
+            "verse": "139,7",
+            "phrase": "Hová menekülhetnék színed elől?",
+            "reference": "Jón 1,3"
+        },
+        {
+            "kind": "quotation",
+            "title": "Ámosz prófétánál",
+            "verse": "139,8",
+            "phrase": "Ha felszállnék az égig",
+            "reference": "Ám 9,2-3"
+        },
+        {
+            "kind": "quotation",
+            "title": "Jób szavai",
+            "verse": "139,13",
+            "phrase": "anyám méhében te szőtted a testem",
+            "reference": "Jób 10,8-11"
+        },
+        {
+            "kind": "quotation",
+            "title": "Jeremiás meghívása",
+            "verse": "139,13",
+            "phrase": "Te alkottad veséimet",
+            "reference": "Jer 1,5"
+        },
+        {
+            "kind": "fact",
+            "title": "Golem",
+            "verse": "139,16",
+            "phrase": "szemed már látta",
+            "body": "A 16. vers héber szövegében a golem szó áll: megformálatlan test. A Bibliában csak itt fordul elő. Leonardo rajza anyaméhben fekvő magzatot ábrázol.",
+            "picture": "leonardo-magzat"
+        }
+    ]
+}
