@@ -150,6 +150,7 @@ class DailyReadingService
     /**
      * Clean a raw reference string from the API:
      * - Takes the first option before " vagy:" / " vagy " (alternatives)
+     * - Replaces a letter "l" typed for the digit 1 ("Zsolt 103,l-2a", "Mt 5,l6")
      * - Replaces the commas between the verses of a psalm with "."
      * - Replaces " és " with "." (verse list separator)
      * - Strips surrounding whitespace
@@ -159,6 +160,13 @@ class DailyReadingService
         // Remove alternative readings - keep only part before "vagy:" or "vagy "
         $ref = preg_replace('/ vagy:.*$/iu', '', $ref) ?? $ref;
         $ref = preg_replace('/ vagy .*$/iu', '', $ref) ?? $ref;
+
+        // Only at the start of a verse number, as "l" can also mark a part of a verse ("17l")
+        $ref = preg_replace_callback(
+            '/(?<=[,.\-–])(\s*)(l+)(?=\d|\s*[-–]\s*\d)/u',
+            fn (array $match): string => $match[1].str_repeat('1', strlen($match[2])),
+            $ref,
+        ) ?? $ref;
 
         $ref = $this->fixPsalmVerseSeparators($ref);
 

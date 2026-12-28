@@ -146,6 +146,31 @@ class FetchDailyReadingTest extends TestCase
         $this->assertEquals('Zsolt 102,1-2.3-4', $service->cleanRef('Zsolt 102,1-2 és 3-4'));
     }
 
+    #[DataProvider('referencesWithLetterLForOne')]
+    public function test_clean_ref_replaces_letter_l_typed_for_one(string $ref, string $expected): void
+    {
+        /** @var DailyReadingService $service */
+        $service = app(DailyReadingService::class);
+
+        $this->assertEquals($expected, $service->cleanRef($ref));
+    }
+
+    /**
+     * @return array<string, array{0: string, 1: string}>
+     */
+    public static function referencesWithLetterLForOne(): array
+    {
+        return [
+            'verse 1' => ['2Sám 12,l-7a.10-17', '2Sám 12,1-7a.10-17'],
+            'first digit' => ['Mt 5,l6', 'Mt 5,16'],
+            'end of a range' => ['Zsolt 70,3-4a.5-6ab.16-l7', 'Zsolt 70,3-4a.5-6ab.16-17'],
+            'two digits' => ['Zsolt 148,1-2.ll-12ab.12c-14a', 'Zsolt 148,1-2.11-12ab.12c-14a'],
+            'together with a comma between verses' => ['Zsolt 137,l-2a,2bc-3.7c-8', 'Zsolt 137,1-2a.2bc-3.7c-8'],
+            'part of a verse' => ['Eszt 4,17l-18.17k-l', 'Eszt 4,17l-18.17k-l'],
+            'book name' => ['Kol 3,1-4', 'Kol 3,1-4'],
+        ];
+    }
+
     #[DataProvider('psalmsWithCommasBetweenVerses')]
     public function test_clean_ref_fixes_commas_between_psalm_verses(string $ref, string $expected): void
     {
