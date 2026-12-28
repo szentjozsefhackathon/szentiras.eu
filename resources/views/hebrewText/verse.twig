@@ -1,0 +1,15 @@
+{#
+  The text of a Hebrew verse, with the button of its analysis if it has one.
+  Optional: showsNumber = true to print the number of the verse, kept together with the button
+#}
+<span class="hebrewVerseStart">
+{% if showsNumber|default(false) %}<span class="hebrewVerseNumber">{{ hebrewVerse.verse }}</span>{% endif %}
+{% if hebrewVerse.verse in analysedVerses %}
+    {% include 'greekText.verseAnalysisButton' with {
+        'verse': hebrewVerse,
+        'analysisUrl': route('hebrewVerseAnalysis.show', hebrewVerse.gepi),
+        'verseTextId': 'hebrew-verse-text-' ~ hebrewVerse.gepi,
+    } %}
+{% endif %}
+</span>
+<span id="hebrew-verse-text-{{ hebrewVerse.gepi }}" class="hebrewText" dir="rtl" lang="he">{% include 'hebrewText.clickableHebrewText' with {'words': hebrewVerse.annotatedWords()} %}</span>

@@ -25,6 +25,7 @@
         </div>
     </div>
     <p class="small"><a href="{{ route('hebrewDictionary.index') }}"><i class="bi bi-journal-text"></i> Héber szótár</a></p>
+    <p>{% include 'hebrewText.accentsToggle' %}</p>
 
     {% for occurrence in occurrences %}
         <blockquote class="mb-3">

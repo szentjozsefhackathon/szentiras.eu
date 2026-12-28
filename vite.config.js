@@ -30,6 +30,7 @@ export default defineConfig({
                 'resources/assets/js/pages/search.js',
                 'resources/assets/js/pages/greekWord.js',
                 'resources/assets/js/pages/hebrewText.js',
+                'resources/assets/js/pages/hebrewReading.js',
                 'resources/assets/js/pages/pericope.js',
             ],
             assets: ['resources/assets/img/home/*.webp'],

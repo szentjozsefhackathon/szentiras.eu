@@ -1,0 +1,20 @@
+{#
+  The button that replaces the text of a Greek or Hebrew verse with its analysis, and the place of the analysis.
+  Expects: verse, analysisUrl, verseTextId = the id of the element with the text of the verse
+#}
+{% set analysisTargetId = 'verse-analysis-' ~ verse.gepi %}
+<span class="tailwind-scope">
+    <button
+        type="button"
+        class="verse-analysis-toggle inline-flex items-center justify-center rounded border-0 bg-transparent px-1 py-0.5 align-baseline leading-none text-blue-600 hover:bg-blue-50 hover:text-blue-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-1 aria-expanded:bg-blue-100 dark:text-blue-400 dark:hover:bg-slate-800 dark:hover:text-blue-300 dark:aria-expanded:bg-slate-700"
+        data-url="{{ analysisUrl }}"
+        data-replaces="{{ verseTextId }}"
+        aria-controls="{{ analysisTargetId }}"
+        aria-expanded="false"
+        aria-label="{{ verse.chapter }}. fejezet {{ verse.verse }}. vers elemzésének megjelenítése"
+        title="Vers elemzése"
+    >
+        <i class="bi bi-braces-asterisk" aria-hidden="true"></i>
+    </button>
+</span>
+<span id="{{ analysisTargetId }}" class="verse-analysis-container d-none" aria-live="polite"></span>

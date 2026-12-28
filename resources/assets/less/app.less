@@ -1321,20 +1321,40 @@ div.illustration {
     line-height: 1.4;
 }
 
-.hebrewVerse {
+.hebrewChapter {
+    font-size: var(--book-font-size);
+}
+
+.hebrewParagraph {
+    margin-bottom: 0.75rem;
+}
+
+.hebrewVerseNumber {
+    color: var(--muted-text-color);
+    font-size: 0.75em;
+}
+
+.hebrewVerseStart {
+    white-space: nowrap;
+
+    .verse-analysis-container {
+        white-space: normal;
+    }
+}
+
+.hebrewVerseRow {
     display: flex;
     flex-direction: row-reverse;
     gap: 0.5rem;
     font-size: var(--book-font-size);
 
-    .hebrewText {
+    .hebrewVerseContent {
         flex: 1;
+        min-width: 0;
         text-align: start;
     }
 
     .hebrewVerseNumber {
-        color: var(--muted-text-color);
-        font-size: 0.75em;
         line-height: 3.2;
         min-width: 1.5rem;
         text-align: center;

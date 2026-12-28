@@ -1,3 +1,5 @@
+import { applyHebrewAccents } from './hebrewAccents.js';
+
 /**
  * The address of the explanation of a Greek or Hebrew word.
  */
@@ -34,6 +36,7 @@ export function initGreekWordPanel() {
             .then(response => response.json())
             .then(data => {
                 contentEl.innerHTML = data;
+                applyHebrewAccents(contentEl);
                 const tooltipTriggerList = contentEl.querySelectorAll("[data-bs-toggle='tooltip']");
                 [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el));
                 contentEl.querySelectorAll('a.find-all').forEach(link => {

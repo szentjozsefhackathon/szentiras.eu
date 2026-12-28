@@ -63,10 +63,32 @@ class HebrewPagesTest extends FastDatabaseTestCase
             ->assertOk()
             ->assertSee('id="v_GEN_2_3"', false)
             ->assertDontSee('id="v_GEN_1_1"', false)
-            ->assertSee('data-usx="GEN" data-chapter="2" data-verse="3" data-i="1" tabindex="0" role="button" title="H1254a">בָּרָ֣א</span>', false)
+            ->assertSee('data-usx="GEN" data-chapter="2" data-verse="3" data-i="1" tabindex="0" role="button" data-accented="בָּרָ֣א">בָּרָא</span>', false)
             ->assertSee(route('hebrewText.show', 'Ter1'))
             ->assertSee(route('hebrewText.show', 'Ter3'))
             ->assertDontSee('class="hebrewVerse mark"', false);
+    }
+
+    public function test_the_text_is_continuous_with_paragraphs_at_the_open_sections(): void
+    {
+        $word = ['text' => 'אוֹר', 'lemma' => '216', 'morph' => 'HNcbsa'];
+        foreach ([1 => '׃', 2 => '׃ פ', 3 => '׃ ס', 4 => '׃ פ'] as $verse => $after) {
+            HebrewVerse::factory()->create(['chapter' => 1, 'verse' => $verse, 'words' => [[...$word, 'after' => $after]]]);
+        }
+
+        $response = $this->get('/WLC/Ter1')->assertOk()->assertDontSee('hebrewVerseRow', false);
+
+        $this->assertSame(2, substr_count((string) $response->getContent(), '<div class="hebrewParagraph">'));
+        $response->assertSeeInOrder(['v_GEN_1_2', '<div class="hebrewParagraph">', 'v_GEN_1_3'], false);
+    }
+
+    public function test_poetic_chapters_have_a_row_for_every_verse(): void
+    {
+        $this->createVerses();
+        config(['hebrew.poetic_chapters' => ['GEN' => [2, 2]]]);
+
+        $this->get('/WLC/Ter2')->assertOk()->assertSee('hebrewVerseRow', false)->assertDontSee('hebrewParagraph', false);
+        $this->get('/WLC/Ter3')->assertOk()->assertDontSee('hebrewVerseRow', false);
     }
 
     public function test_a_book_opens_at_its_first_chapter(): void
@@ -126,7 +148,7 @@ class HebrewPagesTest extends FastDatabaseTestCase
 
         $response = $this->get('/WLC/Ter1')->assertOk();
 
-        $response->assertSeeInOrder(['class="ketiv"', '>(<span', 'הוצא</span>)', 'class="qere"', '>[<span', 'הַיְצֵ֣א</span>]'], false);
+        $response->assertSeeInOrder(['class="ketiv"', '>(<span', 'הוצא</span>)', 'class="qere"', '>[<span', 'data-accented="הַיְצֵ֣א">הַיְצֵא</span>]'], false);
     }
 
     public function test_word_panel_explains_every_part_of_the_word(): void

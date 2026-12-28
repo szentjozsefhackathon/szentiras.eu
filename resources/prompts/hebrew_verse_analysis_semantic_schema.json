@@ -1,0 +1,89 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "verses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "verse": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "segments": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "wordIndexes": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "meaning": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "alternatives": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "translation": {
+                        "type": "string",
+                        "enum": [
+                          "SZIT",
+                          "KNB",
+                          "RUF"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "text",
+                      "translation"
+                    ]
+                  }
+                },
+                "translation": {
+                  "type": "string",
+                  "enum": [
+                    "SZIT",
+                    "KNB",
+                    "RUF"
+                  ]
+                }
+              },
+              "required": [
+                "wordIndexes",
+                "meaning"
+              ]
+            }
+          }
+        },
+        "required": [
+          "verse",
+          "segments"
+        ]
+      }
+    }
+  },
+  "required": [
+    "verses"
+  ]
+}

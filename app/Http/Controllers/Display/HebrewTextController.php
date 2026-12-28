@@ -5,6 +5,7 @@ namespace SzentirasHu\Http\Controllers\Display;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use SzentirasHu\Data\Entity\Book;
 use SzentirasHu\Data\Entity\Translation;
 use SzentirasHu\Data\Repository\TranslationRepository;
@@ -13,7 +14,9 @@ use SzentirasHu\Http\Controllers\Controller;
 use SzentirasHu\Models\HebrewVerse;
 use SzentirasHu\Models\HebrewWord;
 use SzentirasHu\Service\Hebrew\HebrewMorphologyService;
+use SzentirasHu\Service\Hebrew\HebrewNormalizer;
 use SzentirasHu\Service\Hebrew\HebrewTextService;
+use SzentirasHu\Service\Hebrew\HebrewVerseAnalysisService;
 use SzentirasHu\Service\Hebrew\HebrewVersification;
 use SzentirasHu\Service\Reference\BookRef;
 use SzentirasHu\Service\Reference\CanonicalReference;
@@ -31,6 +34,7 @@ class HebrewTextController extends Controller
         protected TranslationRepository $translationRepository,
         protected TranslationService $translationService,
         protected TranslationLinkService $translationLinkService,
+        protected HebrewVerseAnalysisService $verseAnalysisService,
     ) {}
 
     public function show(Request $request, ?string $reference = null): View
@@ -66,7 +70,11 @@ class HebrewTextController extends Controller
             ->filter(fn (Translation $translation): bool => $this->versification->supports($translation->abbrev));
         $compareTranslation = $compareTranslations->firstWhere('abbrev', $request->query('compare'));
 
+        [$firstPoeticChapter, $lastPoeticChapter] = config('hebrew.poetic_chapters')[$book->usx_code] ?? [0, 0];
+
         return view('hebrewText.chapter', [
+            'isPoetic' => $currentChapter >= $firstPoeticChapter && $currentChapter <= $lastPoeticChapter,
+            'analysedVerses' => array_keys($this->verseAnalysisService->forChapter($book->usx_code, $currentChapter, $hebrewVerses)),
             'books' => $books,
             'book' => $book,
             'chapters' => $chapters,
@@ -109,6 +117,32 @@ class HebrewTextController extends Controller
         ])->render());
     }
 
+    /**
+     * The segments of a verse with their meaning, which take the place of its text.
+     */
+    public function verseAnalysis(Request $request, string $gepi): Response
+    {
+        $hebrewVerse = HebrewVerse::query()->where('gepi', $gepi)->firstOrFail();
+        $chapterVerses = HebrewVerse::query()
+            ->where('usx_code', $hebrewVerse->usx_code)
+            ->where('chapter', $hebrewVerse->chapter)
+            ->orderBy('verse')
+            ->get();
+        $verseAnalyses = $this->verseAnalysisService->forChapter($hebrewVerse->usx_code, $hebrewVerse->chapter, $chapterVerses);
+
+        $response = response()->view('hebrewText.verseAnalysis', [
+            'segments' => $verseAnalyses[$hebrewVerse->verse] ?? abort(404),
+            'words' => $hebrewVerse->annotatedWords(),
+        ]);
+        $response->setEtag(hash('sha256', (string) $response->getContent()));
+        $response->setPublic();
+        $response->setMaxAge(0);
+        $response->headers->addCacheControlDirective('must-revalidate');
+        $response->isNotModified($request);
+
+        return $response;
+    }
+
     private function parseReference(string $reference): ?BookRef
     {
         try {
@@ -143,7 +177,7 @@ class HebrewTextController extends Controller
      * Pairs the prefixes, the stem and the suffixes of the word with their grammatical description.
      *
      * @param  array{text: string, lemma: string, morph: string}  $word
-     * @return list<array{text: string, description: string, meaning: ?string}>
+     * @return list<array{text: string, plain: string, description: string, meaning: ?string}>
      */
     private function describeParts(array $word): array
     {
@@ -153,6 +187,7 @@ class HebrewTextController extends Controller
         return array_map(
             static fn (string $text, int $position): array => [
                 'text' => $text,
+                'plain' => HebrewNormalizer::withoutAccents($text),
                 'description' => $descriptions[$position] ?? '',
                 'meaning' => config('hebrew.prefixes')[$lemmas[$position] ?? '']['meaning'] ?? null,
             ],

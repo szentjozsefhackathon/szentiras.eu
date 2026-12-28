@@ -26,6 +26,15 @@ class HebrewNormalizer
     }
 
     /**
+     * The pointed text without the cantillation marks, the meteg and the paseq. The vowels, the
+     * maqqef and the sof pasuq stay.
+     */
+    public static function withoutAccents(string $text): string
+    {
+        return (string) preg_replace('/[\x{0591}-\x{05AF}\x{05BD}]| ?\x{05C0}/u', '', $text);
+    }
+
+    /**
      * The bare consonants of a pointed Hebrew word.
      */
     public static function consonants(string $text): string

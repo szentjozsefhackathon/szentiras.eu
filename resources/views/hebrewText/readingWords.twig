@@ -1,0 +1,12 @@
+{#
+  Hebrew words whose reading and meaning open on click, also without JavaScript.
+  Expects: words = list of {text, reading, meaning}
+#}
+<div class="hebrewReadingWords" dir="rtl">
+    {% for word in words %}
+        <details class="hebrewReadingWord">
+            <summary><span class="hebrewText" lang="he">{{ word.text }}</span></summary>
+            <div dir="ltr"><strong>{{ word.reading }}</strong><br><span class="small">{{ word.meaning }}</span></div>
+        </details>
+    {% endfor %}
+</div>

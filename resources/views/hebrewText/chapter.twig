@@ -3,6 +3,7 @@
 {% set pageTitle = book.name ~ ' ' ~ currentChapter ~ '. fejezet – Héber Ószövetség' %}
 {% set chapterUrl = route('hebrewText.show', book.abbrev ~ currentChapter) %}
 {% set compareQuery = compareTranslation ? '?compare=' ~ compareTranslation.abbrev : '' %}
+{% set versePerRow = compareTranslation or isPoetic %}
 
 {% macro chapterLink(book, chapter, compareQuery, label) %}
     {% if chapter is not null %}
@@ -82,12 +83,17 @@
                         </ul>
                     </div>
                 {% endif %}
+                {% include 'hebrewText.accentsToggle' %}
+                <a href="{{ route('hebrewReading.index') }}" class="btn btn-sm btn-outline-secondary"><i class="bi bi-book"></i> Olvasólecke</a>
                 <a href="{{ route('hebrewDictionary.index') }}" class="btn btn-sm btn-outline-secondary"><i class="bi bi-journal-text"></i> Héber szótár</a>
             </div>
         </div>
     </div>
 
     <p class="small text-body-secondary mb-2"><i class="bi bi-lightbulb"></i> Kattints egy héber szóra a jelentése és a nyelvtani elemzése megjelenítéséhez.</p>
+    {% if analysedVerses is not empty %}
+        <p class="small text-body-secondary mb-2"><i class="bi bi-robot"></i> A versszám melletti <i class="bi bi-braces-asterisk"></i> gomb a vers elemzését mutatja: minden héber szakasztól balra a magyar jelentése áll a KNB fordítás szavaival (ha ott nincs megfelelője, a SZIT, végül a RUF szavaival), zárójelben a többi fordítás eltérő értelmezése. Mesterséges intelligencia készítette, ezért hibák lehetnek benne.</p>
+    {% endif %}
 
     {% if compareTranslation %}
         <div class="compareGridHeader">
@@ -95,20 +101,33 @@
             <div class="compareGridHeaderCell">{{ compareTranslation.name }}</div>
         </div>
     {% endif %}
-    <div class="{{ compareTranslation ? 'compareGrid' : 'hebrewChapter' }}">
-        {% for hebrewVerse in hebrewVerses %}
-            <div id="v_{{ hebrewVerse.gepi }}" class="hebrewVerse{{ compareTranslation ? ' compareCell' : '' }}{{ hebrewVerse.gepi in highlightedGepis ? ' mark' : '' }}">
-                <span class="hebrewVerseNumber">{{ hebrewVerse.verse }}</span>
-                <div class="hebrewText" dir="rtl" lang="he">{% include 'hebrewText.clickableHebrewText' with {'words': hebrewVerse.annotatedWords()} %}</div>
-            </div>
-            {% if compareTranslation %}
-                {% set translated = translatedVerses[hebrewVerse.verse] ?? null %}
-                <div class="compareCell compareCol-secondary">
-                    {% if translated %}<sup class="text-body-secondary">{{ translated.verse }}</sup> <span class="pureText">{{ translated.text }}</span>{% endif %}
+    {% if versePerRow %}
+        <div class="{{ compareTranslation ? 'compareGrid' : 'hebrewChapter' }}">
+            {% for hebrewVerse in hebrewVerses %}
+                <div id="v_{{ hebrewVerse.gepi }}" class="hebrewVerse hebrewVerseRow{{ compareTranslation ? ' compareCell' : '' }}{{ hebrewVerse.gepi in highlightedGepis ? ' mark' : '' }}">
+                    <span class="hebrewVerseNumber">{{ hebrewVerse.verse }}</span>
+                    <div class="hebrewVerseContent" dir="rtl">{% include 'hebrewText.verse' %}</div>
                 </div>
-            {% endif %}
-        {% endfor %}
-    </div>
+                {% if compareTranslation %}
+                    {% set translated = translatedVerses[hebrewVerse.verse] ?? null %}
+                    <div class="compareCell compareCol-secondary">
+                        {% if translated %}<sup class="text-body-secondary">{{ translated.verse }}</sup> <span class="pureText">{{ translated.text }}</span>{% endif %}
+                    </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+    {% else %}
+        <div class="hebrewChapter" dir="rtl">
+            <div class="hebrewParagraph">
+                {% for hebrewVerse in hebrewVerses %}
+                    <span id="v_{{ hebrewVerse.gepi }}" class="hebrewVerse{{ hebrewVerse.gepi in highlightedGepis ? ' mark' : '' }}">{% include 'hebrewText.verse' with {'showsNumber': true} %}</span>
+                    {% if hebrewVerse.endsParagraph() and not loop.last %}
+                        </div><div class="hebrewParagraph">
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+    {% endif %}
 
     {% include 'greekText.greekWordOffcanvas' with {'wordPanelTitle': 'Héber szó', 'wordPanelLang': 'hu'} %}
 

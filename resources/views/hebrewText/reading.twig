@@ -1,0 +1,131 @@
+{% extends "layout" %}
+
+{% set pageTitle = 'Héber olvasólecke kezdőknek' %}
+
+{% block canonical %}<link rel="canonical" href="{{ route('hebrewReading.index') }}" />{% endblock %}
+
+{% block meta %}
+    {% include 'hebrewText.robots' %}
+    <meta property="og:url" content="{{ route('hebrewReading.index') }}">
+    <meta property="og:title" content="{{ pageTitle }}">
+    <meta property="og:description" content="{{ teaser }}">
+    <meta property="og:image" content="{{ asset('img/biblia.jpg') }}">
+{% endblock %}
+
+{% block content %}
+
+    <h1 class="h2">Héber olvasólecke</h1>
+
+    <div class="card mb-2">
+        <div class="card-body">
+            <p class="lead">
+                Hét rövid lépés a 22 héber betűhöz és a magánhangzójelekhez, bibliai szavakkal. A végén a Biblia
+                első mondata következik.
+            </p>
+            <ul class="mb-2">
+                <li>A héber írás <strong>jobbról balra</strong> halad.</li>
+                <li>A betűk mássalhangzókat jelölnek. A magánhangzók jelei többnyire <strong>a betű alatt</strong> állnak, és a betű után kell kiejteni őket.</li>
+                <li>Az olvasat a mai kiejtést követi, magyar betűkkel. Az átírás megkülönbözteti az á-t az a-tól és az é-t az e-től, mert a héber jelük más, de a mai kiejtésben ezek a párok egybeesnek.</li>
+                <li>A hangsúly többnyire az utolsó szótagon van.</li>
+            </ul>
+            <p class="mb-0"><i class="bi bi-lightbulb"></i> Olvasd el a szót, majd kattints rá: megjelenik az olvasata és a jelentése.</p>
+        </div>
+    </div>
+
+    {% for step in steps %}
+        <section class="card mb-2" id="lepes-{{ loop.index }}">
+            <div class="card-body">
+                <h2 class="h5 card-title">{{ loop.index }}. {{ step.title }}</h2>
+                <div class="hebrewReadingSigns" dir="rtl">
+                    {% for letter in step.letters %}
+                        <div class="hebrewReadingSign" data-kind="letter" data-sign="{{ letter.sign }}" data-answer="{{ letter.name }} ({{ letter.sound }})">
+                            <span class="hebrewText" lang="he">{{ letter.sign }}{% if letter.final is defined %} <span class="hebrewReadingFinal" title="Szóvégi alak">{{ letter.final }}</span>{% endif %}</span>
+                            <span dir="ltr"><strong>{{ letter.sound }}</strong><br><span class="small text-body-secondary">{{ letter.name }}</span></span>
+                        </div>
+                    {% endfor %}
+                    {% for vowel in step.vowels %}
+                        <div class="hebrewReadingSign hebrewReadingVowel" data-kind="vowel" data-sign="{{ vowel.sign }}" data-answer="{{ vowel.name }} ({{ vowel.sound }})">
+                            <span class="hebrewText" lang="he">{{ vowel.sign }}</span>
+                            <span dir="ltr"><strong>{{ vowel.sound }}</strong><br><span class="small text-body-secondary">{{ vowel.name }}</span></span>
+                        </div>
+                    {% endfor %}
+                </div>
+                {% if step.vowels is not empty %}
+                    <p class="small text-body-secondary mb-2">A színes hátterű jelek magánhangzók, itt a néma alefen láthatók.</p>
+                {% endif %}
+                <ul>
+                    {% for note in step.notes %}<li>{{ note }}</li>{% endfor %}
+                </ul>
+                <h3 class="h6">Olvasd el!</h3>
+                {% include 'hebrewText.readingWords' with {'words': step.words} %}
+                <div class="hebrewReadingQuiz mt-3" hidden>
+                    <button type="button" class="btn btn-sm btn-outline-primary"><i class="bi bi-question-circle"></i> Gyakorlás az eddigi jelekkel</button>
+                </div>
+            </div>
+        </section>
+    {% endfor %}
+
+    <section class="card mb-2">
+        <div class="card-body">
+            <h2 class="h5 card-title">Szóvégi alakok</h2>
+            <p>Öt betű a szó végén más alakot kap. A kiejtésük nem változik, a szóvégi pé azonban rendszerint f, a káf pedig ch.</p>
+            <div class="hebrewReadingSigns" dir="rtl">
+                {% for step in steps %}
+                    {% for letter in step.letters %}
+                        {% if letter.final is defined %}
+                            <div class="hebrewReadingSign">
+                                <span class="hebrewText" lang="he">{{ letter.sign }} ← {{ letter.final }}</span>
+                                <span class="small text-body-secondary" dir="ltr">{{ letter.name }}</span>
+                            </div>
+                        {% endif %}
+                    {% endfor %}
+                {% endfor %}
+            </div>
+        </div>
+    </section>
+
+    <section class="card mb-2">
+        <div class="card-body">
+            <h2 class="h5 card-title">Könnyen összetéveszthető betűk</h2>
+            <dl class="hebrewReadingSimilar mb-0">
+                {% for similar in similarLetters %}
+                    <dt class="hebrewText" lang="he" dir="rtl">{{ similar.signs|join(' ') }}</dt>
+                    <dd>{{ similar.hint }}</dd>
+                {% endfor %}
+            </dl>
+        </div>
+    </section>
+
+    <section class="card mb-2">
+        <div class="card-body">
+            <h2 class="h5 card-title">Az Úr neve</h2>
+            <p class="mb-0">
+                Isten nevét négy mássalhangzó jelöli: <span class="hebrewText" lang="he" dir="rtl">יהוה</span>. A zsidó
+                hagyomány szerint ezt nem ejtik ki, hanem helyette
+                <span class="hebrewText" lang="he" dir="rtl">אֲדֹנָי</span> (Adónáj, „Uram”) hangzik el. Ha a szövegben
+                az Adónáj szó mellett áll, akkor Elóhimnak olvassák.
+            </p>
+        </div>
+    </section>
+
+    <section class="card mb-2">
+        <div class="card-body">
+            <h2 class="h5 card-title">A Biblia első mondata</h2>
+            <p>{{ genesis ? genesis.abbrev : 'Ter' }} 1,1, jobbról balra:</p>
+            {% include 'hebrewText.readingWords' with {'words': firstVerse} %}
+            <p class="mt-3">
+                A héber Bibliákban a betűk körül további apró jelek is állhatnak. Ezek az éneklési (kantillációs) jelek,
+                amelyek a hangok kiolvasásához nem szükségesek.
+            </p>
+            {% if genesis %}
+                <a class="btn btn-primary btn-sm" href="{{ route('hebrewText.show', genesis.abbrev ~ '1') }}">Tovább a héber szövegre</a>
+            {% endif %}
+            <a class="btn btn-outline-primary btn-sm" href="{{ route('hebrewDictionary.index') }}">Héber szótár</a>
+        </div>
+    </section>
+
+    {% include 'hebrewText.sources' %}
+
+{% endblock %}
+
+{% set js=['pages/hebrewReading'] %}

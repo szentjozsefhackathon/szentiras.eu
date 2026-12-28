@@ -8,6 +8,7 @@ use SzentirasHu\Http\Controllers\Display\GreekDictionaryController;
 use SzentirasHu\Http\Controllers\Display\GreekTextController;
 use SzentirasHu\Http\Controllers\Display\GreekVerseAnalysisController;
 use SzentirasHu\Http\Controllers\Display\HebrewDictionaryController;
+use SzentirasHu\Http\Controllers\Display\HebrewReadingController;
 use SzentirasHu\Http\Controllers\Display\HebrewTextController;
 use SzentirasHu\Http\Controllers\Display\TextDisplayController;
 use SzentirasHu\Http\Controllers\Editor\AnonymousIdEditorController;
@@ -319,6 +320,9 @@ Route::get('/heber-szotar/filter', [HebrewDictionaryController::class, 'filter']
 Route::get('/heber-szotar/{hebrewWord}', [HebrewDictionaryController::class, 'show'])->name('hebrewDictionary.show')->middleware('noindex')
     ->where('hebrewWord', '\d+[a-z]?');
 
+Route::get('/heber-olvasas', [HebrewReadingController::class, 'index'])->name('hebrewReading.index')->middleware('cacheable');
+
+Route::get('/WLC/elemzes/{gepi}', [HebrewTextController::class, 'verseAnalysis'])->name('hebrewVerseAnalysis.show')->middleware('noindex');
 Route::get('/WLC/szo/{usxCode}/{chapter}/{verse}/{i}', [HebrewTextController::class, 'word'])->name('hebrewText.word')->middleware('noindex')
     ->where(['usxCode' => '[A-Z0-9]{3}', 'chapter' => '\d{1,3}', 'verse' => '\d{1,3}', 'i' => '\d{1,3}']);
 Route::get('/WLC/{reference?}', [HebrewTextController::class, 'show'])->name('hebrewText.show')->middleware('cacheable')->where('reference', '[^/]+');

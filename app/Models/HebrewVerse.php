@@ -6,6 +6,7 @@ use Database\Factories\HebrewVerseFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
+use SzentirasHu\Service\Hebrew\HebrewNormalizer;
 
 /**
  * A verse of the Westminster Leningrad Codex.
@@ -23,6 +24,8 @@ class HebrewVerse extends Model
     use HasFactory;
 
     public const MAQQEF = '־';
+
+    private const PETUHA = 'פ';
 
     protected $guarded = [];
 
@@ -43,17 +46,29 @@ class HebrewVerse extends Model
     }
 
     /**
-     * The words with the data needed to print them and to look up their meaning.
+     * Whether an open section (petuha) ends with the verse, after which the text goes on in a new line.
+     */
+    public function endsParagraph(): bool
+    {
+        return str_contains((string) (array_last($this->words)['after'] ?? ''), self::PETUHA);
+    }
+
+    /**
+     * The words with the data needed to print them and to look up their meaning. `plain` and
+     * `plain_after` leave out the cantillation marks of `printed` and `after`.
      *
-     * @return list<array{printed: string, after: string, joined: bool, reading: ?string, strong: ?string, usx_code: string, chapter: int, verse: int, i: int}>
+     * @return list<array{printed: string, plain: string, after: string, plain_after: string, joined: bool, reading: ?string, strong: ?string, usx_code: string, chapter: int, verse: int, i: int}>
      */
     public function annotatedWords(): array
     {
         $annotatedWords = [];
         foreach ($this->words as $i => $word) {
+            $printed = str_replace('/', '', $word['text']);
             $annotatedWords[] = [
-                'printed' => str_replace('/', '', $word['text']),
+                'printed' => $printed,
+                'plain' => HebrewNormalizer::withoutAccents($printed),
                 'after' => $word['after'],
+                'plain_after' => HebrewNormalizer::withoutAccents($word['after']),
                 'joined' => str_ends_with($word['after'], self::MAQQEF),
                 'reading' => $word['reading'] ?? null,
                 'strong' => self::strongNumber($word['lemma']),

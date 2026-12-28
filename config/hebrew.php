@@ -38,6 +38,13 @@ return [
         's' => ['lemma' => 'שֶׁ', 'meaning' => 'aki, amely; hogy'],
     ],
 
+    // The first and last chapters of the poetic parts, which are printed with a new line for every verse.
+    'poetic_chapters' => [
+        'JOB' => [3, 41],
+        'PSA' => [1, 150],
+        'PRO' => [1, 31],
+    ],
+
     // The translations that number their verses like the Hebrew text. KG and KAL are left out on
     // purpose: their numbering differs in many places, so the wrong verses would be paired.
     // Exceptions per "USX chapter": [first verse, last verse, offset to the Hebrew number], where

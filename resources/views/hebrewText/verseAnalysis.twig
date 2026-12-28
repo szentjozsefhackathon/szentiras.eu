@@ -1,0 +1,22 @@
+{#
+  A Hebrew verse cut into segments, each followed on its left by its Hungarian meaning; the counterpart of
+  greekText/verseAnalysis.twig. A segment is never parted from its meaning at the end of a line.
+  Expects: words = HebrewVerse::annotatedWords(), segments = the verse from HebrewVerseAnalysisService
+#}
+<span class="tailwind-scope">
+    <span class="verse-analysis-text inline [font-family:var(--book-font)] leading-relaxed" dir="rtl">
+        {% for segment in segments %}
+            <span class="verse-analysis-segment ml-2 inline-block max-w-full">
+                <span class="hebrewText ml-1" dir="rtl" lang="he">{% include 'hebrewText.clickableHebrewText' with {'words': segment.wordIndexes|map(wordIndex => words[wordIndex])} %}</span>
+                <bdi class="[font-size:calc(var(--book-font-size)*0.875)]" dir="ltr" lang="hu">
+                    {{- segment.meaning -}}
+                    {% if segment.alternatives is defined %}
+                        <span class="[font-size:calc(var(--book-font-size)*0.75)] italic text-slate-500 dark:text-slate-400">
+                            ({{ segment.alternatives|join(', ') }})
+                        </span>
+                    {% endif %}
+                </bdi>
+            </span>
+        {% endfor %}
+    </span>
+</span>

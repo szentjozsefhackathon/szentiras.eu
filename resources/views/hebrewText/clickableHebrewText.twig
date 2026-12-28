@@ -3,13 +3,15 @@
   Expects: words = array produced by HebrewVerse::annotatedWords()
   Optional: marked = array of word indexes to highlight
   Optional: opensPanel = false where the page explains the word in place instead of the slide-in panel
+  The cantillation marks are left out; hebrewAccents.js puts them back from data-accented on request.
   The written form (ketiv) stands in parentheses, the one to be read (qere) in brackets.
 #}
 {%- set marked = marked|default([]) -%}
 {%- set opensPanel = opensPanel is defined ? opensPanel : true -%}
 {%- for word in words -%}
     {%- if word.reading == 'ketiv' -%}<span class="ketiv" title="Írott alak (ketív)">({%- elseif word.reading == 'qere' -%}<span class="qere" title="Olvasott alak (qeré)">[{%- endif -%}
-    <span class="greekWord hebrewWord{% if opensPanel %} clickable-greek{% endif %}{% if word.i in marked %} matched{% endif %}" data-usx="{{ word.usx_code }}" data-chapter="{{ word.chapter }}" data-verse="{{ word.verse }}" data-i="{{ word.i }}" tabindex="0" role="button"{% if word.strong %} title="H{{ word.strong }}"{% endif %}>{{ word.printed }}</span>{{ word.after }}
+    <span class="greekWord hebrewWord{% if opensPanel %} clickable-greek{% endif %}{% if word.i in marked %} matched{% endif %}" data-usx="{{ word.usx_code }}" data-chapter="{{ word.chapter }}" data-verse="{{ word.verse }}" data-i="{{ word.i }}" tabindex="0" role="button"{% if word.plain != word.printed %} data-accented="{{ word.printed }}"{% endif %}>{{ word.plain }}</span>
+    {%- if word.plain_after != word.after -%}<span data-accented="{{ word.after }}">{{ word.plain_after }}</span>{%- else -%}{{ word.after }}{%- endif -%}
     {%- if word.reading == 'ketiv' -%})</span>{%- elseif word.reading == 'qere' -%}]</span>{%- endif -%}
     {%- if not word.joined %}{{ ' ' }}{% endif -%}
 {%- endfor -%}

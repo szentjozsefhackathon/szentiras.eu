@@ -4,7 +4,8 @@ export default {
     './resources/views/textDisplay/book.twig',
     './resources/views/textDisplay/verseCardCreator.twig',
     './resources/views/greekText/verseAnalysis.twig',
-    './resources/views/greekText/verseAnalysisToggle.twig',
+    './resources/views/greekText/verseAnalysisButton.twig',
+    './resources/views/hebrewText/verseAnalysis.twig',
   ],
   theme: {
     extend: {},
