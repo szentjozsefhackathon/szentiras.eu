@@ -3,7 +3,9 @@ name: szeu-prod
 services:
   traefik:
     image: traefik:v3.3
-    mem_limit: 256m
+    mem_limit: 512m
+    environment:
+      - GOMEMLIMIT=400MiB
     command:
       - --providers.docker=true
       - --providers.docker.exposedbydefault=false

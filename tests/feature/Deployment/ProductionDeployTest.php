@@ -127,6 +127,18 @@ class ProductionDeployTest extends TestCase
         self::assertStringContainsString("listen_addresses = '*'", $postgresConfiguration);
     }
 
+    public function test_traefik_go_memory_limit_is_below_the_container_limit(): void
+    {
+        $compose = file_get_contents(dirname(__DIR__, 3).'/docker-compose.prod.yml');
+
+        self::assertNotFalse($compose);
+        self::assertSame(1, preg_match('/^  traefik:\n(?<service>.*?)(?=^  \w+:)/ms', $compose, $traefikMatch));
+        self::assertSame(1, preg_match('/mem_limit: (?<limit>\d+)m/', $traefikMatch['service'], $containerLimit));
+        self::assertSame(1, preg_match('/GOMEMLIMIT=(?<limit>\d+)MiB/', $traefikMatch['service'], $goLimit));
+        self::assertGreaterThanOrEqual(512, (int) $containerLimit['limit']);
+        self::assertLessThan((int) $containerLimit['limit'], (int) $goLimit['limit']);
+    }
+
     public function test_verse_analysis_deployment_syncs_to_s3_then_validates_and_imports_on_production(): void
     {
         $projectDirectory = dirname(__DIR__, 3);
