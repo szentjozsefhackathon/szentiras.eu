@@ -174,10 +174,11 @@ class TextDisplayController extends Controller
 
     /**
      * The picture pages of the displayed text by container and first verse, and separately those that
-     * begin further down the page. A reading standing on its own among others gets a large picture.
+     * begin further down the page. A reading standing on its own among others gets a large picture, and
+     * so does a chapter opened on its own when the picture page is about all of it: visitors of search engines land there.
      *
      * @param VerseContainer[] $verseContainers
-     * @return array{array<int, array<string, list<array{passage: FamousPassage, picture: Picture|null, isLarge: bool}>>>, list<FamousPassage>}
+     * @return array{array<int, array<string, list<array{passage: FamousPassage, picture: Picture|null, isLarge: bool, isEager: bool}>>>, list<FamousPassage>}
      */
     private function picturePagesIn(array $verseContainers, Translation $translation, bool $fullContext): array
     {
@@ -185,10 +186,18 @@ class TextDisplayController extends Controller
         $inText = [];
         $below = [];
         foreach ($this->pericopePageService->pagesByFirstVerse($verseContainers, $translation) as $index => $pagesByVerse) {
-            $isLarge = count($verseContainers) > 1 && ! $fullContext && ! $this->isWholeChapters($verseContainers[$index]);
+            $isWholeChapters = $this->isWholeChapters($verseContainers[$index]);
+            $isLargeReading = count($verseContainers) > 1 && ! $fullContext && ! $isWholeChapters;
             foreach ($pagesByVerse as $gepi => $passages) {
                 foreach ($passages as $passage) {
-                    $inText[$index][$gepi][] = ['passage' => $passage, 'picture' => $this->pericopePageService->sharePicture($passage), 'isLarge' => $isLarge];
+                    $isLandingPicture = count($verseContainers) === 1 && $isWholeChapters && ! $fullContext
+                        && $this->pericopePageService->coversAll($passage, $verseContainers[$index], $translation);
+                    $inText[$index][$gepi][] = [
+                        'passage' => $passage,
+                        'picture' => $this->pericopePageService->sharePicture($passage),
+                        'isLarge' => $isLargeReading || $isLandingPicture,
+                        'isEager' => $isLandingPicture,
+                    ];
                     if ($index > 0 || (string) $gepi !== (string) $firstVerse) {
                         $below[] = $passage;
                     }

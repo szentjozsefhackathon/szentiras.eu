@@ -1,0 +1,114 @@
+{
+    "name": "A tíz szűz, a talentumok, az utolsó ítélet",
+    "alternative_names": [
+        "Máté 25"
+    ],
+    "reference": "Mt 25",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "rossano-tiz-szuz",
+            "reference": "Mt 25,6",
+            "excerpt": "Itt a vőlegény, menjetek ki elébe!"
+        },
+        {
+            "placement": "after",
+            "picture": "ravenna-juhok-kosok",
+            "heading": "Juhok és kosok",
+            "body": "A ravennai mozaikon Krisztus jobbján vannak a juhok.",
+            "reference": "Mt 25,40",
+            "excerpt": "amit e legkisebb testvéreim közül eggyel is tettetek, velem tettétek"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Olajlámpa",
+            "verse": "25,4",
+            "phrase": "olajat is vittek",
+            "body": "Az agyaglámpa testébe felül öntötték az olajat, a kanóc a csőrén égett.",
+            "picture": "olajlampa"
+        },
+        {
+            "kind": "quotation",
+            "title": "Égjen a lámpásotok",
+            "verse": "25,7",
+            "phrase": "rendbe hozták lámpásukat",
+            "reference": "Lk 12,35-36"
+        },
+        {
+            "kind": "quotation",
+            "title": "A menyegző",
+            "verse": "25,10",
+            "phrase": "bevonultak vele a menyegzőre",
+            "reference": "Jel 19,9",
+            "excerpt": "Boldogok, akik hivatalosak a Bárány menyegzői lakomájára!"
+        },
+        {
+            "kind": "fact",
+            "title": "Mennyi egy talentum?",
+            "verse": "25,15",
+            "phrase": "öt talentumot adott",
+            "body": "A talentum eredetileg súlymérték. Pénzként hatezer drachmát vagy dénárt ért, egy dénár pedig egy napszámos napi bére volt.",
+            "reference": "Mt 20,2"
+        },
+        {
+            "kind": "quotation",
+            "title": "Lukácsnál tíz mina",
+            "verse": "25,16",
+            "phrase": "kereskedni",
+            "reference": "Lk 19,13"
+        },
+        {
+            "kind": "quotation",
+            "title": "Kicsiben hű",
+            "verse": "25,21",
+            "phrase": "a kevésben hű voltál",
+            "reference": "Lk 16,10"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az Emberfia",
+            "verse": "25,31",
+            "phrase": "az Emberfia",
+            "reference": "Dán 7,13"
+        },
+        {
+            "kind": "quotation",
+            "title": "Ezekiel prófétánál",
+            "verse": "25,32",
+            "phrase": "különválasztja a juhokat a kosoktól",
+            "reference": "Ez 34,17"
+        },
+        {
+            "kind": "fact",
+            "title": "Az irgalmasság cselekedetei",
+            "verse": "25,35",
+            "phrase": "Éhes voltam, és adtatok ennem",
+            "body": "Az irgalmasság hét testi cselekedetéből hat ezen a szakaszon alapul. A hetedik a halottak eltemetése, Tóbit könyve nyomán.",
+            "reference": "Tób 1,17"
+        },
+        {
+            "kind": "quotation",
+            "title": "Izajás prófétánál",
+            "verse": "25,36",
+            "phrase": "Nem volt ruhám, és felruháztatok",
+            "reference": "Iz 58,7"
+        },
+        {
+            "kind": "quotation",
+            "title": "Aki a szegénynek ad",
+            "verse": "25,40",
+            "phrase": "velem tettétek",
+            "reference": "Péld 19,17"
+        },
+        {
+            "kind": "quotation",
+            "title": "Dániel könyvében",
+            "verse": "25,46",
+            "phrase": "örök életre",
+            "reference": "Dán 12,2"
+        }
+    ]
+}

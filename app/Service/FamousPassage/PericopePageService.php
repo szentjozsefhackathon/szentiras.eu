@@ -417,6 +417,24 @@ class PericopePageService
         return $opening + $closing === 0 ? "„{$text}”" : $text;
     }
 
+    /**
+     * Whether every displayed verse belongs to the passage ("1Kor 13" and the passage "1Kor 13,1-13").
+     */
+    public function coversAll(FamousPassage $passage, VerseContainer $verseContainer, Translation $translation): bool
+    {
+        $usxCode = $verseContainer->book->usx_code;
+        $vulgate = $this->numberingSchemeService->usesVulgataNumbering($translation->abbrev);
+        foreach ($verseContainer->getParsedVerses() as $verse) {
+            $chapter = (int) $verse->chapter;
+            $defaultChapter = $vulgate ? $this->numberingSchemeService->defaultChapterOf($usxCode, $chapter) : $chapter;
+            if (! $this->covers($passage, $defaultChapter, (int) $verse->numv)) {
+                return false;
+            }
+        }
+
+        return $passage->usx_code === $usxCode;
+    }
+
     private function covers(FamousPassage $passage, int $chapter, int $verse): bool
     {
         if ($chapter < $passage->chapter_from || $chapter > $passage->chapter_to) {

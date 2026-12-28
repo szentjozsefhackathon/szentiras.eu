@@ -411,6 +411,48 @@
 .closing-quotation cite a { margin-top: 0; color: #f0c9b4; }
 .closing-quotation blockquote { font-size: clamp(1.35rem, 2.3vw, 2.1rem); line-height: 1.5; }
 
+/* Translations, Church documents and explanation of a famous passage: one column, as wide as the
+   text above, with the spacing that the scenes and notes do without. */
+.pericope-details {
+    max-width: 38.5rem;
+    margin: auto;
+    padding: clamp(3rem, 9vh, 6rem) 1.25rem 1rem;
+    line-height: 1.7;
+}
+
+.pericope-details > section { margin: 0 0 3.5rem !important; }
+.pericope-details > .lead { margin-bottom: 3.5rem; font: 1.3rem/1.6 var(--book-font); }
+.pericope-details p { margin-bottom: 1rem; }
+
+.pericope-details h2 {
+    margin-bottom: 1rem;
+    font-size: clamp(1.5rem, 2.2vw, 1.85rem);
+}
+
+.pericope-details h3 {
+    margin: 2rem 0 0.75rem !important;
+    font: 600 1.05rem/1.4 var(--text-font);
+}
+
+.pericope-details .markdown-content { max-width: none; }
+.pericope-details .markdown-content * + h2 { margin-top: 3rem; }
+.pericope-details .markdown-content ul { margin: 0 0 1.25rem; }
+
+.pericope-details .list-group {
+    border-radius: 0;
+    box-shadow: none !important;
+}
+
+.pericope-details .list-group-item {
+    padding: 0.9rem 0 !important;
+    border: 0;
+    border-top: 1px solid var(--rule);
+    background: none;
+    color: inherit;
+}
+
+.pericope-details .list-group-item blockquote { font: 1.1rem/1.6 var(--book-font); }
+
 .pericope-end {
     max-width: 78rem;
     margin: auto;

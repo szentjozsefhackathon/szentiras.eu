@@ -1,0 +1,87 @@
+{
+    "name": "103. zsoltár",
+    "alternative_names": [
+        "Áldjad, lelkem, az Urat"
+    ],
+    "reference": "Zsolt 103",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "rembrandt-tekozlo-fiu",
+            "reference": "Lk 15,20",
+            "excerpt": "Apja már messziről meglátta, és megesett rajta a szíve."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "102. vagy 103. zsoltár",
+            "body": "A héber számozás szerint a 103., a Vulgata számozása szerint a 102. zsoltár."
+        },
+        {
+            "kind": "fact",
+            "title": "Huszonkét vers",
+            "body": "A zsoltárnak annyi verse van, ahány betűje a héber ábécének."
+        },
+        {
+            "kind": "fact",
+            "title": "Sas vagy keselyű",
+            "verse": "103,5",
+            "phrase": "mint a sasé",
+            "body": "A héber neser szót hagyományosan sasnak fordítják. Sok kutató a fakó keselyűvel azonosítja.",
+            "picture": "fako-keselyu"
+        },
+        {
+            "kind": "quotation",
+            "title": "Szárnyra kelnek",
+            "verse": "103,5",
+            "phrase": "megújul ifjúságod",
+            "reference": "Iz 40,31"
+        },
+        {
+            "kind": "quotation",
+            "title": "Mózes előtt",
+            "verse": "103,8",
+            "phrase": "Az Úr irgalmas és könyörületes",
+            "reference": "Kiv 34,6"
+        },
+        {
+            "kind": "quotation",
+            "title": "A tenger mélyére",
+            "verse": "103,12",
+            "phrase": "olyan messze veti el tőlünk bűneinket",
+            "reference": "Mik 7,19"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az apa",
+            "verse": "103,13",
+            "phrase": "Ahogy az apa megkönyörül fiain",
+            "reference": "Lk 15,20"
+        },
+        {
+            "kind": "quotation",
+            "title": "Por",
+            "verse": "103,14",
+            "phrase": "a porból származunk",
+            "reference": "Ter 3,19",
+            "excerpt": "Mert por vagy, és a porba térsz vissza."
+        },
+        {
+            "kind": "fact",
+            "title": "A mező virága",
+            "verse": "103,15",
+            "phrase": "a mező virága",
+            "body": "A koronás szellőrózsa a Szentföldön vadon nő, a tél végén és tavasszal virágzik.",
+            "picture": "szellorozsa"
+        },
+        {
+            "kind": "quotation",
+            "title": "Kiszárad a fű",
+            "verse": "103,15",
+            "phrase": "a fűhöz hasonlók",
+            "reference": "Iz 40,6-8"
+        }
+    ]
+}

@@ -110,6 +110,17 @@ class ImportPericopePagesTest extends FastDatabaseTestCase
         $this->assertSame(1, $passage->scenes()->count());
     }
 
+    public function test_texts_of_a_famous_passage_are_replaced_only_by_those_in_the_file(): void
+    {
+        FamousPassage::factory()->create(['slug' => 'pihenes', 'reference' => 'Ter 2,3-4', 'introduction' => 'Saját bevezető', 'content' => 'Régi magyarázat']);
+        $this->writePage([...$this->page(), 'content' => 'Rövid magyarázat']);
+
+        $this->import()->assertSuccessful();
+
+        $passage = FamousPassage::query()->where('slug', 'pihenes')->firstOrFail();
+        $this->assertSame(['Saját bevezető', 'Rövid magyarázat'], [$passage->introduction, $passage->content]);
+    }
+
     public function test_page_with_an_inexact_quotation_or_phrase_is_refused(): void
     {
         $page = $this->page();

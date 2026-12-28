@@ -1,0 +1,78 @@
+{
+    "name": "63. zsoltár",
+    "alternative_names": [
+        "Isten, én Istenem, téged kereslek"
+    ],
+    "reference": "Zsolt 63",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "judeai-sivatag",
+            "reference": "Zsolt 63,2",
+            "excerpt": "mint a száraz, tikkadt, kiaszott föld"
+        },
+        {
+            "placement": "after",
+            "picture": "priscilla-orans",
+            "heading": "Kitárt karral",
+            "body": "A katakombák festményein az imádkozók kitárják a karjukat. A testtartás latin neve orans.",
+            "reference": "Zsolt 63,5",
+            "excerpt": "nevedben emelem imára kezem"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "62. vagy 63. zsoltár",
+            "body": "A héber számozás szerint a 63., a Vulgata számozása szerint a 62. zsoltár."
+        },
+        {
+            "kind": "fact",
+            "title": "Vasárnap reggel",
+            "body": "A zsolozsmában az első hét vasárnapján a reggeli dicséret első zsoltára."
+        },
+        {
+            "kind": "quotation",
+            "title": "Dávid a pusztában",
+            "verse": "63,1",
+            "phrase": "amikor Júda pusztájában",
+            "reference": "1Sám 23,14"
+        },
+        {
+            "kind": "quotation",
+            "title": "A szarvasünő",
+            "verse": "63,2",
+            "phrase": "utánad szomjazik a lelkem",
+            "reference": "Zsolt 42,2-3"
+        },
+        {
+            "kind": "quotation",
+            "title": "Kiaszott föld",
+            "verse": "63,2",
+            "phrase": "kiaszott föld",
+            "reference": "Zsolt 143,6"
+        },
+        {
+            "kind": "quotation",
+            "title": "Kitárt kéz",
+            "verse": "63,5",
+            "phrase": "nevedben emelem imára kezem",
+            "reference": "Zsolt 141,2"
+        },
+        {
+            "kind": "quotation",
+            "title": "Éjszaka",
+            "verse": "63,7",
+            "phrase": "Fekhelyemen rólad elmélkedem",
+            "reference": "Zsolt 4,9"
+        },
+        {
+            "kind": "quotation",
+            "title": "Szárnyad árnyéka",
+            "verse": "63,8",
+            "phrase": "szárnyad oltalmában",
+            "reference": "Zsolt 36,8"
+        }
+    ]
+}

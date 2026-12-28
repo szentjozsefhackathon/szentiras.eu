@@ -1,0 +1,87 @@
+{
+    "name": "Miatyánk",
+    "alternative_names": [
+        "Az Úr imája"
+    ],
+    "reference": "Mt 6,9-13",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "tissot-miatyank",
+            "reference": "Lk 11,1",
+            "excerpt": "Uram, taníts meg minket imádkozni"
+        },
+        {
+            "placement": "after",
+            "picture": "durer-kezek",
+            "heading": "Dürer rajza",
+            "body": "A kék papírra készült ecsetrajz a frankfurti Heller-oltár egyik apostolalakjához készült tanulmány."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Naponta háromszor",
+            "verse": "6,9",
+            "phrase": "Ti így imádkozzatok",
+            "body": "A Didakhé, az egyik legkorábbi keresztény irat, a Miatyánk szövege után ezt írja elő: naponta háromszor így imádkozzatok."
+        },
+        {
+            "kind": "quotation",
+            "title": "Abba",
+            "verse": "6,9",
+            "phrase": "Mi Atyánk",
+            "reference": "Róm 8,15"
+        },
+        {
+            "kind": "quotation",
+            "title": "A Getszemáni-kertben",
+            "verse": "6,10",
+            "phrase": "legyen meg az akaratod",
+            "reference": "Mt 26,42"
+        },
+        {
+            "kind": "fact",
+            "title": "Mindennapi",
+            "verse": "6,11",
+            "phrase": "Mindennapi kenyerünket",
+            "body": "A görög epiusziosz szó csak a Miatyánkban fordul elő (Mt 6,11 és Lk 11,3), ezért pontos jelentése vitatott. Szent Jeromos Máténál supersubstantialem, Lukácsnál quotidianum szóval fordította."
+        },
+        {
+            "kind": "quotation",
+            "title": "Egy napra való",
+            "verse": "6,11",
+            "phrase": "add meg nekünk ma",
+            "reference": "Kiv 16,4"
+        },
+        {
+            "kind": "fact",
+            "title": "Tartozás",
+            "verse": "6,12",
+            "phrase": "vétkeinket",
+            "body": "Máté görög szövegében itt a „tartozás” szó áll (opheiléma), Lukácséban a „bűn” (hamartia)."
+        },
+        {
+            "kind": "quotation",
+            "title": "Hányszor?",
+            "verse": "6,12",
+            "phrase": "megbocsátottunk",
+            "reference": "Mt 18,21-22"
+        },
+        {
+            "kind": "quotation",
+            "title": "Kísértés",
+            "verse": "6,13",
+            "phrase": "kísértésbe",
+            "reference": "Mt 26,41"
+        },
+        {
+            "kind": "quotation",
+            "title": "Lukács rövidebb szövege",
+            "verse": "6,9",
+            "phrase": "szenteltessék meg a neved",
+            "reference": "Lk 11,2-4"
+        }
+    ]
+}

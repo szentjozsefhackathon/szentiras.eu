@@ -1,0 +1,82 @@
+{
+    "name": "23. zsoltár",
+    "alternative_names": [
+        "Az Úr az én pásztorom"
+    ],
+    "reference": "Zsolt 23",
+    "introduction": "A 23. zsoltár – „Az Úr az én pásztorom” – a Biblia egyik legismertebb imádsága. Hat versből áll. A Vulgata számozása szerint a 22. zsoltár.",
+    "content": "## A liturgiában\n\n- **Húsvét 4. vasárnapja (A év)**, a Jó Pásztor vasárnapja: a válaszos zsoltár válasza „Az Úr nékem pásztorom, ínséget nem kell látnom.”\n- **Nagyböjt 4. vasárnapja (A év):** a válasz „Otthonom lesz az Isten háza mindörökké szünet nélkül.” Az olvasmány Dávid királlyá kenéséről szól ([1Sám 16](/SZIT/1Sám16)).\n- **Évközi 28. vasárnap (A év)**, **Krisztus, a mindenség Királya (A év)** és **évközi 16. vasárnap (B év)**.\n- A **temetési szentmisék** választható zsoltárai között is szerepel.\n\n## Az első keresztényeknél\n\nA jó pásztor alakját a katakombák falára festették és szarkofágokra faragták.\n\nSzent Ambrus és Jeruzsálemi Szent Cirill a frissen megkeresztelteknek a beavató szentségekről szólva idézte a zsoltárt: a megterített asztalt és a poharat az Eucharisztiára vonatkoztatták.\n\n## Gyakori kérdések\n\n### Ki írta a 23. zsoltárt?\n\nA zsoltár felirata Dávidnak tulajdonítja („Dávid zsoltára”). A Káldi-Neovulgáta jegyzete a mai formáját a perzsa korra, a babiloni fogság utáni időre teszi.\n\n### Miért szerepel néhol 22. zsoltárként?\n\nA Vulgata a héber számozás szerinti 9. és 10. zsoltárt egynek veszi, ezért a következő zsoltárok többségét eggyel kisebb számmal jelöli. Ezt a számozást követi Káldi György fordítása is: [Zsolt 22 (KAL)](/KAL/Zsolt22).",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "pasztor-vizparton",
+            "reference": "Zsolt 23,1",
+            "excerpt": "Az Úr az én pásztorom, nem szenvedek hiányt"
+        },
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "pasztor-szurdokban",
+            "reference": "Zsolt 23,4",
+            "excerpt": "Ha sötét völgyben járok is, nem félek a bajtól, hisz te velem vagy."
+        },
+        {
+            "placement": "after",
+            "picture": "ravenna-jo-pasztor",
+            "heading": "A jó pásztor",
+            "body": "Az 5. századi mozaik Galla Placidia ravennai mauzóleumának bejárata fölött látható.",
+            "reference": "Jn 10,11"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "22. vagy 23. zsoltár",
+            "body": "A héber számozás szerint a 23., a Vulgata számozása szerint a 22. zsoltár."
+        },
+        {
+            "kind": "quotation",
+            "title": "Dávid, a pásztor",
+            "verse": "23,1",
+            "phrase": "az én pásztorom",
+            "reference": "1Sám 17,34-35"
+        },
+        {
+            "kind": "quotation",
+            "title": "Élő vizek",
+            "verse": "23,2",
+            "phrase": "A nyugalom vizéhez terel",
+            "reference": "Jel 7,17"
+        },
+        {
+            "kind": "fact",
+            "title": "Sötét völgy",
+            "verse": "23,4",
+            "phrase": "sötét völgyben",
+            "body": "A héber calmávet szó mély sötétséget jelenthet. Az ókori görög fordítás „a halál árnyékának” értette."
+        },
+        {
+            "kind": "fact",
+            "title": "Pásztorbot",
+            "verse": "23,4",
+            "phrase": "pásztorbotod",
+            "body": "A pásztor a botjával terelte és védte a nyájat. A fénykép egy sorozat része, amely a 23. zsoltárhoz készült.",
+            "picture": "pasztor-bottal"
+        },
+        {
+            "kind": "quotation",
+            "title": "A vendég megkenése",
+            "verse": "23,5",
+            "phrase": "megkented olajjal",
+            "reference": "Lk 7,46"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az Úr háza",
+            "verse": "23,6",
+            "phrase": "az Úr házában lakhatom",
+            "reference": "Zsolt 27,4"
+        }
+    ]
+}

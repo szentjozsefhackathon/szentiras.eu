@@ -1,0 +1,77 @@
+{
+    "name": "Szeretethimnusz",
+    "alternative_names": [],
+    "reference": "1Kor 13,1-13",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "van-gogh-szamaritanus",
+            "reference": "1Kor 13,4",
+            "excerpt": "A szeretet türelmes, a szeretet jóságos"
+        },
+        {
+            "placement": "after",
+            "picture": "korintus-apollon",
+            "heading": "Korintus",
+            "body": "Julius Caesar Kr. e. 44 körül római gyarmatvárosként alapította újra. Apollón temploma ekkor már évszázadok óta állt; hét oszlopa ma is megvan.",
+            "reference": "ApCsel 18,1"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Pál levele Korintusba",
+            "body": "Pál apostol Kr. u. 55 körül írta a levelet Efezusban.",
+            "reference": "1Kor 16,8",
+            "excerpt": "Pünkösdig Efezusban maradok"
+        },
+        {
+            "kind": "fact",
+            "title": "Cimbalom",
+            "verse": "13,1",
+            "phrase": "pengő cimbalom",
+            "body": "A görög kümbalon cintányért jelent: két összeütött fémkorongot.",
+            "picture": "pompeji-cintanyer"
+        },
+        {
+            "kind": "quotation",
+            "title": "Hegyeket mozdító hit",
+            "verse": "13,2",
+            "phrase": "elmozdíthatom a hegyeket",
+            "reference": "Mt 17,20"
+        },
+        {
+            "kind": "fact",
+            "title": "Szeretet",
+            "verse": "13,4",
+            "phrase": "A szeretet türelmes",
+            "body": "Görögül agapé. János első levele ugyanezzel a szóval mondja Istenről:",
+            "reference": "1Jn 4,8",
+            "excerpt": "az Isten szeretet"
+        },
+        {
+            "kind": "fact",
+            "title": "Tükör",
+            "verse": "13,12",
+            "phrase": "tükörben",
+            "body": "Az ókorban a tükör többnyire csiszolt fémlap volt. Homályosabb képet adott, mint a mai üvegtükör.",
+            "picture": "romai-tukor"
+        },
+        {
+            "kind": "quotation",
+            "title": "Szemtől szemben",
+            "verse": "13,12",
+            "phrase": "színről színre",
+            "reference": "Kiv 33,11",
+            "excerpt": "Az Úr szemtől szemben beszélt Mózessel, ahogy az ember a barátjával beszél."
+        },
+        {
+            "kind": "quotation",
+            "title": "Új parancs",
+            "verse": "13,13",
+            "phrase": "a legnagyobb a szeretet",
+            "reference": "Jn 13,34"
+        }
+    ]
+}

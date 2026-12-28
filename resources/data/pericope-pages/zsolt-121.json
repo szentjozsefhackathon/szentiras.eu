@@ -1,0 +1,75 @@
+{
+    "name": "121. zsoltár",
+    "alternative_names": [
+        "Tekintetem a hegyek felé emelem"
+    ],
+    "reference": "Zsolt 121",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "friedrich-oriashegyseg",
+            "reference": "Zsolt 121,1",
+            "excerpt": "Tekintetem a hegyek felé emelem"
+        },
+        {
+            "placement": "after",
+            "picture": "olajfak-hegye",
+            "heading": "Jeruzsálem hegyei",
+            "body": "Az Olajfák hegye a várostól keletre, a Kidron-völgy túloldalán.",
+            "reference": "Zsolt 125,2",
+            "excerpt": "Jeruzsálemet hegyek övezik"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "120. vagy 121. zsoltár",
+            "body": "A héber számozás szerint a 121., a Vulgata számozása szerint a 120. zsoltár."
+        },
+        {
+            "kind": "fact",
+            "title": "Zarándokének",
+            "verse": "121,1",
+            "phrase": "Zarándokének",
+            "body": "Tizenöt egymás utáni zsoltár, a 120–134. viseli ezt a feliratot. A legelterjedtebb magyarázat szerint a jeruzsálemi ünnepekre tartó zarándokok énekelték őket."
+        },
+        {
+            "kind": "quotation",
+            "title": "Útnak indulnak",
+            "verse": "121,1",
+            "phrase": "Tekintetem a hegyek felé emelem",
+            "reference": "Zsolt 122,1",
+            "excerpt": "Öröm töltött el, amikor jelezték: Indulunk az Úr házába!"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az ég és a föld alkotója",
+            "verse": "121,2",
+            "phrase": "aki az eget és a földet teremtette",
+            "reference": "Zsolt 124,8"
+        },
+        {
+            "kind": "fact",
+            "title": "Őriz",
+            "verse": "121,3",
+            "phrase": "aki őriz téged",
+            "body": "A héber samar („őriz”) ige alakjai hatszor fordulnak elő a zsoltár nyolc versében."
+        },
+        {
+            "kind": "quotation",
+            "title": "Nap és hőség",
+            "verse": "121,6",
+            "phrase": "Nappal nem éget a nap",
+            "reference": "Jel 7,16",
+            "excerpt": "a nap nem égeti őket, sem másfajta hőség"
+        },
+        {
+            "kind": "quotation",
+            "title": "Jákob útján",
+            "verse": "121,8",
+            "phrase": "Az Úr megőriz jártodban-keltedben",
+            "reference": "Ter 28,15"
+        }
+    ]
+}

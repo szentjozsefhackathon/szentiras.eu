@@ -1,0 +1,72 @@
+{
+    "name": "A nyolc boldogság",
+    "alternative_names": [
+        "Boldogmondások",
+        "Boldogok a lélekben szegények"
+    ],
+    "reference": "Mt 5,1-12",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "bloch-hegyi-beszed",
+            "reference": "Mt 5,1",
+            "excerpt": "A tömeg láttára fölment a hegyre és leült."
+        },
+        {
+            "placement": "after",
+            "picture": "ferenczy-hegyi-beszed",
+            "heading": "Nagybányán",
+            "body": "Ferenczy Károly az első nagybányai nyár után festette. A hallgatók egy része 19. századi ruhát visel."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Beati",
+            "verse": "5,3",
+            "phrase": "Boldogok a lélekben szegények",
+            "body": "A szakasz latin neve, Beatitudines, a latin szöveg kezdőszavából ered: Beati pauperes spiritu."
+        },
+        {
+            "kind": "fact",
+            "title": "Mindenszentek",
+            "body": "Mindenszentek ünnepén ez a szentmise evangéliuma."
+        },
+        {
+            "kind": "quotation",
+            "title": "Lukácsnál",
+            "verse": "5,3",
+            "phrase": "lélekben szegények",
+            "reference": "Lk 6,20-21"
+        },
+        {
+            "kind": "quotation",
+            "title": "A megtört szívűek",
+            "verse": "5,4",
+            "phrase": "majd megvigasztalják őket",
+            "reference": "Iz 61,1-2"
+        },
+        {
+            "kind": "quotation",
+            "title": "A szelídek",
+            "verse": "5,5",
+            "phrase": "övék lesz a föld",
+            "reference": "Zsolt 37,11"
+        },
+        {
+            "kind": "quotation",
+            "title": "Tiszta szív",
+            "verse": "5,8",
+            "phrase": "tiszta szívűek",
+            "reference": "Zsolt 24,3-4"
+        },
+        {
+            "kind": "fact",
+            "title": "Keret",
+            "verse": "5,10",
+            "phrase": "övék a mennyek országa",
+            "body": "Az első és a nyolcadik boldogság ugyanazzal végződik: „övék a mennyek országa”."
+        }
+    ]
+}

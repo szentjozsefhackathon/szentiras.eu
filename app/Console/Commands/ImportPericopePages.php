@@ -21,6 +21,8 @@ use SzentirasHu\Service\FamousPassage\PictureStorage;
  * holds the captions and licenses, every other file is one page. The picture files are read from
  * the "pericope-pictures" folder of a disk.
  *
+ * The introduction and the explanation (content, Markdown) are replaced only when the file has them.
+ *
  * Quotations are given as references. A page is refused when an excerpt or a linked phrase is
  * not word for word in the text of the site.
  */
@@ -126,6 +128,7 @@ class ImportPericopePages extends Command
             $passage->fill($attributes);
         }
         $passage->occasion = $page['occasion'] ?? null;
+        $passage->fill(array_intersect_key($page, array_flip(['introduction', 'content'])));
         if ($this->option('publish')) {
             $passage->is_active = true;
             $passage->is_illustrated = true;

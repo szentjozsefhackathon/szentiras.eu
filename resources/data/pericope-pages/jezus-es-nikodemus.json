@@ -1,0 +1,88 @@
+{
+    "name": "Jézus és Nikodémus",
+    "alternative_names": [
+        "Úgy szerette Isten a világot"
+    ],
+    "reference": "Jn 3,1-21",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "tanner-nikodemus",
+            "reference": "Jn 3,2",
+            "excerpt": "Ez éjnek idején fölkereste Jézust"
+        },
+        {
+            "placement": "after",
+            "picture": "bourdon-rezkigyo",
+            "heading": "A rézkígyó",
+            "reference": "Szám 21,9",
+            "excerpt": "Akit megmartak a kígyók, de föltekintett a rézkígyóra, az életben maradt."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "quotation",
+            "title": "Nikodémus később",
+            "verse": "3,1",
+            "phrase": "egy Nikodémus nevű ember",
+            "reference": "Jn 7,50-51"
+        },
+        {
+            "kind": "quotation",
+            "title": "Jézus temetésénél",
+            "verse": "3,2",
+            "phrase": "éjnek idején",
+            "reference": "Jn 19,39"
+        },
+        {
+            "kind": "fact",
+            "title": "Újjá vagy felülről",
+            "verse": "3,3",
+            "phrase": "nem születik újjá",
+            "body": "A görög anóthen szó azt is jelenti: „újra”, és azt is: „felülről”."
+        },
+        {
+            "kind": "quotation",
+            "title": "Víz és Lélek",
+            "verse": "3,5",
+            "phrase": "nem vízből és (Szent)lélekből születik",
+            "reference": "Ez 36,25-26"
+        },
+        {
+            "kind": "fact",
+            "title": "Szél és lélek",
+            "verse": "3,8",
+            "phrase": "A szél ott fúj",
+            "body": "A görög pneuma szó szelet és lelket is jelent."
+        },
+        {
+            "kind": "quotation",
+            "title": "A szél útja",
+            "verse": "3,8",
+            "phrase": "nem tudod, honnan jön",
+            "reference": "Préd 11,5"
+        },
+        {
+            "kind": "quotation",
+            "title": "Mózes a pusztában",
+            "verse": "3,14",
+            "phrase": "Mózes fölemelte a kígyót a pusztában",
+            "reference": "Szám 21,8-9"
+        },
+        {
+            "kind": "quotation",
+            "title": "János első levelében",
+            "verse": "3,16",
+            "phrase": "úgy szerette Isten a világot",
+            "reference": "1Jn 4,9"
+        },
+        {
+            "kind": "quotation",
+            "title": "A világ világossága",
+            "verse": "3,19",
+            "phrase": "a világosság a világba jött",
+            "reference": "Jn 8,12"
+        }
+    ]
+}

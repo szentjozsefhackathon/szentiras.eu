@@ -443,5 +443,510 @@
             50,
             60
         ]
+    },
+    "palma-natan": {
+        "file": "palma-natan.jpg",
+        "title": "Nátán próféta figyelmezteti Dávid királyt",
+        "creator": "Ifjabb Palma és műhelye",
+        "date": "17. század",
+        "holder": "Kunsthistorisches Museum, Bécs",
+        "alt": "Festmény: koronás, ősz szakállú király ül a trónján lehajtott fejjel, vörös ruhában, hermelingallérral. Mellette idős férfi hajol felé széttárt kézzel.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jacopo_Negretti,_gen._Palma_il_Giovane_und_Werkstatt_-_Prophet_Nathan_ermahnt_K%C3%B6nig_David_-_GG_3816_-_Kunsthistorisches_Museum.jpg",
+        "focus": [
+            50,
+            6
+        ]
+    },
+    "berry-david-bunbanata": {
+        "file": "berry-david-bunbanata.jpg",
+        "title": "Dávid bűnbánata, lap Berry herceg hóráskönyvéből (Très Riches Heures)",
+        "date": "15. század",
+        "holder": "Musée Condé, Chantilly",
+        "alt": "Kódexlap: aranypáncélos, koronás király térdel széttárt karral egy barlang előtt. Alatta a zsoltár latin kezdete: Miserere mei Deus.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Folio_100v_-_The_Penance_of_David.jpg",
+        "focus": [
+            50,
+            55
+        ]
+    },
+    "parizsi-zsoltaros-david": {
+        "file": "parizsi-zsoltaros-david.jpg",
+        "title": "Dávid bűnbánata, miniatúra a párizsi zsoltároskönyvből",
+        "date": "10. század",
+        "holder": "Bibliothèque nationale de France, Párizs",
+        "alt": "Miniatúra: balra a trónján ülő Dávid előtt Nátán áll, jobbra lent Dávid a földre borul, fölötte egy nőalak könyököl.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(f._136v)_Miniature_8.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "izsop": {
+        "file": "izsop.jpg",
+        "title": "Szíriai majoránna Észak-Izraelben",
+        "alt": "Kerek, szürkészöld levelű cserje nő ki egy sziklafal repedéséből.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Kippi70",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Origanum_syriacum_Nachal_Kziv.JPG",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "beer-seva-oltar": {
+        "file": "beer-seva-oltar.jpg",
+        "title": "Szarvas oltár Beér-Sevából",
+        "date": "Kr. e. 8. század",
+        "holder": "Izrael Múzeum, Jeruzsálem",
+        "alt": "Faragott kőtömbökből összerakott, kocka alakú oltár, felső sarkain hegyes kőszarvakkal.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Tamarah",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Altar_from_Tel_Be%27er-Sheva.JPG",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "pasztor-vizparton": {
+        "file": "pasztor-vizparton.jpg",
+        "title": "Pásztorok a nyájjal a vízparton, fénykép a 23. zsoltárhoz",
+        "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+        "date": "20. század első fele",
+        "holder": "Library of Congress, Washington",
+        "alt": "Fekete-fehér fénykép: juhok hevernek a füvön egy nádas szélű folyó partján, jobbra két pásztor áll.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:23rd_Psalm_LOC_matpc.14105.jpg",
+        "focus": [
+            50,
+            55
+        ]
+    },
+    "pasztor-szurdokban": {
+        "file": "pasztor-szurdokban.jpg",
+        "title": "Nyáj a szurdokban, fénykép a 23. zsoltárhoz",
+        "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+        "date": "20. század első fele",
+        "holder": "Library of Congress, Washington",
+        "alt": "Fekete-fehér fénykép: magas, árnyékos sziklafalak közötti szűk völgyben sűrű juhnyáj vonul.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:23rd_Psalm,_sheep_LOC_matpc.10096.jpg",
+        "focus": [
+            50,
+            100
+        ]
+    },
+    "pasztor-bottal": {
+        "file": "pasztor-bottal.jpg",
+        "title": "Pásztor éjszaka a nyájával, fénykép a 23. zsoltárhoz",
+        "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+        "date": "20. század első fele",
+        "holder": "Library of Congress, Washington",
+        "alt": "Fekete-fehér fénykép: fehér ruhás pásztor áll éjszaka a vállára vetett bottal, körülötte fekvő juhok.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:23rd_Psalm,_sheep_LOC_matpc.10079.jpg",
+        "focus": [
+            45,
+            45
+        ]
+    },
+    "ravenna-jo-pasztor": {
+        "file": "ravenna-jo-pasztor.jpg",
+        "title": "A jó pásztor, mozaik",
+        "date": "5. század",
+        "holder": "Galla Placidia mauzóleuma, Ravenna",
+        "alt": "Mozaik kék, csillagos boltozat alatt: arany ruhás, ifjú Krisztus sziklán ül, kezében kereszt, körülötte hat juh.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%22The_good_Shepherd%22_mosaic_-_Mausoleum_of_Galla_Placidia.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "van-gogh-szamaritanus": {
+        "file": "van-gogh-szamaritanus.jpg",
+        "title": "Az irgalmas szamaritánus (Delacroix nyomán)",
+        "creator": "Vincent van Gogh",
+        "date": "1890",
+        "holder": "Kröller-Müller Múzeum, Otterlo",
+        "alt": "Festmény: kék nadrágos férfi egy bekötött fejű sebesültet emel fel a lovára, a háttérben kék sziklák.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Good_Samaritan,_1890_-_Google_Art_Project.jpg",
+        "focus": [
+            50,
+            21
+        ]
+    },
+    "pompeji-cintanyer": {
+        "file": "pompeji-cintanyer.jpg",
+        "title": "Bronz cintányérpár",
+        "date": "1. század",
+        "alt": "Két kerek, domború közepű, zöldes patinájú bronzkorong, fémlánccal összekötve.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Finoskov",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pomp%C3%A9i_(N%C3%AEmes)_44_paire_de_cymbalettes.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "romai-tukor": {
+        "file": "romai-tukor.jpg",
+        "title": "Római kori tükrök Szardíniáról",
+        "date": "1–3. század",
+        "holder": "Régészeti múzeum, Villasimius",
+        "alt": "Három kerek, sötét, megkopott fémkorong múzeumi vitrinben, az egyik törött.",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "attribution": "Olaf Tausch",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cuccureddus_Heiligtum_Fundst%C3%BCck_40.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "korintus-apollon": {
+        "file": "korintus-apollon.jpg",
+        "title": "Apollón temploma Korintusban",
+        "date": "Kr. e. 6. század",
+        "alt": "Vaskos kőoszlopok egy sorban, tetejükön kőgerendák maradványai.",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "attribution": "Jean Housen",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20100409_korinthos66.JPG",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "bloch-hegyi-beszed": {
+        "file": "bloch-hegyi-beszed.jpg",
+        "title": "A hegyi beszéd",
+        "creator": "Carl Bloch",
+        "date": "1877",
+        "holder": "Frederiksborgi kastély, Hillerød",
+        "alt": "Festmény: vörös ruhás Jézus sziklán ül, jobb kezével fölfelé mutat, körülötte figyelő emberek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bloch-SermonOnTheMount.jpg",
+        "focus": [
+            60,
+            20
+        ]
+    },
+    "ferenczy-hegyi-beszed": {
+        "file": "ferenczy-hegyi-beszed.jpg",
+        "title": "Hegyi beszéd",
+        "creator": "Ferenczy Károly",
+        "date": "1896",
+        "holder": "Magyar Nemzeti Galéria, Budapest",
+        "alt": "Festmény: erdő szélén, a fűben ülő emberek gyűrűje, köztük sötét ruhás, vörös hajú férfi háttal; a hallgatók részben 19. századi öltözetben.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ferenczy,_K%C3%A1roly_-_Sermon_on_the_Mountain_(1896).jpg",
+        "focus": [
+            60,
+            65
+        ]
+    },
+    "tissot-miatyank": {
+        "file": "tissot-miatyank.jpg",
+        "title": "A Miatyánk (Le Pater Noster)",
+        "creator": "James Tissot",
+        "date": "1886–1894",
+        "holder": "Brooklyn Museum, New York",
+        "alt": "Akvarell: fehér ruhás Jézus széttárt karral áll, körülötte a földön ülő tanítványok, mögötte dombos táj.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Lord%27s_Prayer_(Le_Pater_Noster)_-_James_Tissot.jpg",
+        "focus": [
+            45,
+            17
+        ]
+    },
+    "durer-kezek": {
+        "file": "durer-kezek.jpg",
+        "title": "Imádkozó kezek",
+        "creator": "Albrecht Dürer",
+        "date": "1508",
+        "holder": "Albertina, Bécs",
+        "alt": "Tusrajz kék papíron: két összetett kéz, visszahajtott ruhaujjal.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Praying_Hands,_1508_-_Google_Art_Project.jpg",
+        "focus": [
+            45,
+            45
+        ]
+    },
+    "rembrandt-tekozlo-fiu": {
+        "file": "rembrandt-tekozlo-fiu.jpg",
+        "title": "A tékozló fiú hazatérése",
+        "creator": "Rembrandt",
+        "date": "1668 körül",
+        "holder": "Ermitázs, Szentpétervár",
+        "alt": "Festmény: vörös köpenyes, szakállas öregember két kezét az előtte térdelő, rongyos ruhájú fiú hátára teszi, jobbra álló férfi nézi őket.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+        "focus": [
+            35,
+            38
+        ]
+    },
+    "friedrich-oriashegyseg": {
+        "file": "friedrich-oriashegyseg.jpg",
+        "title": "Reggel az Óriás-hegységben",
+        "creator": "Caspar David Friedrich",
+        "date": "1810–1811",
+        "holder": "Staatliche Museen, Berlin",
+        "alt": "Festmény: ködből kiemelkedő hegygerincek sora hajnali fényben, elöl sziklacsúcson kereszt.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich,_Morgen_im_Riesengebirge.jpg",
+        "focus": [
+            60,
+            65
+        ]
+    },
+    "friedrich-szerzetes": {
+        "file": "friedrich-szerzetes.jpg",
+        "title": "Szerzetes a tengernél",
+        "creator": "Caspar David Friedrich",
+        "date": "1808–1810",
+        "holder": "Alte Nationalgalerie, Berlin",
+        "alt": "Festmény: apró, sötét ruhás alak áll a világos parton a sötét tenger és a hatalmas, felhős ég előtt.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer_-_Google_Art_Project.jpg",
+        "focus": [
+            40,
+            95
+        ]
+    },
+    "leonardo-magzat": {
+        "file": "leonardo-magzat.jpg",
+        "title": "Tanulmányok a magzatról",
+        "creator": "Leonardo da Vinci",
+        "date": "1510–1513",
+        "holder": "Royal Collection, Windsor",
+        "alt": "Tollrajz sűrű kézírással: felnyitott anyaméhben összekuporodott magzat, körülötte kisebb vázlatok.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Studies_of_Embryos_Luc_Viatour.jpg",
+        "focus": [
+            45,
+            45
+        ]
+    },
+    "van-gogh-rhone": {
+        "file": "van-gogh-rhone.jpg",
+        "title": "Csillagos éj a Rhône fölött",
+        "creator": "Vincent van Gogh",
+        "date": "1888",
+        "holder": "Musée d’Orsay, Párizs",
+        "alt": "Festmény: csillagos kék ég a folyó fölött, a vízen a parti lámpák sárga tükröződése, elöl egy pár sétál.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg",
+        "focus": [
+            50,
+            30
+        ]
+    },
+    "fako-keselyu": {
+        "file": "fako-keselyu.jpg",
+        "title": "Fakó keselyű a Golán-fennsíkon, Gamlánál",
+        "alt": "Kitárt szárnyú, barna tollú nagy madár repül a szürke ég előtt.",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/",
+        "attribution": "רחל וייסלר / PikiWiki Israel",
+        "source_url": "https://commons.wikimedia.org/wiki/File:144409_eagles_in_gamla_-_golan_heights_PikiWiki_Israel.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "szellorozsa": {
+        "file": "szellorozsa.jpg",
+        "title": "Koronás szellőrózsa",
+        "alt": "Piros szirmú, fekete közepű virágok zöld levelek között.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Izziekins",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anemone_coronaria_(102493011).jpg",
+        "focus": [
+            50,
+            45
+        ]
+    },
+    "olajfak-hegye": {
+        "file": "olajfak-hegye.jpg",
+        "title": "Az Olajfák hegye Jeruzsálem mellett",
+        "creator": "Bonfils-műterem",
+        "date": "19. század vége",
+        "holder": "Lengyel Nemzeti Könyvtár, Varsó",
+        "alt": "Régi, barnás fénykép: olajfákkal beültetett hegyoldal, fölfelé vezető utakkal, jobbra hagymakupolás templom.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Felix_Bonfils_-_Mont_des_Oliviers_Mount_of_Olives_in_Jerusalem_(Jerusalem_ca._1870_70_MP_albumen_photograph,_Polona_F.20328).jpg",
+        "focus": [
+            50,
+            35
+        ]
+    },
+    "rossano-tiz-szuz": {
+        "file": "rossano-tiz-szuz.jpg",
+        "title": "A tíz szűz, miniatúra a rossanói evangéliumoskönyvből",
+        "date": "6. század",
+        "holder": "Egyházmegyei és Kódexmúzeum, Rossano",
+        "alt": "Miniatúra bíborszínű pergamenen: balra öt színes ruhás nő csukott ajtó előtt, jobbra Krisztus és öt fehér ruhás nő égő fáklyával.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Meister_des_Evangeliars_von_Rossano_002-cropped.jpg",
+        "focus": [
+            62,
+            50
+        ]
+    },
+    "ravenna-juhok-kosok": {
+        "file": "ravenna-juhok-kosok.jpg",
+        "title": "Krisztus különválasztja a juhokat a kosoktól, mozaik",
+        "date": "6. század eleje",
+        "holder": "Sant’Apollinare Nuovo, Ravenna",
+        "alt": "Aranyhátterű mozaik: középen Krisztus ül, két oldalán egy-egy angyal, balra juhok, jobbra kecskék.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ravenna,_sant%27apollinare_nuovo_cristo_divide_le_pecore_dai_capretti_(inizio_del_VI_secolo).jpg",
+        "focus": [
+            50,
+            30
+        ]
+    },
+    "olajlampa": {
+        "file": "olajlampa.jpg",
+        "title": "Ókori agyag olajlámpa",
+        "alt": "Kerek, vörösesbarna agyaglámpa felülről: középen töltőnyílás, egyik végén a kanóc helye, a másikon fogó.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Silar",
+        "source_url": "https://commons.wikimedia.org/wiki/File:02017_%C3%96llampe.jpg",
+        "focus": [
+            45,
+            50
+        ]
+    },
+    "judeai-sivatag": {
+        "file": "judeai-sivatag.jpg",
+        "title": "A Júdeai-sivatag Jerikótól délre",
+        "alt": "Száraz, homokszínű síkság elszórt bokrokkal, mögötte kopár hegyek.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Mujaddara",
+        "source_url": "https://commons.wikimedia.org/wiki/File:-_panoramio_(2902).jpg",
+        "focus": [
+            50,
+            35
+        ]
+    },
+    "jeriko-ut-legifoto": {
+        "file": "jeriko-ut-legifoto.jpg",
+        "title": "Jerikó a levegőből, a régi jeruzsálemi út közelében",
+        "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+        "date": "20. század első fele",
+        "holder": "Library of Congress, Washington",
+        "alt": "Fekete-fehér légi felvétel: utak, kertek és házak egy síkságon, a háttérben kopár dombok.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Air_views_of_Palestine._Air_route_following_the_old_Jerusalem-Jericho_Road._Modern_Jericho._Taken_above_the_Ain_Sultan_road_looking_S._LOC_matpc.22116.jpg",
+        "focus": [
+            50,
+            45
+        ]
+    },
+    "tanner-nikodemus": {
+        "file": "tanner-nikodemus.jpg",
+        "title": "Nikodémus Jézusnál",
+        "creator": "Henry Ossawa Tanner",
+        "date": "1924–1927",
+        "alt": "Festmény kékes éjszakai fényben: egy háztetőn Jézus magasabb helyen ül, előtte a földön, szőnyegen idős férfi hallgatja.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_Nicodemus_coming_to_Christ.jpg",
+        "focus": [
+            55,
+            12
+        ]
+    },
+    "bourdon-rezkigyo": {
+        "file": "bourdon-rezkigyo.jpg",
+        "title": "Mózes és a rézkígyó",
+        "creator": "Sébastien Bourdon",
+        "date": "1653–1654",
+        "holder": "Museo del Prado, Madrid",
+        "alt": "Festmény: fatörzsre tekeredő kígyó körül álló, térdelő és fekvő emberek, mellette vörös ruhás férfi.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bourdon,_S%C3%A9bastien_-_Moses_and_the_Brazen_Serpent_-_1653-1654.jpg",
+        "focus": [
+            45,
+            35
+        ]
+    },
+    "ajvazovszkij-kilencedik-hullam": {
+        "file": "ajvazovszkij-kilencedik-hullam.jpg",
+        "title": "A kilencedik hullám",
+        "creator": "Ivan Ajvazovszkij",
+        "date": "1850",
+        "holder": "Orosz Múzeum, Szentpétervár",
+        "alt": "Festmény: hajótöröttek kapaszkodnak egy árbocroncsba a hatalmas hullámok között, fölöttük áttör a nap fénye.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
+        "focus": [
+            50,
+            65
+        ]
+    },
+    "ajvazovszkij-voros-tenger": {
+        "file": "ajvazovszkij-voros-tenger.jpg",
+        "title": "A zsidók átkelése a Vörös-tengeren",
+        "creator": "Ivan Ajvazovszkij",
+        "date": "1891",
+        "alt": "Festmény: viharos ég alatt zöld, tajtékzó tenger, jobbra a parton Mózes és a nép, balra a vízben elmerülő sereg.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aivazovsky_Passage_of_the_Jews_through_the_Red_Sea.jpg",
+        "focus": [
+            70,
+            55
+        ]
+    },
+    "priscilla-tuzes-kemence": {
+        "file": "priscilla-tuzes-kemence.jpg",
+        "title": "A három ifjú a tüzes kemencében, falfestmény",
+        "date": "3. század",
+        "holder": "Priscilla-katakomba, Róma",
+        "alt": "Falfestmény: három alak áll egymás mellett kitárt karral a lángok között.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fiery_furnace_01.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "priscilla-orans": {
+        "file": "priscilla-orans.jpg",
+        "title": "Imádkozó nő, falfestmény",
+        "date": "3. század",
+        "holder": "Priscilla-katakomba, Róma",
+        "alt": "Falfestmény: fátylas, sötétvörös ruhás nő kitárt karral, fölfelé tekintve.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Orante_(particolare),_catacombe_di_priscilla,_cubicolo_della_velatio,_roma_(met%C3%A0_III_secolo).jpg",
+        "focus": [
+            50,
+            25
+        ]
+    },
+    "rossano-szamaritanus": {
+        "file": "rossano-szamaritanus.jpg",
+        "title": "Az irgalmas szamaritánus, miniatúra a rossanói evangéliumoskönyvből",
+        "date": "6. század",
+        "holder": "Egyházmegyei és Kódexmúzeum, Rossano",
+        "alt": "Miniatúra bíborszínű pergamenen: Krisztus egy földön fekvő sebesült fölé hajol, mellette angyal edényt tart; jobbra a sebesült egy állat hátán, Krisztus pénzt ad egy férfinak.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:RossanoGospelsFolio007vGoodSamaritan.jpg",
+        "focus": [
+            50,
+            50
+        ]
     }
 }
