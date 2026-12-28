@@ -1,0 +1,440 @@
+/* Reading pages. Rank of the page: the scripture text, then the title, then everything else in small
+   muted type. Controls have no frame until they are pointed at or switched on. */
+:root {
+    --sheet-color: #fff;
+    --sheet-extras-color: #f3f5f7;
+    --rule-color: color-mix(in srgb, var(--text-color) 14%, transparent);
+    --control-hover-color: color-mix(in srgb, var(--text-color) 7%, transparent);
+    --control-active-color: color-mix(in srgb, var(--link-color) 15%, transparent);
+}
+
+/* Translations on the left and actions on the right edge of the text, in one row where they fit. */
+.reading-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+:root[data-theme="dark"] {
+    --sheet-color: #232323;
+    --sheet-extras-color: #2b2d30;
+}
+
+.reading-header {
+    margin-bottom: 1rem;
+}
+
+.reading-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    margin-bottom: 0.5rem;
+
+    h1 {
+        flex: 1 1 10rem;
+        margin: 0;
+        font-family: var(--book-font);
+        font-weight: 500;
+        text-wrap: balance;
+    }
+}
+
+.accessibilityToolbar,
+.text-size-controls,
+.reading-actions,
+.share-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Lines the text of the frameless controls up with the edge of the text. */
+.reading-header .translationButtons,
+.reading-actions,
+.reading-footer .translationButtons,
+.share-tools {
+    margin-left: -0.55rem;
+}
+
+.accessibilityToolbar,
+.reading-actions {
+    margin-right: -0.55rem;
+}
+
+.reading-tool,
+.translation-link,
+.reading-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.25rem;
+    padding: 0.25rem 0.55rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background: none;
+    color: var(--muted-text-color);
+    font-family: var(--text-font);
+    font-size: 0.875rem;
+    line-height: 1.25;
+    transition: background-color 0.15s ease, color 0.15s ease;
+
+    &:hover,
+    &.show {
+        background-color: var(--control-hover-color);
+        color: var(--text-color);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--link-color);
+        outline-offset: 1px;
+    }
+}
+
+.reading-tool {
+    &.active,
+    &[aria-pressed="true"],
+    .commentary-choices &[aria-expanded="true"] {
+        background-color: var(--control-active-color);
+        color: var(--text-color);
+    }
+}
+
+.translation-link {
+    padding-inline: 0.55rem;
+
+    &[aria-current] {
+        color: var(--text-color);
+        font-weight: 600;
+        text-decoration: underline 2px var(--link-color);
+        text-underline-offset: 0.45em;
+    }
+}
+
+.reading-toggle {
+    display: flex;
+    width: 100%;
+    color: var(--text-color);
+
+    .reading-toggle-mark {
+        margin-left: auto;
+        visibility: hidden;
+        color: var(--link-color);
+    }
+
+    &:not(.active) {
+        color: var(--muted-text-color);
+    }
+
+    &.active .reading-toggle-mark {
+        visibility: visible;
+    }
+}
+
+.breadcrumb {
+    margin-bottom: 0.35rem;
+    font-size: 0.8125rem;
+
+    --bs-breadcrumb-divider-color: var(--muted-text-color);
+    --bs-breadcrumb-item-active-color: var(--muted-text-color);
+
+    a {
+        color: var(--muted-text-color);
+
+        &:hover {
+            color: var(--link-hover-color);
+        }
+    }
+}
+
+.chapter-pagination {
+    display: flex;
+    justify-content: space-between;
+    margin: 2rem 0 0.5rem;
+
+    .page-item:only-child:has(.bi-chevron-right) {
+        margin-left: auto;
+    }
+
+    .page-item .page-link {
+        padding: 0.4rem 0.55rem;
+        border: 0;
+        border-radius: 0.4rem;
+        background: none;
+        font-size: 0.9375rem;
+
+        &:hover {
+            background-color: var(--control-hover-color);
+        }
+    }
+}
+
+.all-chapters {
+    margin-bottom: 1rem;
+
+    summary {
+        padding: 0.4rem 0;
+        color: var(--muted-text-color);
+        font-size: 0.875rem;
+    }
+}
+
+.reading-footer {
+    margin-top: 1.25rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--rule-color);
+}
+
+.quick-search {
+    margin-bottom: 1.5rem;
+}
+
+.quick-search-more {
+    display: flex;
+    gap: 1rem;
+    padding: 0.4rem 0.1rem 0;
+    font-size: 0.8125rem;
+}
+
+.related-links {
+    font-size: 0.875rem;
+    line-height: 1.45;
+
+    h2 {
+        margin: 0 0 0.4rem;
+        color: var(--muted-text-color);
+        font-size: 0.8125rem;
+        font-weight: 600;
+    }
+
+    a {
+        display: block;
+        padding: 0.3rem 0;
+    }
+
+    .reading-footer & {
+        margin-top: 1.25rem;
+    }
+}
+
+.reading-toggles {
+    margin: 0 -0.55rem 1.5rem;
+
+    @media (max-width: 767.98px) {
+        display: flex;
+        flex-wrap: wrap;
+
+        .reading-toggle {
+            width: auto;
+        }
+
+        .reading-toggle-mark {
+            margin-left: 0;
+        }
+    }
+}
+
+.navbar .nav-link {
+    font-size: 0.9375rem;
+
+    &:not(:hover):not(.show) {
+        color: var(--muted-text-color) !important;
+    }
+}
+
+.navbar .navbar-brand {
+    font-family: var(--book-font);
+    font-weight: 500;
+}
+
+/* A page of several passages: the list of references is only an overview, each passage has its own title. */
+.reading-header-multiple .reading-title h1 {
+    font-size: 1.0625rem;
+    line-height: 1.4;
+}
+
+/* Every passage is a sheet: its title and text on top, its notes and commentaries in a band at the foot. */
+.passage {
+    scroll-margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    overflow: clip;
+    border: 1px solid var(--rule-color);
+    border-radius: 0.6rem;
+    background-color: var(--sheet-color);
+
+    --sheet-padding: 1.75rem;
+
+    > * {
+        padding-inline: var(--sheet-padding);
+    }
+
+    > :first-child {
+        padding-top: 1.5rem;
+    }
+
+    .compareGridHeader {
+        background-color: var(--sheet-color);
+    }
+
+    @media (max-width: 767.98px) {
+        --sheet-padding: 0.75rem;
+
+        margin-inline: -0.75rem;
+        border-inline: 0;
+        border-radius: 0;
+
+        > :first-child {
+            padding-top: 1rem;
+        }
+    }
+}
+
+.passage-text {
+    padding-bottom: 1.5rem;
+}
+
+.passage-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.1rem 1rem;
+    margin-bottom: 1.1rem;
+
+    h2 {
+        margin: 0;
+        font-family: var(--book-font);
+        font-size: 1.5rem;
+        font-weight: 500;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 1rem;
+        font-size: 0.8125rem;
+    }
+
+    a:not(:hover) {
+        color: var(--muted-text-color);
+    }
+}
+
+.passage-extras {
+    padding-block: 0.5rem;
+    border-top: 1px solid var(--rule-color);
+    background-color: var(--sheet-extras-color);
+
+    &:not(:has(details, .commentary-choices > *, .commentary-pending)) {
+        display: none;
+    }
+}
+
+/* Notes and commentaries: small sans-serif text, so that they never read on from the scripture. */
+main .footnotes.parsedVerses,
+main .commentary-container {
+    font-family: var(--text-font);
+    font-size: calc(var(--book-font-size) * 0.875);
+    line-height: 1.55;
+    text-align: left;
+    hyphens: manual;
+}
+
+main .footnotes.parsedVerses {
+    background: none;
+
+    summary {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        min-height: 2.25rem;
+        color: var(--text-color);
+
+        &::after {
+            content: "";
+            width: 0.4rem;
+            height: 0.4rem;
+            margin-left: 0.2rem;
+            border: solid var(--muted-text-color);
+            border-width: 0 1.5px 1.5px 0;
+            transform: translateY(-0.1rem) rotate(45deg);
+        }
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+    }
+
+    details[open] summary::after {
+        transform: translateY(0.1rem) rotate(225deg);
+    }
+
+    details[open] {
+        padding-bottom: 0.75rem;
+    }
+
+    p.footnote {
+        max-width: 48rem;
+        margin: 0;
+        padding: 0.25rem 0 0.25rem 1.3rem;
+        font-size: 1em;
+        color: var(--muted-text-color);
+    }
+}
+
+.commentary-choices {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.commentary-label {
+    margin-right: 0.35rem;
+}
+
+.commentary-choices .reading-tool:not(.commentary-request):not(.commentary-request *) {
+    color: var(--link-color);
+}
+
+.commentary-request {
+    margin-left: -0.55rem;
+}
+
+.commentary-pending {
+    margin: 0.5rem 0;
+    color: var(--muted-text-color);
+}
+
+main .commentary-panel {
+    max-width: 48rem;
+    margin: 0.4rem 0 0.75rem;
+    padding-left: 1.3rem;
+    background: none;
+    font-family: inherit;
+    font-size: 1em;
+    line-height: 1.6;
+    text-align: left;
+    hyphens: manual;
+
+    .commentary > header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        color: var(--text-color);
+    }
+
+    .commentary > header h3 {
+        margin-top: 0;
+    }
+
+    .commentary-verification .badge {
+        font-weight: 500;
+        white-space: normal;
+        text-align: left;
+    }
+}

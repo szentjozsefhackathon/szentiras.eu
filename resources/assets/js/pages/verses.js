@@ -50,6 +50,11 @@ function toggleVerseWordTranslation(usx, chapter, verse) {
         });
 }
 
+/** Shows on a switch whether the part of the page it controls is visible. */
+function setPressed(button, isPressed) {
+    $(button).toggleClass('active', isPressed).attr('aria-pressed', String(isPressed));
+}
+
 const initToggler = function () {
     var delay = 400;
     var toggles = [
@@ -74,12 +79,10 @@ const initToggler = function () {
         var state = localStorage.getItem(toggle.storageKey);
         if (state === 'true') {
             $(toggle.selector).addClass('hidden');
-            $(toggle.toggleButton).removeClass('active').addClass('inactive');
-            $(toggle.toggleButton).css({ 'background-color': 'transparent', 'color': '#0d6efd', 'border': '1px solid #0d6efd' });
+            setPressed(toggle.toggleButton, false);
         } else {
             $(toggle.selector).removeClass('hidden');
-            $(toggle.toggleButton).addClass('active').removeClass('inactive');
-            $(toggle.toggleButton).css({ 'background-color': '#0d6efd', 'color': 'white', 'border': '1px solid #0d6efd' });
+            setPressed(toggle.toggleButton, true);
         }
 
         $(toggle.toggleButton).click(function (e) {
@@ -87,8 +90,7 @@ const initToggler = function () {
             if ($(toggle.toggleButton).hasClass('active')) {
                 $(toggle.selector).fadeOut(delay);
                 $(toggle.selector).addClass('hidden');
-                $(toggle.toggleButton).removeClass('active').addClass('inactive');
-                $(toggle.toggleButton).css({ 'background-color': 'transparent', 'color': '#0d6efd', 'border': '1px solid #0d6efd' });
+                setPressed(toggle.toggleButton, false);
                 localStorage.setItem(toggle.storageKey, 'true');
             } else {
                 // special treatment for numv beacuse of the ai
@@ -99,8 +101,7 @@ const initToggler = function () {
                     $(toggle.selector).removeClass('hidden');
                     $(toggle.selector).fadeIn(delay);
                 }
-                $(toggle.toggleButton).addClass('active').removeClass('inactive');
-                $(toggle.toggleButton).css({ 'background-color': '#0d6efd', 'color': 'white', 'border': '1px solid #0d6efd' });
+                setPressed(toggle.toggleButton, true);
                 localStorage.setItem(toggle.storageKey, 'false');
             }
         });
@@ -134,10 +135,8 @@ const initToggler = function () {
             e.preventDefault();
             if ($('#toggleAiTools').hasClass('active')) {
                 ai(false);
-                $('#toggleAiTools').css({ 'background-color': 'transparent', 'color': '#0d6efd', 'border': '1px solid #0d6efd' });
             } else {
                 ai(true);
-                $('#toggleAiTools').css({ 'background-color': '#0d6efd', 'color': 'white', 'border': '1px solid #0d6efd' });
             }
         });
     }
@@ -239,8 +238,7 @@ const initToggler = function () {
             $('.parsedVerses span.numv').addClass('hidden');
             $('.parsedVerses span.numvai').removeClass('hidden');
             $('button.ai-tool-element').removeClass('hidden');
-            $('#toggleAiTools').addClass('active').removeClass('inactive');
-            $('#toggleAiTools').css({ 'background-color': '#0d6efd', 'color': 'white', 'border': '1px solid #0d6efd' });
+            setPressed('#toggleAiTools', true);
             localStorage.setItem('aiToolsState', 'true');
             const aiTriggers = document.querySelectorAll("a.numvai");
             [...aiTriggers].map(aiTrigger => {
@@ -258,8 +256,7 @@ const initToggler = function () {
             }
             $('.parsedVerses span.numvai').addClass('hidden');
             $('button.ai-tool-element').addClass('hidden');
-            $('#toggleAiTools').removeClass('active').addClass('inactive');
-            $('#toggleAiTools').css({ 'background-color': 'transparent', 'color': '#0d6efd', 'border': '1px solid #0d6efd' });
+            setPressed('#toggleAiTools', false);
             localStorage.setItem('aiToolsState', 'false');
         }
     }
@@ -504,24 +501,6 @@ initPdfModal();
 initPlaceModal();
 initVerseCardModal();
 
-// Initialize media button styling
-function initMediaButtonStyling() {
-    const mediaButton = document.getElementById('mediaButton');
-    if (mediaButton) {
-        const isMediaEnabled = mediaButton.getAttribute('href').includes('?media') || mediaButton.getAttribute('href').includes('&media');
-        if (isMediaEnabled) {
-            $(mediaButton).addClass('inactive').removeClass('active');
-            // Media is currently enabled, so button should show "on" state
-            $(mediaButton).css({ 'background-color': 'transparent', 'color': '#0d6efd', 'border': '1px solid #0d6efd' });
-        } else {
-            $(mediaButton).addClass('active').removeClass('inactive');
-            // Media is currently disabled, so button should show "off" state
-            $(mediaButton).css({ 'background-color': '#0d6efd', 'color': 'white', 'border': '1px solid #0d6efd' });
-        }
-    }
-}
-
-initMediaButtonStyling();
 initGreekWordPanel();
 initVerseAnalysisToggles();
 initReadAloud();

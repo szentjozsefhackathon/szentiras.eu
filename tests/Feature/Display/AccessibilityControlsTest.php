@@ -220,4 +220,41 @@ class AccessibilityControlsTest extends FastDatabaseTestCase
             ->assertSee('<i class="bi bi-envelope" aria-hidden="true"></i>', false)
             ->assertSee('<i class="bi-123" aria-hidden="true"></i>', false);
     }
+
+    public function test_display_switches_sit_in_the_reading_preferences_with_a_visible_label(): void
+    {
+        $response = $this->get('/TESTTRANS/Ter2')->assertOk();
+
+        $this->assertMatchesRegularExpression(
+            '/class="dropdown-menu[^"]*readingPreferences.*id="toggleNumv".*<span>Versszámozás<\/span>.*id="toggleXrefs".*<span>Hivatkozások<\/span>.*id="toggleHeadings".*<span>Címsorok<\/span>.*data-preference="font"/s',
+            $response->getContent(),
+        );
+        $this->assertSame(1, substr_count($response->getContent(), 'id="toggleAiTools"'));
+    }
+
+    public function test_the_breadcrumb_stands_above_the_title_and_is_not_repeated_over_the_text(): void
+    {
+        $response = $this->get('/TESTTRANS/Ter2,3')->assertOk();
+
+        $this->assertSame(1, substr_count($response->getContent(), 'aria-label="breadcrumb"'));
+        $response->assertSeeInOrder(['aria-label="breadcrumb"', '<h1 class="h4">', 'class="parsedVerses"'], false);
+    }
+
+    public function test_every_passage_of_a_multiple_reference_has_its_own_title_and_a_link_to_it(): void
+    {
+        $this->get('/TESTTRANS/Ter2,3;Ter50,9')
+            ->assertOk()
+            ->assertDontSee('aria-label="breadcrumb"', false)
+            ->assertSeeInOrder([
+                '<a href="#szakasz-1">Ter 2,3</a>',
+                '<a href="#szakasz-2">Ter 50,9</a>',
+                '<section class="passage" id="szakasz-1"',
+                '<h2 id="szakasz-cim-1">Ter 2,3</h2>',
+                '<a href="/TESTTRANS/Ter2">2. fejezet</a>',
+                '<sup>3</sup>',
+                '<section class="passage" id="szakasz-2"',
+                '<h2 id="szakasz-cim-2">Ter 50,9</h2>',
+                '<sup>9</sup>',
+            ], false);
+    }
 }

@@ -1,7 +1,18 @@
 {% for verseContainer in verseContainers %}
     {% set containerIndex = loop.index0 %}
+    <section class="passage"{% if hasPassageHeaders %} id="szakasz-{{ loop.index }}" aria-labelledby="szakasz-cim-{{ loop.index }}"{% endif %}>
     <div>
-        {% include 'textDisplay.breadcrumb' with {'book': verseContainer.book, 'bookRef': verseContainer.bookRef } %}
+        {% if hasPassageHeaders %}
+            {% set passageChapter = verseContainer.bookRef.chapterRanges[0].chapterRef.chapterId %}
+            {% set passageBookUrl = '/' ~ translation.abbrev ~ '/' ~ verseContainer.book.abbrev %}
+            <header class="passage-header">
+                <h2 id="szakasz-cim-{{ loop.index }}">{{ verseContainer.bookRef.toString() }}</h2>
+                <nav aria-label="{{ verseContainer.bookRef.toString() }} helye a Bibliában">
+                    <a href="{{ passageBookUrl }}">{{ verseContainer.book.name }}</a>
+                    <a href="{{ passageBookUrl }}{{ passageChapter }}">{{ passageChapter }}. {{ verseContainer.book.usx_code != "PSA" ? "fejezet" : "zsoltár" }}</a>
+                </nav>
+            </header>
+        {% endif %}
         {% set containerPlaces = parsedPlaces[containerIndex] ?? [] %}
         {% if containerPlaces is not empty %}
             <div class="mt-3 mb-3">
@@ -16,7 +27,7 @@
             </div>
         {% endif %}
     </div>
-        <div class="mb-2">
+        <div class="passage-text">
          {% if compareMode|default(false) %}
             {% set rightMap = {} %}
             {% if compareGreekVerses is defined and compareGreekVerses %}
@@ -48,39 +59,33 @@
          {% else %}
             {{ include('textDisplay.parsedVerseContainer', { 'verseContainer' : verseContainer, 'translation' : translation, 'verseToPlaces': verseToPlaces, 'picturePagesByVerse': picturePagesInText[containerIndex] ?? {} }) }}
          {% endif %}
+        </div>
+        {# What belongs to the passage but is not scripture: a band of its own at the foot of the sheet #}
+        <div class="passage-extras">
+            {% set versesWithFootnotes = verseContainer.parsedVerses|filter(verse => verse.footnotes is not empty) %}
+            {% if versesWithFootnotes is not empty %}
+                <div class="footnotes parsedVerses">
+                    <details{% if not hasPassageHeaders %} open{% endif %}>
+                        <summary><i class="bi-journal-text" aria-hidden="true"></i> Jegyzetek</summary>
+                        {% for verse in versesWithFootnotes %}
+                            {% for footnote in verse.footnotes %}
+                                <p class="footnote"><strong>{{ verse.chapter }},{{ verse.numv }}</strong>
+                                    {{ footnote.text|raw }}</p>
+                            {% endfor %}
+                        {% endfor %}
+                    </details>
+                </div>
+            {% endif %}
             {# Commentary section — loaded client-side from /api/commentaries/content so the page stays CDN-cacheable #}
             {% set containerReference = verseContainer.bookRef.toString() %}
             <div class="commentary-container"
                  data-reference="{{ containerReference }}"
                  data-translation="{{ translation.abbrev }}"
                  data-container-index="{{ containerIndex }}"></div>
-            {% set hasFootnote = false %}
-            {% for verse in verseContainer.parsedVerses %}
-                {% if verse.footnotes is not empty %}
-                    {% if not hasFootnote %}
-                    <div class="footnotes parsedVerses">
-                        <details class="overflow-hidden" {% if not readingPlanDay %}open{% endif %}>
-                            <summary class="h6 cursor-pointer flex items-center bg-gray-100 hover:bg-gray-200 transition-colors px-3 py-2 rounded-t">
-                                <i class="bi-journal-text mr-2"></i>
-                                Jegyzetek
-                            </summary>
-                            <div class="px-3 py-2">
-                    {% set hasFootnote = true %}
-                    {% endif %}
-                    {% for footnote in verse.footnotes %}
-                        <p class="footnote"><strong>{{ verse.chapter }},{{ verse.numv }}</strong>
-                            {{ footnote.text|raw }}</p>
-                    {%endfor %}
-                {% endif %}
-            {% endfor %}
-            {% if hasFootnote %}
-                            </div>
-                        </details>
-                    </div>
-            {% endif %}
-            </div>
+        </div>
+    </section>
             {%  if chapterLinks %}
-                <ul class="pagination" id="pagination-{{ containerIndex }}">
+                <ul class="pagination chapter-pagination" id="pagination-{{ containerIndex }}">
                     {% if chapterLinks.prevLink %}
                         <li class="page-item">
                             <a href="/{{ chapterLinks.prevLink }}{{ mediaEnabled ? '?media' : '' }}" class="page-link"><i class="bi-chevron-left"></i> Előző {{ verseContainer.book.usx_code != "PSA" ? "fejezet" : "zsoltár"}}</a>
@@ -132,5 +137,4 @@
                     })();
                 </script>
             {% endif %}
-    <hr>
 {% endfor %}

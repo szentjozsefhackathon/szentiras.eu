@@ -124,7 +124,7 @@
 }
 
 :root[data-theme="dark"] .navbar-light {
-    background-color: #2a2a2a !important;
+    background-color: transparent !important;
 }
 
 :root[data-theme="dark"] .navbar-light .navbar-brand {
@@ -403,6 +403,7 @@
 }
 
 @import url(autocomplete.less);
+@import url(reading.less);
 
 /* 100% keeps the browser's configured default font size instead of overriding it with a
    fixed pixel value. The text size stepper in the navbar sets an inline font-size here. */
@@ -461,7 +462,7 @@ a.leadChapterLink {
 }
 
 .text-size-step {
-    font-weight: bold;
+    font-weight: 600;
     line-height: 1;
 
     &[aria-disabled="true"] {
@@ -674,9 +675,12 @@ p.popover-footnote {
 
 }
 
-div.translationButtons {
+.translationButtons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.1rem;
     font-family: var(--text-font);
-    margin-bottom: 6px;
 
     .buttons {
         display: inline-block
@@ -690,6 +694,59 @@ div.chapterButtons {
 
     a {
         margin-bottom: 2px;
+    }
+}
+
+/* The scripture text is the largest and darkest text of the reading pages: headings inside it stay
+   within its size and differ in weight and tone only. The print sheet has no <main>, so it keeps
+   its own sizes. */
+main .parsedVerses {
+    h1, h2, h3, h4, h5, h6,
+    span.heading7, span.heading8 {
+        font-size: 1em;
+        font-weight: 600;
+        line-height: 1.4;
+        text-align: left;
+        hyphens: manual;
+    }
+
+    h1, h2, h3, h4 {
+        margin: 1.75em 0 0.4em;
+        color: var(--text-color);
+    }
+
+    h5 {
+        margin: 1.5em 0 0.35em;
+        font-size: 0.9em;
+        color: var(--muted-text-color);
+    }
+
+    h6,
+    span.heading7, span.heading8 {
+        font-size: 0.85em;
+        font-weight: 500;
+        font-style: italic;
+        color: var(--muted-text-color);
+    }
+
+    h6 {
+        margin: 1.1em 0 0.3em;
+    }
+
+    /* A one-line verse is shorter than the chapter number: the next heading starts below both. In the
+       comparison the number stands before the heading, beside it. */
+    &:not(.compareGrid):not(.compareGrid *) {
+        h1, h2, h3, h4, h5, h6 {
+            clear: left;
+        }
+    }
+
+    h1 + h5, h2 + h5, h3 + h5, h4 + h5, h5 + h6 {
+        margin-top: 0.4em;
+    }
+
+    > :first-child {
+        margin-top: 0;
     }
 }
 
@@ -709,16 +766,6 @@ div.chapterButtons {
 
 span.numv {
     color: var(--muted-text-color);
-}
-
-div.footnotes {
-    margin-top: 12px;
-
-    h5 {
-        margin-top: 6px;
-    }
-
-    border-top: 1px solid grey;
 }
 
 h5.bookchapter {
@@ -1072,6 +1119,25 @@ h1 .sitesubtitle {
     }
 }
 
+/* Second-rank buttons: a tint of the main colour, so that only one kind of button is solid. */
+.btn-info,
+.btn-secondary {
+    --tint: color-mix(in srgb, var(--button-color) 12%, var(--background-color));
+    --tint-strong: color-mix(in srgb, var(--button-color) 22%, var(--background-color));
+    --bs-btn-color: var(--text-color);
+    --bs-btn-bg: var(--tint);
+    --bs-btn-border-color: transparent;
+    --bs-btn-hover-color: var(--text-color);
+    --bs-btn-hover-bg: var(--tint-strong);
+    --bs-btn-hover-border-color: transparent;
+    --bs-btn-active-color: var(--text-color);
+    --bs-btn-active-bg: var(--tint-strong);
+    --bs-btn-active-border-color: transparent;
+    --bs-btn-disabled-color: var(--text-color);
+    --bs-btn-disabled-bg: var(--tint);
+    --bs-btn-disabled-border-color: transparent;
+}
+
 .btn-outline-primary {
     --bs-btn-color: var(--button-color);
     --bs-btn-border-color: var(--button-color);
@@ -1399,7 +1465,7 @@ div.illustration {
     position: sticky;
     top: 0;
     z-index: 2;
-    background-color: var(--bs-body-bg);
+    background-color: var(--background-color);
 
     .compareGridHeaderCell {
         font-weight: 600;

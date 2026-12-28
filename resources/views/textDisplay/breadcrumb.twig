@@ -10,7 +10,7 @@
             <li class="breadcrumb-item"><a href="/{{ translation.abbrev }}/{{ book.abbrev }}">{{ book.name }}</a></li>
             {% set chapter = bookRef.chapterRanges[0].chapterRef.chapterId %}
             <li class="breadcrumb-item"><a href="/{{ translation.abbrev }}/{{ book.abbrev }}{{ chapter }}">{{ chapter }}. {{ book.usx_code != "PSA" ? "fejezet" : "zsoltár"}}</a></li>
-            <li class="breadcrumb-item active">{{ bookRef.toString() }}</a></li>            
+            {% if not isAboveTitle|default(false) %}<li class="breadcrumb-item active">{{ bookRef.toString() }}</li>{% endif %}
             {% else %}
                 <li class="breadcrumb-item active">{{ book.name }}</li>
             {% endif %}

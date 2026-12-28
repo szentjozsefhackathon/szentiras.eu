@@ -1,0 +1,12 @@
+{# Background reading for the displayed passage: beside the text on wide screens, under it on phones #}
+{% if famousPassages is not empty or bookIntroductionLink %}
+    <nav class="related-links {{ extraClass }}" aria-label="Kapcsolódó oldalak">
+        <h2>Ehhez a részhez</h2>
+        {% for famousPassage in famousPassages ?? [] %}
+            <a href="{{ route('famousPassages.show', famousPassage) }}"><i class="bi bi-bookmark-star"></i> {{ famousPassage.displayName() }} ({{ famousPassage.reference }}): magyarázat és fordítások</a>
+        {% endfor %}
+        {% if bookIntroductionLink %}
+            <a href="{{ bookIntroductionLink }}"><i class="bi bi-book"></i> Bevezetés a könyvhöz</a>
+        {% endif %}
+    </nav>
+{% endif %}

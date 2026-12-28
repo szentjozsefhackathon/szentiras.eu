@@ -126,7 +126,7 @@ class CommentaryStatusPoller {
 
     setupGenerationButtons(root = document) {
         // Find all commentary generator forms
-        const forms = root.querySelectorAll('.commentary-generator form');
+        const forms = root.querySelectorAll('form.commentary-request');
         forms.forEach((form) => {
             form.addEventListener('submit', (e) => {
                 e.preventDefault();
@@ -343,14 +343,7 @@ class CommentaryStatusPoller {
 
     buildSpinnerHtml(statusText = 'létrehozása folyamatban...') {
         return `
-            <div class="commentaries mt-4 mb-4 parsedVerses">
-                <div class="border border-yellow-200 rounded-lg bg-yellow-50 overflow-hidden">
-                    <div class="flex items-center px-4 py-3 bg-yellow-100">
-                        <span class="loading mr-2">⏳</span>
-                        <span class="text-sm text-gray-700">Kommentár ${statusText}</span>
-                    </div>
-                </div>
-            </div>
+            <p class="commentary-pending"><span class="loading">⏳</span> Kommentár ${statusText}</p>
         `;
     }
 
@@ -382,6 +375,9 @@ window.toggleCommentaryPanel = function (containerIndex, panelId) {
     const isActive = target && !target.classList.contains('hidden');
     panels.forEach(function (panel) { panel.classList.add('hidden'); });
     if (!isActive && target) { target.classList.remove('hidden'); }
+    container.parentElement.querySelectorAll('[aria-controls]').forEach(function (button) {
+        button.setAttribute('aria-expanded', String(!isActive && button.getAttribute('aria-controls') === panelId));
+    });
 };
 
 // Initialize when DOM is ready

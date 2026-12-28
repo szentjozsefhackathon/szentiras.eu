@@ -53,7 +53,10 @@ class TranslationLinksTest extends FastDatabaseTestCase
 
     private function assertHasButton(TestResponse $response, string $abbreviation, string $link): void
     {
-        $response->assertSee('role="button" href="'.$link.'">'.$abbreviation.'</a>', false);
+        $this->assertMatchesRegularExpression(
+            '~<a [^>]*href="'.preg_quote($link, '~').'">'.preg_quote($abbreviation, '~').'</a>~',
+            $response->getContent(),
+        );
     }
 
     private function assertHasNoButton(TestResponse $response, string $abbreviation): void

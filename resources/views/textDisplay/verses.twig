@@ -79,36 +79,74 @@
                 </p>
             </div> #}
     {% endif %}
-    {% if not readingPlanDay and (pageHeading or metaReference) %}
-        <h1 class="h4">{{ pageHeading ? pageHeading : metaReference }}</h1>
-    {% endif %}
-    {% if picturePage and compareTranslation and (compareVerseContainers or compareGreekVerses) %}
-        <p class="mb-2"><a href="{{ route('famousPassages.show', picturePage) }}" class="btn btn-primary"><i class="bi bi-image"></i> Képekkel és háttérrel</a></p>
-    {% endif %}
-    {% for relatedPicturePage in picturePagesBelow %}
-        <p class="small mb-2"><a href="{{ route('famousPassages.show', relatedPicturePage) }}"><i class="bi bi-image"></i> {{ relatedPicturePage.name }} ({{ relatedPicturePage.reference }}): képekkel és háttérrel</a></p>
-    {% endfor %}
-    {% for famousPassage in famousPassages ?? [] %}
-        <p class="small mb-2"><a href="{{ route('famousPassages.show', famousPassage) }}"><i class="bi bi-bookmark-star"></i> {{ famousPassage.displayName() }} ({{ famousPassage.reference }}): magyarázat és fordítások</a></p>
-    {% endfor %}
-    {% if bookIntroductionLink %}
-        <p class="small mb-2"><a href="{{ bookIntroductionLink }}"><i class="bi bi-book"></i> Bevezetés a könyvhöz</a></p>
-    {% endif %}
-    <div class="translationButtons">
-        {% include 'textDisplay.translationButtons' with { 'translations': translations, 'translation': translation, 'mediaEnabled': mediaEnabled} %}
-    </div>
-
-    {% if not fullChaptersIncluded and not fullContext %}
-    <a class="btn btn-info" id="fullContextButton" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ '?fullContext' ~ (mediaEnabled ? '&media' : '' )) }}" title="Teljes szövegkörnyezet megjelenítése">
-        <i class="bi-chevron-expand"></i> Teljes szövegkörnyezet megjelenítése</a>
-    {% endif %}
-    {% if fullContext %}
-        <a class="btn btn-info" id="fullContextButton" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ (mediaEnabled ? '?media' : '')) }}" title="Csak a hivatkozás szövegének megjelenítése">
-            <i class="bi-chevron-contract"></i> Csak a hivatkozás szövegének megjelenítése</a>
-    {% endif %}
+    {% set isComparing = compareTranslation and (compareVerseContainers or compareGreekVerses) %}
+    {% set hasPassageHeaders = readingPlanDay or verseContainers|length != 1 %}
+    <div class="reading">
+    <header class="reading-header{{ hasPassageHeaders ? ' reading-header-multiple' }}">
+        {% if not hasPassageHeaders %}
+            {% include 'textDisplay.breadcrumb' with { 'book': verseContainers[0].book, 'bookRef': verseContainers[0].bookRef, 'isAboveTitle': true } %}
+        {% endif %}
+        <div class="reading-title">
+            {% if not readingPlanDay and (pageHeading or metaReference) %}
+                <h1 class="h4">{{ pageHeading ? pageHeading : metaReference }}</h1>
+            {% endif %}
+            {% include 'textDisplay.accessibilityToolbar' %}
+        </div>
+        <div class="reading-controls">
+        <nav class="translationButtons" aria-label="Fordítások">
+            {% include 'textDisplay.translationButtons' %}
+        </nav>
+        <div class="reading-actions">
+            <div class="dropdown">
+                <button type="button" class="reading-tool dropdown-toggle {{ compareTranslation ? 'active' }}" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Fordítások összehasonlítása">
+                    <i class="bi-layout-split" aria-hidden="true"></i> Összehasonlítás
+                </button>
+                <ul class="dropdown-menu">
+                    {% if compareTranslation %}
+                        <li><span class="dropdown-item-text"><strong>{{ compareTranslation.name }}</strong></span></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ (mediaEnabled ? '?media' : '')) }}">
+                            <i class="bi-x"></i> Összehasonlítás bezárása
+                        </a></li>
+                    {% else %}
+                        {% for otherTranslation in translationLinks %}
+                            {% if otherTranslation.id != translation.id and otherTranslation.comparable %}
+                                <li><a class="dropdown-item" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ '?compare=' ~ otherTranslation.abbrev ~ (mediaEnabled ? '&media' : '')) }}">
+                                    {{ otherTranslation.abbrev }}
+                                </a></li>
+                            {% endif %}
+                        {% endfor %}
+                    {% endif %}
+                </ul>
+            </div>
+            {% if fullContext %}
+                <a class="reading-tool active" id="fullContextButton" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ (mediaEnabled ? '?media' : '')) }}" title="Csak a hivatkozás szövegének megjelenítése">
+                    <i class="bi-chevron-contract" aria-hidden="true"></i> Csak a hivatkozott szöveg</a>
+            {% elseif not fullChaptersIncluded %}
+                <a class="reading-tool" id="fullContextButton" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ '?fullContext' ~ (mediaEnabled ? '&media' : '' )) }}" title="Teljes szövegkörnyezet megjelenítése">
+                    <i class="bi-chevron-expand" aria-hidden="true"></i> Teljes szövegkörnyezet</a>
+            {% endif %}
+            <button type="button" class="reading-tool" id="toggleAiTools" aria-pressed="false" title="Szómagyarázat, hasonló versek és helyek a versszámokra kattintva" aria-label="Segédeszközök megjelenítése vagy elrejtése">
+                <i class="bi-tools" aria-hidden="true"></i> Segédeszközök
+            </button>
+            {% if hasMedia %}
+                {% set mediaLabel = mediaEnabled ? 'Illusztrációk elrejtése' : 'Illusztrációk megjelenítése' %}
+                {% set mediaParams = mediaEnabled ? (fullContext ? '?fullContext' : '') : '?media' ~ (fullContext ? '&fullContext' : '') %}
+                <a class="reading-tool {{ mediaEnabled ? 'active' }}" id="mediaButton" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ mediaParams) }}" title="{{ mediaLabel }}" aria-label="{{ mediaLabel }}">
+                    <i class="bi-images" aria-hidden="true"></i> Illusztrációk
+                </a>
+            {% endif %}
+        </div>
+        </div>
+        {% if picturePage and isComparing %}
+            <p class="mb-0 mt-2"><a href="{{ route('famousPassages.show', picturePage) }}" class="btn btn-primary"><i class="bi bi-image"></i> Képekkel és háttérrel</a></p>
+        {% endif %}
+        {% for relatedPicturePage in picturePagesBelow %}
+            <p class="small mb-0 mt-2"><a href="{{ route('famousPassages.show', relatedPicturePage) }}"><i class="bi bi-image"></i> {{ relatedPicturePage.name }} ({{ relatedPicturePage.reference }}): képekkel és háttérrel</a></p>
+        {% endfor %}
+    </header>
     <span id="data" {% if scrollTo %} data-scroll-to="{{ scrollTo }}" {% endif %}></span>
-    {% include 'textDisplay.accessibilityToolbar' %}
-    {% if compareTranslation and (compareVerseContainers or compareGreekVerses) %}
+    {% if isComparing %}
         {{ include('textDisplay.verseContainers', { 'compareMode': true }) }}
     {% else %}
         {{ include('textDisplay.verseContainers') }}
@@ -123,19 +161,12 @@
         <a href="/tervek/{{ nextDay.plan_id }}/{{ nextDay.day_number }}" class="btn btn-primary btn-default">Következő nap <i class="bi bi-chevron-right"></i></a>
     {% endif %}
     {% if fullChaptersIncluded and not fullContext and not readingPlanDay %}
-    <div class="card bg-light mb-2">
-        <div class="card-header collapsible" data-bs-toggle="collapse" data-bs-target="#cardContent">
-            <i class="bi bi-chevron-down"></i>
-            Minden {{ verseContainers[0].book.usx_code != "PSA" ? "fejezet" : "zsoltár"}}...
-        </div>
-        <div id="cardContent" class="collapse">
-            <div class="card-body">
+    <details class="all-chapters">
+        <summary>Minden {{ verseContainers[0].book.usx_code != "PSA" ? "fejezet" : "zsoltár"}}</summary>
                 <div class="chapterButtons">
                     {{ include('textDisplay.chapterButtons', { 'bookAbbrev': verseContainers[0].book.abbrev, 'maxChapter': chapterLinks.chapterCount, 'actualChapter': verseContainers[0].parsedVerses[0].chapter}) }}
                 </div>
-            </div>
-        </div>
-    </div>
+    </details>
     {% endif %}
     {% if mediaEnabled and otherMedia %}
         {% from 'macros' import image %}
@@ -147,63 +178,26 @@
         {% endfor %}
         <hr>
     {% endif %}
-    <div class="translationButtons">
-        {{ include('textDisplay.translationButtons') }}
+    <footer class="reading-footer">
+        <nav class="translationButtons" aria-label="Ugyanez más fordításban">
+            {{ include('textDisplay.translationButtons') }}
+        </nav>
+        {{ include('textDisplay.share') }}
+        {% include 'textDisplay.relatedLinks' with { 'extraClass': 'd-md-none' } %}
+    </footer>
     </div>
-    {{ include('textDisplay.share') }}
 {% endblock %}
 
 {% block extramenu %}
-    <div class="card">
-        <div class="card-body">
-            <div class="d-flex flex-wrap gap-2">
-                <button type="button" class="btn btn-sm active" id="toggleNumv" title="Versszámozás" aria-label="Versszámozás megjelenítése vagy elrejtése" style="background-color: #0d6efd; color: white;">
-                    <i class="bi-123" aria-hidden="true"></i>
-                </button>
-                <button type="button" class="btn btn-sm active" id="toggleXrefs" title="Hivatkozások" aria-label="Hivatkozások megjelenítése vagy elrejtése" style="background-color: #0d6efd; color: white;">
-                    <i class="bi-link-45deg" aria-hidden="true"></i>
-                </button>
-                <button type="button" class="btn btn-sm active" id="toggleHeadings" title="Címsorok" aria-label="Címsorok megjelenítése vagy elrejtése" style="background-color: #0d6efd; color: white;">
-                    <i class="bi-card-heading" aria-hidden="true"></i>
-                </button>
-                <button type="button" class="btn btn-sm inactive" id="toggleAiTools" title="Segédeszközök" aria-label="Segédeszközök megjelenítése vagy elrejtése" style="background-color: transparent; color: #0d6efd; border: 1px solid #0d6efd;">
-                    <i class="bi-tools" aria-hidden="true"></i>
-                </button>
-                {% if not mediaEnabled %}
-                    <a class="btn btn-sm {{ hasMedia ? '' : 'd-none' }}" id="mediaButton" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ '?media' ~ (fullContext ? '&fullContext' : '')) }}" title="Illusztrációk megjelenítése" aria-label="Illusztrációk megjelenítése">
-                        <i class="bi-images" aria-hidden="true"></i>
-                    </a>
-                {% endif %}
-                {% if mediaEnabled %}
-                    <a class="btn btn-sm {{ hasMedia ? '' : 'd-none' }}" id="mediaButton" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ (fullContext ? '?fullContext' : '')) }}" title="Illusztrációk elrejtése" aria-label="Illusztrációk elrejtése">
-                        <i class="bi-images" aria-hidden="true"></i>
-                    </a>
-                {% endif %}
-                <div class="btn-group" role="group">
-                    <button type="button" class="btn btn-sm {% if compareTranslation %}active{% else %}inactive{% endif %}" data-bs-toggle="dropdown" title="Fordítások összehasonlítása" aria-label="Fordítások összehasonlítása" style="{% if compareTranslation %}background-color: #0d6efd; color: white;{% else %}background-color: transparent; color: #0d6efd; border: 1px solid #0d6efd;{% endif %}">
-                        <i class="bi-columns-gap" aria-hidden="true"></i>
-                    </button>
-                    <ul class="dropdown-menu">
-                        {% if compareTranslation %}
-                            <li><span class="dropdown-item-text"><strong>{{ compareTranslation.name }}</strong></span></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ (mediaEnabled ? '?media' : '')) }}">
-                                <i class="bi-x"></i> Összehasonlítás bezárása
-                            </a></li>
-                        {% else %}
-                            {% for otherTranslation in translationLinks %}
-                                {% if otherTranslation.id != translation.id and otherTranslation.comparable %}
-                                    <li><a class="dropdown-item" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ '?compare=' ~ otherTranslation.abbrev ~ (mediaEnabled ? '&media' : '')) }}">
-                                        {{ otherTranslation.abbrev }}
-                                    </a></li>
-                                {% endif %}
-                            {% endfor %}
-                        {% endif %}
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
+    {% if verseContainers|length > 1 %}
+        <nav class="related-links d-none d-md-block" aria-label="Ugrás a szakaszokhoz">
+            <h2>Szakaszok</h2>
+            {% for verseContainer in verseContainers %}
+                <a href="#szakasz-{{ loop.index }}">{{ verseContainer.bookRef.toString() }}</a>
+            {% endfor %}
+        </nav>
+    {% endif %}
+    {% include 'textDisplay.relatedLinks' with { 'extraClass': 'd-none d-md-block' } %}
 {% endblock %}
 
 {% if isEditor and mediaEnabled %}

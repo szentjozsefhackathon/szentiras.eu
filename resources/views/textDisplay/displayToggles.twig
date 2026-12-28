@@ -1,0 +1,12 @@
+{# Switches for the parts of the text that can be hidden, wired up in pages/verses.js #}
+{% for toggle in [
+    { 'id': 'toggleNumv', 'icon': 'bi-123', 'label': 'Versszámozás' },
+    { 'id': 'toggleXrefs', 'icon': 'bi-link-45deg', 'label': 'Hivatkozások' },
+    { 'id': 'toggleHeadings', 'icon': 'bi-card-heading', 'label': 'Címsorok' }
+] %}
+    <button type="button" class="reading-toggle active" id="{{ toggle.id }}" aria-pressed="true" aria-label="{{ toggle.label }} megjelenítése vagy elrejtése">
+        <i class="{{ toggle.icon }}" aria-hidden="true"></i>
+        <span>{{ toggle.label }}</span>
+        <i class="bi-check-lg reading-toggle-mark" aria-hidden="true"></i>
+    </button>
+{% endfor %}

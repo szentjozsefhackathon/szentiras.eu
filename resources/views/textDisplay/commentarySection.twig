@@ -17,6 +17,29 @@
 {% set relatedCommentaries = containerCommentaries|filter(c => not c.exact and c.status == 'completed') %}
 {% set pendingCommentaries = containerCommentaries|filter(c => c.status == 'pending' or c.status == 'processing') %}
 
+{% macro panel(commentaryData, containerReference, verification_config, isEditor) %}
+    <article class="commentary">
+        <header>
+            <h3>MI-kommentár: {{ commentaryData.commentary_reference ?? containerReference }}</h3>
+            {% if isEditor and commentaryData.commentary_id is defined %}
+                <a href="{{ route('editor.commentaries.show', commentaryData.commentary_id) }}" class="reading-tool" title="Kommentár szerkesztése"><i class="bi bi-pencil-square" aria-hidden="true"></i> Szerkesztés</a>
+            {% endif %}
+        </header>
+        {% if commentaryData.verification_level is defined %}
+            {% set config = verification_config[commentaryData.verification_level] ?? verification_config.none %}
+            <p class="commentary-verification"><span class="badge {{ config.color }}"><i class="bi {{ config.icon }}" aria-hidden="true"></i> {{ config.label }}</span></p>
+        {% endif %}
+        <div data-content-origin="ai-assisted" class="commentary-text">{{ commentaryData.commentary_text ? commentaryData.commentary_text|markdown_to_html|raw : '' }}</div>
+        {% if commentaryData.references is defined and commentaryData.references is not empty %}
+            <ul>
+                {% for ref in commentaryData.references %}
+                    <li><a href="{{ ref.ref }}" target="_blank">{{ ref.ref }}</a> – {{ ref.reason }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    </article>
+{% endmacro %}
+
 {# Pending commentary placeholder #}
 {% if pendingCommentaries is not empty %}
     <div class="commentary-pending-placeholder"
@@ -24,141 +47,58 @@
          data-reference="{{ containerReference }}"
          data-translation="{{ translation.abbrev }}"
          id="pending-exact-{{ containerIndex }}">
-        <div class="border border-yellow-200 rounded-lg bg-yellow-50 overflow-hidden mb-2">
-            <div class="flex items-center px-4 py-3 bg-yellow-100">
-                <span class="loading mr-2">⏳</span>
-                <span class="text-sm text-gray-700">{{ containerReference }}: kommentár létrehozása folyamatban...</span>
-            </div>
-        </div>
+        <p class="commentary-pending"><span class="loading">⏳</span> {{ containerReference }}: kommentár létrehozása folyamatban...</p>
     </div>
 {% endif %}
 
-{# Commentary buttons row #}
-<div class="flex flex-wrap gap-2 items-center mt-2">
-    {% if exactCommentaries is not empty %}
-        {% set firstExact = exactCommentaries|first %}
-        <button type="button"
-                class="btn btn-sm btn-outline-primary"
-                onclick="toggleCommentaryPanel({{ containerIndex }}, 'exact-full-{{ containerIndex }}')">
-            <i class="bi-robot me-1"></i><strong>Kommentár: {{ firstExact.commentary_reference ?? containerReference }}</strong>
-        </button>
-    {% elseif pendingCommentaries is empty %}
-        {% if canGenerateCommentary %}
-            <div class="commentary-status-container" id="status-{{ containerIndex }}">
-                {# Status will be loaded via AJAX #}
-            </div>
-            <form method="POST" action="{{ route('editor.commentaries.generate') }}" class="d-inline">
-                <input type="hidden" name="_token" value="{{ csrf_token() }}">
-                <input type="hidden" name="reference" value="{{ containerReference }}">
-                <input type="hidden" name="translation" value="{{ translation.abbrev }}">
-                <button type="submit" class="btn btn-sm btn-outline-secondary" style="hyphens: none;">
-                    <i class="bi-robot me-1"></i> Kommentár készítése: {{ containerReference }}
-                </button>
-            </form>
-        {% elseif commentaryGenerationPossible %}
-            <button type="button"
-                    class="btn btn-sm btn-outline-secondary"
-                    onclick="toggleCommentaryPanel({{ containerIndex }}, 'commentary-info-{{ containerIndex }}')">
-                <i class="bi-robot me-1"></i> Kommentár: {{ containerReference }}
-            </button>
+{# The commentaries that exist come first, asking for a new one is a separate, quieter offer #}
+{% set mayRequest = exactCommentaries is empty and pendingCommentaries is empty %}
+<div class="commentary-choices">
+    {% if exactCommentaries is not empty or relatedCommentaries is not empty %}
+        <span class="commentary-label"><i class="bi-robot" aria-hidden="true"></i> MI-kommentár</span>
+        {% if exactCommentaries is not empty %}
+            {% set firstExact = exactCommentaries|first %}
+            <button type="button" class="reading-tool" aria-expanded="false" aria-controls="exact-full-{{ containerIndex }}"
+                    onclick="toggleCommentaryPanel({{ containerIndex }}, 'exact-full-{{ containerIndex }}')">{{ firstExact.commentary_reference ?? containerReference }}</button>
         {% endif %}
-    {% endif %}
-
-    {# Related commentary buttons #}
-    {% if relatedCommentaries is not empty %}
-        <span class="text-muted small">Kapcsolódó kommentárok:</span>
         {% for commentaryData in relatedCommentaries %}
-            <button type="button"
-                    class="btn btn-sm btn-outline-secondary"
-                    onclick="toggleCommentaryPanel({{ containerIndex }}, 'related-{{ containerIndex }}-{{ loop.index0 }}')">
-                {{ commentaryData.commentary_reference ?? containerReference }}
-            </button>
+            <button type="button" class="reading-tool" aria-expanded="false" aria-controls="related-{{ containerIndex }}-{{ loop.index0 }}"
+                    onclick="toggleCommentaryPanel({{ containerIndex }}, 'related-{{ containerIndex }}-{{ loop.index0 }}')">{{ commentaryData.commentary_reference ?? containerReference }}</button>
         {% endfor %}
+    {% endif %}
+    {% if mayRequest and canGenerateCommentary %}
+        <div class="commentary-status-container" id="status-{{ containerIndex }}">
+            {# Status will be loaded via AJAX #}
+        </div>
+        <form method="POST" action="{{ route('editor.commentaries.generate') }}" class="commentary-request">
+            <input type="hidden" name="_token" value="{{ csrf_token() }}">
+            <input type="hidden" name="reference" value="{{ containerReference }}">
+            <input type="hidden" name="translation" value="{{ translation.abbrev }}">
+            <button type="submit" class="reading-tool" title="Új MI-kommentár készítése ehhez: {{ containerReference }}"><i class="bi-plus-lg" aria-hidden="true"></i> Új MI-kommentár készítése</button>
+        </form>
+    {% elseif mayRequest and commentaryGenerationPossible %}
+        <button type="button" class="reading-tool commentary-request" aria-expanded="false" aria-controls="commentary-info-{{ containerIndex }}"
+                onclick="toggleCommentaryPanel({{ containerIndex }}, 'commentary-info-{{ containerIndex }}')"><i class="bi-plus-lg" aria-hidden="true"></i> Új MI-kommentár kérése</button>
     {% endif %}
 </div>
 
-{# Commentary panels — one shown at a time #}
-<div id="commentary-panels-{{ containerIndex }}" class="mt-2">
-
-    {# Commentary generation info panel #}
-    {% if exactCommentaries is empty and pendingCommentaries is empty and commentaryGenerationPossible %}
-        <div id="commentary-info-{{ containerIndex }}" class="commentary-panel hidden bg-gray-50 rounded-md px-3 py-2 text-sm text-gray-700">
-            Belépett felhasználóink mesterséges intelligenciával előállított kommentárt kérhetnek ehhez a szentírási helyhez. <a href="/login" class="text-blue-700 underline">Jelentkezz be</a> a kommentár elkészítéséhez.
-        </div>
+{# Commentary panels: one shown at a time #}
+<div id="commentary-panels-{{ containerIndex }}">
+    {% if mayRequest and commentaryGenerationPossible %}
+        <p id="commentary-info-{{ containerIndex }}" class="commentary-panel hidden">
+            Belépett felhasználóink mesterséges intelligenciával előállított kommentárt kérhetnek ehhez a szentírási helyhez. <a href="/login">Jelentkezz be</a> a kommentár elkészítéséhez.
+        </p>
     {% endif %}
-
-    {# Full exact commentary panel #}
     {% if exactCommentaries is not empty %}
-        <div id="exact-full-{{ containerIndex }}" class="commentary-panel hidden commentaries parsedVerses">
+        <div id="exact-full-{{ containerIndex }}" class="commentary-panel hidden parsedVerses">
             {% for commentaryData in exactCommentaries %}
-                <div class="rounded-lg border border-blue-200 overflow-hidden mb-2">
-                    <div class="flex items-center justify-between px-4 py-2 bg-blue-100">
-                        <h6 class="font-semibold text-blue-900 m-0">{{ commentaryData.commentary_reference ?? containerReference }}</h6>
-                        {% if isEditor and commentaryData.commentary_id is defined %}
-                            <a href="{{ route('editor.commentaries.show', commentaryData.commentary_id) }}" class="inline-flex items-center px-2 py-1 text-xs font-medium rounded bg-gray-200 text-gray-800 hover:bg-gray-300 transition-colors" title="Kommentár szerkesztése">
-                                <i class="bi bi-pencil-square mr-1"></i> Szerkesztés
-                            </a>
-                        {% endif %}
-                    </div>
-                    <div class="commentary p-4 bg-blue-50">
-                        {% if commentaryData.verification_level is defined %}
-                            {% set config = verification_config[commentaryData.verification_level] ?? verification_config.none %}
-                            <div class="mb-2 flex items-center">
-                                <span class="inline-flex items-center px-2 py-1 text-xs font-medium rounded {{ config.color }}">
-                                    <i class="bi {{ config.icon }} mr-1"></i>
-                                    <span class="text-xs">{{ config.label }}</span>
-                                </span>
-                            </div>
-                        {% endif %}
-                        <div data-content-origin="ai-assisted" class="commentary-text text-sm leading-relaxed text-gray-700">{{ commentaryData.commentary_text ? commentaryData.commentary_text|markdown_to_html|raw : '' }}</div>
-                        {% if commentaryData.references is defined and commentaryData.references is not empty %}
-                            <ul>
-                                {% for ref in commentaryData.references %}
-                                    <li><a href="{{ ref.ref }}" target="_blank" class="inline-flex items-center px-2 py-1 text-xs font-medium rounded bg-blue-100 text-blue-800 hover:bg-blue-200 transition-colors">{{ ref.ref }}</a>
-                                        <span class="ml-1">– {{ ref.reason }}</span></li>
-                                {% endfor %}
-                            </ul>
-                        {% endif %}
-                    </div>
-                </div>
+                {{ _self.panel(commentaryData, containerReference, verification_config, isEditor) }}
             {% endfor %}
         </div>
     {% endif %}
-
-    {# Related commentary panels #}
     {% for commentaryData in relatedCommentaries %}
         <div id="related-{{ containerIndex }}-{{ loop.index0 }}" class="commentary-panel hidden parsedVerses">
-            <div class="rounded-lg border border-gray-200 overflow-hidden">
-                <div class="flex items-center justify-between px-4 py-2 bg-gray-100">
-                    <h6 class="font-semibold text-gray-800 m-0">{{ commentaryData.commentary_reference ?? '' }}</h6>
-                    {% if isEditor and commentaryData.commentary_id is defined %}
-                        <a href="{{ route('editor.commentaries.show', commentaryData.commentary_id) }}" class="inline-flex items-center px-2 py-1 text-xs font-medium rounded bg-gray-200 text-gray-800 hover:bg-gray-300 transition-colors" title="Kommentár szerkesztése">
-                            <i class="bi bi-pencil-square mr-1"></i> Szerkesztés
-                        </a>
-                    {% endif %}
-                </div>
-                <div class="commentary p-4 bg-gray-50">
-                    {% if commentaryData.verification_level is defined %}
-                        {% set config = verification_config[commentaryData.verification_level] ?? verification_config.none %}
-                        <div class="mb-2 flex items-center">
-                            <span class="inline-flex items-center px-2 py-1 text-xs font-medium rounded {{ config.color }}">
-                                <i class="bi {{ config.icon }} mr-1"></i>
-                                <span class="text-xs">{{ config.label }}</span>
-                            </span>
-                        </div>
-                    {% endif %}
-                    <div data-content-origin="ai-assisted" class="commentary-text text-sm leading-relaxed text-gray-700">{{ commentaryData.commentary_text ? commentaryData.commentary_text|markdown_to_html|raw : '' }}</div>
-                    {% if commentaryData.references is defined and commentaryData.references is not empty %}
-                        <ul>
-                            {% for ref in commentaryData.references %}
-                                <li><a href="{{ ref.ref }}" target="_blank" class="inline-flex items-center px-2 py-1 text-xs font-medium rounded bg-blue-100 text-blue-800 hover:bg-blue-200 transition-colors">{{ ref.ref }}</a>
-                                    <span class="ml-1">– {{ ref.reason }}</span></li>
-                            {% endfor %}
-                        </ul>
-                    {% endif %}
-                </div>
-            </div>
+            {{ _self.panel(commentaryData, containerReference, verification_config, isEditor) }}
         </div>
     {% endfor %}
-
 </div>
