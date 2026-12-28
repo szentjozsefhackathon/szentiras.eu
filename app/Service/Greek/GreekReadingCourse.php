@@ -141,7 +141,7 @@ class GreekReadingCourse
                 'words' => ['kai'],
                 'notes' => [
                     'Ez az Újszövetség egyik leggyakoribb szava.',
-                    'Az α rövid á, az átírásban a betű jelöli.',
+                    'Az α rövid á, de az átírásban sima a-val írjuk: arkhé.',
                     'Az α és az ι itt összeolvad: αι együtt áj.',
                 ],
                 'letters' => [
