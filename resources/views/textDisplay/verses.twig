@@ -82,7 +82,7 @@
     {% if not readingPlanDay and (pageHeading or metaReference) %}
         <h1 class="h4">{{ pageHeading ? pageHeading : metaReference }}</h1>
     {% endif %}
-    {% if picturePage %}
+    {% if picturePage and compareTranslation and (compareVerseContainers or compareGreekVerses) %}
         <p class="mb-2"><a href="{{ route('famousPassages.show', picturePage) }}" class="btn btn-primary"><i class="bi bi-image"></i> Képekkel és háttérrel</a></p>
     {% endif %}
     {% for relatedPicturePage in picturePagesBelow %}

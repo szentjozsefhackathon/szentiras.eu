@@ -177,7 +177,7 @@ class TextDisplayController extends Controller
      * @param VerseContainer[] $verseContainers
      * @return array{array<int, array<string, list<array{passage: FamousPassage, picture: Picture|null, isLarge: bool}>>>, list<FamousPassage>}
      */
-    private function picturePagesIn(array $verseContainers, Translation $translation, ?FamousPassage $ownPage, bool $fullContext): array
+    private function picturePagesIn(array $verseContainers, Translation $translation, bool $fullContext): array
     {
         $firstVerse = array_key_first($verseContainers[0]->rawVerses ?? []);
         $inText = [];
@@ -186,9 +186,6 @@ class TextDisplayController extends Controller
             $isLarge = count($verseContainers) > 1 && ! $fullContext && ! $this->isWholeChapters($verseContainers[$index]);
             foreach ($pagesByVerse as $gepi => $passages) {
                 foreach ($passages as $passage) {
-                    if ($passage->id === $ownPage?->id) {
-                        continue;
-                    }
                     $inText[$index][$gepi][] = ['passage' => $passage, 'picture' => $this->pericopePageService->sharePicture($passage), 'isLarge' => $isLarge];
                     if ($index > 0 || (string) $gepi !== (string) $firstVerse) {
                         $below[] = $passage;
@@ -469,7 +466,7 @@ class TextDisplayController extends Controller
             $translations = $this->translationRepository->getAllOrderedByDenom();
             $pageHeading = $this->getChapterPageHeading($verseContainers);
             $picturePage = $this->pericopePageService->findExact($canonicalRef, $translation);
-            [$picturePagesInText, $picturePagesBelow] = $this->picturePagesIn($displayContainers, $translation, $picturePage, $fullContext);
+            [$picturePagesInText, $picturePagesBelow] = $this->picturePagesIn($displayContainers, $translation, $fullContext);
 
             return View::make('textDisplay.verses')->with([
                 'fullChaptersIncluded' => $fullChaptersIncluded,

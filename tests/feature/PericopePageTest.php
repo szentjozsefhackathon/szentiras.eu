@@ -129,12 +129,15 @@ class PericopePageTest extends FastDatabaseTestCase
     public function test_normal_layout_stays_reachable_and_links_to_the_picture_page(): void
     {
         $passage = $this->createPericope();
+        $strip = '<a href="'.route('famousPassages.show', 'pihenes').'" class="picture-banner picture-banner-small">';
         $button = '<a href="'.route('famousPassages.show', 'pihenes').'" class="btn btn-primary"><i class="bi bi-image"></i> Képekkel és háttérrel</a>';
 
         $this->get('/Ter 2,3-4?fullContext')->assertOk();
         $this->get('/TESTTRANS/Ter2,3-4')
             ->assertOk()
-            ->assertSee($button, false)
+            ->assertSeeInOrder([$strip, '<sup>3</sup>'], false)
+            ->assertDontSee($button, false)
+            ->assertDontSee('A pihenés (Ter 2,3-4): képekkel és háttérrel</a>', false)
             ->assertSee('<meta property="og:image" content="'.$passage->scenes()->first()->picture->url('share').'">', false);
     }
 
@@ -179,6 +182,10 @@ class PericopePageTest extends FastDatabaseTestCase
         $this->get('/TESTTRANS/Ter2?compare=TESTTRANS2')
             ->assertOk()
             ->assertSee('A pihenés (Ter 2,3-4): képekkel és háttérrel</a>', false)
+            ->assertDontSee('picture-banner', false);
+        $this->get('/TESTTRANS/Ter2,3-4?compare=TESTTRANS2')
+            ->assertOk()
+            ->assertSee('class="btn btn-primary"><i class="bi bi-image"></i> Képekkel és háttérrel</a>', false)
             ->assertDontSee('picture-banner', false);
     }
 
