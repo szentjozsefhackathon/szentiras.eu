@@ -58,6 +58,7 @@ class NumberingSchemeService
             return $ref;
         }
         $mappedVerses = [];
+        $isRenumbered = false;
 
         foreach ($verseList as $verse) {
             $usx = UsxCodes::getUsxFromBookAbbrevAndTranslation($verse['bookId'], $translationAbbrev);
@@ -70,6 +71,7 @@ class NumberingSchemeService
             $key = "{$usx} {$verse['chapter']}:{$verse['verse']}";
             $mapping = $this->getMapping();
             if (isset($mapping[$key])) {
+                $isRenumbered = true;
                 [$targetUsx, $targetChapter, $targetVerse] = $mapping[$key];
                 $targetBookId = UsxCodes::getPreferredAbbreviation($targetUsx, $translationAbbrev) ?? $targetUsx;
                 $mappedVerses[] = [
@@ -80,6 +82,12 @@ class NumberingSchemeService
             } else {
                 $mappedVerses[] = $verse;
             }
+        }
+
+        // Expanding loses the verses between the ends of a range over a chapter boundary
+        // ("1Jn 1,5-2,2"), so a reference that is the same in both schemes is returned as it is.
+        if (!$isRenumbered) {
+            return $ref;
         }
 
         return $this->buildCanonicalReference($mappedVerses, $ref->translationId);
