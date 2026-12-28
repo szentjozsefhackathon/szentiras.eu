@@ -11,7 +11,7 @@
         <span class="badge text-bg-primary">{{ hebrewVerses.total() }} vers</span>
     </h1>
     <div class="card pureText mb-2">
-        <div class="card-body">
+        <div class="card-body hebrewEntry">
             {% if hebrewWord.meanings is not empty %}
                 <i class="bi bi-robot text-secondary" data-bs-toggle="tooltip" title="MI által generált tartalom"></i> {{ hebrewWord.paradigm }}
                 {% for meaning in hebrewWord.meanings %}

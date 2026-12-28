@@ -5,7 +5,7 @@
         <a href="{{ route('hebrewDictionary.show', hebrewWord.strong) }}" class="list-group-item list-group-item-action">
             <div class="d-flex justify-content-between align-items-baseline">
                 <span>
-                    <span class="hebrewText fw-bold" dir="rtl" lang="he">{{ hebrewWord.lemma }}</span>
+                    <span class="hebrewText" dir="rtl" lang="he">{{ hebrewWord.lemma }}</span>
                     <span class="text-muted ms-1">({{ hebrewWord.transliteration }})</span>
                     {% if hebrewWord.language == 'arc' %}<span class="badge text-bg-light">arámi</span>{% endif %}
                 </span>

@@ -1,6 +1,6 @@
 <div class="hebrewWordPanel">
     <div class="mb-2">
-        <b class="hebrewText" dir="rtl" lang="he">{{ word.printed }}</b>
+        <span class="hebrewText" dir="rtl" lang="he">{{ word.printed }}</span>
         {% if aramaic %}<span class="badge text-bg-light">arámi</span>{% endif %}
         {% if word.reading == 'ketiv' %}<span class="badge text-bg-light" title="A szövegben leírt, de nem így felolvasott alak">írott alak (ketív)</span>{% endif %}
         {% if word.reading == 'qere' %}<span class="badge text-bg-light" title="A masszoréták szerint így kell felolvasni">olvasott alak (qeré)</span>{% endif %}
@@ -19,7 +19,9 @@
             <a href="{{ route('hebrewDictionary.show', hebrewWord.strong) }}" class="find-all"><i class="bi bi-search"></i> Minden előfordulás</a>
         </div>
         {% if hebrewWord.meanings is not empty %}
-            {% include 'ai.dictionaryEntry' with {'entry': hebrewWord, 'meanings': hebrewWord.meanings} %}
+            <div class="hebrewEntry">
+                {% include 'ai.dictionaryEntry' with {'entry': hebrewWord, 'meanings': hebrewWord.meanings} %}
+            </div>
         {% elseif hebrewWord.gloss %}
             {% include 'hebrewText.gloss' %}
         {% endif %}

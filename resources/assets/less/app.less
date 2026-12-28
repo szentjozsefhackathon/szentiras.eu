@@ -1142,9 +1142,33 @@ div.illustration {
     }
 }
 
-/* Falls back to the first installed font that places the vowel points and accents well. */
+/* Covers every vowel point and accent of the Hebrew text. The browser downloads it only for the pages with Hebrew. */
+@font-face {
+    font-family: "Ezra SIL";
+    src: url("../fonts/EzraSIL.woff") format("woff");
+    font-display: swap;
+}
+
+/* The Hebrew words inside the Hungarian entries, enlarged so that their points are legible. */
+@font-face {
+    font-family: "Ezra SIL Inline";
+    src: url("../fonts/EzraSIL.woff") format("woff");
+    font-display: swap;
+    size-adjust: 130%;
+    unicode-range: U+0590-05FF, U+FB1D-FB4F;
+}
+
+.hebrewEntry {
+    font-family: "Ezra SIL Inline", var(--text-font);
+    line-height: 1.75;
+
+    .pureText & {
+        font-family: "Ezra SIL Inline", var(--book-font);
+    }
+}
+
 .hebrewText {
-    font-family: "SBL Hebrew", "Ezra SIL", "Taamey Frank CLM", "Noto Serif Hebrew", "Times New Roman", serif;
+    font-family: "Ezra SIL", "SBL Hebrew", "Taamey Frank CLM", "Noto Serif Hebrew", "Times New Roman", serif;
     font-size: 1.35em;
     line-height: 1.9;
     unicode-bidi: isolate;
