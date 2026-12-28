@@ -1,8 +1,8 @@
 import { pickVoice } from '../readAloud.js';
 
 const SPEECH_RATE = 0.75;
-/** Readings that some Hungarian voices take for a foreign word; "ton" is read as in English. */
-const SPEECH_SPELLING = { ton: 'tonn' };
+/** Readings that the voice needs in another spelling; some Hungarian voices read "ton" as in English. */
+const SPEECH_SPELLING = { ton: 'tonn', khrisztosz: 'krisztosz' };
 const QUIZ_CHOICES = 4;
 const PROGRESS_KEY = 'greekReadingStep';
 

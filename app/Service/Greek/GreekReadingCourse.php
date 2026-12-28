@@ -24,7 +24,7 @@ class GreekReadingCourse
             'was' => ['text' => 'ἦν', 'reading' => 'én', 'meaning' => 'volt'],
             'ho' => ['text' => 'ὁ', 'reading' => 'ho', 'meaning' => 'a, az'],
             'logos' => ['text' => 'Λόγος', 'reading' => 'logosz', 'meaning' => 'szó, ige'],
-            'kai' => ['text' => 'καὶ', 'reading' => 'kaj', 'meaning' => 'és'],
+            'kai' => ['text' => 'καὶ', 'reading' => 'káj', 'meaning' => 'és'],
             'pros' => ['text' => 'πρὸς', 'reading' => 'prosz', 'meaning' => 'felé, -hoz, -nál'],
             'ton' => ['text' => 'τὸν', 'reading' => 'ton', 'meaning' => 'a, az'],
             'theon' => ['text' => 'Θεόν', 'reading' => 'theon', 'meaning' => 'Isten'],
@@ -141,13 +141,14 @@ class GreekReadingCourse
                 'words' => ['kai'],
                 'notes' => [
                     'Ez az Újszövetség egyik leggyakoribb szava.',
+                    'Az α és az ι itt összeolvad: αι együtt áj.',
                 ],
                 'letters' => [
                     ['sign' => 'Κ κ', 'name' => 'kappa', 'sound' => 'k'],
                     ['sign' => 'Α α', 'name' => 'alfa', 'sound' => 'a'],
                     ['sign' => 'Ι ι', 'name' => 'ióta', 'sound' => 'i'],
                 ],
-                'phrase' => ['text' => 'καὶ ὁ Λόγος ἦν', 'reading' => 'kaj ho logosz én', 'meaning' => 'és az Ige volt'],
+                'phrase' => ['text' => 'καὶ ὁ Λόγος ἦν', 'reading' => 'káj ho logosz én', 'meaning' => 'és az Ige volt'],
             ],
             [
                 'title' => 'Áthúzott kör',
@@ -187,6 +188,7 @@ class GreekReadingCourse
                 'words' => ['arche'],
                 'notes' => [
                     'Ismerős lehet innen: archaikus, archeológia.',
+                    'A χ hehezetes k: a k után egy kis h is hallatszik. A Χριστός (Krisztus) szó elején alig vehető észre.',
                     'Az utolsó betű alatti kis vonalat nem ejtjük ki.',
                     'Az ἐν ἀρχῇ együtt: kezdetben.',
                 ],
@@ -195,7 +197,7 @@ class GreekReadingCourse
                 ],
                 'phrase' => [
                     'text' => 'Ἐν ἀρχῇ ἦν ὁ Λόγος, καὶ ὁ Λόγος ἦν πρὸς τὸν Θεόν, καὶ Θεὸς ἦν ὁ Λόγος.',
-                    'reading' => 'en arkhé én ho logosz, kaj ho logosz én prosz ton theon, kaj theosz én ho logosz',
+                    'reading' => 'en arkhé én ho logosz, káj ho logosz én prosz ton theon, káj theosz én ho logosz',
                     'meaning' => 'Kezdetben volt az Ige, és az Ige Istennél volt, és Isten volt az Ige.',
                 ],
             ],
