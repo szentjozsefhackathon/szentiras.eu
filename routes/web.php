@@ -5,6 +5,7 @@ use Illuminate\Http\Request;
 use SzentirasHu\Http\Controllers\Ai\AiController;
 use SzentirasHu\Http\Controllers\Auth\AnonymousIdController;
 use SzentirasHu\Http\Controllers\Display\GreekDictionaryController;
+use SzentirasHu\Http\Controllers\Display\GreekReadingController;
 use SzentirasHu\Http\Controllers\Display\GreekTextController;
 use SzentirasHu\Http\Controllers\Display\GreekVerseAnalysisController;
 use SzentirasHu\Http\Controllers\Display\HebrewDictionaryController;
@@ -308,6 +309,9 @@ Route::prefix('api/media')->middleware('editor')->group(function () {
 
 Route::get('/gorog-szotar', [GreekDictionaryController::class, 'index'])->name('greekDictionary.index');
 Route::get('/gorog-szotar/filter', [GreekDictionaryController::class, 'filter'])->name('greekDictionary.filter')->middleware('noindex');
+
+/** A trial lesson: not linked from anywhere and kept out of the search engines. */
+Route::get('/gorog-olvasas', [GreekReadingController::class, 'index'])->name('greekReading.index')->middleware('noindex');
 
 Route::get('/GNT/verse-analysis/{gepi}', GreekVerseAnalysisController::class)
     ->name('greekVerseAnalysis.show')

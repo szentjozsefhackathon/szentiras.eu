@@ -1,0 +1,160 @@
+{% extends "layout" %}
+
+{% set pageTitle = 'Görög olvasólecke kezdőknek' %}
+
+{% block canonical %}<link rel="canonical" href="{{ route('greekReading.index') }}" />{% endblock %}
+
+{% block meta %}
+    <meta name="robots" content="noindex">
+    <meta property="og:url" content="{{ route('greekReading.index') }}">
+    <meta property="og:title" content="{{ pageTitle }}">
+    <meta property="og:description" content="{{ teaser }}">
+    <meta property="og:image" content="{{ asset('img/biblia.jpg') }}">
+{% endblock %}
+
+{% block extraHead %}
+    {{ vite('resources/assets/css/greekReading.css')|raw }}
+{% endblock %}
+
+{% block content %}
+
+<div class="greekReading" id="greekReading">
+
+    <h1 class="h2">Görög olvasólecke</h1>
+    <p>
+        Görögül fogsz olvasni, rögtön az evangéliumból. Előre semmit sem kell tudnod, a betűket sem.
+        A lecke nagyjából fél óra.
+    </p>
+
+    <section class="card mb-3 greekReadingPassage" aria-label="Jn 1,1–2 görögül">
+        <div class="card-body">
+            {% for number, phrases in verses %}
+                <p class="greekReadingText greekReadingVerse mb-1" lang="grc">
+                    <span class="greekReadingNumber" lang="hu">{{ number }}</span>
+                    {% for phrase in phrases %}
+                        <span class="greekReadingBreath">
+                            {% for token in phrase %}
+                                <span class="greekReadingWord" data-form="{{ token.form }}" data-reading="{{ words[token.form].reading }}" data-meaning="{{ words[token.form].meaning }}">{{ token.text }}</span>
+                            {% endfor %}
+                        </span>
+                    {% endfor %}
+                </p>
+            {% endfor %}
+            <div class="d-flex flex-wrap align-items-center gap-2 mt-2">
+                <button type="button" class="btn btn-sm btn-primary" id="greekReadingListen" hidden><i class="bi bi-volume-up-fill"></i> <span>Meghallgatom</span></button>
+                <span class="small" id="greekReadingStatus" role="status"></span>
+            </div>
+        </div>
+    </section>
+
+    <p class="alert alert-warning" id="greekReadingNoVoice" hidden>
+        Ez a böngésző nem tud magyar hangon felolvasni, ezért a lecke itt néma. Az olvasatokat a megoldásoknál találod.
+    </p>
+
+    <section class="card mb-3 greekReadingStep">
+        <div class="card-body">
+            <h2 class="h5 card-title">1. Hallgasd!</h2>
+            <p>Ezt a mondatot magyarul ismered: <em>Kezdetben volt az Ige…</em> Fent görögül látod.</p>
+            <ol>
+                <li>Hallgasd meg egyszer úgy, hogy csak figyelsz.</li>
+                <li>Hallgasd meg újra, és kövesd a szemeddel.</li>
+                <li>Harmadszorra mondd vele halkan.</li>
+            </ol>
+            <p class="mb-0 text-body-secondary">Nem baj, ha egyetlen betűt sem ismersz fel. A hang egyelőre gépi, próbafelvétel.</p>
+        </div>
+    </section>
+
+    {% for step in steps %}
+        <section class="card mb-3 greekReadingStep" data-hunt="{{ step.hunt|join(' ') }}" data-learned="{{ step.words|join(' ') }}">
+            <div class="card-body">
+                <h2 class="h5 card-title">{{ loop.index + 1 }}. {{ step.title }}</h2>
+                <p>{{ step.task }}</p>
+                <p class="greekReadingHunt" hidden>
+                    <span class="greekReadingFeedback" role="status"></span>
+                    <button type="button" class="btn btn-sm btn-link greekReadingGiveUp">Megmutatom</button>
+                </p>
+                <div class="greekReadingReveal">
+                    <dl class="greekReadingMeanings">
+                        {% for form in step.words %}
+                            <dt class="greekReadingText" lang="grc">{{ words[form].text }}</dt>
+                            <dd><strong>{{ words[form].reading }}</strong> – {{ words[form].meaning }}</dd>
+                        {% endfor %}
+                    </dl>
+                    {% include 'greekText.readingLetters' with {'letters': step.letters} %}
+                    <ul>
+                        {% for note in step.notes %}<li>{{ note }}</li>{% endfor %}
+                    </ul>
+                    <h3 class="h6">Olvasd el hangosan!</h3>
+                    {% include 'greekText.readingPhrase' with {'phrase': step.phrase} %}
+                </div>
+            </div>
+        </section>
+    {% endfor %}
+
+    <section class="card mb-3 greekReadingStep">
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ steps|length + 2 }}. Vedd észre!</h2>
+            <p class="greekReadingText" lang="grc"><mark>ὁ</mark> Λόγο<mark>ς</mark></p>
+            <p class="greekReadingText" lang="grc">Θεὸ<mark>ς</mark> ἦν</p>
+            <p class="greekReadingText" lang="grc">πρὸς <mark>τὸν</mark> Θεό<mark>ν</mark></p>
+            <p>Isten neve kétféleképpen végződik. Mi változott? És mi történt a kis szóval, amely előtte áll?</p>
+            <details>
+                <summary>Mit vettem észre?</summary>
+                <p>
+                    A szó végén ς helyett ν áll, és a <span lang="grc">ὁ</span> helyett <span lang="grc">τὸν</span>.
+                    A két változás együtt jár: a kis szó és a szó vége egyszerre jelzi, milyen szerepe van a szónak a mondatban.
+                </p>
+                <p class="mb-0">Ennyi most elég. Sokszor találkozol még vele, és akkor nevet is kap.</p>
+            </details>
+        </div>
+    </section>
+
+    <section class="card mb-3 greekReadingStep" data-learned="{{ alone.word }}">
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ steps|length + 3 }}. Egyedül</h2>
+            <p>A 2. versben egyetlen új szó van, az első. A többit már ismered.</p>
+            <dl class="greekReadingMeanings">
+                <dt class="greekReadingText" lang="grc">{{ words[alone.word].text }}</dt>
+                <dd><strong>{{ words[alone.word].reading }}</strong> – {{ words[alone.word].meaning }}</dd>
+            </dl>
+            {% include 'greekText.readingLetters' with {'letters': alone.letters} %}
+            <p>Olvasd el hangosan az egész verset, és mondd el magyarul. Csak utána nézd meg a megoldást.</p>
+            {% include 'greekText.readingPhrase' with {'phrase': alone.phrase} %}
+        </div>
+    </section>
+
+    <section class="card mb-3 greekReadingStep">
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ steps|length + 4 }}. Ajándék</h2>
+            <p>Ezeket ma még nem láttad, mégis el tudod olvasni őket. Minden betűjük ismerős.</p>
+            {% for gift in gifts %}
+                {% include 'greekText.readingPhrase' with {'phrase': gift} %}
+            {% endfor %}
+            <p class="mb-0">Most hallgasd meg még egyszer fent az egész szöveget. Már olvasva követed.</p>
+        </div>
+    </section>
+
+    <section class="card mb-3 greekReadingStep">
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ steps|length + 5 }}. Betűgyakorló</h2>
+            <p>Ha van kedved, ismételd át a lecke 16 betűjét.</p>
+            <div id="greekReadingQuiz" hidden>
+                <button type="button" class="btn btn-sm btn-outline-primary">Kezdjük</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="d-flex flex-wrap gap-2 mb-3" id="greekReadingControls" hidden>
+        <button type="button" class="btn btn-primary" id="greekReadingNext">Tovább</button>
+        <button type="button" class="btn btn-link" id="greekReadingRestart">Elölről kezdem</button>
+    </div>
+
+    <p class="small text-body-secondary">
+        A görög szöveg forrása: <a href="https://github.com/eliranwong/OpenGNT">OpenGNT</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu" rel="license">CC BY-SA 4.0</a>.
+    </p>
+</div>
+
+{% endblock %}
+
+{% set js=['pages/greekReading'] %}

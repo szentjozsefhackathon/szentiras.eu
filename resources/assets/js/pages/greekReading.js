@@ -1,0 +1,334 @@
+import { pickVoice } from '../readAloud.js';
+
+const SPEECH_RATE = 0.75;
+const QUIZ_CHOICES = 4;
+const PROGRESS_KEY = 'greekReadingStep';
+
+const lesson = document.getElementById('greekReading');
+const words = [...lesson.querySelectorAll('.greekReadingWord')];
+const steps = [...lesson.querySelectorAll('.greekReadingStep')];
+const status = document.getElementById('greekReadingStatus');
+const nextButton = document.getElementById('greekReadingNext');
+const restartButton = document.getElementById('greekReadingRestart');
+const listenButton = document.getElementById('greekReadingListen');
+const synthesis = window.speechSynthesis;
+
+let currentStep = 0;
+let hunt = null;
+
+const splitForms = (value) => (value ? value.split(' ') : []);
+
+/* Speech: the browser reads the Hungarian spelling of the Greek words with a Hungarian voice. */
+
+let speechRun = 0;
+
+function clearSpeaking() {
+    words.forEach((word) => word.classList.remove('is-speaking'));
+    listenButton.querySelector('span').textContent = 'Meghallgatom';
+}
+
+function stopSpeaking() {
+    speechRun++;
+    synthesis?.cancel();
+    clearSpeaking();
+}
+
+/** Reads the parts one after the other; a part is {text, onStart, onBoundary}. */
+function speak(parts, onEnd = () => {}) {
+    stopSpeaking();
+    const run = speechRun;
+
+    const speakPart = (index) => {
+        if (run !== speechRun) {
+            return;
+        }
+        if (index >= parts.length) {
+            onEnd();
+            return;
+        }
+        const part = parts[index];
+        const utterance = new SpeechSynthesisUtterance(part.text);
+        utterance.lang = 'hu-HU';
+        utterance.voice = pickVoice(synthesis.getVoices());
+        utterance.rate = SPEECH_RATE;
+        utterance.onstart = () => run === speechRun && part.onStart?.();
+        utterance.onboundary = (event) => run === speechRun && part.onBoundary?.(event.charIndex);
+        utterance.onend = () => speakPart(index + 1);
+        utterance.onerror = () => run === speechRun && stopSpeaking();
+        synthesis.speak(utterance);
+    };
+
+    speakPart(0);
+}
+
+/** One breath of the passage. Voices that do not report the words light up the whole breath. */
+function breathToPart(breath) {
+    const breathWords = [...breath.querySelectorAll('.greekReadingWord')];
+    let length = 0;
+    const starts = breathWords.map((word) => {
+        const start = length;
+        length += word.dataset.reading.length + 1;
+        return start;
+    });
+    const highlight = (highlighted) => words.forEach((word) => word.classList.toggle('is-speaking', highlighted.includes(word)));
+
+    return {
+        text: breathWords.map((word) => word.dataset.reading).join(' '),
+        onStart: () => highlight(breathWords),
+        onBoundary: (charIndex) => highlight([breathWords[starts.findLastIndex((start) => start <= charIndex)]]),
+    };
+}
+
+function initSpeech() {
+    if (!synthesis || typeof SpeechSynthesisUtterance !== 'function') {
+        document.getElementById('greekReadingNoVoice').hidden = false;
+        return;
+    }
+
+    const updateVoiceWarning = () => {
+        const voices = synthesis.getVoices();
+        document.getElementById('greekReadingNoVoice').hidden = voices.length === 0 || pickVoice(voices) !== null;
+    };
+    synthesis.addEventListener?.('voiceschanged', updateVoiceWarning);
+    updateVoiceWarning();
+
+    listenButton.hidden = false;
+    listenButton.addEventListener('click', () => {
+        if (synthesis.speaking) {
+            stopSpeaking();
+            return;
+        }
+        speak([...lesson.querySelectorAll('.greekReadingBreath')].map(breathToPart), clearSpeaking);
+        listenButton.querySelector('span').textContent = 'Megállítom';
+    });
+    lesson.querySelectorAll('[data-speech]').forEach((button) => {
+        button.hidden = false;
+        button.addEventListener('click', () => speak([{ text: button.dataset.speech }]));
+    });
+    window.addEventListener('pagehide', stopSpeaking);
+}
+
+/* The word hunt */
+
+function setHunting(isHunting) {
+    lesson.classList.toggle('is-hunting', isHunting);
+    words.forEach((word) => {
+        if (isHunting) {
+            word.setAttribute('role', 'button');
+            word.tabIndex = 0;
+        } else {
+            word.removeAttribute('role');
+            word.removeAttribute('tabindex');
+        }
+    });
+}
+
+function finishHunt(message) {
+    const { step, targets, feedback } = hunt;
+    targets.forEach((word) => word.classList.add('is-found'));
+    feedback.textContent = message;
+    step.querySelector('.greekReadingGiveUp').hidden = true;
+    step.querySelector('.greekReadingReveal').hidden = false;
+    hunt = null;
+    setHunting(false);
+    learnWordsOf(step);
+    nextButton.hidden = false;
+}
+
+function startHunt(step) {
+    const forms = splitForms(step.dataset.hunt);
+    hunt = {
+        step,
+        targets: words.filter((word) => forms.includes(word.dataset.form)),
+        feedback: step.querySelector('.greekReadingFeedback'),
+    };
+    hunt.feedback.textContent = 'Kattints a szavakra fent, a szövegben!';
+    step.querySelector('.greekReadingHunt').hidden = false;
+    step.querySelector('.greekReadingGiveUp').hidden = false;
+    step.querySelector('.greekReadingReveal').hidden = true;
+    nextButton.hidden = true;
+    setHunting(true);
+}
+
+function pickWord(word) {
+    if (!hunt) {
+        return;
+    }
+    if (!hunt.targets.includes(word)) {
+        hunt.feedback.textContent = 'Ez egy másik szó. Nézd meg jól a betűk alakját!';
+        return;
+    }
+    word.classList.add('is-found');
+    const left = hunt.targets.filter((target) => !target.classList.contains('is-found')).length;
+    if (left === 0) {
+        finishHunt('Megvan mind!');
+        return;
+    }
+    hunt.feedback.textContent = `Ez az! Még ${left} van hátra.`;
+}
+
+/* The steps */
+
+function learnWordsOf(step) {
+    const forms = splitForms(step.dataset.learned);
+    words.filter((word) => forms.includes(word.dataset.form)).forEach((word) => word.classList.add('is-learned'));
+}
+
+function saveProgress() {
+    try {
+        localStorage.setItem(PROGRESS_KEY, String(currentStep));
+    } catch {
+        /* Without storage the lesson simply starts from the beginning next time. */
+    }
+}
+
+function loadProgress() {
+    try {
+        const saved = Number.parseInt(localStorage.getItem(PROGRESS_KEY) ?? '0', 10);
+        return Number.isInteger(saved) ? Math.min(Math.max(saved, 0), steps.length - 1) : 0;
+    } catch {
+        return 0;
+    }
+}
+
+function showStep(index, { shouldScroll = true } = {}) {
+    currentStep = index;
+    hunt = null;
+    setHunting(false);
+    status.textContent = '';
+    words.forEach((word) => word.classList.remove('is-found', 'is-learned'));
+    steps.slice(0, index).forEach(learnWordsOf);
+    steps.forEach((step, position) => { step.hidden = position !== index; });
+
+    const step = steps[index];
+    step.querySelectorAll('details').forEach((details) => { details.open = false; });
+    nextButton.hidden = false;
+    if (step.dataset.hunt) {
+        startHunt(step);
+    } else {
+        learnWordsOf(step);
+    }
+    if (index === steps.length - 1) {
+        nextButton.hidden = true;
+    }
+    restartButton.hidden = index === 0;
+    saveProgress();
+    if (shouldScroll) {
+        const heading = step.querySelector('h2');
+        heading.tabIndex = -1;
+        heading.focus({ preventScroll: true });
+        lesson.querySelector('.greekReadingPassage').scrollIntoView({ block: 'start' });
+    }
+}
+
+/* The letter quiz */
+
+function shuffle(items) {
+    const shuffled = [...items];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    return shuffled;
+}
+
+function createElement(tag, className, text = '') {
+    const element = document.createElement(tag);
+    element.className = className;
+    element.textContent = text;
+    return element;
+}
+
+function startQuiz(container, letters) {
+    const questions = shuffle(letters);
+    let position = 0;
+    let correctAnswers = 0;
+
+    const showResult = () => {
+        const restart = createElement('button', 'btn btn-sm btn-outline-primary', 'Újra');
+        restart.type = 'button';
+        restart.addEventListener('click', () => startQuiz(container, letters));
+        container.replaceChildren(createElement('p', 'mb-2', `${questions.length} betűből ${correctAnswers} elsőre sikerült.`), restart);
+        restart.focus();
+    };
+
+    const showQuestion = () => {
+        const question = questions[position];
+        const others = shuffle(letters.filter((letter) => letter !== question)).slice(0, QUIZ_CHOICES - 1);
+        const sign = createElement('p', 'greekReadingText mb-2', question.sign);
+        sign.lang = 'grc';
+        const choices = createElement('div', 'd-flex flex-wrap gap-2');
+        const feedback = createElement('p', 'mt-2 mb-0');
+        feedback.setAttribute('role', 'status');
+        let isFirstTry = true;
+
+        shuffle([question, ...others]).forEach((choice) => {
+            const button = createElement('button', 'btn btn-outline-secondary', choice.answer);
+            button.type = 'button';
+            button.addEventListener('click', () => {
+                if (choice !== question) {
+                    isFirstTry = false;
+                    button.disabled = true;
+                    feedback.textContent = 'Nem ez az, próbáld újra.';
+                    return;
+                }
+                correctAnswers += isFirstTry ? 1 : 0;
+                choices.querySelectorAll('button').forEach((other) => { other.disabled = true; });
+                button.classList.replace('btn-outline-secondary', 'btn-success');
+                const next = createElement('button', 'btn btn-sm btn-primary', 'Következő');
+                next.type = 'button';
+                next.addEventListener('click', () => {
+                    position++;
+                    position < questions.length ? showQuestion() : showResult();
+                });
+                feedback.replaceChildren('Helyes. ', next);
+                next.focus();
+            });
+            choices.append(button);
+        });
+
+        container.replaceChildren(createElement('p', 'small text-body-secondary mb-1', `${position + 1} / ${questions.length} – Hogyan hangzik?`), sign, choices, feedback);
+    };
+
+    showQuestion();
+}
+
+function initQuiz() {
+    const container = document.getElementById('greekReadingQuiz');
+    const letters = [...lesson.querySelectorAll('.greekReadingLetter')].map(({ dataset }) => ({ sign: dataset.sign, answer: dataset.answer }));
+    container.hidden = false;
+    container.querySelector('button').addEventListener('click', () => startQuiz(container, letters));
+}
+
+words.forEach((word) => {
+    word.addEventListener('click', () => {
+        if (hunt) {
+            pickWord(word);
+        } else if (word.classList.contains('is-learned')) {
+            status.textContent = `${word.dataset.reading} – ${word.dataset.meaning}`;
+        }
+    });
+    word.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            pickWord(word);
+        }
+    });
+});
+lesson.querySelectorAll('.greekReadingGiveUp').forEach((button) => {
+    button.addEventListener('click', () => finishHunt('Ezek azok.'));
+});
+nextButton.addEventListener('click', () => {
+    stopSpeaking();
+    showStep(currentStep + 1);
+});
+restartButton.addEventListener('click', () => {
+    stopSpeaking();
+    showStep(0);
+});
+
+lesson.classList.add('is-guided');
+document.getElementById('greekReadingControls').hidden = false;
+initSpeech();
+initQuiz();
+showStep(loadProgress(), { shouldScroll: false });
