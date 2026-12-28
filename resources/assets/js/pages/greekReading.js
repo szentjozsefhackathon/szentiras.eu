@@ -3,9 +3,17 @@ import { pickVoice } from '../readAloud.js';
 const SPEECH_RATE = 0.75;
 /**
  * Readings that the voice needs in another spelling: the alpha sounds like a short "á", and some Hungarian
- * voices read "ton" as in English.
+ * voices read "ton" and "theon" as English words. Without the "h" the theta loses its aspiration, which
+ * only a recording can give back.
  */
-const SPEECH_SPELLING = { ton: 'tonn', arkhé: 'árkhé', agapé: 'ágápé', khrisztosz: 'krisztosz' };
+const SPEECH_SPELLING = {
+    ton: 'tonn',
+    theon: 'teon',
+    theosz: 'teosz',
+    arkhé: 'árkhé',
+    agapé: 'ágápé',
+    khrisztosz: 'krisztosz',
+};
 const QUIZ_CHOICES = 4;
 const PROGRESS_KEY = 'greekReadingStep';
 
