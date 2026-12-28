@@ -3,6 +3,9 @@
 namespace SzentirasHu\Test;
 
 use Illuminate\Support\Facades\Config;
+use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Str;
+use SzentirasHu\Models\MediaType;
 use SzentirasHu\Test\Common\FastDatabaseTestCase;
 
 /**
@@ -76,6 +79,26 @@ class CanonicalAndRobotsTest extends FastDatabaseTestCase
     public function test_media_with_an_invalid_id_is_not_found(): void
     {
         $this->get('/media/not-a-uuid')->assertNotFound();
+    }
+
+    public function test_illustrations_are_served_without_cookies_and_can_be_cached(): void
+    {
+        Storage::fake();
+        $media = MediaType::query()->create(['name' => 'Próba'])->media()->create([
+            'uuid' => Str::uuid()->toString(),
+            'filename' => 'GEN_2_3.jpg',
+            'mime_type' => 'image/jpeg',
+            'usx_code' => 'GEN',
+            'chapter' => 2,
+            'verse' => 3,
+        ]);
+        Storage::put("media/{$media->id}", 'jpeg');
+
+        $response = $this->get(route('media.show', $media->uuid))->assertOk()->assertHeader('Content-Type', 'image/jpeg');
+
+        $this->assertStringContainsString('public', (string) $response->headers->get('Cache-Control'));
+        $this->assertStringContainsString('max-age=31536000', (string) $response->headers->get('Cache-Control'));
+        $this->assertSame([], $response->headers->getCookies());
     }
 
     public function test_home_page_links_point_to_the_default_translation(): void

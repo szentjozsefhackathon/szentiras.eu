@@ -54,10 +54,7 @@ class CacheAnonymousResponse
             $response->setMaxAge($browserMaxAge);
             $response->setSharedMaxAge($cdnMaxAge);
 
-            $cacheTags = $this->cacheTagCollector->all();
-            if ($cacheTags !== []) {
-                $response->headers->set('Cache-Tag', implode(',', $cacheTags));
-            }
+            $response->headers->set('Cache-Tag', implode(',', [CacheTagCollector::PAGES_TAG, ...$this->cacheTagCollector->all()]));
         } else {
             $response->setPrivate();
             $response->headers->addCacheControlDirective('no-store');

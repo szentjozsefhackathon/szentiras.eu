@@ -10,12 +10,13 @@ class PurgeCdnCache extends Command
     /**
      * @var string
      */
-    protected $signature = 'cdn:purge';
+    protected $signature = 'cdn:purge
+        {--everything : Purge the pictures and the build files too, not only the pages}';
 
     /**
      * @var string
      */
-    protected $description = 'Purge the Cloudflare CDN cache (run after updating Bible texts).';
+    protected $description = 'Purge the pages from the Cloudflare CDN cache (run after updating Bible texts).';
 
     public function handle(CloudflareCacheService $cloudflare): int
     {
@@ -25,7 +26,7 @@ class PurgeCdnCache extends Command
             return self::SUCCESS;
         }
 
-        if ($cloudflare->purgeEverything()) {
+        if ($this->option('everything') ? $cloudflare->purgeEverything() : $cloudflare->purgePages()) {
             $this->info('Cloudflare cache purged successfully.');
 
             return self::SUCCESS;

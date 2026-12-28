@@ -199,7 +199,7 @@ Route::middleware(['anonymousId', 'noindex'])->group(function () {
     Route::post('/inbox/{message}/reply', [InboxController::class, 'reply'])->name('contact.reply');
 });
 
-Route::get('/media/{uuid}', [MediaController::class, 'show'])->name('media.show');
+Route::get('/media/{uuid}', [MediaController::class, 'show'])->withoutMiddleware('web')->name('media.show');
 
 // Editor routes
 Route::middleware('editor')->group(function () {

@@ -51,7 +51,14 @@ class CacheAnonymousResponseTest extends TestCase
 
         $result = $this->handle($this->cacheableGet(), new Response('ok', 200));
 
-        $this->assertSame('text-szit-luk,text-szit', $result->headers->get('Cache-Tag'));
+        $this->assertSame('pages,text-szit-luk,text-szit', $result->headers->get('Cache-Tag'));
+    }
+
+    public function test_every_cached_page_carries_the_common_tag(): void
+    {
+        $result = $this->handle($this->cacheableGet(), new Response('ok', 200));
+
+        $this->assertSame('pages', $result->headers->get('Cache-Tag'));
     }
 
     public function test_private_response_carries_no_cache_tags(): void

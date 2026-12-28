@@ -5,6 +5,10 @@
     <FilesMatch "\.(js|css)$">
         Header set Cache-Control "public, max-age=31536000, immutable"
     </FilesMatch>
+
+    # Pictures of the Vite build are hashed too
+    SetEnvIf Request_URI "^/build/assets/.+\.(webp|jpe?g|png|svg|woff2?)$" HASHED_ASSET
+    Header set Cache-Control "public, max-age=31536000, immutable" env=HASHED_ASSET
 </IfModule>
 
 <IfModule mod_rewrite.c>
