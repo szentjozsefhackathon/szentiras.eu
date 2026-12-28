@@ -44,7 +44,7 @@ class GreekReadingTest extends FastDatabaseTestCase
             ->assertSee('<h1 class="h2">Görög olvasólecke</h1>', false)
             ->assertSee('data-form="arche"', false)
             ->assertSee('Οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν Θεόν.')
-            ->assertSee('hútosz én en arkhé prosz ton teon')
+            ->assertSee('hútosz én en arkhé prosz ton theon')
             ->assertSee('Ὁ Θεὸς ἀγάπη ἐστίν');
     }
 
@@ -65,6 +65,15 @@ class GreekReadingTest extends FastDatabaseTestCase
         }
         $this->assertCount(16, $learned);
         $this->assertSame($learned, array_unique($learned));
+    }
+
+    public function test_every_letter_has_its_own_answer_in_the_quiz(): void
+    {
+        $course = new GreekReadingCourse();
+        $letters = array_merge(array_merge(...array_column($course->steps(), 'letters')), $course->aloneStep()['letters']);
+        $sounds = array_column($letters, 'sound');
+
+        $this->assertSame($sounds, array_unique($sounds));
     }
 
     public function test_every_word_of_the_passage_is_taught_once_and_can_be_found(): void

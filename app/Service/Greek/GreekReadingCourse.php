@@ -27,8 +27,8 @@ class GreekReadingCourse
             'kai' => ['text' => 'καὶ', 'reading' => 'kaj', 'meaning' => 'és'],
             'pros' => ['text' => 'πρὸς', 'reading' => 'prosz', 'meaning' => 'felé, -hoz, -nál'],
             'ton' => ['text' => 'τὸν', 'reading' => 'ton', 'meaning' => 'a, az'],
-            'theon' => ['text' => 'Θεόν', 'reading' => 'teon', 'meaning' => 'Isten'],
-            'theos' => ['text' => 'Θεὸς', 'reading' => 'teosz', 'meaning' => 'Isten'],
+            'theon' => ['text' => 'Θεόν', 'reading' => 'theon', 'meaning' => 'Isten'],
+            'theos' => ['text' => 'Θεὸς', 'reading' => 'theosz', 'meaning' => 'Isten'],
             'houtos' => ['text' => 'οὗτος', 'reading' => 'hútosz', 'meaning' => 'ő, ez'],
         ];
     }
@@ -156,12 +156,13 @@ class GreekReadingCourse
                 'words' => ['theos'],
                 'notes' => [
                     'Ismerős lehet innen: teológia.',
+                    'A θ eredetileg hehezetes t volt, ezért írjuk th-nak. Ma többnyire egyszerű t-nek ejtjük, mint a Tóth névben.',
                     'A három közül kettőnek más a vége. Erre hamarosan visszatérünk.',
                 ],
                 'letters' => [
-                    ['sign' => 'Θ θ', 'name' => 'théta', 'sound' => 't'],
+                    ['sign' => 'Θ θ', 'name' => 'théta', 'sound' => 'th'],
                 ],
-                'phrase' => ['text' => 'Θεὸς ἦν ὁ Λόγος', 'reading' => 'teosz én ho logosz', 'meaning' => 'Isten volt az Ige'],
+                'phrase' => ['text' => 'Θεὸς ἦν ὁ Λόγος', 'reading' => 'theosz én ho logosz', 'meaning' => 'Isten volt az Ige'],
             ],
             [
                 'title' => 'Valaki felé',
@@ -177,7 +178,7 @@ class GreekReadingCourse
                     ['sign' => 'Ρ ρ', 'name' => 'ró', 'sound' => 'r'],
                     ['sign' => 'Τ τ', 'name' => 'tau', 'sound' => 't'],
                 ],
-                'phrase' => ['text' => 'ὁ Λόγος ἦν πρὸς τὸν Θεόν', 'reading' => 'ho logosz én prosz ton teon', 'meaning' => 'az Ige Istennél volt'],
+                'phrase' => ['text' => 'ὁ Λόγος ἦν πρὸς τὸν Θεόν', 'reading' => 'ho logosz én prosz ton theon', 'meaning' => 'az Ige Istennél volt'],
             ],
             [
                 'title' => 'Kezdetben',
@@ -194,7 +195,7 @@ class GreekReadingCourse
                 ],
                 'phrase' => [
                     'text' => 'Ἐν ἀρχῇ ἦν ὁ Λόγος, καὶ ὁ Λόγος ἦν πρὸς τὸν Θεόν, καὶ Θεὸς ἦν ὁ Λόγος.',
-                    'reading' => 'en arkhé én ho logosz, kaj ho logosz én prosz ton teon, kaj teosz én ho logosz',
+                    'reading' => 'en arkhé én ho logosz, kaj ho logosz én prosz ton theon, kaj theosz én ho logosz',
                     'meaning' => 'Kezdetben volt az Ige, és az Ige Istennél volt, és Isten volt az Ige.',
                 ],
             ],
@@ -215,7 +216,7 @@ class GreekReadingCourse
             ],
             'phrase' => [
                 'text' => 'Οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν Θεόν.',
-                'reading' => 'hútosz én en arkhé prosz ton teon',
+                'reading' => 'hútosz én en arkhé prosz ton theon',
                 'meaning' => 'Ő volt kezdetben Istennél.',
             ],
         ];
@@ -231,7 +232,7 @@ class GreekReadingCourse
         return [
             ['text' => 'Χριστός', 'reading' => 'khrisztosz', 'meaning' => 'Krisztus'],
             ['text' => 'πίστις, ἐλπίς, ἀγάπη', 'reading' => 'pisztisz, elpisz, agapé', 'meaning' => 'hit, remény, szeretet', 'source' => '1Kor 13,13'],
-            ['text' => 'Ὁ Θεὸς ἀγάπη ἐστίν', 'reading' => 'ho teosz agapé esztin', 'meaning' => 'Isten szeretet', 'source' => '1Jn 4,16'],
+            ['text' => 'Ὁ Θεὸς ἀγάπη ἐστίν', 'reading' => 'ho theosz agapé esztin', 'meaning' => 'Isten szeretet', 'source' => '1Jn 4,16'],
         ];
     }
 }
