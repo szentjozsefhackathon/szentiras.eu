@@ -141,11 +141,12 @@ class GreekReadingCourse
                 'words' => ['kai'],
                 'notes' => [
                     'Ez az Újszövetség egyik leggyakoribb szava.',
+                    'Az α rövid á, az átírásban a betű jelöli.',
                     'Az α és az ι itt összeolvad: αι együtt áj.',
                 ],
                 'letters' => [
                     ['sign' => 'Κ κ', 'name' => 'kappa', 'sound' => 'k'],
-                    ['sign' => 'Α α', 'name' => 'alfa', 'sound' => 'a'],
+                    ['sign' => 'Α α', 'name' => 'alfa', 'sound' => 'a (rövid á)'],
                     ['sign' => 'Ι ι', 'name' => 'ióta', 'sound' => 'i'],
                 ],
                 'phrase' => ['text' => 'καὶ ὁ Λόγος ἦν', 'reading' => 'káj ho logosz én', 'meaning' => 'és az Ige volt'],
