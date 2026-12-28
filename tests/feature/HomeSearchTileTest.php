@@ -25,6 +25,37 @@ class HomeSearchTileTest extends FastDatabaseTestCase
         $response->assertSee('<meta name="description" content="Olvasd és keresd a Bibliát online, ingyen:', false);
     }
 
+    public function test_home_page_cards_show_paintings_that_browsers_can_keep(): void
+    {
+        $response = $this->get('/');
+
+        $response->assertOk();
+        $response->assertSee('A legsokoldalúbb online Biblia</span>', false);
+        $response->assertDontSee('legkorszerűbb');
+        foreach (['olvasas', 'kereses', 'ujszovetseg', 'oszovetseg', 'zsoltarok', 'forditasok', 'tovabbiak'] as $picture) {
+            $this->assertMatchesRegularExpression("~/build/assets/{$picture}-[\\w-]{8}\\.webp\"~", (string) $response->getContent());
+        }
+        $this->assertStringContainsString('Request_URI "^/build/assets/.+\\.(webp', (string) file_get_contents(public_path('.htaccess')));
+    }
+
+    public function test_home_page_lists_every_book_of_both_testaments(): void
+    {
+        $response = $this->get('/');
+
+        $path = '/'.config('settings.defaultTranslationAbbrev');
+        foreach (['Mt' => 'Máté', 'Jel' => 'Jelenések könyve', 'Ter' => 'Teremtés', '2Mak' => '2. Makkabeusok'] as $abbrev => $name) {
+            $response->assertSee("<li><a href=\"{$path}/{$abbrev}\">{$name}</a></li>", false);
+        }
+        $this->assertSame(27 + 46, substr_count((string) $response->getContent(), "<li><a href=\"{$path}/"));
+    }
+
+    public function test_chapter_selector_has_its_back_button_after_the_three_steps(): void
+    {
+        $this->get('/')
+            ->assertOk()
+            ->assertSeeInOrder(['data-step="corpus"', 'Újszövetség', 'Ószövetség', 'data-step="book"', 'data-step="chapter"', 'quick-chapter-back invisible'], false);
+    }
+
     public function test_search_tile_shows_the_search_type_buttons_on_every_screen_size(): void
     {
         $response = $this->get('/');

@@ -16,6 +16,8 @@ export default defineConfig({
         laravel({
             input: ['resources/assets/css/tailwind.css',
                 'resources/assets/css/verseCardCreator.css',
+                'resources/assets/css/pericope.css',
+                'resources/assets/css/home.css',
                 'resources/assets/less/app.less',
                 'resources/assets/js/app.js',
                 'resources/assets/js/editor-media-move.js',
@@ -28,7 +30,9 @@ export default defineConfig({
                 'resources/assets/js/pages/search.js',
                 'resources/assets/js/pages/greekWord.js',
                 'resources/assets/js/pages/hebrewText.js',
+                'resources/assets/js/pages/pericope.js',
             ],
+            assets: ['resources/assets/img/home/*.webp'],
             refresh: true,
         }),
     ],

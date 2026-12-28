@@ -10,6 +10,12 @@ namespace SzentirasHu\Service\Cdn;
 class CacheTagCollector
 {
     /**
+     * Every cached page carries this tag. Pictures and build files do not, so purging the pages
+     * leaves them on the CDN: their address changes with their content.
+     */
+    public const PAGES_TAG = 'pages';
+
+    /**
      * @var array<string, true>
      */
     private array $tags = [];

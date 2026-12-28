@@ -1,0 +1,580 @@
+/* Home page: every card is a painting that sinks into the card's own dark ground, with raised
+   buttons on it. The cards look the same in both themes, the rest follows the site's theme. */
+.home,
+.home-header {
+    --ivory: #f7f1e7;
+    --ivory-soft: rgb(247 241 231 / 0.8);
+    --gold: #ecd19a;
+}
+
+.home-header h1 {
+    margin: 0.4rem 0 1.1rem;
+    font-family: var(--book-font);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+}
+
+.home-header .sitesubtitle {
+    margin-left: 0.35rem;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.home-card {
+    --ground: 20 16 13;
+    --art-space: 13rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border-radius: 0.9rem;
+    background: rgb(var(--ground));
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 14px 30px -14px rgb(0 0 0 / 0.55);
+    color: var(--ivory);
+}
+
+.home-card-read { --ground: 19 20 13; }
+.home-card-search { --ground: 30 16 10; --art-space: 15rem; }
+.home-card-new { --ground: 15 11 7; }
+.home-card-old { --ground: 31 20 13; }
+.home-card-psalms { --ground: 24 19 17; }
+.home-card-translations { --ground: 13 10 9; }
+.home-card-more { --ground: 13 18 20; height: auto; }
+
+/* A lit upper edge, as on a frame. */
+.home-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.09), inset 0 1px 0 rgb(255 255 255 / 0.2);
+    pointer-events: none;
+}
+
+.home-card-picture {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: inherit;
+}
+
+.home-card-picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+    -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
+    mask-image: linear-gradient(to bottom, #000 55%, transparent);
+}
+
+/* Vignette */
+.home-card-picture::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(130% 24rem at 50% 8rem, transparent 45%, rgb(var(--ground) / 0.75));
+}
+
+.home-card-body {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: var(--art-space) 1.1rem 0.8rem;
+    border-radius: inherit;
+    background: linear-gradient(
+        to bottom,
+        transparent calc(var(--art-space) - 6rem),
+        rgb(var(--ground) / 0.72) var(--art-space),
+        rgb(var(--ground) / 0.9) calc(var(--art-space) + 5rem),
+        rgb(var(--ground) / 0.94)
+    );
+}
+
+.home-card h2 {
+    margin: 0 0 0.35rem;
+    color: var(--ivory);
+    font-family: var(--book-font);
+    font-size: 1.75rem;
+    font-weight: 500;
+    line-height: 1.2;
+    text-shadow: 0 1px 2px rgb(0 0 0 / 0.8), 0 2px 14px rgb(0 0 0 / 0.7);
+}
+
+.home-card h3 {
+    margin: 1rem 0 0.25rem;
+    color: var(--gold);
+    font-family: var(--text-font);
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.home-card p {
+    margin: 0;
+}
+
+.home-card ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.home-help {
+    color: var(--ivory-soft);
+    font-size: 0.875rem;
+    line-height: 1.45;
+    text-shadow: 0 1px 2px rgb(0 0 0 / 0.8);
+}
+
+.home-card .home-card-credit {
+    margin-top: auto;
+    padding-top: 0.9rem;
+    color: rgb(247 241 231 / 0.68);
+    font-size: 0.75rem;
+    line-height: 1.4;
+}
+
+/* Raised buttons: a lit upper edge, a shaded lower edge and a shadow on the painting. */
+.home-card .home-button,
+.home-card .quick-chapter-selector .btn {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 2.75rem;
+    padding: 0.45rem 0.85rem;
+    border: 1px solid rgb(0 0 0 / 0.5);
+    border-radius: 0.55rem;
+    background: linear-gradient(to bottom, rgb(86 75 64 / 0.94), rgb(52 44 37 / 0.94));
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.24), inset 0 -2px 0 rgb(0 0 0 / 0.28), 0 2px 6px rgb(0 0 0 / 0.5);
+    color: var(--ivory);
+    font-family: var(--text-font);
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.3;
+    text-align: left;
+    text-decoration: none;
+    text-shadow: 0 -1px 0 rgb(0 0 0 / 0.55);
+    transition: filter 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.home-card .home-button:hover,
+.home-card .quick-chapter-selector .btn:hover {
+    filter: brightness(1.16);
+    transform: translateY(-1px);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.28), inset 0 -2px 0 rgb(0 0 0 / 0.28), 0 5px 12px rgb(0 0 0 / 0.55);
+}
+
+.home-card .home-button:active,
+.home-card .quick-chapter-selector .btn:active {
+    transform: translateY(1px);
+    box-shadow: inset 0 2px 5px rgb(0 0 0 / 0.55);
+}
+
+.home-card .home-button:disabled {
+    border-color: rgb(0 0 0 / 0.5) !important;
+    color: rgb(247 241 231 / 0.75) !important;
+    opacity: 1;
+}
+
+.home-card .home-button-main {
+    border-color: #8d6a2b;
+    background: linear-gradient(to bottom, #f3dfae, #d2aa5b);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.75), inset 0 -2px 0 rgb(110 72 14 / 0.35), 0 2px 7px rgb(0 0 0 / 0.55);
+    color: #2a1a04;
+    font-weight: 600;
+    text-shadow: 0 1px 0 rgb(255 255 255 / 0.45);
+}
+
+.home-button > i {
+    flex: none;
+    color: var(--gold);
+}
+
+.home-button-main > i {
+    color: inherit;
+}
+
+.home-button strong {
+    font-weight: 600;
+}
+
+.home-button small {
+    font-size: 0.8rem;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.home a:focus-visible,
+.home button:focus-visible,
+.home summary:focus-visible,
+.home .form-control:focus-visible {
+    outline: 3px solid #7bb8e0;
+    outline-offset: 2px;
+}
+
+/* Fields are pressed into the card, the way the buttons are raised from it. */
+.home .home-card .input-group .form-control {
+    min-height: 2.75rem;
+    border: 1px solid rgb(0 0 0 / 0.55) !important;
+    border-radius: 0.55rem;
+    background: #f6efe2 !important;
+    box-shadow: inset 0 2px 5px rgb(60 40 15 / 0.45);
+    color: #2a2018 !important;
+}
+
+.home .home-card .input-group .form-control::placeholder {
+    color: #6d5f50 !important;
+    opacity: 1;
+}
+
+.home .home-card .input-group .form-control.is-valid { border-color: #4f9a5b !important; }
+.home .home-card .input-group .form-control.is-invalid { border-color: #d5493c !important; }
+
+.home-card .input-group > .home-button {
+    justify-content: center;
+    min-width: 3.25rem;
+}
+
+.home-buttons {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 0.9rem;
+}
+
+.home-card-psalms .home-button-main,
+.home-card-translations .home-button-main {
+    margin-top: 0.9rem;
+}
+
+/* Today's reading with pictures */
+.home-card-read.has-today .home-card-body {
+    padding-top: 1.1rem;
+    background: none;
+}
+
+.home-card .picture-banner {
+    flex: 1 1 auto;
+    min-height: 19rem;
+    margin: 0 0 0.7rem;
+}
+
+.home-card .home-readings {
+    margin-bottom: 1.1rem;
+    padding: 0.6rem 1.1rem;
+}
+
+.home-readings > i {
+    font-size: 1.35rem;
+}
+
+.home-readings strong {
+    display: block;
+    font-size: 1.05rem;
+}
+
+.home-card:not(.has-today) .home-readings {
+    margin-top: 0.6rem;
+}
+
+/* Reading: the field and the chapter selector shared with other pages */
+.home-read-fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.home-read-fields > .input-group {
+    flex: 1 1 13rem;
+    width: auto;
+}
+
+.home .home-card .home-read-fields .card {
+    margin: 0 !important;
+    border: 0;
+    background: none !important;
+}
+
+.home .home-card .quick-chapter-selector .btn {
+    border-color: rgb(0 0 0 / 0.5) !important;
+    background: linear-gradient(to bottom, rgb(86 75 64 / 0.94), rgb(52 44 37 / 0.94)) !important;
+    color: var(--ivory) !important;
+}
+
+.home-read-fields .card-body {
+    padding: 0;
+}
+
+.home-card .quick-chapter-back {
+    justify-content: center;
+}
+
+.home-search-types {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    gap: 0.75rem;
+    margin-top: 0.9rem;
+}
+
+.home-search-types .home-button,
+#quickSearchForm {
+    margin-bottom: 0.35rem;
+}
+
+.home-books > summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.home-books > summary::-webkit-details-marker {
+    display: none;
+}
+
+.home-books > summary::after {
+    content: "";
+    flex: none;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin: -0.25rem 0.15rem 0 auto;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    transition: transform 0.2s ease;
+}
+
+.home-books[open] > summary::after {
+    margin-top: 0.25rem;
+    transform: rotate(225deg);
+}
+
+.home-books ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+    column-gap: 0.6rem;
+    padding: 0.3rem 0;
+}
+
+.home-books li a,
+.home-translations li a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    height: 100%;
+    padding: 0.5rem 0.15rem;
+    border-bottom: 1px solid rgb(247 241 231 / 0.16);
+    color: var(--ivory);
+    font-size: 0.9rem;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.home-books li a {
+    font-size: 0.85rem;
+}
+
+/* A card whose list is opened grows alone, its neighbours stay as they were. */
+.home-row:has(.home-books[open]) {
+    align-items: flex-start;
+}
+
+.home-translations li:last-child a {
+    border-bottom: 0;
+}
+
+.home-books li a:hover,
+.home-translations li a:hover {
+    color: var(--gold);
+}
+
+.home-translations i {
+    flex: none;
+    color: var(--gold);
+    transition: transform 0.15s ease;
+}
+
+.home-translations li a:hover i {
+    transform: translateX(3px);
+}
+
+.home-psalm-categories,
+.home-psalms {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+    margin-top: 0.7rem;
+}
+
+.home-card .home-psalm-categories .home-button {
+    width: 100%;
+    padding: 0.45rem 0.75rem;
+}
+
+.home-psalm-categories strong,
+.home-psalm-categories small {
+    display: block;
+}
+
+.home-card .home-psalms .home-button {
+    align-items: baseline;
+    gap: 0.5rem;
+    padding: 0.5rem 0.6rem;
+}
+
+.home-psalms strong {
+    color: var(--gold);
+}
+
+.home-psalms-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-top: 0.7rem;
+}
+
+.home-psalms-heading h3 {
+    margin: 0;
+}
+
+.home-psalms-heading .home-button {
+    flex: none;
+}
+
+@keyframes home-psalms-in {
+    from { opacity: 0; transform: translateX(12px); }
+}
+
+#psalmCategories.fade-in,
+#psalmsContainer.fade-in {
+    animation: home-psalms-in 0.3s ease;
+}
+
+#psalmCategories.fade-out,
+#psalmsContainer.fade-out {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.home-card-more {
+    --art-space: 5.5rem;
+}
+
+.home-card-more .home-card-picture img {
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 60%;
+    -webkit-mask-image: none;
+    mask-image: none;
+}
+
+.home-card-more .home-card-body {
+    background: linear-gradient(to bottom, transparent, rgb(var(--ground) / 0.55) 45%, rgb(var(--ground) / 0.85));
+}
+
+.home-more {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0.75rem;
+    margin-top: 0.6rem;
+}
+
+.home-card .home-more .home-button {
+    align-items: flex-start;
+    padding: 0.8rem 0.9rem;
+}
+
+.home-more i {
+    font-size: 1.35rem;
+    line-height: 1.2;
+}
+
+.home-more strong,
+.home-more small {
+    display: block;
+}
+
+.home-more small {
+    margin-top: 0.15rem;
+    color: var(--ivory-soft);
+}
+
+.home-passages {
+    margin: 2rem 0 1rem;
+}
+
+.home-passages-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgb(128 128 128 / 0.35);
+}
+
+.home-passages h2 {
+    margin: 0;
+    font-family: var(--book-font);
+    font-size: 1.35rem;
+    font-weight: 500;
+}
+
+.home-passages ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+    gap: 0.5rem 2rem;
+    margin: 0.8rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.home-passages li span {
+    color: var(--muted-text-color);
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+
+.home-more > a { grid-column: span 2; }
+.home-more > a:nth-child(n + 4) { grid-column: span 3; }
+
+/* The picture heights level the cards of a row, whose controls differ in length. */
+@media (min-width: 1200px) {
+    .home-card-new,
+    .home-card-old { --art-space: 25.5rem; }
+    .home-card-psalms { --art-space: 26rem; }
+    .home-card-new img,
+    .home-card-old img,
+    .home-card-psalms img { height: 27rem; object-fit: cover; object-position: 50% 60%; }
+    .home-more { grid-template-columns: repeat(5, 1fr); }
+    .home-more > a:nth-child(n) { grid-column: auto; }
+}
+
+@media (max-width: 1199.98px) {
+    .home-card-new,
+    .home-card-old { --art-space: 14.5rem; }
+    .home-card-psalms { --art-space: 20rem; }
+    .home-card-new img,
+    .home-card-old img { height: 21rem; object-fit: cover; }
+    .home-card-new img { object-position: 50% 92%; }
+    .home-card-old img { object-position: 50% 34%; }
+}
+
+@media (max-width: 767.98px) {
+    .home-card { --art-space: 12.5rem; }
+    .home-card-psalms img { height: 20rem; object-fit: cover; object-position: 50% 18%; }
+    .home-more { grid-template-columns: 1fr; }
+    .home-more > a:nth-child(n) { grid-column: auto; }
+}
+
+@media (max-width: 575.98px) {
+    .home-card-more { --art-space: 5rem; }
+    .home-header .sitesubtitle { display: block; margin: 0.15rem 0 0; font-size: 1.15rem; }
+    .home-card .picture-banner { min-height: 21rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home *,
+    .home *::after { animation: none !important; transition: none !important; }
+    .home-card .home-button:hover { transform: none; }
+}

@@ -1,0 +1,159 @@
+{% extends 'layout.twig' %}
+
+{% import _self as parts %}
+
+{% macro credit(picture) %}
+    {{- picture.caption() -}}
+    {%- if picture.attribution %} · Fotó: {{ picture.attribution }}{% endif -%}
+    {%- if not picture.isPublicDomain() %} · {% if picture.license_url %}<a href="{{ picture.license_url }}" rel="license noopener" target="_blank">{{ picture.license }}</a>{% else %}{{ picture.license }}{% endif %}{% endif -%}
+{% endmacro %}
+
+{% macro quotation(quotation) %}
+    <blockquote>{{ quotation.text }}<cite><a href="{{ quotation.url }}">{{ quotation.reference }}</a></cite></blockquote>
+{% endmacro %}
+
+{% macro note(note) %}
+    {% import _self as parts %}
+    <div class="note{{ note.kind == 'quotation' ? ' note-quotation' }}" id="jegyzet-{{ note.id }}" data-kind="{{ note.kind }}">
+        {% if note.picture %}
+            <figure>
+                <img src="{{ note.picture.url('small') }}" width="{{ note.picture.width }}" height="{{ note.picture.height }}" alt="{{ note.picture.alt }}" loading="lazy" style="object-position: {{ note.picture.focus_x }}% {{ note.picture.focus_y }}%">
+                <figcaption>{{ parts.credit(note.picture) }}</figcaption>
+            </figure>
+        {% endif %}
+        <h3>{{ note.title }}</h3>
+        {% if note.body %}<p>{{ note.body }}</p>{% endif %}
+        {% if note.source %}<p class="note-source">{{ note.source }}</p>{% endif %}
+        {% if note.quotation %}{{ parts.quotation(note.quotation) }}{% endif %}
+    </div>
+{% endmacro %}
+
+{% block meta %}
+    {% if not isPublic %}<meta name="robots" content="noindex,nofollow">{% endif %}
+    <meta property="og:site_name" content="Szentírás.eu">
+    <meta property="og:locale" content="hu_HU">
+    <meta property="og:url" content="{{ route('famousPassages.show', passage) }}">
+    <meta property="og:title" content="{{ passage.name }} ({{ passage.reference }})">
+    <meta property="og:description" content="{{ teaser }}">
+    {% if page.sharePicture %}
+        <meta property="og:image" content="{{ page.sharePicture.url('share') }}">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="{{ page.sharePicture.alt }}">
+        <meta name="twitter:card" content="summary_large_image">
+    {% endif %}
+    {% if isPublic %}<script type="application/ld+json">{{ structuredDataJson|raw }}</script>{% endif %}
+{% endblock %}
+
+{% block extraHead %}
+    {{ vite('resources/assets/css/pericope.css')|raw }}
+{% endblock %}
+
+{% block page %}
+<div class="container">{% include 'navbar' %}</div>
+<main class="pericope">
+    {% if not isPublic %}
+        <p class="pericope-draft">Ez az oldal még nem nyilvános, csak a szerkesztők látják.</p>
+    {% endif %}
+
+    {% for scene in page.before %}
+        <section class="scene scene-{{ scene.side }}{{ loop.first ? ' scene-first' }}">
+            {% if scene.picture %}
+                <picture>
+                    <source media="(max-width: 600px)" srcset="{{ scene.picture.url('small') }} 900w, {{ scene.picture.url('large') }} 2000w" sizes="160vw">
+                    <img src="{{ scene.picture.url('large') }}" width="{{ scene.picture.width }}" height="{{ scene.picture.height }}" alt="{{ scene.picture.alt }}" style="object-position: {{ scene.picture.focus_x }}% {{ scene.picture.focus_y }}%"{% if loop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>
+                </picture>
+                {% if loop.first %}<p class="brand">Szentírás.eu</p>{% endif %}
+            {% endif %}
+            <div class="scene-text">
+                {% if loop.first %}
+                    {% if passage.occasion %}<p class="occasion">{{ passage.occasion }}</p>{% endif %}
+                    <h1><span>{{ passage.name }}</span> <span class="reference">{{ passage.reference }}</span></h1>
+                {% endif %}
+                {% if scene.heading %}<h2>{{ scene.heading }}</h2>{% endif %}
+                {% if scene.quotation %}{{ parts.quotation(scene.quotation) }}{% endif %}
+                {% if scene.body %}<p>{{ scene.body }}</p>{% endif %}
+                {% if loop.first %}
+                    <p class="actions">
+                        <a class="pericope-button pericope-button-primary" href="#szoveg">A szöveg</a>
+                        <a class="pericope-button" href="{{ normalUrl }}">Normál nézet</a>
+                    </p>
+                {% endif %}
+            </div>
+            {% if scene.picture %}<p class="credit">{{ parts.credit(scene.picture) }}</p>{% endif %}
+        </section>
+    {% endfor %}
+
+    <section class="passage" id="szoveg">
+        <header>
+            {% if page.before is empty %}
+                <h1>{{ passage.name }}</h1>
+            {% endif %}
+            <h2>{{ passage.reference }}</h2>
+            <a class="pericope-button" href="{{ normalUrl }}">Normál nézet</a>
+        </header>
+        <div class="columns">
+            <article lang="hu">
+                {% for block in page.blocks %}
+                    {% if block.type == 'heading' %}
+                        <h3>{{ block.html|raw }}</h3>
+                    {% else %}
+                        <p class="verses{{ block.type == 'poem' ? ' poem' }}">{{ block.html|raw }}</p>
+                    {% endif %}
+                {% endfor %}
+                <p class="translation">{{ translation.name }}</p>
+            </article>
+            <aside class="notes" aria-label="Háttér és kapcsolódó szentírási helyek">
+                {% for note in page.notes %}{{ parts.note(note) }}{% endfor %}
+            </aside>
+        </div>
+    </section>
+
+    {% for scene in page.after %}
+        <section class="closing{{ scene.picture ? '' : ' closing-quotation' }}">
+            <div>
+                {% if scene.picture %}
+                    <figure>
+                        <img src="{{ scene.picture.url('large') }}" width="{{ scene.picture.width }}" height="{{ scene.picture.height }}" alt="{{ scene.picture.alt }}" loading="lazy">
+                        <figcaption class="credit">{{ parts.credit(scene.picture) }}</figcaption>
+                    </figure>
+                {% endif %}
+                <div>
+                    {% if scene.heading %}<h2>{{ scene.heading }}</h2>{% endif %}
+                    {% if scene.body %}{% for paragraph in scene.body|split("\n") %}{% if paragraph|trim %}<p>{{ paragraph|trim }}</p>{% endif %}{% endfor %}{% endif %}
+                </div>
+                {% if scene.quotation %}{{ parts.quotation(scene.quotation) }}{% endif %}
+            </div>
+        </section>
+    {% endfor %}
+
+    {% if passage.is_famous %}
+        <div class="container py-5">
+            {% if passage.introduction %}<p class="lead">{{ passage.introduction }}</p>{% endif %}
+            {% include 'famousPassages._details' %}
+        </div>
+    {% endif %}
+
+    <nav class="pericope-end" aria-label="Tovább">
+        <p class="actions">
+            <a class="pericope-button" href="#szoveg">Vissza a szöveghez</a>
+            <a class="pericope-button" href="{{ normalUrl }}">Normál nézet</a>
+        </p>
+        {% if page.related is not empty %}
+            <h2>Ugyanebből a részből</h2>
+            <ul>
+                {% for related in page.related %}
+                    <li><a href="{{ route('famousPassages.show', related) }}">{{ related.name }} ({{ related.reference }})</a></li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    </nav>
+</main>
+
+<dialog class="pericope-dialog" aria-label="Jegyzet">
+    <div class="dialog-content"></div>
+    <button type="button" class="pericope-button dialog-close">Bezárás</button>
+</dialog>
+{% endblock %}
+
+{% set js = ['pages/pericope'] %}

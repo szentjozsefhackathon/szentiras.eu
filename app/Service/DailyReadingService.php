@@ -12,7 +12,7 @@ use SzentirasHu\Service\Reference\ParsingException;
 class DailyReadingService
 {
     /** Base URL for the napi-lelki-batyu JSON API */
-    private const API_BASE_URL = 'https://szentjozsefhackathon.github.io/napi-lelki-batyu/';
+    public const API_BASE_URL = 'https://szentjozsefhackathon.github.io/napi-lelki-batyu/';
 
     public function __construct(
         private readonly NumberingSchemeService $numberingSchemeService,

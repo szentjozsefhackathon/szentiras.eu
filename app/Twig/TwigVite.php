@@ -55,6 +55,7 @@ class TwigVite extends AbstractExtension
                     return $html->toHtml();
                 }
             ),
+            new TwigFunction('vite_asset', fn (string $path): string => app(IlluminateVite::class)->asset($path)),
         ];
     }
 

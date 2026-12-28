@@ -25,6 +25,7 @@ use SzentirasHu\Data\BookCommonNames;
 use SzentirasHu\Data\Entity\Book;
 use SzentirasHu\Models\BookIntroduction;
 use SzentirasHu\Models\FamousPassage;
+use SzentirasHu\Models\Picture;
 use SzentirasHu\Models\GreekVerse;
 use SzentirasHu\Models\Media;
 use SzentirasHu\Data\Entity\Place;
@@ -36,6 +37,7 @@ use SzentirasHu\Service\Reference\NumberingSchemeService;
 use SzentirasHu\Service\Editor\EditorService;
 use SzentirasHu\Service\Ai\CommentaryService;
 use SzentirasHu\Service\Cdn\CacheTagCollector;
+use SzentirasHu\Service\FamousPassage\PericopePageService;
 
 
 
@@ -79,7 +81,7 @@ class TextDisplayController extends Controller
      * @var \SzentirasHu\Service\Ai\CommentaryService
      */
     private $commentaryService;
-    function __construct(TranslationRepository $translationRepository, BookRepository $bookRepository, VerseRepository $verseRepository, ReadingPlanRepository $readingPlanRepository, ReferenceService $referenceService, TextService $textService, NumberingSchemeService $numberingSchemeService, CommentaryService $commentaryService, protected BookService $bookService, protected TranslationService $translationService, protected EditorService $editorService, protected ChapterRequestGuard $chapterRequestGuard, protected CacheTagCollector $cacheTagCollector)
+    function __construct(TranslationRepository $translationRepository, BookRepository $bookRepository, VerseRepository $verseRepository, ReadingPlanRepository $readingPlanRepository, ReferenceService $referenceService, TextService $textService, NumberingSchemeService $numberingSchemeService, CommentaryService $commentaryService, protected BookService $bookService, protected TranslationService $translationService, protected EditorService $editorService, protected ChapterRequestGuard $chapterRequestGuard, protected CacheTagCollector $cacheTagCollector, protected PericopePageService $pericopePageService)
     {
         $this->translationRepository = $translationRepository;
         $this->bookRepository = $bookRepository;
@@ -143,9 +145,70 @@ class TextDisplayController extends Controller
         );
     }
 
+    /**
+     * A link without a translation ("/Mt 2,13-18") opens the passage's picture page when it has
+     * one. Reading plans and links that ask for a special view keep the normal layout. The
+     * redirect is temporary, because the page can be unpublished.
+     */
     public function showReferenceText($reference)
     {
+        $passage = request()->hasAny(['fullContext', 'media', 'compare', 'scheme']) ? null : $this->picturePageOf($reference);
+        if ($passage !== null) {
+            return redirect()->route('famousPassages.show', $passage);
+        }
+
         return $this->showTranslatedReferenceText(null, $reference);
+    }
+
+    private function picturePageOf(string $reference): ?FamousPassage
+    {
+        $translation = $this->translationService->getDefaultTranslation();
+        try {
+            return $this->pericopePageService->findExact(CanonicalReference::fromString($reference, $translation->id), $translation);
+        } catch (ParsingException) {
+            return null;
+        }
+    }
+
+    /**
+     * The picture pages of the displayed text by container and first verse, and separately those that
+     * begin further down the page. A reading standing on its own among others gets a large picture.
+     *
+     * @param VerseContainer[] $verseContainers
+     * @return array{array<int, array<string, list<array{passage: FamousPassage, picture: Picture|null, isLarge: bool}>>>, list<FamousPassage>}
+     */
+    private function picturePagesIn(array $verseContainers, Translation $translation, ?FamousPassage $ownPage, bool $fullContext): array
+    {
+        $firstVerse = array_key_first($verseContainers[0]->rawVerses ?? []);
+        $inText = [];
+        $below = [];
+        foreach ($this->pericopePageService->pagesByFirstVerse($verseContainers, $translation) as $index => $pagesByVerse) {
+            $isLarge = count($verseContainers) > 1 && ! $fullContext && ! $this->isWholeChapters($verseContainers[$index]);
+            foreach ($pagesByVerse as $gepi => $passages) {
+                foreach ($passages as $passage) {
+                    if ($passage->id === $ownPage?->id) {
+                        continue;
+                    }
+                    $inText[$index][$gepi][] = ['passage' => $passage, 'picture' => $this->pericopePageService->sharePicture($passage), 'isLarge' => $isLarge];
+                    if ($index > 0 || (string) $gepi !== (string) $firstVerse) {
+                        $below[] = $passage;
+                    }
+                }
+            }
+        }
+
+        return [$inText, $below];
+    }
+
+    private function isWholeChapters(VerseContainer $verseContainer): bool
+    {
+        foreach ($verseContainer->bookRef->chapterRanges ?? [] as $chapterRange) {
+            if (! empty($chapterRange->chapterRef->verseRanges) || ! empty($chapterRange->untilChapterRef->verseRanges)) {
+                return false;
+            }
+        }
+
+        return true;
     }
 
     public function showXrefText($translationAbbrev, $reference)
@@ -405,6 +468,8 @@ class TextDisplayController extends Controller
 
             $translations = $this->translationRepository->getAllOrderedByDenom();
             $pageHeading = $this->getChapterPageHeading($verseContainers);
+            $picturePage = $this->pericopePageService->findExact($canonicalRef, $translation);
+            [$picturePagesInText, $picturePagesBelow] = $this->picturePagesIn($displayContainers, $translation, $picturePage, $fullContext);
 
             return View::make('textDisplay.verses')->with([
                 'fullChaptersIncluded' => $fullChaptersIncluded,
@@ -430,6 +495,13 @@ class TextDisplayController extends Controller
                 'pageHeading' => $pageHeading,
                 'bookIntroductionLink' => $this->bookIntroductionLink($verseContainers, $translation),
                 'famousPassages' => $this->famousPassagesIn($verseContainers, $translation),
+                'picturePage' => $picturePage,
+                'picturePageImage' => $picturePage === null ? null : $this->pericopePageService->sharePicture($picturePage),
+                'picturePagesInText' => $picturePagesInText,
+                'picturePagesBelow' => $compareTranslation
+                    ? $this->pericopePageService->findOverlapping($displayContainers, $translation)
+                        ->reject(fn (FamousPassage $passage): bool => $passage->id === $picturePage?->id)
+                    : $picturePagesBelow,
                 'teaser' => $this->buildMetaDescription($verseContainers, $translation),
                 'chapterLinks' => $chapterLinks,
                 'media' => $mediaVerses ?? [],
@@ -801,7 +873,8 @@ class TextDisplayController extends Controller
             $chapter = $this->numberingSchemeService->defaultChapterOf($usxCode, $chapter);
         }
 
-        return FamousPassage::query()->active()->inChapter($usxCode, $chapter)->get();
+        return FamousPassage::query()->active()->famous()->inChapter($usxCode, $chapter)->get()
+            ->reject(fn (FamousPassage $passage): bool => $passage->hasPublicPicturePage());
     }
 
     /**

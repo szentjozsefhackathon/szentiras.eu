@@ -1,30 +1,20 @@
 {# On the pages where you use this, you must call the script quickChapterSelector.js #}
 <div class="card mb-2 mt-2">
     <div class="card-body">
-    <div class="dropdown quickSelector" id="corpusSelector">
-            <button class="btn btn-primary  dropdown-toggle" type="button" data-bs-toggle="dropdown" id="corpusSelectorButton" aria-haspopup="true" aria-expanded="false">
-                Gyors fejezetválasztás <span class="caret"></span>
-            </button>
-            <ul class="dropdown-menu" aria-labelledby="dropdownMenu1">
-                <a href="#" data-value="0" class="dropdown-item">Újszövetség</a>
-                <a href="#" data-value="1" class="dropdown-item">Ószövetség</a>
-            </ul>
+        <div class="quick-chapter-selector" id="quickChapterSelector">
+            {% for step, label in { corpus: 'Gyors fejezetválasztás', book: 'Könyv', chapter: 'Fejezet' } %}
+                <div class="dropdown{{ loop.first ? '' : ' hidden' }}" data-step="{{ step }}">
+                    <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">{{ label }}</button>
+                    <div class="dropdown-menu">
+                        {% if loop.first %}
+                            <button type="button" class="dropdown-item" data-value="0">Újszövetség</button>
+                            <button type="button" class="dropdown-item" data-value="1">Ószövetség</button>
+                        {% endif %}
+                    </div>
+                </div>
+            {% endfor %}
+            <button type="button" class="btn btn-outline-secondary quick-chapter-back invisible" title="Vissza" aria-label="Vissza"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+            <span class="quick-chapter-spinner hidden"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span></span>
+        </div>
     </div>
-    <div class="quickSelector hidden" id="corpusUndo">
-        <button type="button" class="btn btn-outline-secondary" id="corpusUndoButton">
-            <i class="bi bi-backspace-fill"></i>
-        </button>
-    </div>
-    <div class="dropdown quickSelector hidden" id="bookSelector">
-        <button class="btn btn-secondary dropdown-toggle" type="button" id="bookSelectorButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Könyv<span class="caret"></span></button>
-        <div class="dropdown-menu" id="bookSelectorList" aria-labelledby="dropdownMenu2">
-        </div>          
-    </div>
-    <div class="dropdown quickSelector hidden" id="chapterSelector">
-        <button class="btn btn-outline-secondary dropdown-toggle" type="button" id="chapterSelectorButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Fejezet<span class="caret"></span></button>
-        <div class="dropdown-menu" id="chapterSelectorList" aria-labelledby="dropdownMenu2">
-        </div>          
-    </div>
-    <span id="selectorSpinner" class="hideSpinner"><span class="spinner-border spinner-border-sm"></span></span>
-</div>
 </div>

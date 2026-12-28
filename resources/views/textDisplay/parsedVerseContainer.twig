@@ -54,6 +54,10 @@
 {% set lastWrittenWasInline = false %}
 {%- for verse in verseContainer.parsedVerses -%}
     {%- set mark= verse.gepi in highlightedGepis -%}
+    {%- for page in (picturePagesByVerse ?? {})[verse.gepi] ?? [] -%}
+        {% set lastWrittenWasInline = false %}
+        {% include 'picturePageBanner' with { passage: page.passage, picture: page.picture, isSmall: not page.isLarge } only %}
+    {%- endfor -%}
     {%- for headingLevel in 0..4 -%}
     {%- if verse.headings[headingLevel] is defined -%}
         {% set tag = 'h' ~ (headingLevel+1) %}

@@ -1,0 +1,447 @@
+{
+    "cogniet-anya": {
+        "file": "cogniet-anya.jpg",
+        "title": "Jelenet a betlehemi gyermekgyilkosságból",
+        "creator": "Léon Cogniet",
+        "date": "1824",
+        "holder": "Musée des Beaux-Arts, Rennes",
+        "alt": "Festmény: egy fal tövében kuporgó anya magához szorítja kisgyermekét, kezét a szájára tapasztja. Mögötte a lépcsőn asszonyok menekülnek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Cogniet_-_Massacre_of_the_Innocents.jpg",
+        "focus": [
+            62,
+            39
+        ]
+    },
+    "elsheimer-menekules": {
+        "file": "elsheimer-menekules.jpg",
+        "title": "Menekülés Egyiptomba",
+        "creator": "Adam Elsheimer",
+        "date": "1609",
+        "holder": "Alte Pinakothek, München",
+        "alt": "Festmény: holdfényes, csillagos éjszakában egy férfi, egy asszony és egy gyermek tart útban a sötét fák között. Távolabb pásztorok tüze ég.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adam_Elsheimer_-_Die_Flucht_nach_%C3%84gypten_(Alte_Pinakothek).jpg",
+        "focus": [
+            57,
+            100
+        ]
+    },
+    "bruegel-gyermekgyilkossag": {
+        "file": "bruegel-gyermekgyilkossag.jpg",
+        "title": "A betlehemi gyermekgyilkosság (részlet)",
+        "creator": "Idősebb Pieter Bruegel",
+        "date": "1565–1567",
+        "holder": "Royal Collection",
+        "alt": "Festményrészlet: havas falutéren asszonyok siratják halottaikat. Egyikük ülve, összekulcsolt kézzel imádkozik, az ölében batyu.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Massacre_of_the_Innocents_-_Google_Art_Project.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "papirusz-1": {
+        "file": "papirusz-1.jpg",
+        "title": "Máté evangéliumának első lapja, Papirusz 1",
+        "date": "Kr. u. 250 körül",
+        "holder": "Penn Museum, Philadelphia",
+        "alt": "Barna, töredezett szélű papiruszlap sűrű görög írással, több lyukkal.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Philadelphia,_Penn_Museum_Ms_Papyrus_1_(E2746)_recto_Matthew,_1-1%E2%80%939,12.jpg",
+        "focus": [
+            50,
+            20
+        ]
+    },
+    "herodes-penz": {
+        "file": "herodes-penz.jpg",
+        "title": "Nagy Heródes bronzpénze",
+        "date": "Kr. e. 40–37 körül",
+        "holder": "Münzkabinett, Berlin",
+        "alt": "Zöldesbarna bronzpénz két oldala: az egyiken sisak két pálmaág között, a másikon háromlábú állvány görög körirattal.",
+        "license": "Közkincs",
+        "attribution": "Reinhard Saczewski",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Iudaea-_Herodes_-_M%C3%BCnzkabinett,_Berlin_-_5514268.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "fajjumi-fiu": {
+        "file": "fajjumi-fiu.jpg",
+        "title": "Fiú képmása Fajjúmból, múmiaportré",
+        "date": "Kr. u. 2. század",
+        "holder": "Nemzeti Múzeum, Varsó",
+        "alt": "Fára festett ókori arckép: sötét hajú, nagy szemű fiú fehér ruhában, nyakában szíjon függő medál.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fayum_Portrait_of_a_Boy_(detail).jpg",
+        "focus": [
+            50,
+            28
+        ]
+    },
+    "betlehem-1898": {
+        "file": "betlehem-1898.jpg",
+        "title": "Betlehem",
+        "date": "1898",
+        "alt": "Régi fénykép: dombtetőn épült város kőházakkal és tornyokkal, az előtérben fák között két fehér kendős alak és egy szamár.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bethlehem_1898.jpg",
+        "focus": [
+            50,
+            60
+        ]
+    },
+    "lakis-foglyok": {
+        "file": "lakis-foglyok.jpg",
+        "title": "Elhurcolt júdeaiak Lákisból, asszír dombormű Ninivéből",
+        "date": "Kr. e. 700–692",
+        "holder": "British Museum, London",
+        "alt": "Kőből faragott dombormű: megrakott ökrös szekéren két asszony és gyermekek ülnek.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Osama Shukir Muhammed Amin",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Judaean_people_are_being_deported_into_exile_after_the_capture_of_Lachish.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "rahel-sirja": {
+        "file": "rahel-sirja.jpg",
+        "title": "Ráhel sírja Betlehem mellett",
+        "date": "1900–1910 között",
+        "alt": "Színezett régi képeslap: kupolás kis kőépület út mellett, nagy fa alatt, a háttérben dombok.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rachel's_Tomb_c1910.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "la-tour-pasztorok": {
+        "file": "la-tour-pasztorok.jpg",
+        "title": "A pásztorok imádása",
+        "creator": "Georges de La Tour",
+        "date": "1645 körül",
+        "holder": "Louvre, Párizs",
+        "alt": "Festmény: gyertyafényben Mária, három pásztor és József állja körül a szalmán fekvő, bepólyált gyermeket. Egy bárány a jászolhoz hajol.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_001.jpg",
+        "focus": [
+            58,
+            36
+        ]
+    },
+    "la-tour-ujszulott": {
+        "file": "la-tour-ujszulott.jpg",
+        "title": "Az újszülött",
+        "creator": "Georges de La Tour",
+        "date": "1640-es évek",
+        "holder": "Musée des Beaux-Arts, Rennes",
+        "alt": "Festmény: vörös ruhás fiatal anya az ölében tartja alvó, bepólyált újszülöttjét. Mellette egy asszony kezével takarja a gyertya lángját.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_-_Newlyborn_infant_-_Mus%C3%A9e_des_Beaux-Arts_de_Rennes.jpg",
+        "focus": [
+            70,
+            55
+        ]
+    },
+    "van-der-goes-pasztorok": {
+        "file": "van-der-goes-pasztorok.jpg",
+        "title": "A pásztorok imádása, a Portinari-oltár középső táblája",
+        "creator": "Hugo van der Goes",
+        "date": "1475 körül",
+        "holder": "Uffizi, Firenze",
+        "alt": "Festmény: a földön fekvő gyermeket Mária, József, angyalok és három siető, térdelő pásztor veszi körül.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hugo_van_der_Goes_006.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "papirusz-75": {
+        "file": "papirusz-75.jpg",
+        "title": "Lap Lukács evangéliumából (Lk 14,3–14), Papirusz 75",
+        "date": "Kr. u. 3. század",
+        "holder": "Vatikáni Apostoli Könyvtár",
+        "alt": "Hosszúkás, barna papiruszlap egyetlen hasábban írt görög szöveggel.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vatican,_Apostolic_Library_Ms_Hanna_Papyrus_1_-_Papyrus_Bodmer_XIV%E2%80%93XV_(Papyrus_75)_fol_1B9r_Luke_14,_3-14.jpg",
+        "focus": [
+            50,
+            30
+        ]
+    },
+    "pasztorlany-1920": {
+        "file": "pasztorlany-1920.jpg",
+        "title": "Beduin pásztorlány a Sáron-síkságon, gyapjút fon legeltetés közben",
+        "date": "1920",
+        "holder": "Library of Congress, Washington",
+        "alt": "Régi fekete-fehér fénykép: hosszú ruhás, kendős lány orsóval fonalat sodor, körülötte juhok legelnek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_Bedouin_shepherdess_of_Sharon._Spinning_yarn_as_she_goes_LOC_matpc.15654.jpg",
+        "focus": [
+            50,
+            25
+        ]
+    },
+    "papirusz-66": {
+        "file": "papirusz-66.jpg",
+        "title": "János evangéliumának első lapja, Papirusz 66",
+        "date": "Kr. u. 200 körül (a keltezés vitatott)",
+        "holder": "Fondation Martin Bodmer, Cologny",
+        "alt": "Ókori könyv papiruszlapjai egymáson, fekete háttér előtt. A legfelső lapot sűrű görög írás borítja, a szélei töredezettek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Geneva,_Bodmer_Lab_Ms_Papyrus_66_(P.Bodmer_II_-_PB_2)_fol._1r.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "geertgen-ejszakai-jezus-szuletese": {
+        "file": "geertgen-ejszakai-jezus-szuletese.jpg",
+        "title": "Jézus születése éjszaka",
+        "creator": "Geertgen tot Sint Jans",
+        "date": "1490 körül",
+        "holder": "National Gallery, London",
+        "alt": "Sötét festmény: a jászolban fekvő gyermek fényt áraszt, ez világítja meg Mária és az angyalok arcát.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Geertgen_tot_Sint_Jans,_The_Nativity_at_Night,_c_1490.jpg",
+        "focus": [
+            55,
+            62
+        ]
+    },
+    "bosch-harmadik-nap": {
+        "file": "bosch-harmadik-nap.jpg",
+        "title": "A Gyönyörök kertje becsukott szárnyai",
+        "creator": "Hieronymus Bosch",
+        "date": "1480–1490",
+        "holder": "Museo del Prado, Madrid",
+        "alt": "Szürkés festmény két táblán: átlátszó gömbben lapos, vízzel körülvett föld növényekkel, fölötte felhők. A bal felső sarokban apró alak ül.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_-_The_Garden_of_Earthly_Delights_-_The_exterior_(shutters).jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "antik-mecsesek": {
+        "file": "antik-mecsesek.jpg",
+        "title": "Hellenisztikus és római kori mécsesek",
+        "alt": "Nyolc kisméretű agyagmécses fehér háttér előtt, vörös, barna és sárgás színben, kiöntőszerű nyílással a kanócnak.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Combirom2",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Group_of_ancient_hellenistic_an_roan_oil_lamps.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "beduin-satrak": {
+        "file": "beduin-satrak.jpg",
+        "title": "Beduin sátrak a Szentföldön",
+        "date": "1890–1900 között",
+        "holder": "Library of Congress, Washington",
+        "alt": "Színezett régi fénykép: sötét, alacsony sátrak előtt emberek ülnek és állnak.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bedouin_tents_and_occupants,_Holy_Land-LCCN2002725069.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "tissot-bolcsek": {
+        "file": "tissot-bolcsek.jpg",
+        "title": "A bölcsek útja",
+        "creator": "James Tissot",
+        "date": "1886–1894",
+        "holder": "Brooklyn Museum, New York",
+        "alt": "Festmény: kopár, sárgás hegyek között tevéken három sárga köpenyes férfi közeledik, mögöttük hosszú karaván kanyarog.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Magi_Journeying_(Les_rois_mages_en_voyage)_-_James_Tissot_-_overall.jpg",
+        "focus": [
+            66,
+            40
+        ]
+    },
+    "murillo-kiralyok": {
+        "file": "murillo-kiralyok.jpg",
+        "title": "A királyok imádása",
+        "creator": "Bartolomé Esteban Murillo",
+        "date": "1655–1660",
+        "holder": "Toledo Museum of Art, Ohio",
+        "alt": "Festmény: arany palástos idős király térdel az anyja ölében ülő gyermek előtt, körülöttük a kísérők.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Murillo_-_Adoration_of_the_Magi_-_Google_Art_Project.jpg",
+        "focus": [
+            62,
+            42
+        ]
+    },
+    "ravenna-bolcsek": {
+        "file": "ravenna-bolcsek.jpg",
+        "title": "A bölcsek menete, mozaik",
+        "date": "6. század",
+        "holder": "Sant’Apollinare Nuovo, Ravenna",
+        "alt": "Arany hátterű mozaik: három színes ruhás, vörös sapkás férfi pálmafák között előrehajolva ajándékot visz.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Ruge",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ravenna_Basilica_of_Sant'Apollinare_Nuovo_3_Wise_men.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "severa-sirfelirat": {
+        "file": "severa-sirfelirat.jpg",
+        "title": "Severa sírfelirata a három bölccsel (öntvény)",
+        "date": "3. század",
+        "holder": "Museo della Civiltà Romana, Róma",
+        "alt": "Kőlapba vésett rajz: jobbra anya gyermekkel az ölében, felé három ajándékot vivő férfi siet, balra egy nő mellképe latin felirattal.",
+        "license": "Szabadon felhasználható a szerző megnevezésével",
+        "attribution": "Giovanni Dall’Orto",
+        "source_url": "https://commons.wikimedia.org/wiki/File:XV14_-_Roma,_Museo_civilt%C3%A0_romana_-_Adorazione_dei_Magi_-_sec_III_dC_-_Foto_Giovanni_Dall'Orto_12-Apr-2008.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "babiloni-tabla": {
+        "file": "babiloni-tabla.jpg",
+        "title": "Ékírásos tábla a Halley-üstökösről",
+        "date": "Kr. e. 164",
+        "holder": "British Museum, London",
+        "alt": "Sárgásbarna agyagtábla apró ékírásos sorokkal múzeumi vitrinben.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Babylonian_tablet_recording_Halley's_comet.jpg",
+        "focus": [
+            60,
+            18
+        ]
+    },
+    "herodion": {
+        "file": "herodion.jpg",
+        "title": "A Heródion",
+        "alt": "Légi felvétel: magas, csonka kúp alakú domb, a tetején körfallal övezett palota romjai.",
+        "license": "Közkincs",
+        "attribution": "Asaf T.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Herodium_from_above_2.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "masodik-templom": {
+        "file": "masodik-templom.jpg",
+        "title": "A jeruzsálemi templom Heródes korában, makett",
+        "holder": "Izrael Múzeum, Jeruzsálem",
+        "alt": "Makett: tágas, oszlopcsarnokokkal körülvett udvar közepén magas, fehér és arany templomépület.",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "attribution": "Ariely",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Second_Temple.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "tomjen": {
+        "file": "tomjen.jpg",
+        "title": "Tömjén",
+        "alt": "Áttetsző, borostyánsárga gyantaszemcsék halomban, fehér háttér előtt.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Peter Presslein",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Olibanum_resin.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "patinir-keresztseg": {
+        "file": "patinir-keresztseg.jpg",
+        "title": "Krisztus megkeresztelése",
+        "creator": "Joachim Patinir",
+        "date": "1510–1520",
+        "holder": "Kunsthistorisches Museum, Bécs",
+        "alt": "Festmény: Jézus a folyóban áll, fölötte a parton térdelő János keze. A háttérben kék hegyek, sziklák, erdő és a Jánost hallgató sokaság.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joachim_Patinir_-_The_Baptism_of_Christ_-_Google_Art_Project_2.jpg",
+        "focus": [
+            52,
+            75
+        ]
+    },
+    "piero-keresztseg": {
+        "file": "piero-keresztseg.jpg",
+        "title": "Krisztus megkeresztelése",
+        "creator": "Piero della Francesca",
+        "date": "1448–1450 körül",
+        "holder": "National Gallery, London",
+        "alt": "Festmény: Jézus összetett kézzel áll a patakban, János csészéből vizet önt a fejére. Fölöttük fehér galamb, balra három angyal egy fa mellett.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_Baptism_of_Christ_-_WGA17595.jpg",
+        "focus": [
+            50,
+            45
+        ]
+    },
+    "romai-saru": {
+        "file": "romai-saru.jpg",
+        "title": "Római kori saru eszpartófűből",
+        "holder": "Museo Arqueológico Municipal, Cartagena",
+        "alt": "Fűből font, fűzőzsinóros ókori saru múzeumi vitrinben.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Nanosanchez",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alpargata_romana0073.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "maria-kutja": {
+        "file": "maria-kutja.jpg",
+        "title": "Mária kútja Názáretben",
+        "date": "1890 körül",
+        "alt": "Színezett régi fénykép: kőboltíves forrásnál asszonyok korsóval, szamarak és gyerekek, a háttérben a város.",
+        "license": "Közkincs",
+        "attribution": "Félix Bonfils",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Well_of_St._Mary,_Nazareth,_by_Felix_Bonfils.jpg",
+        "focus": [
+            50,
+            70
+        ]
+    },
+    "jordan-1938": {
+        "file": "jordan-1938.jpg",
+        "title": "A Jordán kanyarulatai",
+        "date": "1938",
+        "alt": "Fekete-fehér légi felvétel: a folyó sűrű kanyarokban, sötét növénysávban halad a kopár, árkokkal szabdalt völgyben.",
+        "license": "Közkincs",
+        "attribution": "W. Robert Moore",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Jordan_River_loops,_aerial_view_1938.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "zarandokok-1913": {
+        "file": "zarandokok-1913.jpg",
+        "title": "Jordániai keresztény asszonyok a Jordánnál, Al-Maghtaszban",
+        "date": "1913",
+        "alt": "Régi fénykép: hosszú ruhás, kendős asszonyok és férfiak mennek a folyó bokros partján.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jordanian_Christian_women_visiting_Al-Maghtas,_Jordan_River,_1913_(cropped)_(cropped).jpg",
+        "focus": [
+            50,
+            60
+        ]
+    }
+}

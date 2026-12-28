@@ -43,7 +43,7 @@
                 'highlightedGepis': highlightedGepis|default([])
             }) }}
          {% else %}
-            {{ include('textDisplay.parsedVerseContainer', { 'verseContainer' : verseContainer, 'translation' : translation, 'verseToPlaces': verseToPlaces}) }}
+            {{ include('textDisplay.parsedVerseContainer', { 'verseContainer' : verseContainer, 'translation' : translation, 'verseToPlaces': verseToPlaces, 'picturePagesByVerse': picturePagesInText[containerIndex] ?? {} }) }}
          {% endif %}
             {# Commentary section — loaded client-side from /api/commentaries/content so the page stays CDN-cacheable #}
             {% set containerReference = verseContainer.bookRef.toString() %}

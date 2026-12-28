@@ -1,36 +1,34 @@
-<div class="card h-100 border-0" style="background-color: #f8f7f4;">
-    <div class="card-body text-center">
-        <div class="d-flex align-items-center justify-content-center mb-2">
-            <i class="bi-book display-5 me-3" style="color: #8b8fa8;"></i>
-            <h5 class="card-title mb-0" style="color: #4a5568;">Olvasás</h5>
-        </div>
-        <p class="card-text mb-2 d-none d-md-block" style="color: #718096;">Válassz könyvet/fejezetet/verset</p>
-        
-        <div class="mt-2 text-start">
-            <div class="row g-2 mb-2">
-                <div class="col-12">
-                    <div class="input-group">
-                        <input type="text" class="form-control" id="referenceInput" placeholder="pl. 1Kor13,1-13" style="border-color: #d4cfc9; background-color: #fdfcfb;">
-                        <button class="btn" id="goToReferenceButton" type="button" disabled style="color: #8b8fa8; border-color: #d4cfc9; background-color: #ede9e4;">
-                            <i class="bi-arrow-right"></i> Ugrás
-                        </button>
-                    </div>
-                </div>
-            </div>
+<section class="home-card home-card-read{{ todayPicturePages is not empty ? ' has-today' }}" aria-labelledby="read-heading">
+    {% if todayPicturePages is empty %}
+        {% include 'homeCardPicture' with { file: 'olvasas', width: 1280, height: 760, eager: true } only %}
+    {% endif %}
+    <div class="home-card-body">
+        {% for picturePage in todayPicturePages %}
+            {% include 'picturePageBanner' with { passage: picturePage.passage, picture: picturePage.picture, eager: loop.first } only %}
+        {% endfor %}
+        {% if todayPicturePages is empty %}<h2 id="read-heading">Olvasás</h2>{% endif %}
 
+        {% if todayDailyReading is not null %}
+            <a href="{{ defaultTranslationPath }}/{{ todayDailyReading.combinedRefString }}" class="home-button home-button-main home-readings">
+                <i class="bi-sun" aria-hidden="true"></i>
+                <span><strong>Mai olvasmányok</strong>{% if todayDailyReading.celebration_name is not null %} <small>{{ todayDailyReading.celebration_name }}</small>{% endif %}</span>
+            </a>
+        {% endif %}
+
+        {% if todayPicturePages is not empty %}<h2 id="read-heading">Olvasás</h2>{% endif %}
+        <div class="home-read-fields">
+            <div class="input-group">
+                <input type="text" class="form-control" id="referenceInput" placeholder="pl. 1Kor13,1-13" aria-label="Könyv, fejezet vagy vers">
+                <button class="home-button" id="goToReferenceButton" type="button" disabled>
+                    <i class="bi-arrow-right"></i> Ugrás
+                </button>
+            </div>
             {% include 'quickChapterSelector' %}
-
-            {% if todayDailyReading is not null %}
-            <div class="mt-2">
-                <a href="{{ defaultTranslationPath }}/{{ todayDailyReading.combinedRefString }}" class="btn btn-sm w-100" style="color: #7a6b4e; border-color: #c4a96a; background-color: #faf5ec;">
-                    <i class="bi-sun me-1"></i> Mai olvasmányok
-                    {% if todayDailyReading.celebration_name is not null %}
-                    <span class="d-block small text-muted" style="font-size: 0.75em;">{{ todayDailyReading.celebration_name }}</span>
-                    {% endif %}
-                </a>
-            </div>
-            {% endif %}
-
         </div>
+        {% if todayPicturePages is empty %}
+            <p class="home-card-credit">Vincent van Gogh: Csendélet Bibliával, 1885</p>
+        {% elseif todayPicturePages|first.picture %}
+            <p class="home-card-credit">{{ todayPicturePages|first.picture.caption() }}</p>
+        {% endif %}
     </div>
-</div>
+</section>

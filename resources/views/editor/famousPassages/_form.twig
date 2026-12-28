@@ -95,6 +95,18 @@
                 {{ old('is_active', passage is defined and passage.is_active ? '1' : '0') == '1' ? 'checked' : '' }}>
             <label class="form-check-label" for="is_active">Aktív, a nyilvános oldalon megjelenik</label>
         </div>
+        <div class="form-check form-switch">
+            <input type="hidden" name="is_famous" value="0">
+            <input class="form-check-input" type="checkbox" role="switch" id="is_famous" name="is_famous" value="1"
+                {{ old('is_famous', passage is not defined or passage.is_famous ? '1' : '0') == '1' ? 'checked' : '' }}>
+            <label class="form-check-label" for="is_famous">Nevezetes szakasz, szerepel a listájukban</label>
+        </div>
+        <div class="form-check form-switch">
+            <input type="hidden" name="is_illustrated" value="0">
+            <input class="form-check-input" type="checkbox" role="switch" id="is_illustrated" name="is_illustrated" value="1"
+                {{ old('is_illustrated', passage is defined and passage.is_illustrated ? '1' : '0') == '1' ? 'checked' : '' }}>
+            <label class="form-check-label" for="is_illustrated">Képes oldal: a szöveg képekkel és háttérrel jelenik meg, ha van hozzá tartalom</label>
+        </div>
     </div>
 </div>
 

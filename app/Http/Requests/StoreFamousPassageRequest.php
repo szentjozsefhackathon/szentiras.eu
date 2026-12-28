@@ -36,6 +36,8 @@ class StoreFamousPassageRequest extends FormRequest
             'seo_title' => ['nullable', 'string', 'max:255'],
             'seo_description' => ['nullable', 'string', 'max:320'],
             'is_active' => ['nullable', 'boolean'],
+            'is_famous' => ['nullable', 'boolean'],
+            'is_illustrated' => ['nullable', 'boolean'],
             'position' => ['nullable', 'integer', 'min:0'],
         ];
     }

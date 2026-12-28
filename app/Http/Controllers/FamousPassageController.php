@@ -5,8 +5,10 @@ namespace SzentirasHu\Http\Controllers;
 use Illuminate\Contracts\View\View;
 use Illuminate\Support\Str;
 use SzentirasHu\Models\FamousPassage;
+use SzentirasHu\Models\Picture;
 use SzentirasHu\Service\Editor\EditorService;
 use SzentirasHu\Service\FamousPassage\FamousPassageService;
+use SzentirasHu\Service\FamousPassage\PericopePageService;
 use SzentirasHu\Service\Text\TextService;
 use SzentirasHu\Service\Text\TranslationService;
 
@@ -21,21 +23,37 @@ class FamousPassageController extends Controller
         protected FamousPassageService $famousPassageService,
         protected TranslationService $translationService,
         protected TextService $textService,
+        protected PericopePageService $pericopePageService,
     ) {}
 
     public function index(): View
     {
         return view('famousPassages.index', [
-            'passages' => FamousPassage::query()->active()->get(),
+            'passages' => FamousPassage::query()->active()->famous()->get(),
+        ]);
+    }
+
+    public function pictures(): View
+    {
+        return view('famousPassages.pictures', [
+            'pages' => $this->pericopePageService->publicPages()->map(fn (FamousPassage $passage): array => [
+                'passage' => $passage,
+                'picture' => $this->pericopePageService->sharePicture($passage),
+            ]),
         ]);
     }
 
     /**
-     * Inactive passages are visible to editors only, so drafts can be reviewed in place.
+     * Drafts are visible to editors only, so they can be reviewed in place.
      */
     public function show(FamousPassage $famousPassage, EditorService $editorService): View
     {
-        abort_unless($famousPassage->is_active || $editorService->currentIsEditor(), 404);
+        $isEditor = $editorService->currentIsEditor();
+        abort_unless($famousPassage->is_active || $isEditor, 404);
+
+        if ($famousPassage->hasPublicPicturePage() || ($isEditor && $famousPassage->scenes()->exists())) {
+            return $this->showPicturePage($famousPassage);
+        }
 
         $translation = $this->translationService->getDefaultTranslation();
         $verseContainers = $this->famousPassageService->verses($famousPassage, $translation);
@@ -45,10 +63,83 @@ class FamousPassageController extends Controller
             'translation' => $translation,
             'verseContainers' => $verseContainers,
             'translationRows' => $this->famousPassageService->translationRows($famousPassage),
-            'magisterUrl' => config('services.magister.brand_public') ? rtrim((string) config('services.magister.public_url'), '/') : null,
+            'magisterUrl' => $this->magisterUrl(),
             'pageTitle' => $famousPassage->seo_title ?: "{$famousPassage->displayName()} – szöveg, magyarázat, fordítások",
             'teaser' => $famousPassage->seo_description
                 ?: Str::limit($famousPassage->introduction ?: $this->textService->getTeaser($verseContainers), 300, '…', true),
         ]);
+    }
+
+    private function showPicturePage(FamousPassage $famousPassage): View
+    {
+        $page = $this->pericopePageService->build($famousPassage);
+        $teaser = $famousPassage->seo_description ?: Str::limit(
+            (string) ($famousPassage->introduction ?: $this->famousPassageService->quotedText($famousPassage->reference)),
+            200,
+            '…',
+            true,
+        );
+
+        return view('famousPassages.pericope', [
+            'passage' => $famousPassage,
+            'page' => $page,
+            'isPublic' => $famousPassage->hasPublicPicturePage(),
+            'translationRows' => $famousPassage->is_famous ? $this->famousPassageService->translationRows($famousPassage) : [],
+            'magisterUrl' => $this->magisterUrl(),
+            'normalUrl' => $this->famousPassageService->defaultUrl($famousPassage->reference),
+            'translation' => $this->translationService->getDefaultTranslation(),
+            'pageTitle' => $famousPassage->seo_title ?: ($famousPassage->is_famous
+                ? "{$famousPassage->displayName()} – szöveg, képek, magyarázat, fordítások"
+                : "{$famousPassage->name} ({$famousPassage->reference}) – képekkel és háttérrel"),
+            'teaser' => $teaser,
+            'structuredDataJson' => $this->structuredDataJson($famousPassage, $teaser, $page['sharePicture']),
+        ]);
+    }
+
+    /**
+     * The page as an article with its share picture, and its place under the list of picture pages.
+     */
+    private function structuredDataJson(FamousPassage $famousPassage, string $teaser, ?Picture $picture): string
+    {
+        $url = route('famousPassages.show', $famousPassage);
+        $publisher = ['@type' => 'Organization', 'name' => 'Szentírás.eu', 'url' => url('/')];
+        $breadcrumbs = [
+            'Szentírás.eu' => url('/'),
+            'Szakaszok képekkel és háttérrel' => route('famousPassages.pictures'),
+            $famousPassage->name => $url,
+        ];
+
+        return (string) json_encode([
+            '@context' => 'https://schema.org',
+            '@graph' => [
+                array_filter([
+                    '@type' => 'Article',
+                    'headline' => "{$famousPassage->name} ({$famousPassage->reference})",
+                    'description' => $teaser,
+                    'inLanguage' => 'hu',
+                    'url' => $url,
+                    'mainEntityOfPage' => $url,
+                    'image' => $picture?->url('share'),
+                    'datePublished' => $famousPassage->created_at?->toIso8601String(),
+                    'dateModified' => $famousPassage->updated_at?->toIso8601String(),
+                    'author' => $publisher,
+                    'publisher' => $publisher,
+                ]),
+                [
+                    '@type' => 'BreadcrumbList',
+                    'itemListElement' => array_map(
+                        fn (string $name, string $item, int $index): array => ['@type' => 'ListItem', 'position' => $index + 1, 'name' => $name, 'item' => $item],
+                        array_keys($breadcrumbs),
+                        array_values($breadcrumbs),
+                        array_keys(array_values($breadcrumbs)),
+                    ),
+                ],
+            ],
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG);
+    }
+
+    private function magisterUrl(): ?string
+    {
+        return config('services.magister.brand_public') ? rtrim((string) config('services.magister.public_url'), '/') : null;
     }
 }

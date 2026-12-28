@@ -1,0 +1,106 @@
+{
+    "name": "Jézus megkeresztelkedése",
+    "alternative_names": [
+        "Jézus keresztsége a Jordánban"
+    ],
+    "reference": "Mk 1,7-11",
+    "occasion": "Urunk megkeresztelkedése, B év",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "patinir-keresztseg",
+            "reference": "Mk 1,9"
+        },
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "piero-keresztseg",
+            "reference": "Mk 1,11",
+            "excerpt": "Te vagy az én szeretett Fiam, benned telik kedvem."
+        },
+        {
+            "placement": "after",
+            "body": "Az ünnep olvasmánya Izajás könyvéből:",
+            "reference": "Iz 42,1"
+        },
+        {
+            "placement": "after",
+            "picture": "jordan-1938",
+            "heading": "A Jordán",
+            "body": "A folyó a Genezáreti-tótól a Holt-tengerig folyik. A Holt-tenger partja a szárazföld legmélyebb pontja, több mint 400 méterrel a tengerszint alatt."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Márk evangéliuma",
+            "body": "A legtöbb kutató szerint a négy evangélium közül ez a legkorábbi. Kr. u. 70 körül íródott."
+        },
+        {
+            "kind": "fact",
+            "title": "A saru leoldása",
+            "verse": "1,7",
+            "phrase": "saruszíját",
+            "body": "Rabszolgák feladata volt. A Talmud szerint a tanítvány mindent megtesz a mesterének, amit a szolga, a saru leoldását kivéve.",
+            "source": "Babiloni Talmud, Ketubbót 96a",
+            "picture": "romai-saru"
+        },
+        {
+            "kind": "quotation",
+            "title": "A Lélek kiáradása",
+            "verse": "1,8",
+            "phrase": "Szentlélekkel",
+            "reference": "Joel 3,1",
+            "excerpt": "kiárasztom Lelkemet minden testre"
+        },
+        {
+            "kind": "fact",
+            "title": "Názáret",
+            "verse": "1,9",
+            "phrase": "Názáretből",
+            "body": "Zsidó falu volt Galileában. Az Ószövetség nem említi.",
+            "picture": "maria-kutja"
+        },
+        {
+            "kind": "quotation",
+            "title": "A Jordán vize",
+            "verse": "1,9",
+            "phrase": "Jordánban",
+            "reference": "2Kir 5,14",
+            "body": "Naámán, a leprás szír hadvezér:",
+            "picture": "zarandokok-1913"
+        },
+        {
+            "kind": "fact",
+            "title": "Megnyílik az ég",
+            "verse": "1,10",
+            "phrase": "megnyílik az ég",
+            "body": "Az eredeti görög ige jelentése: széthasad. Márk ugyanezt a szót használja a templom függönyéről.",
+            "reference": "Mk 15,38"
+        },
+        {
+            "kind": "quotation",
+            "title": "A galamb",
+            "verse": "1,10",
+            "phrase": "galamb",
+            "reference": "Ter 8,11"
+        },
+        {
+            "kind": "quotation",
+            "title": "Leszáll",
+            "verse": "1,10",
+            "phrase": "leszáll rá",
+            "reference": "Iz 63,19",
+            "excerpt": "Ó, bárcsak széttépnéd az egeket és leszállnál!"
+        },
+        {
+            "kind": "quotation",
+            "title": "A Fiam vagy",
+            "verse": "1,11",
+            "phrase": "Te vagy az én szeretett Fiam",
+            "reference": "Zsolt 2,7",
+            "excerpt": "A Fiam vagy, ma adtam neked életet."
+        }
+    ]
+}

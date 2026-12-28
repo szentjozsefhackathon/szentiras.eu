@@ -1,0 +1,489 @@
+/* Pericope pages: full-width scenes, then the text with its notes level with their phrases.
+   The scenes keep the same dark palette in both themes, the rest follows the site's theme. */
+.pericope {
+    --fact: #2f6288;
+    --quotation: #8a3323;
+    --fact-highlight: #e3eef6;
+    --quotation-highlight: #f7e6e1;
+    --rule: #dcdcdc;
+    --band: #5a1f16;
+    --text-size: calc(var(--book-font-size, 1rem) * 1.25);
+    color: var(--text-color);
+    font-family: var(--text-font);
+    line-height: 1.6;
+}
+
+:root[data-theme="dark"] .pericope,
+:root[data-theme="dark"] .pericope-dialog {
+    --fact: #86c0e6;
+    --quotation: #ef9f86;
+    --fact-highlight: #26353f;
+    --quotation-highlight: #41281f;
+    --rule: #3c3c3c;
+}
+
+.pericope h1,
+.pericope h2,
+.pericope h3,
+.pericope p,
+.pericope figure,
+.pericope blockquote,
+.pericope-dialog h3,
+.pericope-dialog p,
+.pericope-dialog figure,
+.pericope-dialog blockquote {
+    margin: 0;
+}
+
+.pericope blockquote,
+.pericope-dialog blockquote {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+}
+
+.pericope h1,
+.pericope h2,
+.pericope h3 {
+    font-family: var(--book-font);
+    font-weight: 400;
+    line-height: 1.25;
+    text-wrap: balance;
+}
+
+.pericope :focus-visible,
+.pericope-dialog :focus-visible {
+    outline: 3px solid #7bb8e0;
+    outline-offset: 3px;
+}
+
+.pericope cite,
+.pericope-dialog cite {
+    display: block;
+    margin-top: 0.5rem;
+    font: normal 0.9rem var(--text-font);
+}
+
+.pericope-button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 46px;
+    padding: 0 1.25rem;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    background: none;
+    color: inherit;
+    font: 1rem var(--text-font);
+}
+
+.pericope-button:hover {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.pericope .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.pericope-draft {
+    padding: 0.75rem 1.25rem;
+    background: #fff3cd;
+    color: #4d3b00;
+    text-align: center;
+}
+
+.pericope-draft a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+/* Scenes */
+.scene {
+    position: relative;
+    display: flex;
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow: hidden;
+    background: #14100d;
+    color: #f5efe6;
+}
+
+.scene-first {
+    min-height: max(560px, calc(100vh - 70px));
+    min-height: max(560px, calc(100svh - 70px));
+}
+
+.scene picture {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.scene img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: scene-open 24s cubic-bezier(0.2, 0.5, 0.3, 1) both;
+}
+
+.scene picture::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+@keyframes scene-open {
+    from { transform: scale(1.14); }
+    to { transform: none; }
+}
+
+.scene-text,
+.scene .credit {
+    position: relative;
+    z-index: 1;
+}
+
+/* Beside the picture on wide screens: the picture keeps two thirds of the width, so paintings
+   are cropped less and the text never covers a face. */
+.scene-text {
+    width: 31vw;
+    max-width: 30rem;
+    margin: auto 2.5vw;
+    padding: 4rem 0 5rem;
+}
+
+.scene-right picture { right: 33%; }
+.scene-right .scene-text { margin-left: calc(67% + 1vw); }
+.scene-right picture::after { background: linear-gradient(90deg, transparent 72%, #14100d 100%), linear-gradient(0deg, rgb(20 16 13 / 85%), transparent 16%); }
+.scene-left picture { left: 33%; }
+.scene-left .scene-text { width: 28vw; margin-right: auto; }
+.scene-left picture::after { background: linear-gradient(270deg, transparent 72%, #14100d 100%), linear-gradient(0deg, rgb(20 16 13 / 85%), transparent 16%); }
+
+.scene-top .scene-text,
+.scene-bottom .scene-text {
+    width: min(52rem, 80vw);
+    max-width: none;
+    margin-inline: auto;
+}
+
+.scene-top .scene-text { margin-top: 0; }
+.scene-top picture::after { background: linear-gradient(180deg, rgb(12 14 17 / 86%) 0, rgb(12 14 17 / 62%) 34%, transparent 58%, transparent 84%, rgb(12 14 17 / 88%) 100%); }
+.scene-bottom .scene-text { margin-bottom: 0; }
+.scene-bottom picture::after { background: linear-gradient(0deg, rgb(16 11 8 / 94%) 0, rgb(16 11 8 / 76%) 34%, transparent 66%); }
+
+.scene .occasion {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.scene h1 {
+    margin-bottom: 1.5rem;
+    color: #e3d8c9;
+    font: 600 1.05rem/1.5 var(--text-font);
+}
+
+.scene h1 .reference { white-space: nowrap; font-weight: 400; }
+
+.scene h2 {
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+.scene blockquote {
+    font: clamp(1.45rem, 2.15vw, 2.3rem) / 1.35 var(--book-font);
+    text-wrap: pretty;
+}
+
+.scene cite a { color: #e3d8c9; }
+.scene .actions { margin-top: 1.75rem; }
+
+.scene .pericope-button-primary {
+    border-color: #f5efe6;
+    background: #f5efe6;
+    color: #23170f;
+}
+
+.pericope .credit {
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
+.scene .credit {
+    position: absolute;
+    right: 1.25rem;
+    bottom: 0.9rem;
+    left: max(1.25rem, 2vw);
+    color: #d8ccbd;
+}
+
+/* The name of the site on the first picture, as on the link previews. */
+.scene .brand {
+    position: absolute;
+    z-index: 1;
+    bottom: 2.6rem;
+    left: max(1.25rem, 2vw);
+    font: clamp(1.4rem, 2vw, 2rem) / 1.2 var(--book-font);
+    text-shadow: 0 0 1rem #14100d, 0 0 0.25rem #14100d;
+}
+
+.scene-left .brand { right: max(1.25rem, 2vw); left: auto; }
+
+.pericope .credit a { color: inherit; text-decoration: underline; }
+
+/* The text and its notes */
+.passage {
+    padding: clamp(3.5rem, 11vh, 8rem) 1.25rem;
+    scroll-margin-top: 0;
+}
+
+.passage > header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.9rem;
+    max-width: 36rem;
+    margin: 0 auto 0.75rem;
+}
+
+.passage > header h1 { flex-basis: 100%; }
+.passage > header h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); }
+.passage > header .pericope-button { border-color: var(--rule); }
+
+.passage article {
+    max-width: 36rem;
+    margin: 0 auto;
+}
+
+.passage article h3 {
+    margin: 2rem 0 0.75rem;
+    font-size: calc(var(--text-size) * 1.08);
+}
+
+.passage .verses {
+    font: var(--text-size) / 1.85 var(--book-font);
+}
+
+.passage .verses + .verses { margin-top: 0.75rem; }
+.passage .poem { padding-left: 1.5rem; }
+
+.passage .verses sup {
+    margin-right: 0.3rem;
+    color: var(--muted-text-color);
+    font: 0.65em / 1 var(--text-font);
+}
+
+.passage .note-link {
+    color: inherit;
+    text-decoration: underline dotted 2px var(--fact);
+    text-underline-offset: 5px;
+}
+
+.passage .note-link-quotation { text-decoration-color: var(--quotation); }
+.passage .note-link.is-active { background: var(--fact-highlight); }
+.passage .note-link-quotation.is-active { background: var(--quotation-highlight); }
+
+.passage .translation {
+    margin-top: 1.75rem;
+    color: var(--muted-text-color);
+    font-size: 0.9rem;
+}
+
+.note h3 {
+    margin-bottom: 0.25rem;
+    color: var(--fact);
+    font: 600 0.95rem/1.4 var(--text-font);
+}
+
+.note-quotation h3 { color: var(--quotation); }
+.note p { font-size: 0.95rem; line-height: 1.6; }
+
+.note .note-source {
+    margin-top: 0.25rem;
+    color: var(--muted-text-color);
+    font-size: 0.85rem;
+}
+
+.note blockquote {
+    font: 1rem/1.65 var(--book-font);
+}
+
+.note p + blockquote { margin-top: 0.6rem; }
+.note cite { margin-top: 0.25rem; }
+.note figure { margin-bottom: 0.65rem; }
+
+.note img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 190px;
+    border-radius: 4px;
+    object-fit: cover;
+    cursor: zoom-in;
+}
+
+.note figcaption {
+    margin-top: 0.35rem;
+    color: var(--muted-text-color);
+    font-size: 0.78rem;
+    line-height: 1.4;
+}
+
+.note figcaption a { color: inherit; text-decoration: underline; }
+
+/* Below this width the notes open as pop-ups from their phrases; those without a phrase, and
+   every note when scripts do not run, are listed under the text. */
+@media (max-width: 1199.98px) {
+    .notes {
+        display: grid;
+        gap: 2rem;
+        max-width: 36rem;
+        margin: 2.5rem auto 0;
+    }
+
+    .has-popups .note.is-linked { display: none; }
+    .has-popups .notes:not(:has(.note:not(.is-linked))) { display: none; }
+}
+
+@media (min-width: 1200px) {
+    .columns {
+        position: relative;
+        max-width: 84rem;
+        margin: auto;
+        --note-width: calc((100% - 36rem) / 2 - 2.75rem);
+    }
+
+    .has-popups article { position: sticky; }
+
+    .notes.is-placed .note {
+        position: absolute;
+        width: var(--note-width);
+        padding-top: 0.5rem;
+        border-top: 2px solid var(--rule);
+        transition: border-color 0.2s;
+    }
+
+    .notes.is-placed .note.on-left { left: 0; }
+    .notes.is-placed .note.on-right { right: 0; }
+    .note.is-active { border-color: var(--fact) !important; }
+    .note-quotation.is-active { border-color: var(--quotation) !important; }
+
+    .notes:not(.is-placed) {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin-top: 3rem;
+    }
+}
+
+/* After the text */
+.closing > div {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    align-items: center;
+    gap: clamp(1.75rem, 5vw, 5rem);
+    max-width: 78rem;
+    margin: auto;
+    padding: clamp(3.5rem, 11vh, 8rem) 5vw;
+}
+
+.closing { background: rgb(120 140 150 / 12%); }
+.closing h2 { font-size: clamp(1.4rem, 2.2vw, 2rem); }
+.closing p { margin-top: 1rem; font-size: 1.05rem; }
+.closing img { display: block; width: 100%; height: auto; max-height: 80vh; object-fit: contain; object-position: left; }
+.closing .credit { margin-top: 0.6rem; color: var(--muted-text-color); }
+.closing blockquote { font: 1.25rem/1.55 var(--book-font); }
+
+.closing-quotation {
+    background: var(--band);
+    color: #f8ece4;
+}
+
+.closing-quotation > div {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    align-items: start;
+}
+
+.closing-quotation p,
+.closing-quotation cite a { margin-top: 0; color: #f0c9b4; }
+.closing-quotation blockquote { font-size: clamp(1.35rem, 2.3vw, 2.1rem); line-height: 1.5; }
+
+.pericope-end {
+    max-width: 78rem;
+    margin: auto;
+    padding: 2.5rem 5vw 3.5rem;
+}
+
+.pericope-end .pericope-button { border-color: var(--rule); }
+.pericope-end h2 { margin: 2rem 0 0.5rem; font-size: 1.25rem; }
+.pericope-end ul { margin: 0; padding-left: 1.25rem; line-height: 1.9; }
+
+/* The pop-up: a sheet at the bottom on phones, a centred window on wide screens */
+.pericope-dialog {
+    --fact: #2f6288;
+    --quotation: #8a3323;
+    --rule: #dcdcdc;
+    width: 100%;
+    max-width: 36rem;
+    max-height: 88vh;
+    margin: auto auto 0;
+    padding: 1.4rem 1.25rem 1.6rem;
+    overflow: auto;
+    border: 0;
+    border-radius: 14px 14px 0 0;
+    background: var(--background-color);
+    box-shadow: 0 -8px 40px rgb(0 0 0 / 40%);
+    color: var(--text-color);
+    font-family: var(--text-font);
+}
+
+.pericope-dialog::backdrop { background: rgb(0 0 0 / 55%); }
+.pericope-dialog .note h3 { font-size: 1rem; }
+.pericope-dialog .note p { font-size: 1.05rem; }
+.pericope-dialog .note .note-source { font-size: 0.9rem; }
+.pericope-dialog .note img { max-height: 56vh; object-fit: contain; cursor: auto; }
+.pericope-dialog .dialog-close { margin-top: 1.1rem; border-color: var(--rule); }
+
+@media (min-width: 1200px) {
+    .pericope-dialog {
+        max-width: 56rem;
+        margin: auto;
+        border-radius: 14px;
+    }
+
+    .pericope-dialog .note img { max-height: 64vh; }
+}
+
+/* On phones and tablets the picture is above the text and fades into it. */
+@media (max-width: 1000px) {
+    .scene .scene-text {
+        width: auto;
+        max-width: 40rem;
+        margin: auto auto 0 0;
+        padding: 60vh 1.25rem 4.5rem;
+        padding-top: 60svh;
+    }
+
+    .scene picture { inset: 0 0 auto; height: 68vh; height: 68svh; }
+    .scene picture::after { background: linear-gradient(0deg, #14100d 0, rgb(20 16 13 / 72%) 12%, transparent 34%); }
+
+    .scene .brand { top: 0.7rem; right: 1rem; bottom: auto; left: auto; font-size: 1.1rem; }
+
+    .scene h1 { margin-bottom: 1rem; }
+    .scene .actions { margin-top: 1.25rem; }
+
+    .closing > div,
+    .closing-quotation > div {
+        grid-template-columns: minmax(0, 1fr);
+        padding-inline: 1.25rem;
+    }
+
+    .pericope-end { padding-inline: 1.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scene img { animation: none; }
+}

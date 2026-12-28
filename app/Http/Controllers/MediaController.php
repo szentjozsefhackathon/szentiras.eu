@@ -11,6 +11,9 @@ use SzentirasHu\Models\Media;
 
 class MediaController extends Controller
 {
+    /**
+     * An uploaded file gets a new uuid each time, so browsers and the CDN may keep the picture for good.
+     */
     public function show($uuid)
     {
         if (! Str::isUuid($uuid)) {
@@ -32,6 +35,7 @@ class MediaController extends Controller
         // Return the image as a response
         return response($file, 200)
                   ->header('Content-Type', $mimeType)
+                  ->header('Cache-Control', 'public, max-age=31536000, immutable')
                   ->header('Content-Disposition', 'inline; filename="' . $fileName . '"');
     }
 }

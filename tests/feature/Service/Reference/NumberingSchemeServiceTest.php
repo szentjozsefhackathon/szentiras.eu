@@ -196,4 +196,20 @@ class NumberingSchemeServiceTest extends TestCase
         // Should convert from PSA 50 (vulgata) to PSA 51 (default) with all verses
         $this->assertEquals('Zsolt 51,1-21', $converted->toString());
     }
+
+    public function testRangeOverAChapterBoundaryKeepsItsMiddleVerses()
+    {
+        $translation = new Translation();
+        $translation->id = 1;
+        $translation->abbrev = 'katolikus';
+
+        $this->translationRepository->shouldReceive('getById')
+            ->with(1)
+            ->andReturn($translation);
+
+        $ref = CanonicalReference::fromString('1Jn 1,5-2,2', 1);
+        $this->mockTextServiceForReference($ref, $translation);
+
+        $this->assertEquals('1Jn 1,5-2,2', $this->service->convertReference($ref, 'vulgata', 'default')->toString());
+    }
 }

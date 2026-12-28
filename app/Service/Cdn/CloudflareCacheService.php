@@ -25,8 +25,16 @@ class CloudflareCacheService
     private const MAX_TAGS_PER_REQUEST = 30;
 
     /**
-     * Purge the entire Cloudflare cache for the configured zone. Used after
-     * imports and deploys, when every text may have changed.
+     * Purge every cached page. Used after imports and deploys, when every text and the menus
+     * may have changed. Pictures and build files stay cached.
+     */
+    public function purgePages(): bool
+    {
+        return $this->purgeTags([CacheTagCollector::PAGES_TAG]);
+    }
+
+    /**
+     * Purge the entire Cloudflare cache for the configured zone, the pictures too.
      */
     public function purgeEverything(): bool
     {

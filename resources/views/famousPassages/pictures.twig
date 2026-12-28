@@ -1,0 +1,50 @@
+{% extends 'layout.twig' %}
+{% set pageTitle = 'Szentírási szakaszok képekkel és háttérrel | Szentírás' %}
+{% set teaser = 'Szentírási szakaszok festményekkel, fényképekkel, párhuzamos helyekkel és rövid háttéradatokkal.' %}
+
+{% block meta %}
+    {% set sharePicture = pages is empty ? null : pages|first.picture %}
+    <meta property="og:site_name" content="Szentírás.eu">
+    <meta property="og:locale" content="hu_HU">
+    <meta property="og:url" content="{{ route('famousPassages.pictures') }}">
+    <meta property="og:title" content="Szentírási szakaszok képekkel és háttérrel">
+    <meta property="og:description" content="{{ teaser }}">
+    {% if sharePicture %}
+        <meta property="og:image" content="{{ sharePicture.url('share') }}">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="{{ sharePicture.alt }}">
+        <meta name="twitter:card" content="summary_large_image">
+    {% endif %}
+{% endblock %}
+
+{% block pageHeader %}
+<div class="page-header mb-4">
+    <h1>Szakaszok képekkel és háttérrel</h1>
+    <p class="text-muted">Szentírási szakaszok festményekkel, fényképekkel, párhuzamos helyekkel és rövid háttéradatokkal.</p>
+</div>
+{% endblock %}
+
+{% block content %}
+{% if pages is empty %}
+    <div class="alert alert-info">
+        Jelenleg nincs elérhető szakasz.
+    </div>
+{% else %}
+    <div class="list-group shadow-sm">
+        {% for page in pages %}
+            <a href="{{ route('famousPassages.show', page.passage) }}" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                {% if page.picture %}
+                    <img src="{{ page.picture.url('small') }}" alt="" width="112" height="84" loading="lazy" class="rounded flex-shrink-0" style="object-fit: cover; object-position: {{ page.picture.focus_x }}% {{ page.picture.focus_y }}%">
+                {% endif %}
+                <span class="d-flex flex-column align-items-start gap-1 flex-grow-1">
+                    <strong>{{ page.passage.name }}</strong>
+                    <span class="small text-muted">{{ page.passage.reference }}</span>
+                    {% if page.passage.occasion %}<span class="small text-muted">{{ page.passage.occasion }}</span>{% endif %}
+                </span>
+                <i class="bi bi-chevron-right text-muted"></i>
+            </a>
+        {% endfor %}
+    </div>
+{% endif %}
+{% endblock %}

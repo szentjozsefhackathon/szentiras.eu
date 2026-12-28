@@ -102,6 +102,35 @@ class FamousPassageService
     }
 
     /**
+     * The text of a reference in the default translation, as it can be quoted, or null when
+     * the reference has no text.
+     */
+    public function quotedText(string $reference): ?string
+    {
+        $translation = $this->translationService->getDefaultTranslation();
+        $canonicalReference = $this->parse($reference, $translation);
+        $text = $canonicalReference === null ? '' : $this->plainText($canonicalReference, $translation);
+
+        return $text === '' ? null : $text;
+    }
+
+    public function parseDefault(string $reference): ?CanonicalReference
+    {
+        return $this->parse($reference, $this->translationService->getDefaultTranslation());
+    }
+
+    /**
+     * "/SZIT/Mt2,13-18": the reference in the normal layout.
+     */
+    public function defaultUrl(string $reference): string
+    {
+        $translation = $this->translationService->getDefaultTranslation();
+        $canonicalReference = $this->parse($reference, $translation);
+
+        return "/{$translation->abbrev}/".preg_replace('/\s+/', '', $canonicalReference?->toString() ?? $reference);
+    }
+
+    /**
      * The reference, written in the default translation's notation and numbering, in the given
      * translation's book names and numbering (KAL numbers the Psalms the Vulgate way).
      */

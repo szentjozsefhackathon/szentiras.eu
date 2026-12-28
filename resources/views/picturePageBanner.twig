@@ -1,0 +1,12 @@
+{# Picture button leading to the picture page of a reading. Parameters: passage, picture, eager, isSmall (a low strip for running text) #}
+{% set isSmall = isSmall|default(false) %}
+<a href="{{ route('famousPassages.show', passage) }}" class="picture-banner{{ isSmall ? ' picture-banner-small' }}">
+    {% if picture %}
+        <img src="{{ picture.url('small') }}"{% if not isSmall %} srcset="{{ picture.url('small') }} 900w, {{ picture.url('large') }} 2000w" sizes="(min-width: 1400px) 960px, (min-width: 992px) 46vw, 94vw"{% endif %} width="{{ picture.width }}" height="{{ picture.height }}" alt="{{ picture.alt }}" style="object-position: {{ picture.focus_x }}% {{ picture.focus_y }}%"{{ eager|default(false) ? ' fetchpriority="high"' : ' loading="lazy"' }}>
+    {% endif %}
+    <span class="picture-banner-text">
+        {% if passage.occasion and not isSmall %}<span class="picture-banner-occasion">{{ passage.occasion }}</span>{% endif %}
+        <strong>{{ passage.name }}</strong>
+        <span>{{ passage.reference }}, képekkel és háttérrel <i class="bi-arrow-right" aria-hidden="true"></i></span>
+    </span>
+</a>

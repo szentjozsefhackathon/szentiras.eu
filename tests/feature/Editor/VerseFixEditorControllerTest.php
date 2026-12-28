@@ -191,7 +191,7 @@ class VerseFixEditorControllerTest extends FastDatabaseTestCase
     {
         $this->get('/TESTTRANS/Ter2')
             ->assertOk()
-            ->assertHeader('Cache-Tag', 'text-testtrans-gen');
+            ->assertHeader('Cache-Tag', 'pages,text-testtrans-gen');
     }
 
     public function test_store_rejects_unchanged_text(): void

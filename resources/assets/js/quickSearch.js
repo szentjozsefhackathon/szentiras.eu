@@ -22,6 +22,9 @@ export function itemRender(ul, item) {
 
 function quickSearch() {
   const $quickSearch = $('#quickSearch');
+  if ($quickSearch.length === 0) {
+    return;
+  }
   let currentRequest = null;
 
   // Create debounced search function

@@ -730,22 +730,161 @@ h5.bookchapter {
     line-height: 2.5rem;
 }
 
-.hideSpinner {
-    opacity: 0;
-}
-
 .hidden {
     display: none !important;
 }
 
-div.quickSelector {
-    display: inline-block;
+/* Picture button leading to the picture page of a reading, on the home page and above the reading. */
+.picture-banner {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 17rem;
+    margin: 0.5rem 0 1rem;
+    overflow: hidden;
+    border: 1px solid #0a0705;
+    border-radius: 0.7rem;
+    background: #14100d;
+    box-shadow: 0 4px 14px rgb(0 0 0 / 0.5);
+    color: #f7f1e7;
+    font-family: var(--text-font);
+    line-height: 1.5;
+    text-align: left;
+    text-decoration: none;
+    user-select: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 
-    .dropdown-menu {
-        max-height: 400px;
-        overflow-y: auto;
+    img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s ease;
     }
 
+    /* Vignette, and the lit edge that makes it a button. */
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        background:
+            linear-gradient(to top, rgb(12 8 5 / 0.93), rgb(12 8 5 / 0.62) 38%, transparent 72%),
+            radial-gradient(120% 100% at 50% 35%, transparent 50%, rgb(12 8 5 / 0.6));
+        box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.4), inset 0 0 0 1px rgb(255 255 255 / 0.14), inset 0 -3px 0 rgb(0 0 0 / 0.45);
+    }
+
+    &:hover {
+        color: #f7f1e7;
+        transform: translateY(-2px);
+        box-shadow: 0 9px 22px rgb(0 0 0 / 0.55);
+    }
+
+    &:hover img {
+        transform: scale(1.025);
+    }
+
+    &:focus-visible {
+        outline: 3px solid #7bb8e0;
+        outline-offset: 2px;
+    }
+
+    strong {
+        font-family: var(--book-font);
+        font-size: ~"clamp(1.7rem, 1.3rem + 1.4vw, 2.35rem)";
+        font-weight: 500;
+        line-height: 1.15;
+        text-wrap: balance;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        &, img { transition: none; }
+        &:hover, &:hover img { transform: none; }
+    }
+}
+
+.picture-banner-small {
+    align-items: center;
+    min-height: 6.5rem;
+    margin: 0.9rem 0;
+
+    &::after {
+        background: linear-gradient(to right, rgb(12 8 5 / 0.92), rgb(12 8 5 / 0.72) 45%, rgb(12 8 5 / 0.15));
+        box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.35), inset 0 0 0 1px rgb(255 255 255 / 0.12), inset 0 -2px 0 rgb(0 0 0 / 0.4);
+    }
+
+    strong {
+        font-size: 1.35rem;
+    }
+
+    .picture-banner-text {
+        font-size: 0.95rem;
+    }
+}
+
+.picture-banner-text {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    gap: 0.2rem;
+    padding: 1.1rem 1.2rem;
+    text-shadow: 0 1px 2px rgb(0 0 0 / 0.9), 0 2px 14px rgb(0 0 0 / 0.8);
+}
+
+.picture-banner-occasion {
+    color: #ecd19a;
+    font-size: 0.95rem;
+}
+
+.quick-chapter-selector {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 2.75rem;
+    gap: 0.4rem;
+    width: 17.5rem;
+    max-width: 100%;
+
+    .dropdown > .btn {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        white-space: nowrap;
+    }
+
+    .dropdown-menu {
+        width: calc(100% + 3.15rem);
+        max-height: 17rem;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    .dropdown-item {
+        padding: 0.35rem 0.8rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    [data-step="chapter"] .dropdown-menu.show {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        padding: 0.35rem;
+    }
+
+    [data-step="chapter"] .dropdown-item {
+        padding: 0.45rem 0;
+        border-radius: 0.35rem;
+        text-align: center;
+    }
+
+    .quick-chapter-back,
+    .quick-chapter-spinner {
+        grid-area: 1 / 2;
+    }
+
+    .quick-chapter-spinner {
+        place-self: center;
+    }
 }
 
 div.bookChapterSelector {

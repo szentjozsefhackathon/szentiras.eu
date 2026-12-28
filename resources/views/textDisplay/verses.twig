@@ -14,7 +14,13 @@
     <meta property="og:url" content="{{ url('/' ~ canonicalUrl ) }}">
     <meta property="og:title" content="{{ metaTitle }}">
     <meta property="og:description" content="{{ teaser }}">
-	<meta property="og:image" content="{{ asset('img/biblia.jpg')}}">
+    {% if picturePageImage %}
+        <meta property="og:image" content="{{ picturePageImage.url('share') }}">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+    {% else %}
+        <meta property="og:image" content="{{ asset('img/biblia.jpg')}}">
+    {% endif %}
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 {% endblock %}
@@ -76,6 +82,12 @@
     {% if not readingPlanDay and (pageHeading or metaReference) %}
         <h1 class="h4">{{ pageHeading ? pageHeading : metaReference }}</h1>
     {% endif %}
+    {% if picturePage %}
+        <p class="mb-2"><a href="{{ route('famousPassages.show', picturePage) }}" class="btn btn-primary"><i class="bi bi-image"></i> Képekkel és háttérrel</a></p>
+    {% endif %}
+    {% for relatedPicturePage in picturePagesBelow %}
+        <p class="small mb-2"><a href="{{ route('famousPassages.show', relatedPicturePage) }}"><i class="bi bi-image"></i> {{ relatedPicturePage.name }} ({{ relatedPicturePage.reference }}): képekkel és háttérrel</a></p>
+    {% endfor %}
     {% for famousPassage in famousPassages ?? [] %}
         <p class="small mb-2"><a href="{{ route('famousPassages.show', famousPassage) }}"><i class="bi bi-bookmark-star"></i> {{ famousPassage.displayName() }} ({{ famousPassage.reference }}): magyarázat és fordítások</a></p>
     {% endfor %}
