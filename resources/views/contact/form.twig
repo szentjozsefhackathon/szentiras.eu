@@ -10,11 +10,28 @@
                 </div>
                 <div class="card-body">
                     <p class="text-muted">
-                        Kérdése, észrevétele van? Írjon nekünk! A választ a profiljában fogja látni, ha be van jelentkezve.
-                        {% if not isLoggedIn %}
-                            <br><strong>Nem bejelentkezett felhasználóknak</strong> a küldés előtt egy CAPTCHA‑ellenőrzés szükséges.
+                        Kérdése, észrevétele van? Írjon nekünk!
+                        {% if isLoggedIn %}
+                            A választ az <a href="{{ route('contact.inbox') }}">Üzeneteim</a> oldalon fogja látni.
                         {% endif %}
                     </p>
+
+                    {% if not isLoggedIn %}
+                        <div class="alert alert-warning" role="alert">
+                            <p class="mb-2">
+                                <i class="bi bi-exclamation-triangle-fill"></i>
+                                <strong>Nincs bejelentkezve, ezért így nem tudunk válaszolni Önnek.</strong>
+                            </p>
+                            <p class="mb-1">Ha választ szeretne kapni:</p>
+                            <ul class="mb-0">
+                                <li>
+                                    az üzenet megírása előtt <a href="{{ url('/login') }}?r=/contact" class="alert-link">jelentkezzen be</a>
+                                    vagy <a href="{{ url('/register') }}" class="alert-link">hozzon létre egy névtelen azonosítót</a>, vagy
+                                </li>
+                                <li>írja bele az üzenetbe az elérhetőségét (például az e-mail-címét).</li>
+                            </ul>
+                        </div>
+                    {% endif %}
 
                     <form method="post" action="{{ route('contact.submit') }}">
                         {{ csrf_field() }}
@@ -39,6 +56,7 @@
 
                         {% if not isLoggedIn %}
                             <div class="mb-3">
+                                <div class="form-text mb-2">Bejelentkezés nélkül a küldés előtt CAPTCHA‑ellenőrzés szükséges.</div>
                                 <div class="cf-turnstile" data-sitekey="{{ config_get('services.cloudflare_turnstile.site_key') }}"></div>
                                 {% if errors.has('cf-turnstile-response') %}
                                     <div class="invalid-feedback d-block">{{ errors.first('cf-turnstile-response') }}</div>
@@ -78,14 +96,6 @@
                             </span>
                         {% endif %}
                     </a>
-                </div>
-            {% else %}
-                <div class="mt-3 text-center">
-                    <p class="text-muted">
-                        Ha bejelentkezne, nem kellene CAPTCHA‑t megoldania, és válaszokat is kaphatna.
-                        <a href="{{ url('/login') }}">Bejelentkezés</a> vagy
-                        <a href="{{ url('/register') }}">névtelen azonosító létrehozása</a>.
-                    </p>
                 </div>
             {% endif %}
         </div>

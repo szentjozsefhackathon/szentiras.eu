@@ -17,6 +17,8 @@ class ContactTest extends TestCase
         $response->assertOk();
         $response->assertSee('Kapcsolatfelvétel');
         $response->assertSee('CAPTCHA');
+        $response->assertSeeInOrder(['így nem tudunk válaszolni', 'elérhetőségét', '<textarea'], false);
+        $response->assertSee('/login?r=/contact', false);
     }
 
     public function test_logged_in_user_can_view_contact_form_without_captcha()
@@ -27,6 +29,14 @@ class ContactTest extends TestCase
         $response = $this->get(route('contact.form'));
         $response->assertOk();
         $response->assertDontSee('CAPTCHA');
+        $response->assertDontSee('nem tudunk válaszolni');
+    }
+
+    public function test_guest_thank_you_page_tells_when_a_reply_is_possible()
+    {
+        $response = $this->get(route('contact.thankyou'));
+        $response->assertOk();
+        $response->assertSee('csak akkor tudunk válaszolni');
     }
 
     public function test_guest_submission_requires_turnstile()
