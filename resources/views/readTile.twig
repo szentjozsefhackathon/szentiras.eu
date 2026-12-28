@@ -28,6 +28,12 @@
                     <span class="d-block small text-muted" style="font-size: 0.75em;">{{ todayDailyReading.celebration_name }}</span>
                     {% endif %}
                 </a>
+                {% for picturePage in todayPicturePages %}
+                <a href="{{ route('famousPassages.show', picturePage) }}" class="btn btn-sm w-100 mt-2" style="color: #7a6b4e; border-color: #c4a96a; background-color: #faf5ec;">
+                    <i class="bi-image me-1"></i> {{ picturePage.name }}
+                    <span class="d-block small text-muted" style="font-size: 0.75em;">{{ picturePage.reference }}, képekkel és háttérrel</span>
+                </a>
+                {% endfor %}
             </div>
             {% endif %}
 

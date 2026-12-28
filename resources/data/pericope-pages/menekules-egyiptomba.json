@@ -1,0 +1,98 @@
+{
+    "name": "Menekülés Egyiptomba",
+    "alternative_names": [
+        "A betlehemi gyermekgyilkosság"
+    ],
+    "reference": "Mt 2,13-18",
+    "occasion": "December 28., Aprószentek ünnepe",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "cogniet-anya",
+            "reference": "Mt 2,18",
+            "excerpt": "Ráchel siratja fiait, s nem akar vigasztalódni, mert nincsenek többé."
+        },
+        {
+            "placement": "before",
+            "side": "top",
+            "picture": "elsheimer-menekules",
+            "reference": "Mt 2,14"
+        },
+        {
+            "placement": "after",
+            "body": "Jeremiás könyvében a Máté által idézett mondat így folytatódik:",
+            "reference": "Jer 31,16-17"
+        },
+        {
+            "placement": "after",
+            "picture": "bruegel-gyermekgyilkossag",
+            "heading": "Téli falu, 1565–1567",
+            "body": "Bruegel a jelenetet a saját korába, egy havas németalföldi faluba helyezte.\nA kép később II. Rudolf császár gyűjteményébe került. Feltehetően ő festtette át a megölt gyermekeket: batyuk, állatok és élelem került a helyükre."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Máté evangéliuma",
+            "body": "A kutatók többsége szerint Kr. u. 70 után íródott, amikor a rómaiak már lerombolták Jeruzsálemet és a templomot.",
+            "picture": "papirusz-1"
+        },
+        {
+            "kind": "fact",
+            "title": "Heródes",
+            "verse": "2,13",
+            "phrase": "Heródes",
+            "body": "Nagy Heródes, Júdea királya Róma jóváhagyásával, Kr. e. 37-től 4-ig. Három fiát is kivégeztette.",
+            "source": "Josephus Flavius: A zsidók története, 16–17. könyv",
+            "picture": "herodes-penz"
+        },
+        {
+            "kind": "fact",
+            "title": "Egyiptom",
+            "verse": "2,14",
+            "phrase": "Egyiptomba",
+            "body": "Kr. e. 30 óta római tartomány, Heródes hatalma nem terjedt ki rá. Alexandriában nagy zsidó közösség élt.",
+            "picture": "fajjumi-fiu"
+        },
+        {
+            "kind": "quotation",
+            "title": "Egyiptomból hívtam",
+            "verse": "2,15",
+            "phrase": "Egyiptomból hívtam az én fiamat",
+            "reference": "Oz 11,1"
+        },
+        {
+            "kind": "fact",
+            "title": "Betlehem",
+            "verse": "2,16",
+            "phrase": "Betlehemben",
+            "body": "Jeruzsálemtől légvonalban mintegy 8 km-re délre. A gyermekek megöléséről az 1. századi források közül csak Máté evangéliuma ír.",
+            "picture": "betlehem-1898"
+        },
+        {
+            "kind": "quotation",
+            "title": "Minden fiúgyermeket",
+            "verse": "2,16",
+            "phrase": "minden fiúgyermeket megöletett",
+            "reference": "Kiv 1,22"
+        },
+        {
+            "kind": "fact",
+            "title": "Ráma",
+            "verse": "2,18",
+            "phrase": "Rámában",
+            "body": "Jeruzsálemtől légvonalban mintegy 9 km-re északra. Csaknem hatszáz évvel korábban itt álltak láncra verve a foglyok, akiket Babilonba hurcoltak. A dombormű egy korábbi, asszír elhurcolást ábrázol.",
+            "source": "ld. Jer 40,1",
+            "picture": "lakis-foglyok"
+        },
+        {
+            "kind": "quotation",
+            "title": "Ráhel",
+            "verse": "2,18",
+            "phrase": "Ráchel siratja fiait",
+            "reference": "Ter 35,19",
+            "picture": "rahel-sirja"
+        }
+    ]
+}

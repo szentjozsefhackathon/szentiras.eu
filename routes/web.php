@@ -26,6 +26,7 @@ use SzentirasHu\Http\Controllers\FamousPassageController;
 use SzentirasHu\Http\Controllers\GuideController;
 use SzentirasHu\Http\Controllers\GuideSitemapController;
 use SzentirasHu\Http\Controllers\MediaController;
+use SzentirasHu\Http\Controllers\PictureController;
 use SzentirasHu\Http\Controllers\Profile\ApiKeyController as ProfileApiKeyController;
 use SzentirasHu\Http\Controllers\Tools\ToolsController;
 use SzentirasHu\Http\Controllers\Tools\MemoryGameController;
@@ -37,6 +38,7 @@ use SzentirasHu\Http\Controllers\Tools\WordFromNextVerseController;
 use SzentirasHu\Http\Controllers\Tools\QuizGameController;
 use SzentirasHu\Http\Middleware\RedirectLowerCaseTranslationAbbrev;
 use SzentirasHu\Models\Media;
+use SzentirasHu\Service\FamousPassage\PictureStorage;
 
 /*
 |--------------------------------------------------------------------------
@@ -97,6 +99,12 @@ Route::get('/utmutatok', [GuideController::class, 'index'])->name('guides.index'
 Route::get('/utmutatok/{guide}', [GuideController::class, 'show'])->name('guides.show');
 Route::get('/szakasz', [FamousPassageController::class, 'index'])->name('famousPassages.index');
 Route::get('/szakasz/{famousPassage}', [FamousPassageController::class, 'show'])->name('famousPassages.show');
+Route::get('/szakaszok-kepekkel', [FamousPassageController::class, 'pictures'])->name('famousPassages.pictures');
+Route::get('/kepek/{uuid}/{size}.jpg', [PictureController::class, 'show'])
+    ->withoutMiddleware('web')
+    ->whereUuid('uuid')
+    ->whereIn('size', PictureStorage::SIZES)
+    ->name('pictures.show');
 
 Route::get('/pdf/dialog/{translationAbbrev}/{refString}', '\SzentirasHu\Http\Controllers\Display\PdfController@getDialog');
 Route::get('/pdf/ref/{translationId}/{refString}', '\SzentirasHu\Http\Controllers\Display\PdfController@getRef');

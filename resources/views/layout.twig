@@ -88,6 +88,7 @@
     </head>
     <body>
         <div id="interstitial"><span class="spinner-border"></span><span class="interstitial-text d-none d-md-inline"> Kis türelmet</span></div>
+        {% block page %}
         <div class="container">
             {% include 'navbar' %}
             <div class="row">
@@ -123,6 +124,7 @@
                 </div>
             </div>
         </div>
+        {% endblock %}
         <footer>
         <div class="footer">
             <p><br>Kérdéseket, ötleteket, problémákat <a href='mailto:eleklaszlosj@gmail.com'>Elek László SJ</a> (<a

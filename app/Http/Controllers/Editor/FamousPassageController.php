@@ -9,17 +9,14 @@ use SzentirasHu\Http\Controllers\Controller;
 use SzentirasHu\Http\Requests\StoreFamousPassageRequest;
 use SzentirasHu\Http\Requests\UpdateFamousPassageRequest;
 use SzentirasHu\Models\FamousPassage;
-use SzentirasHu\Service\Cdn\CacheTagCollector;
-use SzentirasHu\Service\Cdn\CloudflareCacheService;
-use SzentirasHu\Data\Repository\TranslationRepository;
+use SzentirasHu\Service\FamousPassage\ChapterPageCache;
 use SzentirasHu\Service\FamousPassage\FamousPassageService;
 
 class FamousPassageController extends Controller
 {
     public function __construct(
         protected FamousPassageService $famousPassageService,
-        protected TranslationRepository $translationRepository,
-        protected CloudflareCacheService $cloudflareCacheService,
+        protected ChapterPageCache $chapterPageCache,
     ) {}
 
     public function index(): View
@@ -42,7 +39,7 @@ class FamousPassageController extends Controller
             'slug' => $validated['slug'] ?? $this->uniqueSlug($validated['name']),
             'position' => $validated['position'] ?? ((int) FamousPassage::query()->max('position')) + 1,
         ]);
-        $this->purgeChapterPages([$famousPassage->usx_code]);
+        $this->chapterPageCache->purge([$famousPassage->usx_code]);
 
         return redirect()->route('editor.famousPassages.edit', $famousPassage)
             ->with('success', 'A szakasz létrejött.');
@@ -64,7 +61,7 @@ class FamousPassageController extends Controller
             'slug' => $validated['slug'] ?? $famousPassage->slug,
             'position' => $validated['position'] ?? $famousPassage->position,
         ]);
-        $this->purgeChapterPages([$previousUsxCode, $famousPassage->usx_code]);
+        $this->chapterPageCache->purge([$previousUsxCode, $famousPassage->usx_code]);
 
         return redirect()->route('editor.famousPassages.edit', $famousPassage)
             ->with('success', 'A szakasz módosításai elmentve.');
@@ -73,7 +70,7 @@ class FamousPassageController extends Controller
     public function destroy(FamousPassage $famousPassage): RedirectResponse
     {
         $famousPassage->delete();
-        $this->purgeChapterPages([$famousPassage->usx_code]);
+        $this->chapterPageCache->purge([$famousPassage->usx_code]);
 
         return redirect()->route('editor.famousPassages.index')
             ->with('success', 'A szakasz törölve.');
@@ -97,23 +94,9 @@ class FamousPassageController extends Controller
             'seo_title' => $validated['seo_title'] ?? null,
             'seo_description' => $validated['seo_description'] ?? null,
             'is_active' => $request->boolean('is_active'),
+            'is_famous' => $request->boolean('is_famous', true),
+            'is_illustrated' => $request->boolean('is_illustrated'),
         ];
-    }
-
-    /**
-     * Chapter pages of the passage's book link to it, and they are cached on the CDN in every translation.
-     *
-     * @param list<string> $usxCodes
-     */
-    private function purgeChapterPages(array $usxCodes): void
-    {
-        $tags = [];
-        foreach ($this->translationRepository->getAll() as $translation) {
-            foreach (array_unique($usxCodes) as $usxCode) {
-                $tags[] = CacheTagCollector::textTag($translation->abbrev, $usxCode);
-            }
-        }
-        $this->cloudflareCacheService->purgeTags($tags);
     }
 
     private function uniqueSlug(string $name): string

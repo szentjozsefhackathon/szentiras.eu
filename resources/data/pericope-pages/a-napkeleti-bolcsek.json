@@ -1,0 +1,111 @@
+{
+    "name": "A napkeleti bölcsek",
+    "alternative_names": [
+        "Háromkirályok"
+    ],
+    "reference": "Mt 2,1-12",
+    "occasion": "Január 6., Urunk megjelenése (Vízkereszt)",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "tissot-bolcsek",
+            "reference": "Mt 2,2",
+            "excerpt": "Láttuk csillagát napkeleten, s eljöttünk, hogy bemutassuk neki hódolatunkat."
+        },
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "murillo-kiralyok",
+            "reference": "Mt 2,11",
+            "excerpt": "Bementek a házba, és meglátták a gyermeket anyjával, Máriával. Leborultak és hódoltak neki"
+        },
+        {
+            "placement": "after",
+            "body": "Az ünnep olvasmánya Izajás könyvéből:",
+            "reference": "Iz 60,1-3"
+        },
+        {
+            "placement": "after",
+            "picture": "ravenna-bolcsek",
+            "heading": "Boldizsár, Menyhért, Gáspár",
+            "body": "Az evangélium nem közli a bölcsek nevét és számát.\nA ravennai mozaik fölirata megnevezi őket. A keresztény művészetben ez lehet a három név legkorábbi előfordulása."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Heródes király",
+            "verse": "2,1",
+            "phrase": "Heródes király",
+            "body": "Kr. e. 37-től 4-ig uralkodott. Betlehemtől mintegy 5 km-re délkeletre palotaerődöt építtetett, a Heródiont. Josephus Flavius szerint ott temették el.",
+            "picture": "herodion"
+        },
+        {
+            "kind": "fact",
+            "title": "Bölcsek",
+            "verse": "2,1",
+            "phrase": "bölcsek",
+            "body": "Az evangélium görög szava a magosz. A perzsa papokat hívták így, később a csillagok keleti tudósait is.",
+            "picture": "severa-sirfelirat"
+        },
+        {
+            "kind": "fact",
+            "title": "Csillagfigyelők",
+            "verse": "2,2",
+            "phrase": "Láttuk csillagát",
+            "body": "A babiloni csillagászok ékírásos táblákon jegyezték fel az égi jelenségeket. Ez a tábla a Halley-üstökös Kr. e. 164-es megjelenését rögzíti.",
+            "picture": "babiloni-tabla"
+        },
+        {
+            "kind": "fact",
+            "title": "A templom",
+            "verse": "2,4",
+            "phrase": "főpapokat",
+            "body": "Heródes Kr. e. 20 körül kezdte újjáépíteni a jeruzsálemi templomot. A rómaiak Kr. u. 70-ben lerombolták.",
+            "picture": "masodik-templom"
+        },
+        {
+            "kind": "quotation",
+            "title": "Betlehem",
+            "verse": "2,6",
+            "phrase": "Te Betlehem, Júda földje",
+            "reference": "Mik 5,1",
+            "excerpt": "De te, (Betlehem) Efrata, bár a legkisebb vagy Júda nemzetségei között, mégis belőled születik majd nekem, aki uralkodni fog Izrael felett.",
+            "picture": "betlehem-1898"
+        },
+        {
+            "kind": "quotation",
+            "title": "A csillag",
+            "verse": "2,10",
+            "phrase": "A csillagot megpillantva",
+            "reference": "Szám 24,17",
+            "excerpt": "Csillag tűnik fel Jákob (törzséből), jogar sarjad Izraelből."
+        },
+        {
+            "kind": "quotation",
+            "title": "Királyok hódolata",
+            "verse": "2,11",
+            "phrase": "hódoltak neki",
+            "reference": "Zsolt 72,10-11"
+        },
+        {
+            "kind": "fact",
+            "title": "Tömjén",
+            "verse": "2,11",
+            "phrase": "tömjént",
+            "body": "A Boswellia-fák megszáradt gyantája Arábia déli részéről és Kelet-Afrikából. Füstölőnek használták.",
+            "reference": "Iz 60,6",
+            "excerpt": "Mind Sábából jönnek; aranyat és tömjént hoznak és az Úr dicsőségét zengik.",
+            "picture": "tomjen"
+        },
+        {
+            "kind": "fact",
+            "title": "Mirha",
+            "verse": "2,11",
+            "phrase": "mirhát",
+            "body": "A Commiphora-cserjék illatos gyantája. Gyógyszert és illatszert készítettek belőle, és a halottak balzsamozásához is használták.",
+            "reference": "Jn 19,39"
+        }
+    ]
+}

@@ -51,6 +51,8 @@
                                 {% else %}
                                     <span class="badge bg-secondary">Vázlat</span>
                                 {% endif %}
+                                {% if passage.is_illustrated %}<span class="badge bg-info">Képes</span>{% endif %}
+                                {% if not passage.is_famous %}<span class="badge bg-light text-dark">Olvasmány</span>{% endif %}
                             </td>
                             <td class="text-end text-nowrap">
                                 <a href="{{ route('editor.famousPassages.edit', passage) }}" class="btn btn-sm btn-outline-primary">

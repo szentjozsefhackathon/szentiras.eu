@@ -36,6 +36,7 @@ use SzentirasHu\Service\Reference\NumberingSchemeService;
 use SzentirasHu\Service\Editor\EditorService;
 use SzentirasHu\Service\Ai\CommentaryService;
 use SzentirasHu\Service\Cdn\CacheTagCollector;
+use SzentirasHu\Service\FamousPassage\PericopePageService;
 
 
 
@@ -79,7 +80,7 @@ class TextDisplayController extends Controller
      * @var \SzentirasHu\Service\Ai\CommentaryService
      */
     private $commentaryService;
-    function __construct(TranslationRepository $translationRepository, BookRepository $bookRepository, VerseRepository $verseRepository, ReadingPlanRepository $readingPlanRepository, ReferenceService $referenceService, TextService $textService, NumberingSchemeService $numberingSchemeService, CommentaryService $commentaryService, protected BookService $bookService, protected TranslationService $translationService, protected EditorService $editorService, protected ChapterRequestGuard $chapterRequestGuard, protected CacheTagCollector $cacheTagCollector)
+    function __construct(TranslationRepository $translationRepository, BookRepository $bookRepository, VerseRepository $verseRepository, ReadingPlanRepository $readingPlanRepository, ReferenceService $referenceService, TextService $textService, NumberingSchemeService $numberingSchemeService, CommentaryService $commentaryService, protected BookService $bookService, protected TranslationService $translationService, protected EditorService $editorService, protected ChapterRequestGuard $chapterRequestGuard, protected CacheTagCollector $cacheTagCollector, protected PericopePageService $pericopePageService)
     {
         $this->translationRepository = $translationRepository;
         $this->bookRepository = $bookRepository;
@@ -143,9 +144,29 @@ class TextDisplayController extends Controller
         );
     }
 
+    /**
+     * A link without a translation ("/Mt 2,13-18") opens the passage's picture page when it has
+     * one. Reading plans and links that ask for a special view keep the normal layout. The
+     * redirect is temporary, because the page can be unpublished.
+     */
     public function showReferenceText($reference)
     {
+        $passage = request()->hasAny(['fullContext', 'media', 'compare', 'scheme']) ? null : $this->picturePageOf($reference);
+        if ($passage !== null) {
+            return redirect()->route('famousPassages.show', $passage);
+        }
+
         return $this->showTranslatedReferenceText(null, $reference);
+    }
+
+    private function picturePageOf(string $reference): ?FamousPassage
+    {
+        $translation = $this->translationService->getDefaultTranslation();
+        try {
+            return $this->pericopePageService->findExact(CanonicalReference::fromString($reference, $translation->id), $translation);
+        } catch (ParsingException) {
+            return null;
+        }
     }
 
     public function showXrefText($translationAbbrev, $reference)
@@ -405,6 +426,7 @@ class TextDisplayController extends Controller
 
             $translations = $this->translationRepository->getAllOrderedByDenom();
             $pageHeading = $this->getChapterPageHeading($verseContainers);
+            $picturePage = $this->pericopePageService->findExact($canonicalRef, $translation);
 
             return View::make('textDisplay.verses')->with([
                 'fullChaptersIncluded' => $fullChaptersIncluded,
@@ -430,6 +452,10 @@ class TextDisplayController extends Controller
                 'pageHeading' => $pageHeading,
                 'bookIntroductionLink' => $this->bookIntroductionLink($verseContainers, $translation),
                 'famousPassages' => $this->famousPassagesIn($verseContainers, $translation),
+                'picturePage' => $picturePage,
+                'picturePageImage' => $picturePage === null ? null : $this->pericopePageService->sharePicture($picturePage),
+                'relatedPicturePages' => $this->pericopePageService->findOverlapping($verseContainers, $translation)
+                    ->reject(fn (FamousPassage $passage): bool => $passage->id === $picturePage?->id),
                 'teaser' => $this->buildMetaDescription($verseContainers, $translation),
                 'chapterLinks' => $chapterLinks,
                 'media' => $mediaVerses ?? [],
@@ -801,7 +827,7 @@ class TextDisplayController extends Controller
             $chapter = $this->numberingSchemeService->defaultChapterOf($usxCode, $chapter);
         }
 
-        return FamousPassage::query()->active()->inChapter($usxCode, $chapter)->get();
+        return FamousPassage::query()->active()->famous()->inChapter($usxCode, $chapter)->get();
     }
 
     /**

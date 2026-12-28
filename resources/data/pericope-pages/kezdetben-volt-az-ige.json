@@ -1,0 +1,99 @@
+{
+    "name": "Kezdetben volt az Ige",
+    "alternative_names": [
+        "János evangéliumának előszava"
+    ],
+    "reference": "Jn 1,1-18",
+    "occasion": "Karácsony utáni 2. vasárnap",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "papirusz-66",
+            "reference": "Jn 1,1",
+            "excerpt": "Kezdetben volt az Ige, az Ige Istennél volt, és Isten volt az Ige"
+        },
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "geertgen-ejszakai-jezus-szuletese",
+            "reference": "Jn 1,5"
+        },
+        {
+            "placement": "after",
+            "body": "János evangéliuma ugyanazokkal a görög szavakkal kezdődik, mint Mózes első könyvének ókori görög fordítása (en arkhé, „kezdetben”):",
+            "reference": "Ter 1,1-3"
+        },
+        {
+            "placement": "after",
+            "picture": "bosch-harmadik-nap",
+            "heading": "A teremtés harmadik napja",
+            "body": "Bosch az oltárkép becsukott szárnyaira a földet festette, ahogy a teremtés harmadik napján állt: növények már vannak rajta, állatok és emberek még nincsenek.\nA táblák tetején a 33. zsoltár egy mondata olvasható latinul:",
+            "reference": "Zsolt 33,9"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "János evangéliuma",
+            "body": "A legtöbb kutató szerint az 1. század végén, Kr. u. 90 és 110 között nyerte el mai formáját."
+        },
+        {
+            "kind": "fact",
+            "title": "Ige",
+            "verse": "1,1",
+            "phrase": "az Ige Istennél volt",
+            "body": "Görögül logosz: szó, beszéd, értelem.",
+            "reference": "Zsolt 33,6"
+        },
+        {
+            "kind": "fact",
+            "title": "Világosság",
+            "verse": "1,5",
+            "phrase": "A világosság világít",
+            "body": "Az ókorban az otthonokat olajjal töltött agyagmécsesek világították meg.",
+            "picture": "antik-mecsesek"
+        },
+        {
+            "kind": "fact",
+            "title": "Keresztelő János",
+            "verse": "1,6",
+            "phrase": "János",
+            "body": "Működéséről és kivégzéséről Josephus Flavius zsidó történetíró is beszámol.",
+            "source": "Josephus Flavius: A zsidók története, 18. könyv"
+        },
+        {
+            "kind": "fact",
+            "title": "Közöttünk élt",
+            "verse": "1,14",
+            "phrase": "közöttünk élt",
+            "body": "A görög szöveg szó szerint: „sátrat vert közöttünk”.",
+            "reference": "Sir 24,8",
+            "excerpt": "A sátradat Jákobban üsd fel, és az örökrészed Izraelben legyen.",
+            "picture": "beduin-satrak"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az Úr dicsősége",
+            "verse": "1,14",
+            "phrase": "Láttuk dicsőségét",
+            "reference": "Kiv 40,34"
+        },
+        {
+            "kind": "quotation",
+            "title": "Kegyelem és igazság",
+            "verse": "1,14",
+            "phrase": "kegyelem és igazság",
+            "reference": "Kiv 34,6",
+            "excerpt": "irgalmas és könyörülő Isten, hosszantűrő, gazdag kegyelemben és hűségben."
+        },
+        {
+            "kind": "quotation",
+            "title": "Istent nem látta senki",
+            "verse": "1,18",
+            "phrase": "nem látta soha senki",
+            "reference": "Kiv 33,20",
+            "excerpt": "De arcomat nem láthatod, mert nem láthat engem ember úgy, hogy életben maradjon."
+        }
+    ]
+}

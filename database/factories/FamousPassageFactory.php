@@ -45,4 +45,16 @@ class FamousPassageFactory extends Factory
             'is_active' => false,
         ]);
     }
+
+    /**
+     * A reading with a public picture page, not one of the famous passages.
+     */
+    public function pericope(): static
+    {
+        return $this->state([
+            'is_famous' => false,
+            'is_illustrated' => true,
+            'occasion' => 'Próbaünnep',
+        ]);
+    }
 }

@@ -1,0 +1,75 @@
+{
+    "name": "A pásztorok a jászolnál",
+    "alternative_names": [
+        "Jézus körülmetélése"
+    ],
+    "reference": "Lk 2,16-21",
+    "occasion": "Január 1., Szűz Mária, Isten anyja",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "la-tour-pasztorok",
+            "reference": "Lk 2,16"
+        },
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "la-tour-ujszulott",
+            "reference": "Lk 2,19"
+        },
+        {
+            "placement": "after",
+            "body": "Az ünnep olvasmánya, az ároni áldás Mózes negyedik könyvéből:",
+            "reference": "Szám 6,24-26"
+        },
+        {
+            "placement": "after",
+            "picture": "van-der-goes-pasztorok",
+            "heading": "Oltárkép egy firenzei kórháznak",
+            "body": "Az oltárképet Tommaso Portinari, a Medici-bank bruggei képviselője rendelte meg.\nA firenzei Santa Maria Nuova kórház templomába készült. A kórházat Portinari egyik őse alapította."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Lukács evangéliuma",
+            "body": "A legtöbb kutató szerint Kr. u. 80 és 90 között íródott. Ez a papirusz az egyik legrégebbi kézirata.",
+            "picture": "papirusz-75"
+        },
+        {
+            "kind": "quotation",
+            "title": "Dávid, a betlehemi pásztor",
+            "verse": "2,18",
+            "phrase": "pásztorok",
+            "reference": "1Sám 16,11",
+            "body": "Izáj Betlehemben a legkisebb fiáról, Dávidról:",
+            "excerpt": "A legkisebb nincs itt – válaszolta –, a nyájat őrzi.",
+            "picture": "pasztorlany-1920"
+        },
+        {
+            "kind": "quotation",
+            "title": "Mária emlékezete",
+            "verse": "2,19",
+            "phrase": "emlékezetébe véste",
+            "reference": "Lk 2,51",
+            "excerpt": "Szavait anyja mind megőrizte szívében."
+        },
+        {
+            "kind": "quotation",
+            "title": "A nyolcadik nap",
+            "verse": "2,21",
+            "phrase": "nyolc nap",
+            "reference": "Ter 17,12",
+            "excerpt": "A nyolcadik napon kell közületek minden férfinemhez tartozót körülmetélni minden nemzedéken át."
+        },
+        {
+            "kind": "fact",
+            "title": "A Jézus név",
+            "verse": "2,21",
+            "phrase": "Jézus nevet",
+            "body": "Héber alakja, a Jesúa a „megszabadít” jelentésű igéből származik. Jézus korában gyakori név volt a zsidók között.",
+            "reference": "Mt 1,21"
+        }
+    ]
+}
