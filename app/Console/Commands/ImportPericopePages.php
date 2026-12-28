@@ -93,6 +93,7 @@ class ImportPericopePages extends Command
         }
         if ($usxCodes !== []) {
             $this->chapterPageCache->purge($usxCodes);
+            $this->call('cdn:purge');
         }
 
         return $failed ? self::FAILURE : self::SUCCESS;

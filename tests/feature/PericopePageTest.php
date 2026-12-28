@@ -138,14 +138,48 @@ class PericopePageTest extends FastDatabaseTestCase
             ->assertSee('<meta property="og:image" content="'.$passage->scenes()->first()->picture->url('share').'">', false);
     }
 
-    public function test_overlapping_text_links_to_the_picture_page_without_redirecting(): void
+    public function test_a_chapter_shows_the_picture_page_at_the_first_verse_of_the_passage(): void
+    {
+        $picture = $this->createPericope(['reference' => 'Ter 2,4', 'is_famous' => true])->scenes()->first()->picture;
+        $strip = '<a href="'.route('famousPassages.show', 'pihenes').'" class="picture-banner picture-banner-small">';
+
+        $this->get('/TESTTRANS/Ter2')
+            ->assertOk()
+            ->assertSeeInOrder(['A pihenés (Ter 2,4): képekkel és háttérrel</a>', '<sup>3</sup>', $strip, $picture->url('small'), '<sup>4</sup>'], false)
+            ->assertDontSee('Próbaünnep')
+            ->assertDontSee('magyarázat és fordítások</a>', false);
+        $this->get('/TESTTRANS/Ter50')->assertOk()->assertDontSee('picture-banner', false);
+    }
+
+    public function test_part_of_the_passage_leads_to_the_picture_page_without_redirecting(): void
     {
         $this->createPericope();
-        $link = 'A pihenés (Ter 2,3-4): képekkel és háttérrel</a>';
 
-        $this->get('/Ter 2,3')->assertOk()->assertSee($link, false)->assertDontSee('class="btn btn-primary"><i class="bi bi-image"></i>', false);
-        $this->get('/TESTTRANS/Ter2')->assertOk()->assertSee($link, false);
-        $this->get('/TESTTRANS/Ter50')->assertOk()->assertDontSee($link, false);
+        $this->get('/Ter 2,3')
+            ->assertOk()
+            ->assertSeeInOrder(['class="picture-banner picture-banner-small"', '<sup>3</sup>'], false)
+            ->assertDontSee('A pihenés (Ter 2,3-4): képekkel és háttérrel</a>', false)
+            ->assertDontSee('class="btn btn-primary"><i class="bi bi-image"></i>', false);
+    }
+
+    public function test_a_days_readings_show_the_large_picture_above_the_reading_it_belongs_to(): void
+    {
+        $this->createPericope();
+
+        $this->get('/TESTTRANS/Ter50,9;Ter2,3-4')
+            ->assertOk()
+            ->assertSeeInOrder(['A pihenés (Ter 2,3-4): képekkel és háttérrel</a>', '<sup>9</sup>', 'class="picture-banner">', 'Próbaünnep', '<sup>3</sup>'], false)
+            ->assertDontSee('picture-banner-small', false);
+    }
+
+    public function test_comparison_of_translations_lists_the_picture_page_above_the_text(): void
+    {
+        $this->createPericope();
+
+        $this->get('/TESTTRANS/Ter2?compare=TESTTRANS2')
+            ->assertOk()
+            ->assertSee('A pihenés (Ter 2,3-4): képekkel és háttérrel</a>', false)
+            ->assertDontSee('picture-banner', false);
     }
 
     public function test_draft_changes_nothing_for_visitors(): void
@@ -230,7 +264,7 @@ class PericopePageTest extends FastDatabaseTestCase
 
     public function test_home_page_offers_the_picture_page_of_todays_reading(): void
     {
-        $this->createPericope();
+        $picture = $this->createPericope()->scenes()->first()->picture;
         DailyReading::query()->create([
             'date' => Carbon::today()->toDateString(),
             'celebration_name' => 'Próbaünnep',
@@ -241,8 +275,25 @@ class PericopePageTest extends FastDatabaseTestCase
 
         $this->get('/')
             ->assertOk()
-            ->assertSee('Ter 2,3-4, képekkel és háttérrel')
-            ->assertSee('href="'.route('famousPassages.show', 'pihenes').'"', false);
+            ->assertSee('href="'.route('famousPassages.show', 'pihenes').'" class="picture-banner"', false)
+            ->assertSeeInOrder([$picture->url('small'), 'Ter 2,3-4, képekkel és háttérrel', 'Mai olvasmányok', 'Próbaünnep', 'pl. 1Kor13,1-13'], false)
+            ->assertDontSee('Csendélet Bibliával');
+    }
+
+    public function test_home_page_shows_only_the_daily_readings_when_they_have_no_picture_page(): void
+    {
+        DailyReading::query()->create([
+            'date' => Carbon::today()->toDateString(),
+            'celebration_name' => 'Próbaünnep',
+            'processed_refs' => ['Ter2,3-4'],
+            'raw_parts' => [],
+            'status' => DailyReading::STATUS_FETCHED,
+        ]);
+
+        $this->get('/')
+            ->assertOk()
+            ->assertDontSee('picture-banner', false)
+            ->assertSeeInOrder(['Mai olvasmányok', 'Próbaünnep', 'pl. 1Kor13,1-13', 'Csendélet Bibliával']);
     }
 
     public function test_picture_files_are_served_without_cookies_and_can_be_cached(): void

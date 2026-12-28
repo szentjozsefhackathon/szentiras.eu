@@ -89,22 +89,43 @@ class PericopePageService
      */
     public function findOverlapping(array $verseContainers, Translation $translation): Collection
     {
+        $passages = [];
+        foreach ($this->pagesByFirstVerse($verseContainers, $translation) as $pagesByVerse) {
+            array_push($passages, ...array_merge(...array_values($pagesByVerse)));
+        }
+
+        return collect($passages);
+    }
+
+    /**
+     * The same, at the first displayed verse of each passage: container index, then the "gepi" id of the verse.
+     *
+     * @param VerseContainer[] $verseContainers
+     * @return array<int, array<string, list<FamousPassage>>>
+     */
+    public function pagesByFirstVerse(array $verseContainers, Translation $translation): array
+    {
+        $passages = $this->illustratedPassages();
         $vulgate = $this->numberingSchemeService->usesVulgataNumbering($translation->abbrev);
-        $verses = [];
-        foreach ($verseContainers as $verseContainer) {
+        $pages = [];
+        foreach (array_values($verseContainers) as $index => $verseContainer) {
             $usxCode = $verseContainer->book->usx_code;
+            if (! $passages->contains('usx_code', $usxCode)) {
+                continue;
+            }
             foreach ($verseContainer->getParsedVerses() as $verse) {
                 $chapter = (int) $verse->chapter;
-                $verses[$usxCode][] = [
-                    $vulgate ? $this->numberingSchemeService->defaultChapterOf($usxCode, $chapter) : $chapter,
-                    (int) $verse->numv,
-                ];
+                $defaultChapter = $vulgate ? $this->numberingSchemeService->defaultChapterOf($usxCode, $chapter) : $chapter;
+                [$starting, $passages] = $passages->partition(
+                    fn (FamousPassage $passage): bool => $passage->usx_code === $usxCode && $this->covers($passage, $defaultChapter, (int) $verse->numv)
+                );
+                if ($starting->isNotEmpty()) {
+                    $pages[$index][(string) $verse->gepi] = $starting->values()->all();
+                }
             }
         }
 
-        return $this->illustratedPassages()
-            ->filter(fn (FamousPassage $passage): bool => $this->coversAny($passage, $verses[$passage->usx_code] ?? []))
-            ->values();
+        return $pages;
     }
 
     /**
@@ -220,7 +241,7 @@ class PericopePageService
             $other->loadMissing('notes.picture');
             foreach ($other->notes as $note) {
                 if ($note->verse === null || in_array($this->noteKey($note), $taken, true)
-                    || ! $this->coversAny($passage, [[(int) $note->chapter, $note->verse]])) {
+                    || ! $this->covers($passage, (int) $note->chapter, $note->verse)) {
                     continue;
                 }
                 $notes->push($note);
@@ -396,22 +417,16 @@ class PericopePageService
         return $opening + $closing === 0 ? "„{$text}”" : $text;
     }
 
-    /**
-     * @param list<array{0: int, 1: int}> $verses chapter and verse, in the default numbering
-     */
-    private function coversAny(FamousPassage $passage, array $verses): bool
+    private function covers(FamousPassage $passage, int $chapter, int $verse): bool
     {
-        if ($verses === []) {
+        if ($chapter < $passage->chapter_from || $chapter > $passage->chapter_to) {
             return false;
         }
-        $reference = $this->famousPassageService->parseDefault($passage->reference);
         /** @var list<ChapterRange> $chapterRanges */
-        $chapterRanges = $reference->bookRefs[0]->chapterRanges ?? [];
-        foreach ($verses as [$chapter, $verse]) {
-            foreach ($chapterRanges as $chapterRange) {
-                if ($chapterRange->hasVerse($chapter, $verse)) {
-                    return true;
-                }
+        $chapterRanges = $this->famousPassageService->parseDefault($passage->reference)->bookRefs[0]->chapterRanges ?? [];
+        foreach ($chapterRanges as $chapterRange) {
+            if ($chapterRange->hasVerse($chapter, $verse)) {
+                return true;
             }
         }
 

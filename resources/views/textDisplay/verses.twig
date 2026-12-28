@@ -85,7 +85,7 @@
     {% if picturePage %}
         <p class="mb-2"><a href="{{ route('famousPassages.show', picturePage) }}" class="btn btn-primary"><i class="bi bi-image"></i> Képekkel és háttérrel</a></p>
     {% endif %}
-    {% for relatedPicturePage in relatedPicturePages ?? [] %}
+    {% for relatedPicturePage in picturePagesBelow %}
         <p class="small mb-2"><a href="{{ route('famousPassages.show', relatedPicturePage) }}"><i class="bi bi-image"></i> {{ relatedPicturePage.name }} ({{ relatedPicturePage.reference }}): képekkel és háttérrel</a></p>
     {% endfor %}
     {% for famousPassage in famousPassages ?? [] %}
