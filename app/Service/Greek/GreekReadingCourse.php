@@ -156,7 +156,7 @@ class GreekReadingCourse
                 'words' => ['theos'],
                 'notes' => [
                     'Ismerős lehet innen: teológia.',
-                    'A θ eredetileg hehezetes t volt, ezért írjuk th-nak. Ma többnyire egyszerű t-nek ejtjük, mint a Tóth névben.',
+                    'A θ hehezetes t: a t után egy kis h is hallatszik.',
                     'A három közül kettőnek más a vége. Erre hamarosan visszatérünk.',
                 ],
                 'letters' => [
