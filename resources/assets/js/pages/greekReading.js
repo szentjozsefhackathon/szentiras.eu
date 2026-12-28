@@ -190,11 +190,13 @@ function pickWord(word) {
 
 function showCurrentQuestion() {
     const { step, questions, position } = questioning;
+    const isFinished = position === questions.length;
+    /* Only the last answer stays above the current question, so that the passage remains in reach on a phone. */
     questions.forEach((question, index) => {
-        question.hidden = index > position;
+        question.hidden = !isFinished && (index > position || index < position - 1);
         question.querySelector('.greekReadingAnswer').hidden = index >= position;
     });
-    if (position < questions.length) {
+    if (!isFinished) {
         return;
     }
     step.querySelector('.greekReadingGiveUp').hidden = true;
