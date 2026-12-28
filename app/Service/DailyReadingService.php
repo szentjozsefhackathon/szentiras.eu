@@ -150,6 +150,7 @@ class DailyReadingService
     /**
      * Clean a raw reference string from the API:
      * - Takes the first option before " vagy:" / " vagy " (alternatives)
+     * - Replaces the commas between the verses of a psalm with "."
      * - Replaces " és " with "." (verse list separator)
      * - Strips surrounding whitespace
      */
@@ -159,10 +160,40 @@ class DailyReadingService
         $ref = preg_replace('/ vagy:.*$/iu', '', $ref) ?? $ref;
         $ref = preg_replace('/ vagy .*$/iu', '', $ref) ?? $ref;
 
+        $ref = $this->fixPsalmVerseSeparators($ref);
+
         // Replace "és" (and) between verse numbers with "."
         $ref = preg_replace('/ és /iu', '.', $ref) ?? $ref;
 
         return trim($ref);
+    }
+
+    /**
+     * The source sometimes separates the verses of a psalm with a comma: "Zsolt 32,1-2.4-5,18-19".
+     * That would be read as a range up to chapter 5, but a responsorial psalm never runs over into
+     * the next psalm, so every comma after the first one is a verse separator. The exception is
+     * another psalm after "és": "Zsolt 36,39a és 102,8". Its number is not smaller than that of the
+     * first psalm, unlike the verse in "Zsolt 8,2a és 5,6-7".
+     */
+    private function fixPsalmVerseSeparators(string $ref): string
+    {
+        return preg_replace_callback(
+            '/(Zsolt\s*(\d+)\s*,)([^;]*)/u',
+            function (array $psalm): string {
+                $verses = preg_replace_callback(
+                    '/( és\s+)?(\d+)([a-z]*)\s*,(?=\s*\d)/iu',
+                    function (array $match) use ($psalm): string {
+                        $startsAnotherPsalm = $match[1] !== '' && $match[3] === '' && (int) $match[2] >= (int) $psalm[2];
+
+                        return $startsAnotherPsalm ? $match[0] : $match[1].$match[2].$match[3].'.';
+                    },
+                    $psalm[3],
+                );
+
+                return $psalm[1].($verses ?? $psalm[3]);
+            },
+            $ref,
+        ) ?? $ref;
     }
 
     /**

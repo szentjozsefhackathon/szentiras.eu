@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Queue;
+use PHPUnit\Framework\Attributes\DataProvider;
 use SzentirasHu\Jobs\FetchDailyReadingJob;
 use SzentirasHu\Jobs\QueueDailyReadingCommentariesJob;
 use SzentirasHu\Models\DailyReading;
@@ -143,6 +144,41 @@ class FetchDailyReadingTest extends TestCase
         $service = app(DailyReadingService::class);
 
         $this->assertEquals('Zsolt 102,1-2.3-4', $service->cleanRef('Zsolt 102,1-2 és 3-4'));
+    }
+
+    #[DataProvider('psalmsWithCommasBetweenVerses')]
+    public function test_clean_ref_fixes_commas_between_psalm_verses(string $ref, string $expected): void
+    {
+        /** @var DailyReadingService $service */
+        $service = app(DailyReadingService::class);
+
+        $this->assertEquals($expected, $service->cleanRef($ref));
+    }
+
+    /**
+     * @return array<string, array{0: string, 1: string}>
+     */
+    public static function psalmsWithCommasBetweenVerses(): array
+    {
+        return [
+            'one comma' => ['Zsolt 32,1-2.4-5,18-19', 'Zsolt 32,1-2.4-5.18-19'],
+            'several commas and és' => ['Zsolt 88,2-3,4-5,27 és 29', 'Zsolt 88,2-3.4-5.27.29'],
+            'after a verse part' => ['Zsolt 17,2-3a,3bc-4.5-6.7', 'Zsolt 17,2-3a.3bc-4.5-6.7'],
+            'verse after és' => ['Zsolt 8,2a és 5,6-7.8-9', 'Zsolt 8,2a.5.6-7.8-9'],
+            'another psalm after és' => ['Zsolt 36,39a és 102,8', 'Zsolt 36,39a.102,8'],
+            'the same psalm after és' => ['Zsolt 22,1 és 22,1-3', 'Zsolt 22,1.22,1-3'],
+            'another psalm after a semicolon' => ['Zsolt 41,2,3;42,3.4', 'Zsolt 41,2.3;42,3.4'],
+            'correct psalm' => ['Zsolt 123,2-5.7-8', 'Zsolt 123,2-5.7-8'],
+            'other books may cross chapters' => ['1Jn 1,5-2,2', '1Jn 1,5-2,2'],
+        ];
+    }
+
+    public function test_psalm_with_commas_keeps_all_its_verses_when_converted(): void
+    {
+        /** @var DailyReadingService $service */
+        $service = app(DailyReadingService::class);
+
+        $this->assertEquals('Zsolt33,1-2.4-5.18-19', $service->convertRef($service->cleanRef('Zsolt 32,1-2.4-5,18-19')));
     }
 
     // -------------------------------------------------------------------------
