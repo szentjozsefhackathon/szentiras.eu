@@ -1,0 +1,4 @@
+{# Painting behind a home page card. Parameters: file, width, height, eager #}
+<div class="home-card-picture">
+    <img src="{{ vite_asset('resources/assets/img/home/' ~ file ~ '.webp') }}" width="{{ width }}" height="{{ height }}" alt="" decoding="async"{{ eager|default(false) ? ' fetchpriority="high"' : ' loading="lazy"' }}>
+</div>

@@ -37,7 +37,9 @@ class HomeController extends Controller
             'todayDailyReading' => $todayReading,
             'todayPicturePages' => collect($todayReading->processed_refs ?? [])
                 ->map(fn (string $reference): ?FamousPassage => $this->pericopePageService->findByReference($reference))
-                ->filter(),
+                ->filter()
+                ->map(fn (FamousPassage $passage): array => ['passage' => $passage, 'picture' => $this->pericopePageService->sharePicture($passage)])
+                ->values(),
             'famousPassages' => FamousPassage::query()->active()->famous()->get(['id', 'slug', 'name', 'alternative_names', 'reference']),
         ]);
     }

@@ -1,281 +1,46 @@
-<div class="card h-100 border-0" style="background-color: #f8f7f4;">
-    <div class="card-body">
-        <div class="d-flex align-items-center mb-3 justify-content-center">
-            <i class="bi-heart-pulse display-6 me-3" style="color: #b08d6a;"></i>
-            <div>
-                <h5 class="card-title mb-1" style="color: #4a5568;">Zsoltárok</h5>                
-            </div>
+<section class="home-card home-card-psalms" aria-labelledby="psalms-heading">
+    {% include 'homeCardPicture' with { file: 'zsoltarok', width: 800, height: 999 } only %}
+    <div class="home-card-body">
+        <h2 id="psalms-heading">Zsoltárok</h2>
+        <div class="input-group">
+            <input type="number" class="form-control" id="psalmNumberInput" placeholder="1-150" min="1" max="150" aria-label="A zsoltár száma">
+            <button class="home-button" id="goToPsalmButton" type="button"><i class="bi-arrow-right"></i> Ugrás</button>
         </div>
 
-        <div class="mb-4 pt-3 border-top" style="border-color: #e8e3dd !important;">
-            <div class="input-group input-group-sm">
-                <input type="number" class="form-control" id="psalmNumberInput" placeholder="1-150" min="1" max="150" style="border-color: #d4cfc9; background-color: #fdfcfb;">
-                <button class="btn" id="goToPsalmButton" type="button" style="color: #fff; background-color: #b08d6a; border-color: #b08d6a;">
-                    <i class="bi-arrow-right"></i> Ugrás
-                </button>
-            </div>
+        <div class="home-psalm-categories" id="psalmCategories">
+            {% for category in [
+                { key: 'fear', name: 'Amikor félek', count: '6 zsoltár' },
+                { key: 'repentance', name: 'Bűnbánat', count: '6 zsoltár' },
+                { key: 'gratitude', name: 'Hála', count: '7 zsoltár' },
+                { key: 'trust', name: 'Bizalom', count: '5 zsoltár' },
+                { key: 'praise', name: 'Dicsőítés', count: '8 zsoltár' },
+                { key: 'suffering', name: 'Szenvedés', count: '6 zsoltár' },
+                { key: 'guidance', name: 'Útmutatás', count: '7 zsoltár' },
+                { key: 'evening', name: 'Esti imák', count: '6 zsoltár' },
+            ] %}
+                <button type="button" class="home-button category-btn" data-category="{{ category.key }}"><span><strong>{{ category.name }}</strong> <small>{{ category.count }}</small></span></button>
+            {% endfor %}
         </div>
 
-        <!-- Category Selection - Mobile Optimized -->
-        <div class="mb-4">
-            <div class="row g-2" id="psalmCategories">
-                <!-- Category 1: Fear/Anxiety -->
-<div class="col-6 col-xl-4">
-                    <button class="btn w-100 h-100 py-3 category-btn" data-category="fear" style="color: #5a7a6a; border-color: #a8c4b4; background-color: #f0f5f2;">
-                        <div class="d-flex flex-column align-items-center">
-                            <span class="fs-4 mb-1">🌿</span>
-                            <span class="fw-semibold">Amikor félek</span>
-                            <small class="mt-1" style="color: #8aaa9a;">6 zsoltár</small>
-                        </div>
-                    </button>
-                </div>
-                
-                <!-- Category 2: Repentance -->
-<div class="col-6 col-xl-4">
-                    <button class="btn w-100 h-100 py-3 category-btn" data-category="repentance" style="color: #6b6080; border-color: #b8aed0; background-color: #f3f1f8;">
-                        <div class="d-flex flex-column align-items-center">
-                            <span class="fs-4 mb-1">🙏</span>
-                            <span class="fw-semibold">Bűnbánat</span>
-                            <small class="mt-1" style="color: #9b90b0;">6 zsoltár</small>
-                        </div>
-                    </button>
-                </div>
-                
-                <!-- Category 3: Gratitude -->
-<div class="col-6 col-xl-4">
-                    <button class="btn w-100 h-100 py-3 category-btn" data-category="gratitude" style="color: #7a6a50; border-color: #c8b898; background-color: #f7f4ef;">
-                        <div class="d-flex flex-column align-items-center">
-                            <span class="fs-4 mb-1">🌅</span>
-                            <span class="fw-semibold">Hála</span>
-                            <small class="mt-1" style="color: #aa9878;">7 zsoltár</small>
-                        </div>
-                    </button>
-                </div>
-                
-                <!-- Category 4: Trust/Strength -->
-<div class="col-6 col-xl-4">
-                    <button class="btn w-100 h-100 py-3 category-btn" data-category="trust" style="color: #4a6880; border-color: #98b8d0; background-color: #f0f4f8;">
-                        <div class="d-flex flex-column align-items-center">
-                            <span class="fs-4 mb-1">🛡</span>
-                            <span class="fw-semibold">Bizalom</span>
-                            <small class="mt-1" style="color: #7a98b0;">5 zsoltár</small>
-                        </div>
-                    </button>
-                </div>
-                
-                <!-- Category 5: Praise -->
-<div class="col-6 col-xl-4">
-                    <button class="btn w-100 h-100 py-3 category-btn" data-category="praise" style="color: #806050; border-color: #d0b0a0; background-color: #f8f2ef;">
-                        <div class="d-flex flex-column align-items-center">
-                            <span class="fs-4 mb-1">👑</span>
-                            <span class="fw-semibold">Dicsőítés</span>
-                            <small class="mt-1" style="color: #b09080;">8 zsoltár</small>
-                        </div>
-                    </button>
-                </div>
-                
-                <!-- Category 6: Suffering -->
-<div class="col-6 col-xl-4">
-                    <button class="btn w-100 h-100 py-3 category-btn" data-category="suffering" style="color: #606878; border-color: #b0b8c8; background-color: #f2f3f6;">
-                        <div class="d-flex flex-column align-items-center">
-                            <span class="fs-4 mb-1">😢</span>
-                            <span class="fw-semibold">Szenvedés</span>
-                            <small class="mt-1" style="color: #9098a8;">6 zsoltár</small>
-                        </div>
-                    </button>
-                </div>
-                
-                <!-- Category 7: Guidance -->
-<div class="col-6 col-xl-4">
-                    <button class="btn w-100 h-100 py-3 category-btn" data-category="guidance" style="color: #5a6870; border-color: #a8b8c0; background-color: #f0f4f5;">
-                        <div class="d-flex flex-column align-items-center">
-                            <span class="fs-4 mb-1">🧭</span>
-                            <span class="fw-semibold">Útmutatás</span>
-                            <small class="mt-1" style="color: #8a98a0;">7 zsoltár</small>
-                        </div>
-                    </button>
-                </div>
-                
-                <!-- Category 8: Evening/Travel -->
-<div class="col-6 col-xl-4">
-                    <button class="btn w-100 h-100 py-3 category-btn" data-category="evening" style="color: #504858; border-color: #a898b0; background-color: #f3f1f5;">
-                        <div class="d-flex flex-column align-items-center">
-                            <span class="fs-4 mb-1">🏔</span>
-                            <span class="fw-semibold">Esti imák</span>
-                            <small class="mt-1" style="color: #807888;">6 zsoltár</small>
-                        </div>
-                    </button>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Selected Category Psalms (Initially hidden) -->
         <div id="psalmsContainer" class="d-none">
-            <div class="d-flex justify-content-between align-items-center mb-3">
-                <h6 class="mb-0" id="categoryTitle">Kiválasztott kategória</h6>
-                <button class="btn btn-sm" id="backToCategories" style="color: #6b6560; border-color: #d4cfc9; background-color: #ede9e4;">
-                    <i class="bi-arrow-left me-1"></i> Vissza
-                </button>
+            <div class="home-psalms-heading">
+                <h3 id="categoryTitle">Kiválasztott kategória</h3>
+                <button type="button" class="home-button" id="backToCategories"><i class="bi-arrow-left" aria-hidden="true"></i> Vissza</button>
             </div>
-            
-            <div class="row g-2" id="psalmsGrid">
-                <!-- Psalms will be dynamically loaded here -->
-            </div>
+            <div class="home-psalms" id="psalmsGrid"></div>
         </div>
-            <div class="mt-3">
-                <div class="d-grid gap-2">
-                    <a href="{{ defaultTranslationPath }}/Zsolt1" class="btn" style="color: #fff; background-color: #8b8fa8; border-color: #8b8fa8;">
-                        <i class="bi-play-circle me-1"></i>Olvasás
-                    </a>
-                </div>
-            </div>
 
+        <a href="{{ defaultTranslationPath }}/Zsolt1" class="home-button home-button-main"><i class="bi-play-circle" aria-hidden="true"></i> Olvasás</a>
+        <p class="home-card-credit">Gerard van Honthorst: Hárfázó Dávid király, 1622</p>
     </div>
-
-</div>
-
-<style>
-@keyframes fadeOut {
-    from {
-        opacity: 1;
-        transform: translateY(0);
-    }
-    to {
-        opacity: 0;
-        transform: translateY(10px);
-    }
-}
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(-10px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@keyframes slideOutLeft {
-    from {
-        opacity: 1;
-        transform: translateX(0);
-    }
-    to {
-        opacity: 0;
-        transform: translateX(-20px);
-    }
-}
-
-@keyframes slideInRight {
-    from {
-        opacity: 0;
-        transform: translateX(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateX(0);
-    }
-}
-
-.category-btn {
-    transition: all 0.2s ease;
-    min-height: 85px;
-    border-width: 1px;
-    border-radius: 12px;
-    font-size: 0.9rem;
-}
-.category-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-    filter: brightness(0.97);
-}
-.category-btn.active {
-    border-width: 2px;
-    font-weight: bold;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-}
-
-#psalmCategories.fade-out {
-    animation: slideOutLeft 0.4s ease forwards;
-}
-
-#psalmsContainer.fade-in {
-    animation: slideInRight 0.4s ease forwards;
-}
-
-#psalmsContainer.fade-out {
-    animation: slideOutLeft 0.4s ease forwards;
-}
-
-#psalmCategories.fade-in {
-    animation: slideInRight 0.4s ease forwards;
-}
-
-.psalm-btn {
-    padding: 0.75rem 0.5rem;
-    text-align: center;
-    border-radius: 10px;
-    border: 1px solid #e8e3dd;
-    background-color: #fdfcfb;
-    transition: all 0.2s ease;
-}
-.psalm-btn:hover {
-    background-color: #f0ede8;
-    border-color: #c8c4be;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.06);
-}
-.psalm-motto {
-    font-size: 0.75rem;
-    line-height: 1.2;
-    color: #718096;
-    margin-top: 0.25rem;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-    font-style: italic;
-}
-#categoryTitle {
-    font-weight: 600;
-    color: #4a5568;
-    padding: 0.5rem 0;
-    border-bottom: 2px solid #e8e3dd;
-}
-@media (max-width: 768px) {
-    .category-btn {
-        min-height: 85px;
-        padding: 0.5rem 0.25rem !important;
-        border-radius: 10px;
-    }
-    .category-btn .fs-4 {
-        font-size: 1.25rem !important;
-        margin-bottom: 0.25rem !important;
-    }
-    .category-btn .fw-semibold {
-        font-size: 0.8rem;
-        line-height: 1.1;
-    }
-    .category-btn small {
-        font-size: 0.7rem;
-    }
-    .psalm-btn {
-        padding: 0.5rem 0.25rem;
-    }
-    .psalm-motto {
-        font-size: 0.7rem;
-    }
-}
-</style>
+</section>
 
 <script>
 document.addEventListener('DOMContentLoaded', function() {
     // Psalm data by category
     const psalmData = {
         fear: {
-            title: "🌿 Amikor félek vagy szorongok",
+            title: "Amikor félek vagy szorongok",
             psalms: [
                 { number: 23, motto: "Az Úr pásztorként vezet a legsötétebb völgyben is." },
                 { number: 27, motto: "Nem kell félnem, mert az Úr az erősségem." },
@@ -286,7 +51,7 @@ document.addEventListener('DOMContentLoaded', function() {
             ]
         },
         repentance: {
-            title: "🙏 Amikor bűnbánatra van szükségem",
+            title: "Amikor bűnbánatra van szükségem",
             psalms: [
                 { number: 6, motto: "A szenvedő ember irgalomért kiált." },
                 { number: 32, motto: "Boldog, akinek bűne megbocsáttatott." },
@@ -297,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function() {
             ]
         },
         gratitude: {
-            title: "🌅 Amikor hálás vagyok",
+            title: "Amikor hálás vagyok",
             psalms: [
                 { number: 30, motto: "A sírás örömre fordul." },
                 { number: 34, motto: "Áldom az Urat minden időben." },
@@ -309,7 +74,7 @@ document.addEventListener('DOMContentLoaded', function() {
             ]
         },
         trust: {
-            title: "🛡 Amikor bizalomra és megerősítésre vágyom",
+            title: "Amikor bizalomra és megerősítésre vágyom",
             psalms: [
                 { number: 16, motto: "Isten az örökségem és biztos részem." },
                 { number: 62, motto: "Lelkem csendben Istenre vár." },
@@ -319,7 +84,7 @@ document.addEventListener('DOMContentLoaded', function() {
             ]
         },
         praise: {
-            title: "👑 Amikor dicsőíteni szeretném Istent",
+            title: "Amikor dicsőíteni szeretném Istent",
             psalms: [
                 { number: 8, motto: "Mily felséges az Úr neve az egész földön!" },
                 { number: 19, motto: "Az egek hirdetik Isten dicsőségét." },
@@ -332,7 +97,7 @@ document.addEventListener('DOMContentLoaded', function() {
             ]
         },
         suffering: {
-            title: "😢 Amikor szenvedek vagy nem értem, mi történik",
+            title: "Amikor szenvedek vagy nem értem, mi történik",
             psalms: [
                 { number: 3, motto: "Sok ellenség közt is Istenhez kiáltok." },
                 { number: 13, motto: "Meddig feledkezel meg rólam, Uram?" },
@@ -343,7 +108,7 @@ document.addEventListener('DOMContentLoaded', function() {
             ]
         },
         guidance: {
-            title: "🧭 Amikor útmutatást és bölcsességet keresek",
+            title: "Amikor útmutatást és bölcsességet keresek",
             psalms: [
                 { number: 1, motto: "Az boldog, aki Isten útján jár." },
                 { number: 25, motto: "Taníts meg utaidra, Uram!" },
@@ -355,7 +120,7 @@ document.addEventListener('DOMContentLoaded', function() {
             ]
         },
         evening: {
-            title: "🏔 Esti, utazó és zarándok imák",
+            title: "Esti, utazó és zarándok imák",
             psalms: [
                 { number: 4, motto: "Békességben fekszem le, mert az Úr vigyáz rám." },
                 { number: 23, motto: "Az Úr vezet egész életemen át." },
@@ -458,18 +223,12 @@ document.addEventListener('DOMContentLoaded', function() {
         // Add psalm buttons
         data.psalms.forEach(psalm => {
             const col = document.createElement('div');
-            col.className = 'col-6 ';
             
             const button = document.createElement('a');
             button.href = `/Zsolt${psalm.number}`;
-            button.className = 'btn w-100 h-100 psalm-btn d-flex flex-column justify-content-center';
-            button.innerHTML = `
-                <span class="d-flex flex-row align-items-start mb-1 w-100">
-                    <span class="fs-6 fw-bold me-2 flex-shrink-0" style="min-width:1.8em; color: #8b8fa8;">${psalm.number}</span>
-                    <span class="psalm-motto text-wrap flex-grow-1" style="white-space:normal;-webkit-line-clamp:unset;overflow:visible;">${psalm.motto}</span>
-                </span>
-            `;
-            
+            button.className = 'home-button';
+            button.innerHTML = `<strong>${psalm.number}</strong> <small>${psalm.motto}</small>`;
+
             col.appendChild(button);
             psalmsGrid.appendChild(col);
         });

@@ -118,7 +118,7 @@ class FamousPassagePageTest extends FastDatabaseTestCase
         $this->get('/')
             ->assertOk()
             ->assertSee('Nevezetes szentírási szakaszok</h2>', false)
-            ->assertSee('<a href="'.route('famousPassages.show', 'a-hetedik-nap').'" style="color: #4a5568;">A hetedik nap – Isten megpihen</a> <span class="text-muted">(Ter 2)</span>', false)
+            ->assertSee('<a href="'.route('famousPassages.show', 'a-hetedik-nap').'">A hetedik nap – Isten megpihen</a> <span>Ter 2</span>', false)
             ->assertDontSee('Piszkozat szakasz');
     }
 

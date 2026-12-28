@@ -1,147 +1,76 @@
 {% extends "layout" %}
 
+{% block extraHead %}
+    {{ vite('resources/assets/css/home.css')|raw }}
+{% endblock %}
+
 {% block pageHeader %}
-    <div class="page-header">
-        <h1>Szentírás.eu <span class="hidden-xs hidden-sm sitesubtitle">A legkorszerűbb és legsokoldalúbb online Biblia.</span></h1>
+    <div class="page-header home-header">
+        <h1>Szentírás.eu <span class="sitesubtitle">A legsokoldalúbb online Biblia</span></h1>
     </div>
 {%  endblock %}
 
 {% block content %}
-    <div class="container-fluid px-0">
-        <div class="row g-3 mb-2">
+    <div class="home">
+        <div class="row g-3 mb-3">
             <div class="col-12 col-lg-6">
                 {% include 'readTile' %}
             </div>
-            
             <div class="col-12 col-lg-6">
                 {% include 'searchTile' %}
             </div>
         </div>
 
-        <div class="row g-3 mb-2">
- 
-            <!-- New Testament tile (1 wide) -->
-            <div class="col-12 col-md-6 col-lg-3">
+        <div class="row g-3 mb-3 home-row">
+            <div class="col-12 col-md-6 col-xl-3">
                 {% include 'newTestamentTile' %}
             </div>
-            
-            <!-- Old Testament tile (1 wide) -->
-            <div class="col-12 col-md-6 col-lg-3">
+            <div class="col-12 col-md-6 col-xl-3">
                 {% include 'oldTestamentTile' %}
             </div>
-            
-            <!-- Psalms tile (1 wide) -->
-            <div class="col-12 col-md-6 col-lg-3">
+            <div class="col-12 col-md-6 col-xl-3">
                 {% include 'psalmsTile' %}
             </div>
-
-            <!-- Translation select tile (1 wide) -->
-            <div class="col-12 col-md-6 col-lg-3">
+            <div class="col-12 col-md-6 col-xl-3">
                 {% include 'translationTile' with { cathBibles: cathBibles, otherBibles: otherBibles } %}
             </div>
         </div>
 
-        <!-- Additional tiles section (for future expansion) -->
-        <div class="row g-3">
-            <div class="col-12">
-                <div class="card border-0" style="background-color: #f8f7f4;">
-                    <div class="card-header border-0" style="background-color: #f0ede8; color: #6b6560;">
-                        <i class="bi-grid-3x3-gap me-2"></i>
-                        További lehetőségek
-                    </div>
-                    <div class="card-body py-2">
-                        <div class="row g-2 row-cols-1 row-cols-md-2 row-cols-xl-5">
-                           
-                            <div class="col">
-                                <div class="card h-100 border-0" style="background-color: #f0ede8;">
-                                    <div class="card-body text-center p-2">
-                                        <div class="d-flex align-items-center justify-content-center mb-2">
-                                            <i class="bi-puzzle fs-3 me-2" style="color: #9b7eb8;"></i>
-                                            <h6 class="card-title mb-0" style="color: #4a5568;">Eszközök</h6>
-                                        </div>
-                                        <p class="card-text d-none d-md-block small" style="color: #718096;">Játékok és segédletek a Biblia tanulmányozásához</p>
-                                        <a href="{{ route('tools.index') }}" class="btn btn-sm" style="color: #9b7eb8; border-color: #9b7eb8; background: transparent;">Megnyitás</a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col">
-                                <div class="card h-100 border-0" style="background-color: #f0ede8;">
-                                    <div class="card-body text-center p-2">
-                                        <div class="d-flex align-items-center justify-content-center mb-2">
-                                            <i class="bi-calendar-week fs-3 me-2" style="color: #7a9e87;"></i>
-                                            <h6 class="card-title mb-0" style="color: #4a5568;">Olvasási tervek</h6>
-                                        </div>
-                                        <p class="card-text d-none d-md-block small" style="color: #718096;">Napi olvasási tervek a Bibliából</p>
-                                        <a href="/tervek" class="btn btn-sm" style="color: #7a9e87; border-color: #7a9e87; background: transparent;">Megnyitás</a>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="col">
-                                <div class="card h-100 border-0" style="background-color: #f0ede8;">
-                                    <div class="card-body text-center p-2">
-                                        <div class="d-flex align-items-center justify-content-center mb-2">
-                                            <i class="bi-search-heart fs-3 me-2" style="color: #b08d6a;"></i>
-                                            <h6 class="card-title mb-0" style="color: #4a5568;">MI Keresés</h6>
-                                        </div>
-                                        <p class="card-text d-none d-md-block small" style="color: #718096;">Jelentés szerinti keresés, az Egyház tanítását is figyelembe véve</p>
-                                        <a href="/ai-search" class="btn btn-sm" style="color: #b08d6a; border-color: #b08d6a; background: transparent;">Megnyitás</a>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="col">
-                                <div class="card h-100 border-0" style="background-color: #f0ede8;">
-                                    <div class="card-body text-center p-2">
-                                        <div class="d-flex align-items-center justify-content-center mb-2">
-                                            <i class="bi-info-circle fs-3 me-2" style="color: #7b9bb5;"></i>
-                                            <h6 class="card-title mb-0" style="color: #4a5568;">Információk</h6>
-                                        </div>
-                                        <p class="card-text d-none d-md-block small" style="color: #718096;">A projektről és használati útmutató</p>
-                                        <a href="/informaciok" class="btn btn-sm" style="color: #7b9bb5; border-color: #7b9bb5; background: transparent;">Megnyitás</a>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col">
-                                <div class="card h-100 border-0" style="background-color: #f0ede8;">
-                                    <div class="card-body text-center p-2">
-                                        <div class="d-flex align-items-center justify-content-center mb-2">
-                                            <i class="bi-tools fs-3 me-2" style="color: #8b8fa8;"></i>
-                                            <h6 class="card-title mb-0" style="color: #4a5568;">API és MCP</h6>
-                                        </div>
-                                        <p class="card-text d-none d-md-block small" style="color: #718096;">Bibliai szöveg az AI-kliensedben és a saját alkalmazásodban</p>
-                                        <a href="/api" class="btn btn-sm" style="color: #8b8fa8; border-color: #8b8fa8; background: transparent;">Megnyitás</a>
-                                    </div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
+        <section class="home-card home-card-more" aria-labelledby="more-heading">
+            {% include 'homeCardPicture' with { file: 'tovabbiak', width: 1600, height: 640 } only %}
+            <div class="home-card-body">
+                <h2 id="more-heading">További lehetőségek</h2>
+                <div class="home-more">
+                    {% for item in [
+                        { url: route('tools.index'), icon: 'bi-puzzle', name: 'Eszközök', description: 'Játékok és segédletek a Biblia tanulmányozásához' },
+                        { url: '/tervek', icon: 'bi-calendar-week', name: 'Olvasási tervek', description: 'Napi olvasási tervek a Bibliából' },
+                        { url: '/ai-search', icon: 'bi-search-heart', name: 'MI Keresés', description: 'Jelentés szerinti keresés, az Egyház tanítását is figyelembe véve' },
+                        { url: '/informaciok', icon: 'bi-info-circle', name: 'Információk', description: 'A projektről és használati útmutató' },
+                        { url: '/api', icon: 'bi-tools', name: 'API és MCP', description: 'Bibliai szöveg az AI-kliensedben és a saját alkalmazásodban' },
+                    ] %}
+                        <a href="{{ item.url }}" class="home-button">
+                            <i class="{{ item.icon }}" aria-hidden="true"></i>
+                            <span><strong>{{ item.name }}</strong> <small>{{ item.description }}</small></span>
+                        </a>
+                    {% endfor %}
                 </div>
+                <p class="home-card-credit">Adam Elsheimer: Menekülés Egyiptomba (részlet), 1609</p>
             </div>
-        </div>
+        </section>
 
         {% if famousPassages is not empty %}
         <!-- Famous passages: links named the way people search for them -->
-        <div class="row g-3 mt-1">
-            <div class="col-12">
-                <section class="card border-0" style="background-color: #f8f7f4;" aria-labelledby="famous-passages-heading">
-                    <div class="card-header border-0 d-flex justify-content-between align-items-center" style="background-color: #f0ede8; color: #6b6560;">
-                        <h2 id="famous-passages-heading" class="h6 mb-0 fw-normal"><i class="bi-bookmark-star me-2"></i>Nevezetes szentírási szakaszok</h2>
-                        <a href="{{ route('famousPassages.index') }}" class="small text-nowrap" style="color: #6b6560;">Összes szakasz <i class="bi bi-chevron-right"></i></a>
-                    </div>
-                    <div class="card-body py-2">
-                        <ul class="list-unstyled row row-cols-1 row-cols-md-2 row-cols-xl-3 g-1 mb-0 small">
-                            {% for passage in famousPassages %}
-                                <li class="col"><a href="{{ route('famousPassages.show', passage) }}" style="color: #4a5568;">{{ passage.displayName() }}</a> <span class="text-muted">({{ passage.reference }})</span></li>
-                            {% endfor %}
-                        </ul>
-                    </div>
-                </section>
+        <section class="home-passages" aria-labelledby="famous-passages-heading">
+            <div class="home-passages-heading">
+                <h2 id="famous-passages-heading">Nevezetes szentírási szakaszok</h2>
+                <a href="{{ route('famousPassages.index') }}">Összes szakasz <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
             </div>
-        </div>
+            <ul>
+                {% for passage in famousPassages %}
+                    <li><a href="{{ route('famousPassages.show', passage) }}">{{ passage.displayName() }}</a> <span>{{ passage.reference }}</span></li>
+                {% endfor %}
+            </ul>
+        </section>
         {% endif %}
     </div>
 {% endblock %}
