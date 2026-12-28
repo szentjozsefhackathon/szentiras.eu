@@ -1,6 +1,8 @@
 import { pickVoice } from '../readAloud.js';
 
 const SPEECH_RATE = 0.75;
+/** Readings that some Hungarian voices take for a foreign word; "ton" is read as in English. */
+const SPEECH_SPELLING = { ton: 'tonn' };
 const QUIZ_CHOICES = 4;
 const PROGRESS_KEY = 'greekReadingStep';
 
@@ -17,6 +19,7 @@ let currentStep = 0;
 let hunt = null;
 
 const splitForms = (value) => (value ? value.split(' ') : []);
+const toSpeech = (reading) => reading.replace(/\p{L}+/gu, (word) => SPEECH_SPELLING[word] ?? word);
 
 /* Speech: the browser reads the Hungarian spelling of the Greek words with a Hungarian voice. */
 
@@ -67,13 +70,13 @@ function breathToPart(breath) {
     let length = 0;
     const starts = breathWords.map((word) => {
         const start = length;
-        length += word.dataset.reading.length + 1;
+        length += toSpeech(word.dataset.reading).length + 1;
         return start;
     });
     const highlight = (highlighted) => words.forEach((word) => word.classList.toggle('is-speaking', highlighted.includes(word)));
 
     return {
-        text: breathWords.map((word) => word.dataset.reading).join(' '),
+        text: breathWords.map((word) => toSpeech(word.dataset.reading)).join(' '),
         onStart: () => highlight(breathWords),
         onBoundary: (charIndex) => highlight([breathWords[starts.findLastIndex((start) => start <= charIndex)]]),
     };
@@ -103,7 +106,7 @@ function initSpeech() {
     });
     lesson.querySelectorAll('[data-speech]').forEach((button) => {
         button.hidden = false;
-        button.addEventListener('click', () => speak([{ text: button.dataset.speech }]));
+        button.addEventListener('click', () => speak([{ text: toSpeech(button.dataset.speech) }]));
     });
     window.addEventListener('pagehide', stopSpeaking);
 }
