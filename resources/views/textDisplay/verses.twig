@@ -192,7 +192,7 @@
                             </a></li>
                         {% else %}
                             {% for otherTranslation in translationLinks %}
-                                {% if otherTranslation.id != translation.id and otherTranslation.enabled %}
+                                {% if otherTranslation.id != translation.id and otherTranslation.comparable %}
                                     <li><a class="dropdown-item" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ '?compare=' ~ otherTranslation.abbrev ~ (mediaEnabled ? '&media' : '')) }}">
                                         {{ otherTranslation.abbrev }}
                                     </a></li>

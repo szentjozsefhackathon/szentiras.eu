@@ -19,6 +19,7 @@ use SzentirasHu\Service\Reference\BookRef;
 use SzentirasHu\Service\Reference\CanonicalReference;
 use SzentirasHu\Service\Reference\ChapterRange;
 use SzentirasHu\Service\Reference\ParsingException;
+use SzentirasHu\Service\Text\TranslationLinkService;
 use SzentirasHu\Service\Text\TranslationService;
 
 class HebrewTextController extends Controller
@@ -29,6 +30,7 @@ class HebrewTextController extends Controller
         protected HebrewVersification $versification,
         protected TranslationRepository $translationRepository,
         protected TranslationService $translationService,
+        protected TranslationLinkService $translationLinkService,
     ) {}
 
     public function show(Request $request, ?string $reference = null): View
@@ -73,6 +75,7 @@ class HebrewTextController extends Controller
             'nextChapter' => $chapters->get($position + 1),
             'hebrewVerses' => $hebrewVerses,
             'highlightedGepis' => $this->highlightedGepis($hebrewVerses, $bookRef),
+            'translationLinks' => $this->translationLinkService->getLinksFromHebrew($book, $currentChapter, $bookRef, $this->translationRepository->getAllOrderedByDenom()),
             'compareTranslations' => $compareTranslations,
             'compareTranslation' => $compareTranslation,
             'translatedVerses' => $compareTranslation === null

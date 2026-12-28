@@ -2,11 +2,7 @@
 
 {% for otherTranslation in translationLinks %}
     {% if otherTranslation.id != translation.id %}
-        {% if otherTranslation.enabled %}
-            <a class="btn btn-sm btn-outline-primary" role="button" href="{{ otherTranslation.link starts with '/' ? otherTranslation.link : '/' ~ otherTranslation.link }}{{ urlParams(_context) }}">{{ otherTranslation.abbrev }}</a>
-        {% else %}
-            <a class="btn btn-sm btn-outline-primary disabled"  role="button" title="A hivatkozás {{ otherTranslation.abbrev }} fordításban nem elérhető.">{{ otherTranslation.abbrev }}</a>
-        {% endif %}
+        <a class="btn btn-sm btn-outline-primary" role="button" href="{{ otherTranslation.link starts with '/' ? otherTranslation.link : '/' ~ otherTranslation.link }}{{ urlParams(_context) }}">{{ otherTranslation.abbrev }}</a>
     {% else %}
         <a href="#" class="btn btn-sm btn-secondary disabled"  >{{ otherTranslation.abbrev }}</a>
     {% endif %}

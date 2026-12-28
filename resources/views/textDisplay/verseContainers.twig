@@ -27,7 +27,10 @@
             {% else %}
                 {% set rightType = 'verse' %}
                 {% for cv in (compareVerseContainers[containerIndex].parsedVerses)|default([]) %}
-                    {% set rightMap = rightMap|merge({ (cv.chapter ~ ':' ~ cv.numv): cv }) %}
+                    {% set verseKey = cv.chapter ~ ':' ~ cv.numv %}
+                    {% for displayedKey in comparePsalmVerses[containerIndex][verseKey] ?? [verseKey] %}
+                        {% set rightMap = rightMap|merge({ (displayedKey): cv }) %}
+                    {% endfor %}
                 {% endfor %}
             {% endif %}
             {{ include('textDisplay.compareVerseGrid', {

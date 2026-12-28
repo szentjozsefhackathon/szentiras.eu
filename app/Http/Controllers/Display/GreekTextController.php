@@ -7,6 +7,7 @@ use SzentirasHu\Data\Entity\Translation;
 use SzentirasHu\Data\Repository\TranslationRepository;
 use SzentirasHu\Http\Controllers\Controller;
 use SzentirasHu\Models\GreekVerse;
+use SzentirasHu\Service\Reference\BookRef;
 use SzentirasHu\Service\Reference\CanonicalReference;
 use SzentirasHu\Service\Reference\ChapterRange;
 use SzentirasHu\Service\Reference\NumberingSchemeService;
@@ -14,6 +15,7 @@ use SzentirasHu\Service\Reference\ParsingException;
 use SzentirasHu\Service\Reference\ReferenceService;
 use SzentirasHu\Service\Text\BookService;
 use SzentirasHu\Service\Text\TextService;
+use SzentirasHu\Service\Text\TranslationLinkService;
 use SzentirasHu\Service\Text\TranslationService;
 
 class GreekTextController extends Controller
@@ -24,7 +26,8 @@ class GreekTextController extends Controller
         protected TranslationRepository $translationRepository,
         protected ReferenceService $referenceService,
         protected NumberingSchemeService $numberingSchemeService,
-        protected TextService $textService
+        protected TextService $textService,
+        protected TranslationLinkService $translationLinkService
     ) {}
 
     public function show(?string $reference = null)
@@ -142,51 +145,13 @@ class GreekTextController extends Controller
             }
         }
 
-        // Get all translations for the translation switcher
-        $allTranslations = $this->translationRepository->getAll();
-
-        // Generate translation links
-        $translationLinks = $allTranslations->map(function ($otherTranslation) use ($canonicalRef, $reference) {
-            // For GNT to other translations, we need to check if the book exists in the other translation
-            $enabled = true;
-            $link = '';
-
-            if ($otherTranslation->abbrev === 'GNT') {
-                // Switching to GNT from GNT - stay on same page
-                $link = $reference ? "/GNT/{$reference}" : '/GNT';
-                $enabled = true;
-            } else {
-                // Switching to other translation from GNT
-                if ($canonicalRef && count($canonicalRef->bookRefs) > 0) {
-                    // Try to get the canonical URL for the other translation
-                    try {
-                        $link = $this->referenceService->getCanonicalUrl($canonicalRef, $otherTranslation->id);
-                        $enabled = true;
-                    } catch (\Exception $e) {
-                        $enabled = false;
-                        $link = '';
-                    }
-                } elseif ($reference) {
-                    // Simple book reference - try to convert
-                    $link = "/{$otherTranslation->abbrev}/{$reference}";
-                    $enabled = true;
-                } else {
-                    // No reference - just go to translation home
-                    $link = "/{$otherTranslation->abbrev}";
-                    $enabled = true;
-                }
-            }
-
-            return [
-                'id' => $otherTranslation->id,
-                'link' => $link,
-                'abbrev' => $otherTranslation->abbrev,
-                'enabled' => $enabled,
-            ];
-        })->sortBy(function ($translationLink) {
-            // Put GNT at the end
-            return $translationLink['abbrev'] === 'GNT' ? 1 : 0;
-        })->values();
+        $translationLinks = $book === null
+            ? []
+            : $this->translationLinkService->getLinks(
+                $canonicalRef ?? new CanonicalReference([new BookRef($book->abbrev)], $templateTranslation),
+                $translation,
+                $this->translationRepository->getAll()
+            );
 
         if ($book && $currentChapter !== null) {
             $teaser = "{$book->name}, {$currentChapter}. fejezet görög szövege – Görög Újszövetség";

@@ -12,6 +12,7 @@ use SzentirasHu\Http\Controllers\Controller;
 use SzentirasHu\Service\Reference\CanonicalReference;
 use SzentirasHu\Service\Reference\ChapterRequestGuard;
 use SzentirasHu\Service\Reference\ParsingException;
+use SzentirasHu\Service\Reference\PsalmNumberingService;
 use SzentirasHu\Service\Reference\ReferenceService;
 use SzentirasHu\Service\Text\TextService;
 use SzentirasHu\Service\VerseContainer;
@@ -31,6 +32,7 @@ use SzentirasHu\Models\Media;
 use SzentirasHu\Data\Entity\Place;
 use SzentirasHu\Data\Entity\PlaceVerse;
 use SzentirasHu\Service\Text\BookService;
+use SzentirasHu\Service\Text\TranslationLinkService;
 use SzentirasHu\Service\Text\TranslationService;
 use View;
 use SzentirasHu\Service\Reference\NumberingSchemeService;
@@ -81,7 +83,7 @@ class TextDisplayController extends Controller
      * @var \SzentirasHu\Service\Ai\CommentaryService
      */
     private $commentaryService;
-    function __construct(TranslationRepository $translationRepository, BookRepository $bookRepository, VerseRepository $verseRepository, ReadingPlanRepository $readingPlanRepository, ReferenceService $referenceService, TextService $textService, NumberingSchemeService $numberingSchemeService, CommentaryService $commentaryService, protected BookService $bookService, protected TranslationService $translationService, protected EditorService $editorService, protected ChapterRequestGuard $chapterRequestGuard, protected CacheTagCollector $cacheTagCollector, protected PericopePageService $pericopePageService)
+    function __construct(TranslationRepository $translationRepository, BookRepository $bookRepository, VerseRepository $verseRepository, ReadingPlanRepository $readingPlanRepository, ReferenceService $referenceService, TextService $textService, NumberingSchemeService $numberingSchemeService, CommentaryService $commentaryService, protected BookService $bookService, protected TranslationService $translationService, protected EditorService $editorService, protected ChapterRequestGuard $chapterRequestGuard, protected CacheTagCollector $cacheTagCollector, protected PericopePageService $pericopePageService, protected TranslationLinkService $translationLinkService, protected PsalmNumberingService $psalmNumberingService)
     {
         $this->translationRepository = $translationRepository;
         $this->bookRepository = $bookRepository;
@@ -448,6 +450,7 @@ class TextDisplayController extends Controller
             $compareTranslation = null;
             $compareVerseContainers = null;
             $compareGreekVerses = null;
+            $comparePsalmVerses = [];
 
             if ($compareAbbrev) {
                 $compareTranslation = $this->translationRepository->getByAbbrev($compareAbbrev);
@@ -457,8 +460,12 @@ class TextDisplayController extends Controller
                         // the Greek text to the verses being displayed in the primary translation.
                         $compareGreekVerses = $this->getGreekVersesForContainers($displayContainers);
                     } else {
-                        $compareCanonicalRef = CanonicalReference::fromString($reference, $compareTranslation->id);
+                        $compareCanonicalRef = $this->referenceService->translateReference(
+                            $this->psalmNumberingService->convert($canonicalRef, $translation, $compareTranslation),
+                            $compareTranslation->id
+                        );
                         $compareVerseContainers = $this->textService->getTranslatedVerses($compareCanonicalRef, $compareTranslation);
+                        $comparePsalmVerses = $this->pairPsalmVerses($compareVerseContainers, $compareTranslation, $translation);
                     }
                 }
             }
@@ -506,43 +513,45 @@ class TextDisplayController extends Controller
                 'isEditor' => $this->editorService->currentIsEditor(),
                 'canGenerateCommentary' => $this->canGenerateCommentary(),
                 'commentaryGenerationPossible' => $this->commentaryGenerationPossible(),
-                'translationLinks' => $translations->map(
-                    function ($otherTranslation) use ($canonicalRef, $translation) {
-                        $allBooksExistInTranslation = true;
-                        foreach ($canonicalRef->bookRefs as $bookRef) {
-                            $book = $this->bookRepository->getByAbbrevForTranslation($bookRef->bookId, $translation);
-                            if (!$this->getAllBookTranslations($book->usx_code)->contains($otherTranslation->id)) {
-                                $allBooksExistInTranslation = false;
-                                break;
-                            }
-                        }
-
-                        // Special handling for GNT translation
-                        $link = $this->referenceService->getCanonicalUrl($canonicalRef, $otherTranslation->id);
-                        if ($otherTranslation->abbrev === 'GNT' && $allBooksExistInTranslation) {
-                            // For GNT, we need to link to the GreekTextController with the full reference
-                            $link = "/GNT/{$canonicalRef->toString()}";
-                        }
-
-                        return [
-                            'id' => $otherTranslation->id,
-                            'link' => $link,
-                            'abbrev' => $otherTranslation->abbrev,
-                            'enabled' => $allBooksExistInTranslation
-                        ];
-                    }
-                )->sortBy(function ($translationLink) {
-                    // Put GNT at the end
-                    return $translationLink['abbrev'] === 'GNT' ? 1 : 0;
-                })->values(),
+                'translationLinks' => $this->translationLinkService->getLinks($canonicalRef, $translation, $translations),
                 'compareTranslation' => $compareTranslation,
                 'compareVerseContainers' => $compareVerseContainers,
-                'compareGreekVerses' => $compareGreekVerses
+                'compareGreekVerses' => $compareGreekVerses,
+                'comparePsalmVerses' => $comparePsalmVerses
             ]);
         } catch (ParsingException $e) {
             // as this doesn't look like a valid reference
             abort(404);
         }
+    }
+
+    /**
+     * Tells which displayed verses belong to the verses of a translation that numbers the Psalms
+     * differently; empty if the numbers are the same.
+     *
+     * @param VerseContainer[] $compareVerseContainers
+     * @return array<int, array<string, list<string>>> container index => "chapter:verse" in the compared translation => the same in the displayed one
+     */
+    private function pairPsalmVerses(array $compareVerseContainers, Translation $compareTranslation, Translation $translation): array
+    {
+        if (! $this->psalmNumberingService->isNumberedDifferently($compareTranslation, $translation)) {
+            return [];
+        }
+
+        $pairs = [];
+        foreach (array_values($compareVerseContainers) as $index => $verseContainer) {
+            if ($verseContainer->book->usx_code !== 'PSA') {
+                continue;
+            }
+            foreach ($verseContainer->getParsedVerses() as $verse) {
+                $pairs[$index]["{$verse->chapter}:{$verse->numv}"] = array_map(
+                    static fn (array $place): string => "{$place['chapter']}:{$place['verse']}",
+                    $this->psalmNumberingService->convertVerse((int) $verse->chapter, (int) $verse->numv, $compareTranslation, $translation)
+                );
+            }
+        }
+
+        return $pairs;
     }
 
     /**
@@ -737,7 +746,6 @@ class TextDisplayController extends Controller
             }
         }
         $allTranslations = $this->translationRepository->getAllOrderedByDenom();
-        $bookTranslations = $this->getAllBookTranslations($book->usx_code);
         $introductions = BookIntroduction::query()->forBook($translation->id, $book->usx_code)->get();
         $commonNames = BookCommonNames::alternativesTo($book->usx_code, $book->name);
         $leadingName = BookCommonNames::titleNameFor($book->usx_code, $book->name, $this->isProtestant($translation));
@@ -753,28 +761,7 @@ class TextDisplayController extends Controller
             'headings' => $chapterHeadings,
             'introductions' => $introductions,
             'translations' => $allTranslations,
-            'translationLinks' => $allTranslations->map(
-                function ($translation) use ($canonicalRef, $bookTranslations) {
-                    $bookExistsInTranslation = $bookTranslations->contains($translation->id);
-                    
-                    $link = $this->referenceService->getCanonicalUrl($canonicalRef, $translation->id);
-                    // Special handling for GNT translation
-                    if ($translation->abbrev === 'GNT' && $bookExistsInTranslation) {
-                        // For GNT, link to the GreekTextController with the full reference
-                        $link = "/GNT/{$canonicalRef->toString()}";
-                    }
-                    
-                    return [
-                        'id' => $translation->id,
-                        'link' => $link,
-                        'abbrev' => $translation->abbrev,
-                        'enabled' => $bookExistsInTranslation
-                    ];
-                }
-            )->sortBy(function ($translationLink) {
-                // Put GNT at the end
-                return $translationLink['abbrev'] === 'GNT' ? 1 : 0;
-            })->values()
+            'translationLinks' => $this->translationLinkService->getLinks($canonicalRef, $translation, $allTranslations),
         ];
         return $bookViewArray;
     }
@@ -1026,41 +1013,6 @@ class TextDisplayController extends Controller
             $this->referenceService->getCanonicalUrl($nextRef, $translation->id) :
             false;
         return ['prevLink' => $prevLink, 'nextLink' => $nextLink, 'currentChapter' => $currentChapter, 'chapterCount' => $chapterCount];
-    }
-
-    /**
-     * @param $book
-     * @return mixed
-     */
-    private function getAllBookTranslations($usxCode)
-    {
-        $translations = $this
-            ->translationRepository
-            ->getAllOrderedByDenom()
-            ->filter(
-                function ($translation) use ($usxCode) {
-                    // For GNT translation, check if it's a New Testament book
-                    if ($translation->abbrev === 'GNT') {
-                        // Check if this is a New Testament book
-                        // USX codes for NT books are in UsxCodes::NEW_TESTAMENT
-                        $isNewTestament = in_array($usxCode, \SzentirasHu\Data\UsxCodes::newTestamentUsx());
-                        if (!$isNewTestament) {
-                            return false;
-                        }
-                        // Check if Greek verses exist for this book
-                        return Cache::rememberForever("greek_verse_exists_{$usxCode}", function () use ($usxCode) {
-                            return \SzentirasHu\Models\GreekVerse::where('usx_code', $usxCode)->exists();
-                        });
-                    }
-                    
-                    return $this->bookRepository
-                        ->getByUsxCodeForTranslation(
-                            $usxCode,
-                            $translation
-                        );
-                }
-            );
-        return $translations;
     }
 
     public function showPlaceDetails($placeIds)
