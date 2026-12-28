@@ -20,6 +20,7 @@ const synthesis = window.speechSynthesis;
 
 let currentStep = 0;
 let hunt = null;
+let questioning = null;
 
 const splitForms = (value) => (value ? value.split(' ') : []);
 
@@ -165,6 +166,10 @@ function startHunt(step) {
 }
 
 function pickWord(word) {
+    if (questioning) {
+        answerWith(word);
+        return;
+    }
     if (!hunt) {
         return;
     }
@@ -179,6 +184,57 @@ function pickWord(word) {
         return;
     }
     hunt.feedback.textContent = `Ez az! Még ${left} van hátra.`;
+}
+
+/* Questions about the text, answered by picking a Greek word */
+
+function showCurrentQuestion() {
+    const { step, questions, position } = questioning;
+    questions.forEach((question, index) => {
+        question.hidden = index > position;
+        question.querySelector('.greekReadingAnswer').hidden = index >= position;
+    });
+    if (position < questions.length) {
+        return;
+    }
+    step.querySelector('.greekReadingGiveUp').hidden = true;
+    questioning = null;
+    setHunting(false);
+    nextButton.hidden = false;
+}
+
+function revealAnswer(message) {
+    const { questions, position, feedback } = questioning;
+    const forms = splitForms(questions[position].dataset.accept);
+    words.forEach((word) => word.classList.toggle('is-found', forms.includes(word.dataset.form)));
+    questions[position].querySelector('details').open = true;
+    questioning.position++;
+    feedback.textContent = questioning.position < questions.length ? `${message} Itt a következő kérdés.` : message;
+    showCurrentQuestion();
+}
+
+function answerWith(word) {
+    const { questions, position, feedback } = questioning;
+    if (splitForms(questions[position].dataset.accept).includes(word.dataset.form)) {
+        revealAnswer('Igen!');
+    } else {
+        feedback.textContent = `Ez nem az: ${word.dataset.reading} – ${word.dataset.meaning}.`;
+    }
+}
+
+function startQuestions(step) {
+    questioning = {
+        step,
+        questions: [...step.querySelectorAll('.greekReadingQuestion')],
+        position: 0,
+        feedback: step.querySelector('.greekReadingFeedback'),
+    };
+    questioning.feedback.textContent = '';
+    step.querySelector('.greekReadingHunt').hidden = false;
+    step.querySelector('.greekReadingGiveUp').hidden = false;
+    nextButton.hidden = true;
+    setHunting(true);
+    showCurrentQuestion();
 }
 
 /* The steps */
@@ -208,6 +264,7 @@ function loadProgress() {
 function showStep(index, { shouldScroll = true } = {}) {
     currentStep = index;
     hunt = null;
+    questioning = null;
     setHunting(false);
     status.textContent = '';
     words.forEach((word) => word.classList.remove('is-found', 'is-learned'));
@@ -219,6 +276,8 @@ function showStep(index, { shouldScroll = true } = {}) {
     nextButton.hidden = false;
     if (step.dataset.hunt) {
         startHunt(step);
+    } else if ('hasQuestions' in step.dataset) {
+        startQuestions(step);
     } else {
         learnWordsOf(step);
     }
@@ -235,7 +294,7 @@ function showStep(index, { shouldScroll = true } = {}) {
     }
 }
 
-/* The letter quiz */
+/* The word and letter quizzes */
 
 function shuffle(items) {
     const shuffled = [...items];
@@ -253,22 +312,23 @@ function createElement(tag, className, text = '') {
     return element;
 }
 
-function startQuiz(container, letters) {
-    const questions = shuffle(letters);
+function startQuiz(container, items) {
+    const { noun, question: prompt } = container.dataset;
+    const questions = shuffle(items);
     let position = 0;
     let correctAnswers = 0;
 
     const showResult = () => {
         const restart = createElement('button', 'btn btn-sm btn-outline-primary', 'Újra');
         restart.type = 'button';
-        restart.addEventListener('click', () => startQuiz(container, letters));
-        container.replaceChildren(createElement('p', 'mb-2', `${questions.length} betűből ${correctAnswers} elsőre sikerült.`), restart);
+        restart.addEventListener('click', () => startQuiz(container, items));
+        container.replaceChildren(createElement('p', 'mb-2', `${questions.length} ${noun} ${correctAnswers} elsőre sikerült.`), restart);
         restart.focus();
     };
 
     const showQuestion = () => {
         const question = questions[position];
-        const others = shuffle(letters.filter((letter) => letter !== question)).slice(0, QUIZ_CHOICES - 1);
+        const others = shuffle(items.filter((item) => item !== question)).slice(0, QUIZ_CHOICES - 1);
         const sign = createElement('p', 'greekReadingText mb-2', question.sign);
         sign.lang = 'grc';
         const choices = createElement('div', 'd-flex flex-wrap gap-2');
@@ -301,24 +361,29 @@ function startQuiz(container, letters) {
             choices.append(button);
         });
 
-        container.replaceChildren(createElement('p', 'small text-body-secondary mb-1', `${position + 1} / ${questions.length} – Hogyan hangzik?`), sign, choices, feedback);
+        container.replaceChildren(createElement('p', 'small text-body-secondary mb-1', `${position + 1} / ${questions.length} – ${prompt}`), sign, choices, feedback);
     };
 
     showQuestion();
 }
 
-function initQuiz() {
-    const container = document.getElementById('greekReadingQuiz');
-    const list = document.getElementById('greekReadingQuizLetters');
-    list.hidden = true;
-    const letters = [...list.querySelectorAll('.greekReadingLetter')].map(({ dataset }) => ({ sign: dataset.sign, answer: dataset.answer }));
-    container.hidden = false;
-    container.querySelector('button').addEventListener('click', () => startQuiz(container, letters));
+/** Several forms can share a meaning; only the first is asked, so that every answer is distinct. */
+function initQuizzes() {
+    lesson.querySelectorAll('.greekReadingQuiz').forEach((container) => {
+        const byAnswer = new Map();
+        container.querySelectorAll('.greekReadingQuizItem').forEach(({ dataset }) => {
+            if (!byAnswer.has(dataset.answer)) {
+                byAnswer.set(dataset.answer, { sign: dataset.sign, answer: dataset.answer });
+            }
+        });
+        container.hidden = false;
+        container.querySelector('button').addEventListener('click', () => startQuiz(container, [...byAnswer.values()]));
+    });
 }
 
 words.forEach((word) => {
     word.addEventListener('click', () => {
-        if (hunt) {
+        if (hunt || questioning) {
             pickWord(word);
         } else if (word.classList.contains('is-learned')) {
             status.textContent = `${word.dataset.reading} – ${word.dataset.meaning}`;
@@ -332,7 +397,7 @@ words.forEach((word) => {
     });
 });
 lesson.querySelectorAll('.greekReadingGiveUp').forEach((button) => {
-    button.addEventListener('click', () => finishHunt('Ezek azok.'));
+    button.addEventListener('click', () => (questioning ? revealAnswer('Ez az.') : finishHunt('Ezek azok.')));
 });
 nextButton.addEventListener('click', () => {
     stopSpeaking();
@@ -346,5 +411,5 @@ restartButton.addEventListener('click', () => {
 lesson.classList.add('is-guided');
 document.getElementById('greekReadingControls').hidden = false;
 initSpeech();
-initQuiz();
+initQuizzes();
 showStep(loadProgress(), { shouldScroll: false });

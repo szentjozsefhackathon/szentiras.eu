@@ -17,8 +17,8 @@ class Lesson02
         return [
             'title' => 'Világosság a sötétségben',
             'reference' => 'Jn 1,4–5',
-            'intro' => 'Folytatjuk János evangéliumát a 4. verssel. Négy új betűt tanulsz, és a végén egy egész verset olvasol el egyedül.',
-            'teaser' => 'Görög olvasólecke kezdőknek: világosság és sötétség János evangéliumának 4. és 5. versében.',
+            'intro' => 'Folytatjuk János evangéliumát a 4. verssel. Tizennégy új szót és négy új betűt tanulsz, a végén pedig egy egész verset olvasol el és értesz meg egyedül.',
+            'teaser' => 'Görög nyelvlecke kezdőknek: világosság és sötétség János evangéliumának 4. és 5. versében.',
             'recall' => [
                 'text' => 'Ἐν ἀρχῇ ἦν ὁ Λόγος, καὶ ὁ Λόγος ἦν πρὸς τὸν Θεόν, καὶ Θεὸς ἦν ὁ Λόγος.',
                 'reading' => 'en arkhé én ho logosz, káj ho logosz én prosz ton theon, káj theosz én ho logosz',
@@ -240,6 +240,28 @@ class Lesson02
                     'text' => 'καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν.',
                     'reading' => 'káj to fósz en té szkotia fájnej, káj hé szkotia auto ú katelaben',
                     'meaning' => 'És a világosság a sötétségben világít, és a sötétség nem ragadta meg.',
+                ],
+            ],
+            'questions' => [
+                [
+                    'question' => 'Mi volt az Igében?',
+                    'accept' => ['zoe'],
+                    'phrase' => ['text' => 'ζωή', 'reading' => 'zóé', 'meaning' => 'élet'],
+                ],
+                [
+                    'question' => 'Kiknek a világossága volt az élet?',
+                    'accept' => ['ton_pl', 'anthropon'],
+                    'phrase' => ['text' => 'τῶν ἀνθρώπων', 'reading' => 'tón anthrópón', 'meaning' => 'az embereké'],
+                ],
+                [
+                    'question' => 'Hol világít a világosság?',
+                    'accept' => ['en', 'te', 'skotia_dat'],
+                    'phrase' => ['text' => 'ἐν τῇ σκοτίᾳ', 'reading' => 'en té szkotia', 'meaning' => 'a sötétségben'],
+                ],
+                [
+                    'question' => 'Mi nem ragadta meg a világosságot?',
+                    'accept' => ['skotia'],
+                    'phrase' => ['text' => 'ἡ σκοτία', 'reading' => 'hé szkotia', 'meaning' => 'a sötétség'],
                 ],
             ],
             'gifts' => [

@@ -19,7 +19,8 @@ use SzentirasHu\Service\Greek\Lessons\Lesson02;
  * @phpstan-type Step array{title: string, task: string, hunt: list<string>, count: int, words: list<string>, notes: list<string>, letters: list<Letter>, phrase: Phrase|null}
  * @phpstan-type Notice array{examples: list<string>, question: string, answer: list<string>}
  * @phpstan-type Alone array{task: string, words: list<string>, letters: list<Letter>, phrase: Phrase}
- * @phpstan-type Lesson array{title: string, reference: string, intro: string, teaser: string, recall: Phrase|null, listen: string, words: array<string, Word>, verses: array<int, list<list<Token>>>, steps: list<Step>, notice: Notice, alone: Alone, gifts: list<Phrase>}
+ * @phpstan-type Question array{question: string, accept: list<string>, phrase: Phrase}
+ * @phpstan-type Lesson array{title: string, reference: string, intro: string, teaser: string, recall: Phrase|null, listen: string, words: array<string, Word>, verses: array<int, list<list<Token>>>, steps: list<Step>, notice: Notice, alone: Alone, questions: list<Question>, gifts: list<Phrase>}
  */
 class GreekReadingCourse
 {
@@ -63,5 +64,23 @@ class GreekReadingCourse
         }
 
         return $letters;
+    }
+
+    /**
+     * The words taught up to the end of the given lesson.
+     *
+     * @return array<string, Word>
+     */
+    public function wordsUpTo(int $number): array
+    {
+        $words = [];
+        foreach ($this->numbers() as $lessonNumber) {
+            $lesson = $this->lesson($lessonNumber);
+            if ($lessonNumber <= $number && $lesson !== null) {
+                $words += $lesson['words'];
+            }
+        }
+
+        return $words;
     }
 }

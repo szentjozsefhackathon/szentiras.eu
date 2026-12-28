@@ -1,6 +1,6 @@
 {% extends "layout" %}
 
-{% set pageTitle = 'Görög olvasólecke: ' ~ lesson.title %}
+{% set pageTitle = 'Görög nyelvlecke: ' ~ lesson.title %}
 {% set words = lesson.words %}
 {% set isFirst = number == 1 %}
 
@@ -23,7 +23,7 @@
 <div class="greekReading" id="greekReading" data-lesson="{{ number }}">
 
     <h1 class="h2">{{ lesson.title }}</h1>
-    <p class="text-body-secondary mb-2">Görög olvasólecke, {{ number }}. alkalom · {{ lesson.reference }}</p>
+    <p class="text-body-secondary mb-2">Görög nyelvlecke, {{ number }}. alkalom · {{ lesson.reference }}</p>
     <p>{{ lesson.intro }}</p>
 
     <section class="card mb-3 greekReadingPassage" aria-label="{{ lesson.reference }} görögül">
@@ -94,7 +94,7 @@
                         {% for note in hunt.notes %}<li>{{ note }}</li>{% endfor %}
                     </ul>
                     {% if hunt.phrase %}
-                        <h3 class="h6">Olvasd el hangosan!</h3>
+                        <h3 class="h6">Olvasd el hangosan, és mondd el magyarul!</h3>
                         {% include 'greekText.readingPhrase' with {'phrase': hunt.phrase} %}
                     {% endif %}
                 </div>
@@ -132,6 +132,24 @@
     </section>
 
     {% set step = step + 1 %}
+    <section class="card mb-3 greekReadingStep" data-has-questions>
+        <div class="card-body">
+            <h2 class="h5 card-title">{{ step }}. Válaszolj görögül!</h2>
+            <p>Keresd meg a választ fent, a görög szövegben!</p>
+            {% for item in lesson.questions %}
+                <div class="greekReadingQuestion" data-accept="{{ item.accept|join(' ') }}">
+                    <p class="mb-1"><strong>{{ item.question }}</strong></p>
+                    <div class="greekReadingAnswer">{% include 'greekText.readingPhrase' with {'phrase': item.phrase} %}</div>
+                </div>
+            {% endfor %}
+            <p class="greekReadingHunt" hidden>
+                <span class="greekReadingFeedback" role="status"></span>
+                <button type="button" class="btn btn-sm btn-link greekReadingGiveUp">Megmutatom</button>
+            </p>
+        </div>
+    </section>
+
+    {% set step = step + 1 %}
     <section class="card mb-3 greekReadingStep">
         <div class="card-body">
             <h2 class="h5 card-title">{{ step }}. Ajándék</h2>
@@ -146,11 +164,15 @@
     {% set step = step + 1 %}
     <section class="card mb-3 greekReadingStep">
         <div class="card-body">
-            <h2 class="h5 card-title">{{ step }}. Betűgyakorló</h2>
-            <p>Ha van kedved, ismételd át az eddigi {{ letters|length }} betűt.</p>
-            {% include 'greekText.readingLetters' with {'letters': letters, 'isQuiz': true} %}
-            <div id="greekReadingQuiz" hidden>
-                <button type="button" class="btn btn-sm btn-outline-primary">Kezdjük</button>
+            <h2 class="h5 card-title">{{ step }}. Gyakorló</h2>
+            <p>Ha van kedved, ismételd át, amit eddig tanultál.</p>
+            <div class="greekReadingQuiz" data-noun="szóból" data-question="Mit jelent?" hidden>
+                <button type="button" class="btn btn-sm btn-outline-primary">Szavak</button>
+                {% for word in learnedWords %}<span class="greekReadingQuizItem" data-sign="{{ word.text }}" data-answer="{{ word.meaning }}" hidden></span>{% endfor %}
+            </div>
+            <div class="greekReadingQuiz mt-3" data-noun="betűből" data-question="Hogyan hangzik?" hidden>
+                <button type="button" class="btn btn-sm btn-outline-primary">Betűk</button>
+                {% for letter in letters %}<span class="greekReadingQuizItem" data-sign="{{ letter.sign }}" data-answer="{{ letter.sound }}" hidden></span>{% endfor %}
             </div>
             {% if number + 1 in lessonNumbers %}
                 <p class="mt-3 mb-0"><a class="btn btn-primary" href="{{ route('greekReading.show', number + 1) }}">Következő: {{ number + 1 }}. alkalom</a></p>

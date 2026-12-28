@@ -17,8 +17,8 @@ class Lesson01
         return [
             'title' => 'Kezdetben volt az Ige',
             'reference' => 'Jn 1,1–2',
-            'intro' => 'Görögül fogsz olvasni, rögtön az evangéliumból. Előre semmit sem kell tudnod, a betűket sem. A lecke nagyjából fél óra.',
-            'teaser' => 'Görög olvasólecke kezdőknek: az első betűk és szavak János evangéliumának első két verséből.',
+            'intro' => 'Egyszerre tanulsz görögül és görögül olvasni, rögtön az evangéliumból. A betűket, a szavakat és a nyelvtant is a szöveg tanítja meg, ezért előre semmit sem kell tudnod. A lecke nagyjából fél óra.',
+            'teaser' => 'Görög nyelvlecke kezdőknek: az első betűk és szavak János evangéliumának első két verséből.',
             'recall' => null,
             'listen' => 'Ezt a mondatot magyarul ismered: Kezdetben volt az Ige… Fent görögül látod. Nem baj, ha egyetlen betűt sem ismersz fel.',
             'words' => [
@@ -213,6 +213,23 @@ class Lesson01
                     'text' => 'Οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν Θεόν.',
                     'reading' => 'hútosz én en arkhé prosz ton theon',
                     'meaning' => 'Ő volt kezdetben Istennél.',
+                ],
+            ],
+            'questions' => [
+                [
+                    'question' => 'Mikor volt az Ige?',
+                    'accept' => ['en', 'arche'],
+                    'phrase' => ['text' => 'ἐν ἀρχῇ', 'reading' => 'en arkhé', 'meaning' => 'kezdetben'],
+                ],
+                [
+                    'question' => 'Kinél volt az Ige?',
+                    'accept' => ['pros', 'ton', 'theon'],
+                    'phrase' => ['text' => 'πρὸς τὸν Θεόν', 'reading' => 'prosz ton theon', 'meaning' => 'Istennél'],
+                ],
+                [
+                    'question' => 'Ki volt kezdetben Istennél?',
+                    'accept' => ['ho', 'logos', 'houtos'],
+                    'phrase' => ['text' => 'ὁ Λόγος', 'reading' => 'ho logosz', 'meaning' => 'az Ige'],
                 ],
             ],
             'gifts' => [

@@ -67,7 +67,7 @@ class GreekReadingTest extends FastDatabaseTestCase
             ->assertOk()
             ->assertSee('1. Emlékszel?')
             ->assertSee('Előző: 1. alkalom')
-            ->assertSee('az eddigi 20 betűt')
+            ->assertSee('Hol világít a világosság?')
             ->assertSee('data-form="skotia_dat"', false);
     }
 
@@ -92,7 +92,7 @@ class GreekReadingTest extends FastDatabaseTestCase
 
         $learned = array_merge($learned, $this->signsOf($lesson['alone']['letters']));
         $this->assertSame([], array_diff($this->lettersOf($lesson['alone']['phrase']['text']), $learned));
-        foreach ($lesson['gifts'] as $gift) {
+        foreach ([...$lesson['gifts'], ...array_column($lesson['questions'], 'phrase')] as $gift) {
             $this->assertSame([], array_diff($this->lettersOf($gift['text']), $learned), $gift['text']);
         }
         $this->assertSame($learned, array_unique($learned));
@@ -123,6 +123,19 @@ class GreekReadingTest extends FastDatabaseTestCase
 
         foreach ((new GreekReadingCourse())->lesson($number)['steps'] as $step) {
             $this->assertCount($step['count'], array_intersect($forms, $step['hunt']), $step['title']);
+        }
+    }
+
+    #[DataProvider('lessonNumbers')]
+    public function test_every_question_can_be_answered_from_the_passage(int $number): void
+    {
+        $forms = $this->formsOfThePassage($number);
+        $questions = (new GreekReadingCourse())->lesson($number)['questions'];
+
+        $this->assertNotEmpty($questions);
+        foreach ($questions as $question) {
+            $this->assertNotEmpty($question['accept']);
+            $this->assertSame([], array_diff($question['accept'], $forms), $question['question']);
         }
     }
 }

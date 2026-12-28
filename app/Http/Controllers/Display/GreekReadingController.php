@@ -20,6 +20,7 @@ class GreekReadingController extends Controller
             'number' => $number,
             'lesson' => $lesson,
             'letters' => $course->lettersUpTo($number),
+            'learnedWords' => $course->wordsUpTo($number),
             'lessonNumbers' => $course->numbers(),
             'teaser' => $lesson['teaser'],
         ]);
