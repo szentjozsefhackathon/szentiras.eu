@@ -193,7 +193,7 @@
         <nav class="related-links d-none d-md-block" aria-label="Ugrás a szakaszokhoz">
             <h2>Szakaszok</h2>
             {% for verseContainer in verseContainers %}
-                <a href="#szakasz-{{ loop.index }}">{{ verseContainer.bookRef.toString() }}</a>
+                <a href="#szakasz-{{ loop.index }}">{% if passageTitles[loop.index0] ?? null %}{{ passageTitles[loop.index0] }}: {% endif %}{{ verseContainer.bookRef.toString() }}</a>
             {% endfor %}
         </nav>
     {% endif %}

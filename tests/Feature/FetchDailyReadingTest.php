@@ -227,6 +227,124 @@ class FetchDailyReadingTest extends TestCase
         }
     }
 
+    public function test_service_keeps_the_readings_and_leaves_out_the_sung_parts(): void
+    {
+        $result = $this->fetchParts([
+            ['short_title' => 'kezdőének', 'ref' => 'Jn 3,16'],
+            ['short_title' => 'könyörgés'],
+            ['short_title' => 'szentlecke', 'ref' => '1Jn 2,3-11'],
+            ['short_title' => 'zsoltár', 'ref' => 'Zsolt 95,1-2a.2b-3.5b-6'],
+            ['short_title' => 'alleluja', 'ref' => 'Vö. Lk 2,32'],
+            ['short_title' => 'evangélium előtti vers', 'ref' => 'Fil 2,8-9'],
+            ['short_title' => 'evangélium', 'ref' => 'Lk 2,22-35'],
+            ['short_title' => 'áldozási ének', 'ref' => 'Lk 1,78'],
+            ['short_title' => 'evangélium', 'ref' => 'Lk 2,22-35.'],
+        ]);
+
+        $this->assertSame(['Szentlecke', 'Evangélium'], array_column($result->readings(), 'title'));
+        $this->assertSame('1Jn 2,3-11', $result->readings()[0]['reference']);
+        $this->assertSame('Lk 2,22-35', $result->readings()[1]['reference']);
+    }
+
+    public function test_service_keeps_the_numbered_readings_and_the_passion(): void
+    {
+        $result = $this->fetchParts([
+            ['short_title' => 'első olvasmány', 'ref' => 'Ter 1,1-2,2'],
+            ['short_title' => 'hetedik olvasmány', 'ref' => 'Ez 36,16-17a.18-28'],
+            ['short_title' => 'passió', 'ref' => 'Mt 26,14-27,66 rövidebb: Mt 27,11-54'],
+        ]);
+
+        $this->assertSame(['Első olvasmány', 'Hetedik olvasmány', 'Passió'], array_column($result->readings(), 'title'));
+        $this->assertSame('Mt26,14-27,66', $result->processed_refs[2]);
+    }
+
+    public function test_titles_stay_with_their_references_when_one_cannot_be_parsed(): void
+    {
+        $result = $this->fetchParts([
+            ['short_title' => 'olvasmány', 'ref' => '???'],
+            ['short_title' => 'evangélium', 'ref' => 'Lk 2,22-35'],
+        ]);
+
+        $this->assertSame([['title' => 'Evangélium', 'reference' => 'Lk 2,22-35']], $result->readings());
+    }
+
+    /**
+     * @param list<array{0: string, 1: string|null}> $variants reference and cause
+     */
+    #[DataProvider('variantsByYear')]
+    public function test_service_chooses_the_form_of_the_current_year(array $variants, string $letter, string $parity, string $expected): void
+    {
+        $result = $this->fetchParts([
+            array_map(fn (array $variant): array => ['short_title' => 'olvasmány', 'ref' => $variant[0], 'cause' => $variant[1]], $variants),
+        ], ['yearLetter' => $letter, 'yearParity' => $parity]);
+
+        $this->assertSame([$expected], $result->processed_refs);
+    }
+
+    /**
+     * @return array<string, array{0: list<array{0: string, 1: string|null}>, 1: string, 2: string, 3: string}>
+     */
+    public static function variantsByYear(): array
+    {
+        $parity = [['Zsid 13,1-8', 'I.évben'], ['Sir 47,2-13', 'II.évben']];
+        $letters = [['Jn 8,1-11', '„A” és „B” évben'], ['Jn 8,12-20', '„C” évben, amikor a fenti Evangéliumot olvastuk']];
+        $replaced = [['Jn 10,1-10', null], ['Jn 10,11-18', '„A” évben ezt az Evangéliumot az előző vasárnap olvastuk.']];
+        $shorter = [['Ez 37,1-14', 'II. évben'], ['Ez 37,1-5', 'II. évben, rövidebb forma'], ['Kiv 19,3-8', null]];
+
+        return [
+            'year I' => [$parity, 'B', 'I', 'Zsid13,1-8'],
+            'year II' => [$parity, 'A', 'II', 'Sir47,2-13'],
+            'year B of A and B' => [$letters, 'B', 'I', 'Jn8,1-11'],
+            'year C' => [$letters, 'C', 'I', 'Jn8,12-20'],
+            'replaced in year A' => [$replaced, 'A', 'II', 'Jn10,11-18'],
+            'not replaced in year B' => [$replaced, 'B', 'I', 'Jn10,1-10'],
+            'full form of the year' => [$shorter, 'A', 'II', 'Ez37,1-14'],
+            'form without a year' => [$shorter, 'B', 'I', 'Kiv19,3-8'],
+            'only conditional forms' => [[['Jn 20,1-9', 'este'], ['Jn 20,1-5', 'vagy']], 'A', 'I', 'Jn20,1-9'],
+        ];
+    }
+
+    public function test_every_mass_of_a_feast_is_stored_but_not_the_optional_memorials(): void
+    {
+        Queue::fake();
+        $mass = fn (int $key, string $level, string $name, string $ref): array => [
+            'celebrationKey' => $key, 'level' => $level, 'name' => $name, 'parts' => [['short_title' => 'evangélium', 'ref' => $ref]],
+        ];
+        $feast = ['celebration' => [
+            $mass(0, '2', 'Vigília mise', 'Mt 1,1-25'),
+            $mass(1, '2', 'Éjféli mise', 'Lk 2,1-14'),
+            $mass(2, '4', 'Rendi főünnep', 'Lk 14,25-33'),
+            $mass(3, '2', 'Ünnepi mise', 'Jn 1,1-18'),
+        ]];
+        $weekday = ['celebration' => [$mass(0, '13', 'köznap', 'Mk 1,1-8'), $mass(1, '12', 'emléknap', 'Mk 2,1-8')]];
+        Http::fake(['szentjozsefhackathon.github.io/*' => Http::sequence()->push($feast)->push($weekday)]);
+        $date = new \DateTimeImmutable('2026-12-25');
+
+        (new FetchDailyReadingJob('2026-12-25'))->handle(app(DailyReadingService::class));
+        $this->assertSame(['Vigília mise', 'Éjféli mise', 'Ünnepi mise'], DailyReading::availableOn($date)->pluck('celebration_name')->all());
+        Queue::assertPushed(QueueDailyReadingCommentariesJob::class, 3);
+
+        app(DailyReadingService::class)->fetchAndStore($date);
+        $this->assertSame(['köznap'], DailyReading::availableOn($date)->pluck('celebration_name')->all());
+    }
+
+    /**
+     * @param list<mixed> $parts
+     * @param array<string, string> $celebration
+     */
+    private function fetchParts(array $parts, array $celebration = []): DailyReading
+    {
+        $response = $this->sampleResponse;
+        $response['celebration'][0] = [...$response['celebration'][0], ...$celebration];
+        $response['celebration'][0]['parts'] = $parts;
+        Http::fake(['szentjozsefhackathon.github.io/*' => Http::response($response, 200)]);
+
+        $result = app(DailyReadingService::class)->fetchAndStore(new \DateTimeImmutable('2026-03-07'));
+        $this->assertNotNull($result);
+
+        return $result;
+    }
+
     // -------------------------------------------------------------------------
     // DailyReading model
     // -------------------------------------------------------------------------
@@ -354,7 +472,7 @@ class FetchDailyReadingTest extends TestCase
         $result = $service->fetchAndStore(new \DateTimeImmutable('2026-03-07'));
 
         $this->assertNotNull($result);
-        $this->assertCount(4, $result->processed_refs);
+        $this->assertCount(3, $result->processed_refs);
     }
 
     // -------------------------------------------------------------------------

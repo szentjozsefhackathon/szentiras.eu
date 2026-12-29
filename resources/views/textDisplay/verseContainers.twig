@@ -6,7 +6,7 @@
             {% set passageChapter = verseContainer.bookRef.chapterRanges[0].chapterRef.chapterId %}
             {% set passageBookUrl = '/' ~ translation.abbrev ~ '/' ~ verseContainer.book.abbrev %}
             <header class="passage-header">
-                <h2 id="szakasz-cim-{{ loop.index }}">{{ verseContainer.bookRef.toString() }}</h2>
+                <h2 id="szakasz-cim-{{ loop.index }}">{% if passageTitles[containerIndex] ?? null %}<span class="passage-title">{{ passageTitles[containerIndex] }}</span> {% endif %}{{ verseContainer.bookRef.toString() }}</h2>
                 <nav aria-label="{{ verseContainer.bookRef.toString() }} helye a Bibliában">
                     <a href="{{ passageBookUrl }}">{{ verseContainer.book.name }}</a>
                     <a href="{{ passageBookUrl }}{{ passageChapter }}">{{ passageChapter }}. {{ verseContainer.book.usx_code != "PSA" ? "fejezet" : "zsoltár" }}</a>

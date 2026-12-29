@@ -25,6 +25,7 @@ use SzentirasHu\Data\Repository\ReadingPlanRepository;
 use SzentirasHu\Data\BookCommonNames;
 use SzentirasHu\Data\Entity\Book;
 use SzentirasHu\Models\BookIntroduction;
+use SzentirasHu\Models\DailyReading;
 use SzentirasHu\Models\FamousPassage;
 use SzentirasHu\Models\Picture;
 use SzentirasHu\Models\GreekVerse;
@@ -454,6 +455,11 @@ class TextDisplayController extends Controller
 
             $scrollTo = $canonicalRef->toGepi();
 
+            $passageTitles = $fullContext || $readingPlanDay ? [] : DailyReading::titlesFor($canonicalRef);
+            if (count($passageTitles) !== count($verseContainers)) {
+                $passageTitles = [];
+            }
+
             // Handle comparison translation
             $compareAbbrev = request()->query('compare');
             $compareTranslation = null;
@@ -497,6 +503,7 @@ class TextDisplayController extends Controller
                 'nextDay' => $nextDay,
                 'canonicalRef' => str_replace(" ", "%20", $canonicalRef->toString()),
                 'verseContainers' => $fullContextVerseContainers ?? $verseContainers,
+                'passageTitles' => $passageTitles,
                 'parsedPlaces' => $parsedPlaces,
                 'verseToPlaces' => $verseToPlaces,
                 'translation' => $translation,

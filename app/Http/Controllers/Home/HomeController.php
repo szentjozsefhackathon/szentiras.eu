@@ -23,8 +23,7 @@ class HomeController extends Controller
 
     public function index()
     {
-        $todayReading = DailyReading::whereDate('date', Carbon::today())->first();
-        $todayReading = $todayReading && $todayReading->isAvailable() ? $todayReading : null;
+        $todayReadings = DailyReading::availableOn(Carbon::today());
 
         return \View::make("home", [
             'pageTitle' => 'Biblia online – a Szentírás katolikus és protestáns fordításokban',
@@ -34,10 +33,12 @@ class HomeController extends Controller
             'fullQuickSearch' => true,
             'hideLeftColumn' => true,
             'defaultTranslationPath' => '/'.config('settings.defaultTranslationAbbrev'),
-            'todayDailyReading' => $todayReading,
-            'todayPicturePages' => collect($todayReading->processed_refs ?? [])
+            'todayDailyReadings' => $todayReadings,
+            'todayPicturePages' => $todayReadings->toBase()
+                ->flatMap(fn (DailyReading $reading): array => $reading->processed_refs ?? [])
                 ->map(fn (string $reference): ?FamousPassage => $this->pericopePageService->findByReference($reference))
                 ->filter()
+                ->unique('id')
                 ->map(fn (FamousPassage $passage): array => ['passage' => $passage, 'picture' => $this->pericopePageService->sharePicture($passage)])
                 ->values(),
             'famousPassages' => FamousPassage::query()->active()->famous()->get(['id', 'slug', 'name', 'alternative_names', 'reference']),

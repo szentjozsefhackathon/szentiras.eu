@@ -28,6 +28,8 @@ class FetchDailyReadingJob extends Job implements ShouldQueue
             return;
         }
 
-        QueueDailyReadingCommentariesJob::dispatch($reading->id);
+        foreach (DailyReading::availableOn($date) as $massReading) {
+            QueueDailyReadingCommentariesJob::dispatch($massReading->id);
+        }
     }
 }

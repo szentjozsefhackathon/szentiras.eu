@@ -321,6 +321,38 @@ class PericopePageTest extends FastDatabaseTestCase
             ->assertSeeInOrder(['Mai olvasmányok', 'Próbaünnep', 'pl. 1Kor13,1-13', 'Csendélet Bibliával']);
     }
 
+    public function test_daily_readings_are_named_on_the_reading_page(): void
+    {
+        DailyReading::query()->create([
+            'date' => Carbon::today()->toDateString(),
+            'celebration_name' => 'Próbaünnep',
+            'processed_refs' => ['Ter2,3', 'Ter2,4'],
+            'raw_parts' => [['short_title' => 'olvasmány', 'ref' => 'Ter 2,3'], ['short_title' => 'evangélium', 'ref' => 'Ter 2,4']],
+            'status' => DailyReading::STATUS_FETCHED,
+        ]);
+
+        $this->get('/TESTTRANS/Ter2,3;Ter2,4')
+            ->assertOk()
+            ->assertSeeInOrder(['<span class="passage-title">Olvasmány</span> Ter 2,3', '<span class="passage-title">Evangélium</span> Ter 2,4'], false);
+        $this->get('/TESTTRANS/Ter2,4;Ter2,3')->assertOk()->assertDontSee('passage-title', false);
+    }
+
+    public function test_home_page_has_a_button_for_every_mass_of_the_day(): void
+    {
+        foreach (['Vigília mise' => 'Ter2,3', 'Ünnepi mise' => 'Ter2,4'] as $name => $reference) {
+            DailyReading::query()->create([
+                'date' => Carbon::today()->toDateString(),
+                'mass_number' => $name === 'Vigília mise' ? 0 : 1,
+                'celebration_name' => $name,
+                'processed_refs' => [$reference],
+                'raw_parts' => [['short_title' => 'evangélium', 'ref' => $reference]],
+                'status' => DailyReading::STATUS_FETCHED,
+            ]);
+        }
+
+        $this->get('/')->assertOk()->assertSeeInOrder(['/TESTTRANS/Ter2,3"', 'Vigília mise', '/TESTTRANS/Ter2,4"', 'Ünnepi mise'], false);
+    }
+
     public function test_picture_files_are_served_without_cookies_and_can_be_cached(): void
     {
         Storage::fake();
