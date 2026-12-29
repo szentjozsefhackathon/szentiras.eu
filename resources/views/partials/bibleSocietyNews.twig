@@ -1,0 +1,11 @@
+<strong>A <a href="https://bibliatarsulat.hu/" target="_blank" rel="noopener">Magyar Bibliatársulat</a> híreiből:</strong>
+<div class="mt-2 text-start" style="max-width: 500px; margin: 0 auto;">
+    <ul>
+        {% for item in items %}
+            <li>
+                <a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a>
+                ({{ item.publishedAt.locale('hu').diffForHumans() }})
+            </li>
+        {% endfor %}
+    </ul>
+</div>

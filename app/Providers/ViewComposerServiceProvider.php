@@ -5,7 +5,6 @@
 namespace SzentirasHu\Providers;
 
 use Illuminate\Support\ServiceProvider;
-use SzentirasHu\Http\ViewComposers\RufAdComposer;
 
 class ViewComposerServiceProvider extends ServiceProvider
 {
@@ -14,13 +13,6 @@ class ViewComposerServiceProvider extends ServiceProvider
     {
         view()->composer('menu', 'SzentirasHu\\Http\\ViewComposers\\MenuComposer');
         view()->composer('bookAbbrevList', '\\SzentirasHu\\Http\\ViewComposers\\BookAbbrevListComposer');
-        // Add RufAdComposer only to RUF routes
-        view()->composer('*', function ($view) {
-            $path = request()->path();
-            if ($path === 'RUF' || str_starts_with($path, 'RUF/')) {
-                app(RufAdComposer::class)->compose($view);
-            }
-        });
     }
 
     /**

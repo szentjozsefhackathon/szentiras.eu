@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use Illuminate\Http\Request;
 use SzentirasHu\Http\Controllers\Ai\AiController;
 use SzentirasHu\Http\Controllers\Auth\AnonymousIdController;
+use SzentirasHu\Http\Controllers\Display\BibleSocietyNewsController;
 use SzentirasHu\Http\Controllers\Display\GreekDictionaryController;
 use SzentirasHu\Http\Controllers\Display\GreekReadingController;
 use SzentirasHu\Http\Controllers\Display\GreekTextController;
@@ -294,6 +295,11 @@ Route::get('/api/commentaries/status', [CommentaryEditorController::class, 'stat
 // origin hits; logged-in users carry the anonymous_token cookie and bypass the cache.
 Route::get('/api/commentaries/content', [CommentaryEditorController::class, 'contentByReference'])
     ->middleware('cacheable:300');
+
+// News of the Bible Society, loaded client-side so the RÚF pages stay CDN-cacheable for long.
+Route::get('/api/bible-society-news', BibleSocietyNewsController::class)
+    ->name('bibleSocietyNews')
+    ->middleware('cacheable:3600');
 
 // Internal API for books (used by frontend components)
 Route::get('/internal-api/books/{translationAbbrev?}', [\SzentirasHu\Http\Controllers\Api\ApiController::class, 'getBooks'])

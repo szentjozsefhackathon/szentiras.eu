@@ -89,6 +89,7 @@
     <body>
         <div id="interstitial"><span class="spinner-border"></span><span class="interstitial-text d-none d-md-inline"> Kis türelmet</span></div>
         {% block page %}
+        {% set showRufAd = request().path() == 'RUF' or request().path() starts with 'RUF/' %}
         <div class="container">
             {% include 'navbar' %}
             <div class="row">

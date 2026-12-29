@@ -9,8 +9,10 @@ import {
     stepFontScale,
 } from './fontScale.js';
 import { initReadingPreferences } from './readingPreferences.js';
+import { loadBibleSocietyNews } from './bibleSocietyNews.js';
 
 document.addEventListener('DOMContentLoaded', initReadingPreferences);
+document.addEventListener('DOMContentLoaded', loadBibleSocietyNews);
 
 // Text size stepper: multiplies the browser's own default font size, see fontScale.js
 document.addEventListener('DOMContentLoaded', function() {

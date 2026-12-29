@@ -52,6 +52,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $schedule->command('szentiras:fetch-daily-reading')
             ->dailyAt('04:00')
             ->withoutOverlapping();
+        $schedule->command('szentiras:fetch-bible-society-news')->hourly();
     })
     ->withExceptions(function (Exceptions $exceptions) {
         //
