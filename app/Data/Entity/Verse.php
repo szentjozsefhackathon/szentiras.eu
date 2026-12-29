@@ -2,7 +2,6 @@
 
 namespace SzentirasHu\Data\Entity;
 
-use Cache;
 use Config;
 use Eloquent;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -59,7 +58,11 @@ class Verse extends Eloquent
         'ido',
     ];
 
-    private static $typeMap;
+    /** @var array<int, array<int|string, string>>|null */
+    private static ?array $typeMap = null;
+
+    /** The configuration that $typeMap was built from. */
+    private static ?array $typeMapDefinitions = null;
 
     public function book() : BelongsTo
     {
@@ -71,25 +74,43 @@ class Verse extends Eloquent
         return $this->belongsTo(\SzentirasHu\Data\Entity\Translation::class, 'trans');
     }
 
-    public static function getTypeMap()
+    /**
+     * The names of the verse types by translation id and type id. Built once per process, because
+     * it is needed for every single verse row; rebuilt only if the configuration changes.
+     *
+     * @return array<int, array<int|string, string>>
+     */
+    public static function getTypeMap(): array
     {
-        return Cache::rememberForever('typeMap', function () {
-            foreach (Config::get('translations.definitions') as $translationAbbrev => $typeDefs) {
-                $translationId = $typeDefs['id'];
-                foreach($typeDefs['verseTypes'] as $typeName => $typeIds) {
-                    foreach ($typeIds as $typeId => $typeValue) {
-                        if ($typeName == 'heading') {
-                            $t = $typeName . $typeIds[$typeId];
-                            self::$typeMap[$translationId][$typeId] = $t;
-                        } else {
-                            $t = $typeName;
-                            self::$typeMap[$translationId][$typeValue] = $t;
-                        }
+        $definitions = Config::get('translations.definitions');
+        if (self::$typeMap === null || self::$typeMapDefinitions !== $definitions) {
+            self::$typeMap = self::buildTypeMap($definitions);
+            self::$typeMapDefinitions = $definitions;
+        }
+
+        return self::$typeMap;
+    }
+
+    /**
+     * @param array<string, array<string, mixed>> $definitions
+     * @return array<int, array<int|string, string>>
+     */
+    private static function buildTypeMap(array $definitions): array
+    {
+        $typeMap = [];
+        foreach ($definitions as $definition) {
+            foreach ($definition['verseTypes'] as $typeName => $typeIds) {
+                foreach ($typeIds as $typeId => $typeValue) {
+                    if ($typeName == 'heading') {
+                        $typeMap[$definition['id']][$typeId] = $typeName . $typeValue;
+                    } else {
+                        $typeMap[$definition['id']][$typeValue] = $typeName;
                     }
                 }
             }
-            return self::$typeMap;
-        });
+        }
+
+        return $typeMap;
     }
 
     public static function getHeadingTypes($translationAbbrev)

@@ -129,25 +129,15 @@ class ReferenceService
         return $this->bookRepository->getByAbbrevForTranslation($bookRef->bookId, $translation);
     }
 
-    public function getChapterRange($book)
-    {
-        $bookVerses = $this->verseRepository->getVerses($book->id);
-        $fromChapter = $bookVerses->first()->chapter;
-        $fromNumv = $bookVerses->first()->numv;
-        $toChapter = $bookVerses->last()->chapter;
-        $toNumv = $bookVerses->last()->numv;
-        return [$fromChapter, $fromNumv, $toChapter, $toNumv];
-    }
-
     public function getPrevNextChapter($canonicalReference, $translationId)
     {
         $book = $this->getBook($canonicalReference, $translationId);
-        list($fromChapter, $fromNumv, $toChapter, $toNumv) = $this->getChapterRange($book);
+        [$fromChapter, $toChapter] = $this->verseRepository->getChapterRange($book->id);
         $bookRef = $canonicalReference->bookRefs[0];
         $chapterId = $bookRef->chapterRanges[0]->chapterRef->chapterId;
         $prevChapter = false;
         $nextChapter = false;
-        if ($chapterId > $fromChapter) {
+        if ($fromChapter !== null && $chapterId > $fromChapter) {
             $prevChapter = $chapterId - 1;
         }
         if ($chapterId < $toChapter) {

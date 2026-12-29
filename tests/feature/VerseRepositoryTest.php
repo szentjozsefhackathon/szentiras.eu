@@ -41,6 +41,20 @@ class VerseRepositoryTest extends FastDatabaseTestCase
         $this->assertSame([$poemLine->id, $text->id], $verses->pluck('id')->all());
     }
 
+    public function testChapterRangeOfABook() {
+        $repo = App::make(\SzentirasHu\Data\Repository\VerseRepositoryEloquent::class);
+        $chapters = \SzentirasHu\Data\Entity\Verse::where('book_id', 99101)->pluck('chapter');
+
+        $this->assertSame([$chapters->min(), $chapters->max()], $repo->getChapterRange(99101));
+        $this->assertSame([null, null], $repo->getChapterRange(-1));
+    }
+
+    public function testVerseLookupsByChapterAreIndexed() {
+        $this->assertTrue(\Schema::hasIndex('tdverse', ['book_id', 'chapter', 'numv', 'id']));
+        $this->assertTrue(\Schema::hasIndex('tdverse', ['trans', 'usx_code', 'chapter', 'numv']));
+        $this->assertTrue(\Schema::hasIndex('greek_verses', ['usx_code', 'chapter', 'verse']));
+    }
+
     private function createVerse(int $chapter, int $numv, int $tip, string $content): \SzentirasHu\Data\Entity\Verse {
         $verse = new \SzentirasHu\Data\Entity\Verse();
         $verse->trans = 1001;

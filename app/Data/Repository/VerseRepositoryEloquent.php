@@ -13,12 +13,6 @@ use SzentirasHu\Data\Entity\Verse;
 
 class VerseRepositoryEloquent implements VerseRepository {
 
-    public function getVerses($bookId)
-    {
-        $verses = Book::find($bookId)->verses()->orderBy('chapter')->orderBy('numv')->orderBy('tip')->orderBy('id')->get();
-        return $verses;
-    }
-
     public function getTranslatedChapterVerses($bookId, $chapters, $types = []) : Collection
     {
         $verses = Verse::where('book_id', $bookId);
@@ -62,6 +56,13 @@ class VerseRepositoryEloquent implements VerseRepository {
     public function getMaxChapterByBookUsxCode($usxCode, $translationId)
     {
         return Verse::where('usx_code', $usxCode)->where('trans', $translationId)->max('chapter');
+    }
+
+    public function getChapterRange(int $bookId): array
+    {
+        $verses = Verse::where('book_id', $bookId);
+
+        return [$verses->min('chapter'), $verses->max('chapter')];
     }
 
     public function getMaxNumv(Book $book, int $chapter, Translation $translation)

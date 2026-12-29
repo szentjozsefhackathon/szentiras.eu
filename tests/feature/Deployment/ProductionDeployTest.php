@@ -29,6 +29,14 @@ class ProductionDeployTest extends TestCase
         }
     }
 
+    public function test_production_image_has_no_xdebug(): void
+    {
+        $dockerfile = file_get_contents(dirname(__DIR__, 3).'/Dockerfile.prod');
+
+        self::assertNotFalse($dockerfile);
+        self::assertStringNotContainsStringIgnoringCase('xdebug', $dockerfile);
+    }
+
     public function test_sphinx_is_recreated_when_its_runtime_files_change(): void
     {
         $deployScript = file_get_contents(dirname(__DIR__, 3).'/deploy-prod.sh');

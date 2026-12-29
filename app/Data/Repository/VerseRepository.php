@@ -22,9 +22,14 @@ interface VerseRepository {
      */
     public function getVersesInOrder($verseIds);
 
-    public function getVerses($bookId);
-
     public function getMaxChapterByBookUsxCode($usxCode, $translationId);
+
+    /**
+     * The first and last chapter of the book, or nulls if it has no text.
+     *
+     * @return array{int|null, int|null}
+     */
+    public function getChapterRange(int $bookId): array;
 
     public function getMaxNumv(Book $book, int $chapter, Translation $translation);
 
