@@ -461,7 +461,7 @@ class TextDisplayController extends Controller
                         }
                         $verseToPlaces[$gepi][] = [
                             'type' => $placeVerse->place->type,
-                            'friendly_id' => $placeVerse->place->friendly_id,
+                            'name' => $placeVerse->place->name,
                             'comment' => $placeVerse->place->comment,
                             'lon_lat' => $placeVerse->place->lon_lat,
                             'place_id' => $placeVerse->place->id,
@@ -477,7 +477,7 @@ class TextDisplayController extends Controller
                         $place = $placeVerse->place;
                         $parsed[] = [
                             'type' => $place->type,
-                            'friendly_id' => $place->friendly_id,
+                            'name' => $place->name,
                             'comment' => $place->comment,
                             'lon_lat' => $place->lon_lat,
                             'place_id' => $place->id,
@@ -1090,10 +1090,10 @@ class TextDisplayController extends Controller
         // Create a single map container for all places
         $html .= '<div class="place-map-container mb-3" id="placeMapContainer"></div>';
         
-        // Add license attribution
         $html .= '<div class="mt-2 small text-muted">';
-        $html .= ' Place data sourced from <a href="https://www.openbible.info/" target="_blank" rel="noopener noreferrer">OpenBible.info</a>';
-        $html .= ', licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution License</a>';
+        $html .= 'A helyek adatai: <a href="https://www.openbible.info/geo/" target="_blank" rel="noopener noreferrer">OpenBible.info</a>';
+        $html .= ' (<a href="https://creativecommons.org/licenses/by/4.0/deed.hu" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>).';
+        $html .= ' Több bibliai hely azonosítása bizonytalan.';
         $html .= '</div>';
         
         $html .= '</div>';
@@ -1107,7 +1107,8 @@ class TextDisplayController extends Controller
                     $placesData[] = [
                         'lat' => trim($coords[1]),
                         'lon' => trim($coords[0]),
-                        'name' => $place->friendly_id,
+                        'name' => $place->name,
+                        'type' => $place->type,
                     ];
                 }
             }

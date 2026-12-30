@@ -34,7 +34,7 @@
     {% if verseToPlaces[gepi] is defined and verseToPlaces[gepi] is not empty %}
         {% set placeNames = [] %}
         {% for place in verseToPlaces[gepi] %}
-            {% set placeNames = placeNames|merge([place.friendly_id]) %}
+            {% set placeNames = placeNames|merge([place.name]) %}
         {% endfor %}
         <button class="place-icon ai-tool-element hidden btn btn-link p-0 border-0"
                 style="background: none; color: inherit; text-decoration: none; cursor: pointer;"

@@ -5,6 +5,7 @@ import { applyHebrewAccents } from '../hebrewAccents.js';
 import { initVerseAnalysisToggles } from '../verseAnalysis.js';
 import { initReadAloud } from '../readAloud.js';
 import { initMarginNotes } from '../marginNotes.js';
+import { showPlaceMap } from '../placeMap.js';
 
 /**
  * Toggles the inline word-by-word Hungarian translation for a single Greek verse
@@ -358,78 +359,6 @@ function scrollToVerse() {
     }
 }
 
-function initPlaceMaps() {
-    // Handle single map with multiple places
-    const mapContainer = document.getElementById('placeMapContainer');
-    const mapDataScript = document.getElementById('placeMapData');
-
-    if (mapContainer && mapDataScript) {
-        try {
-            const placesData = JSON.parse(mapDataScript.textContent);
-
-            if (placesData.length > 0) {
-                // Create map centered on first place
-                const map = L.map(mapContainer).setView([placesData[0].lat, placesData[0].lon], 6);
-                L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png', {
-                    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-                }).addTo(map);
-
-                // Add scale bar (léptékjelzősáv)
-                L.control.scale({
-                    imperial: false,
-                    metric: true,
-                    position: 'bottomleft'
-                }).addTo(map);
-
-                // Add markers for all places
-                const markers = [];
-                placesData.forEach((place) => {
-                    const marker = L.marker([place.lat, place.lon], {
-                        title: place.name
-                    })
-                        .bindPopup(place.name)
-                        .bindTooltip(place.name, {
-                            permanent: true,
-                            direction: 'top',
-                            offset: [0, -10]
-                        })
-                        .addTo(map);
-                    markers.push(marker);
-                });
-
-                // Fit map bounds to all markers if multiple places
-                if (markers.length > 1) {
-                    const group = new L.featureGroup(markers);
-                    map.fitBounds(group.getBounds(), { padding: [50, 50] });
-                }
-            }
-        } catch (e) {
-            console.log("Error initializing place map", e);
-        }
-    }
-
-    // Handle legacy individual place maps (if any)
-    document.querySelectorAll('.place-map:not(#placeMapContainer)').forEach((mapEl) => {
-        const lat = parseFloat(mapEl.dataset.lat);
-        const lon = parseFloat(mapEl.dataset.lon);
-        if (!isNaN(lat) && !isNaN(lon)) {
-            const map = L.map(mapEl).setView([lat, lon], 13);
-            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-            }).addTo(map);
-            
-            // Add scale bar (léptékjelzősáv) to individual maps
-            L.control.scale({
-                imperial: false,
-                metric: true,
-                position: 'bottomleft'
-            }).addTo(map);
-            
-            L.marker([lat, lon]).addTo(map);
-        }
-    });
-}
-
 function initPlaceModal() {
     const placeModal = document.getElementById('placeModal');
     if (placeModal) {
@@ -445,12 +374,7 @@ function initPlaceModal() {
                         placeModalBody.innerHTML = data;
                         // Wait for modal to be fully shown before initializing map
                         setTimeout(() => {
-                            initPlaceMaps();
-                            // Invalidate map size to ensure proper centering
-                            const mapContainer = document.getElementById('placeMapContainer');
-                            if (mapContainer && mapContainer._leaflet_map) {
-                                mapContainer._leaflet_map.invalidateSize();
-                            }
+                            showPlaceMap(document.getElementById('placeMapContainer'), document.getElementById('placeMapData'));
                         }, 100);
                     })
                     .catch((e) => {

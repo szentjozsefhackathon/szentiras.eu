@@ -44,3 +44,39 @@
 
 @tailwind components;
 @tailwind utilities;
+
+/* Outside the layer, because these class names are put together in placeMap.js. */
+.map-label {
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.map-label span {
+  position: absolute;
+  white-space: nowrap;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12px;
+  line-height: 1.15;
+  color: #4a3b2a;
+  text-shadow: 0 0 2px #f4ecd6, 0 0 3px #f4ecd6, 0 0 4px #f4ecd6;
+}
+
+.map-label-region span {
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #7a6248;
+}
+
+.map-label-water span {
+  font-style: italic;
+  color: #2f5f78;
+  text-shadow: 0 0 3px #dbe7ea, 0 0 4px #dbe7ea;
+}
+
+.map-label-chosen span {
+  font-size: 15px;
+  font-weight: 700;
+  color: #8c1c13;
+  text-shadow: 0 0 2px #fff, 0 0 3px #fff, 0 0 5px #fff;
+}
