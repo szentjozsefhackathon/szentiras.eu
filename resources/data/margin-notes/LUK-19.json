@@ -1,0 +1,320 @@
+{
+    "reference": "Lk 19",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Jerikóba",
+            "title": "A jerikói téli palota",
+            "caption": "Heródesék palotájának romjai Jerikó mellett",
+            "body": "A Hasmóneusok és Heródes is építtettek itt téli palotát. Josephus Flavius szerint Arkhelaosz pompásan újjáépíttette.",
+            "source": "A zsidók története 17,13,1",
+            "picture": "jeriko-palota"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "vadfügefára",
+            "title": "Vadfügefa",
+            "caption": "Ficus sycomorus, Jerikó",
+            "body": "A helyi hagyomány ezt az öreg fát köti Zakeushoz. A szikomorfüge vastag, alacsony törzsű, az ágai a földhöz közel erednek.",
+            "picture": "vadfugefa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "felmászott",
+            "title": "Zakeus a fügefán",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-zakeus-fan"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "négyannyit",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 21,37",
+            "excerpt": "egy szarvasmarháért kárpótlásul öt marhát adjon, egy juhért pedig négy juhot."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "valakit valamiben megcsaltam",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2412,
+            "excerpt": "Az elkövetett igazságtalanság jóvátétele a kölcsönös igazságosság alapján megköveteli a tulajdonostól ellopott javak visszaszolgáltatását"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "ami elveszett",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 34,16",
+            "excerpt": "Megkeresem az elveszettet, visszaterelem az elszéledtet"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "hogy királyságot szerezzen",
+            "title": "Arkhelaosz pénze",
+            "caption": "Heródes Arkhelaosz bronzpénze, Kr. e. 4 – Kr. u. 6",
+            "body": "Nagy Heródes fia Kr. e. 4-ben Rómába utazott, hogy Augustus megerősítse királynak. Ötventagú zsidó küldöttség tiltakozott ellene; nem királyi, csak ethnarkhosz címet kapott.",
+            "source": "Josephus Flavius: A zsidók története 17,9–11",
+            "picture": "arkhelaosz-penz"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "Olajfák hegyének",
+            "title": "Az Olajfák hegye",
+            "caption": "Jeruzsálemtől keletre",
+            "picture": "olajfak-hegye"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "a szamárcsikóra",
+            "title": "Zakariás könyve",
+            "reference": "Zak 9,9",
+            "excerpt": "Nézd, közeleg királyod: igaz és győzedelmes, alázatos, szamáron jő, szamár hátán, szamárnak csikaján."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "ruhájukat az útra terítették",
+            "title": "Bevonulás Jeruzsálembe",
+            "caption": "Pietro Lorenzetti, 1320 körül",
+            "body": "Falkép az assisi Szent Ferenc-bazilika alsótemplomában.",
+            "picture": "lorenzetti-bevonulas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "Áldott az Úr nevében",
+            "title": "A 118. zsoltár",
+            "reference": "Zsolt 118,26",
+            "excerpt": "Áldott, aki az Úr nevében jön!"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "megpillantotta a várost",
+            "title": "Dominus Flevit",
+            "caption": "Kápolna az Olajfák hegyén",
+            "body": "A név jelentése: „az Úr sírt”. A könnycseppet formázó kápolnát Antonio Barluzzi tervezte, 1955-ben készült el. Mellette 5. századi kolostor maradványai vannak.",
+            "picture": "dominus-flevit"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "megsiratta",
+            "title": "Jézus megsiratja Jeruzsálemet",
+            "caption": "Enrique Simonet, 1892",
+            "picture": "simonet-megsiratta"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 42,
+            "phrase": "Bárcsak te is felismernéd",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 558,
+            "excerpt": "Jézus azoknak a Prófétáknak vértanúságára emlékeztet, akiket Jeruzsálemben öltek meg."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 43,
+            "phrase": "sánccal vesz körül",
+            "title": "Titusz ostroma",
+            "caption": "A tizedik légió bélyege, LEG X F",
+            "body": "70-ben Titusz fallal vétette körül Jeruzsálemet. Josephus Flavius szerint a fal 39 stádium hosszú volt, mellette 13 erőddel. Az ostromban a tizedik légió is részt vett.",
+            "source": "A zsidó háború 5,12,2",
+            "picture": "fretensis-belyeg"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "követ kövön",
+            "title": "Leomlott kövek a templomhegy lábánál",
+            "caption": "Jeruzsálem, a nyugati fal melletti utca",
+            "body": "A kövek az 1. századi utca burkolatán fekszenek. Többnyire a templom 70-es lerombolásához kötik őket, de van, aki a 363-as földrengéshez.",
+            "picture": "templomhegy-kovek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 45,
+            "phrase": "kiűzte onnan a kereskedőket",
+            "title": "Krisztus kiűzi az árusokat a templomból",
+            "caption": "El Greco, 1570 körül",
+            "picture": "el-greco-templomtisztitas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "az imádság háza",
+            "title": "Izajás könyve",
+            "reference": "Iz 56,7",
+            "excerpt": "házam minden nép számára az imádság háza lesz."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "rablók barlangjává",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 7,11",
+            "excerpt": "Hát rablók barlangjának tartjátok ezt a házat, amely az én nevemet viseli?"
+        }
+    ],
+    "pictures": {
+        "jeriko-palota": {
+            "file": "jeriko-palota.jpg",
+            "title": "A jerikói téli palota romjai",
+            "alt": "Kőfalak maradványai a sivatagos dombon.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Chaim",
+            "source_url": "https://commons.wikimedia.org/wiki/File:HasmoneanPalace.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "vadfugefa": {
+            "file": "vadfugefa.jpg",
+            "title": "Vadfügefa Jerikóban",
+            "alt": "Terebélyes, sűrű lombú fa, alatta emberek.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Bonio",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zacchaeus-sycamore.JPG",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tissot-zakeus-fan": {
+            "file": "tissot-zakeus-fan.jpg",
+            "title": "Zakeus a fügefán",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Vastag ágon narancssárga ruhás férfi hasal, alatta az úton tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Zacchaeus_in_the_Sycamore_Awaiting_the_Passage_of_Jesus_(Zach%C3%A9e_sur_le_sycomore_attendant_le_passage_de_J%C3%A9sus)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                40
+            ]
+        },
+        "arkhelaosz-penz": {
+            "file": "arkhelaosz-penz.jpg",
+            "title": "Heródes Arkhelaosz bronzpénze",
+            "date": "Kr. e. 4 – Kr. u. 6",
+            "alt": "Érme két oldala: bőségszaruk, illetve evezős hajó, görög betűkkel.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "CNG",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Herod_Archelaus.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "lorenzetti-bevonulas": {
+            "file": "lorenzetti-bevonulas.jpg",
+            "title": "Krisztus bevonulása Jeruzsálembe",
+            "creator": "Pietro Lorenzetti",
+            "date": "1320 körül",
+            "holder": "Szent Ferenc-bazilika, Assisi",
+            "alt": "Freskó: Jézus szamáron érkezik a díszes városkapuhoz, mögötte az apostolok, előtte gyermekek ruhákat terítenek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Entry_of_Christ_into_Jerusalem_-_WGA13502.jpg",
+            "focus": [
+                42,
+                75
+            ]
+        },
+        "dominus-flevit": {
+            "file": "dominus-flevit.jpg",
+            "title": "A Dominus Flevit-kápolna",
+            "alt": "Könnycsepp alakú fehér kupolás kápolna, előtte olajfa.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Daniel Case",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dominus_Flevit_Church_exterior,_west_facade.jpg",
+            "focus": [
+                40,
+                40
+            ]
+        },
+        "simonet-megsiratta": {
+            "file": "simonet-megsiratta.jpg",
+            "title": "Megsiratta (Flevit super illam)",
+            "creator": "Enrique Simonet",
+            "date": "1892",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: alkonyatkor Jézus az Olajfák hegyéről Jeruzsálem felé nyújtja a karját, körülötte tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Enrique_Simonet_-_Flevit_super_illam_1892.jpg",
+            "focus": [
+                42,
+                50
+            ]
+        },
+        "fretensis-belyeg": {
+            "file": "fretensis-belyeg.jpg",
+            "title": "A tizedik légió téglabélyege",
+            "date": "1–2. század",
+            "alt": "Négyzetes tégla, közepén keretbe foglalt latin betűk: LEG X F.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brick_Stamp-Impressions_of_the_Legio_X_Fretensis-g6.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "templomhegy-kovek": {
+            "file": "templomhegy-kovek.jpg",
+            "title": "Leomlott kövek a nyugati fal lábánál",
+            "alt": "Nagy, faragott kőtömbök egymásra dőlve egy magas kőfal tövében.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:NinthAvStonesWesternWall.JPG",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "el-greco-templomtisztitas": {
+            "file": "el-greco-templomtisztitas.jpg",
+            "title": "Krisztus kiűzi az árusokat a templomból",
+            "creator": "El Greco",
+            "date": "1570 körül",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Oszlopcsarnokban Krisztus ostorral a kezében a tömeg közepén.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_Christ_Driving_the_Money_Changers_from_the_Temple.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        }
+    }
+}

@@ -1,0 +1,342 @@
+{
+    "reference": "Mt 17",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "egy magas hegyre",
+            "title": "A Tábor-hegy",
+            "caption": "Félix Bonfils, 1875 körül",
+            "body": "A hegy nevét az evangélium nem mondja meg. A Tábort a 4. század óta tartják a színeváltozás helyének, mások a Hermonra gondolnak.",
+            "source": "Jeruzsálemi Szent Cirill, Katekézisek 12,16",
+            "picture": "tabor-hegy"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "arca ragyogott",
+            "title": "Krisztus színeváltozása",
+            "caption": "Raffaello, 1516–1520",
+            "picture": "raffaello-szinevaltozas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "mint a nap",
+            "title": "Mózes a Sínai-hegyen",
+            "reference": "Kiv 34,29",
+            "excerpt": "nem tudta, hogy arcának bőre ragyogott"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "Mózes és Illés",
+            "title": "Krisztus színeváltozása",
+            "caption": "Giovanni Bellini, 1478 körül",
+            "picture": "bellini-szinevaltozas"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "három sátrat",
+            "title": "Szukkot",
+            "caption": "Leopold Pilichowski, 1894–1895",
+            "picture": "pilichowski-szukkot"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "fényes felhő",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 24,15-16",
+            "excerpt": "A felhő betakarta a hegyet, és az Úr dicsősége leereszkedett a Sínai-hegyre"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "őt hallgassátok",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 18,15",
+            "excerpt": "Neked prófétát támaszt az Úr körödből, testvéreid közül, mint engem, őrá hallgassatok."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "arcra borultak",
+            "title": "Krisztus színeváltozása",
+            "caption": "Gerard David, 1500–1505 körül",
+            "picture": "gerard-david-szinevaltozas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "Illés ugyan eljön",
+            "title": "Malakiás könyve",
+            "reference": "Mal 3,23",
+            "excerpt": "Nézzétek, elküldöm nektek Illés prófétát, mielőtt elérkeznék az én nagy és félelmetes napom."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "Illés már eljött",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 718,
+            "excerpt": "János „az eljövendő Illés”."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Holdkóros szegény",
+            "title": "Krisztus színeváltozása, részlet: a beteg fiú",
+            "caption": "Raffaello, 1516–1520",
+            "body": "A festmény felső fele a színeváltozást, az alsó a beteg fiú történetét mutatja.",
+            "source": "Vatikáni Képtár",
+            "picture": "raffaello-beteg-fiu"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "mint a mustármag",
+            "title": "Fekete mustár",
+            "caption": "Brassica nigra",
+            "body": "A magja 1–3 milliméteres, a növény kedvező helyen két méternél is magasabbra nőhet. A legtöbben ezzel a fajjal azonosítják a példabeszéd növényét.",
+            "picture": "fekete-mustar"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "Galileában",
+            "title": "Galilea",
+            "caption": "Az Arbel-hegy a Genezáreti-tó mellett",
+            "picture": "arbel"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "templomadót",
+            "title": "Türoszi sékel",
+            "caption": "Melkart feje egy türoszi sékelen, Kr. e. 2–1. század",
+            "body": "A templomadót ebben a nagy tisztaságú ezüstpénzben szedték. Az egyik oldalán Melkart, Türosz istene, a másikon sas látható.",
+            "picture": "turoszi-sekel"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "Mesteretek nem fizet",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 30,13",
+            "excerpt": "egy fél sékelt kell fizetnie, a szentély mértéke szerint"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "egy sztátért",
+            "title": "Az adógaras",
+            "caption": "Masaccio, 1425 körül",
+            "picture": "masaccio-adopenz"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "az első halat",
+            "title": "Szent Péter hala",
+            "caption": "Tilápia, a Genezáreti-tó hala",
+            "body": "A tóban élő tilápiát ma Szent Péter halának nevezik. Az evangélium nem mondja meg, milyen hal volt.",
+            "picture": "tilapia"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "vess horgot",
+            "title": "Az érme a hal szájában (részlet)",
+            "caption": "Jacob Jordaens, 1630–1645",
+            "picture": "jordaens-sztater-reszlet"
+        }
+    ],
+    "pictures": {
+        "tabor-hegy": {
+            "file": "tabor-hegy.jpg",
+            "title": "A Tábor-hegy",
+            "creator": "Félix Bonfils",
+            "date": "1875 körül",
+            "alt": "Régi fénykép: lekerekített hegy a síkság fölött, elöl földút.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Felix_Bonfils_-_Mount_Tabor_and_Jezreel_Valley_Esdraelon_plain_68_MP_archival_photograph_(ca._1875,_Polona_F.20358_AFF.III-54).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "raffaello-szinevaltozas": {
+            "file": "raffaello-szinevaltozas.jpg",
+            "title": "Krisztus színeváltozása",
+            "creator": "Raffaello",
+            "date": "1516–1520",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Festmény: fehér ruhás Jézus lebeg a fényes felhők előtt két alak között, a hegyen három tanítvány a földön, alattuk izgatott tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+            "focus": [
+                50,
+                0
+            ]
+        },
+        "bellini-szinevaltozas": {
+            "file": "bellini-szinevaltozas.jpg",
+            "title": "Krisztus színeváltozása",
+            "creator": "Giovanni Bellini",
+            "date": "1478 körül",
+            "holder": "Museo di Capodimonte, Nápoly",
+            "alt": "Festmény: tágas tájban fehér ruhás Jézus áll két próféta között, előttük a földön három tanítvány.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paris_1er_-_Mus%C3%A9e_du_Louvre_-_Exposition_Naples_%C3%A0_Paris_-_La_Transfiguration_(Giovanni_Bellini).jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "pilichowski-szukkot": {
+            "file": "pilichowski-szukkot.jpg",
+            "title": "Szukkot",
+            "creator": "Leopold Pilichowski",
+            "date": "1894–1895",
+            "holder": null,
+            "alt": "Festmény: imakendős férfiak pálmaágat és citrusgyümölcsöt tartanak a sátoros ünnepen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leopold_Pilichowski_Sukkot.jpg",
+            "focus": [
+                30,
+                35
+            ]
+        },
+        "gerard-david-szinevaltozas": {
+            "file": "gerard-david-szinevaltozas.jpg",
+            "title": "Krisztus színeváltozása",
+            "creator": "Gerard David",
+            "date": "1500–1505 körül",
+            "holder": "Miasszonyunk-templom, Brugge",
+            "alt": "Fehér ruhás Krisztus a hegyen, felhőkben Mózes és Illés, lent három apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_David_-_The_transfiguration.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "raffaello-beteg-fiu": {
+            "file": "raffaello-beteg-fiu.jpg",
+            "title": "Krisztus színeváltozása, részlet: a beteg fiú",
+            "creator": "Raffaello",
+            "date": "1516–1520",
+            "holder": "Vatikáni Képtár",
+            "alt": "Kék ruhás fiú kiáltva, kitárt karral, apja fogja; előttük az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+            "focus": [
+                65,
+                40
+            ]
+        },
+        "fekete-mustar": {
+            "file": "fekete-mustar.jpg",
+            "title": "Fekete mustár",
+            "alt": "Sárga virágú növény, fűszerű szárakkal és levelekkel.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Rudolphous",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brassica_nigra_(Zwarte_mosterd)_-_Noordwijk,_South_Holland,_NL.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "arbel": {
+            "file": "arbel.jpg",
+            "title": "Az Arbel-hegy",
+            "creator": "Tijs B.",
+            "date": "2011",
+            "alt": "Fénykép: zöld völgy két meredek sziklafal között.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "TijsB",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arbel_and_Lake_Galileo_(5890444547).jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "turoszi-sekel": {
+            "file": "turoszi-sekel.jpg",
+            "title": "Türoszi sékel",
+            "date": "Kr. e. 2–1. század",
+            "alt": "Ezüstérme babérkoszorús férfifejjel, pontsor szegéllyel.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Francesco Bini",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Monete_fenicie,_tyros,_Shekel_in_argento,_con_testa_laureata_del_dio_melquart,_II-I_secolo_ac.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "masaccio-adopenz": {
+            "file": "masaccio-adopenz.jpg",
+            "title": "Az adógaras",
+            "creator": "Masaccio",
+            "date": "1425 körül",
+            "holder": "Brancacci-kápolna, Firenze",
+            "alt": "Freskó: Jézus a tanítványok körében, balra Péter a vízparton, jobbra kifizeti az adószedőt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Tribute_Money_by_Masaccio.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "tilapia": {
+            "file": "tilapia.jpg",
+            "title": "Tilápia a Genezáreti-tóból",
+            "creator": "George Albert Boulenger",
+            "date": "1915",
+            "alt": "Rajz: magas hátú, csíkos, tüskés hátúszójú hal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sarotherodon_galilaeus2.jpg",
+            "focus": [
+                50,
+                52
+            ]
+        },
+        "jordaens-sztater-reszlet": {
+            "file": "jordaens-sztater-reszlet.jpg",
+            "title": "Az érme a hal szájában (részlet)",
+            "creator": "Jacob Jordaens",
+            "date": "1630–1645",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: a mólón ülő, meztelen felsőtestű férfi lehajolva hálót húz ki a vízből, mellette utasokkal teli komp.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Het_wonder_van_de_stater_in_de_bek_van_de_vis.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

@@ -1,0 +1,229 @@
+{
+    "reference": "Jn 7",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "a sátoros ünnep",
+            "title": "Szukkot",
+            "caption": "Leopold Pilichowski, 1894–1895",
+            "body": "Hétnapos őszi ünnep. A nép lombsátrakban lakott, a pusztai vándorlás emlékére.",
+            "reference": "Lev 23,40",
+            "excerpt": "vigyetek magatokkal szép gyümölcsöket, pálmaágakat, patak menti fűzfaágakat",
+            "picture": "pilichowski-szukkot"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "a zsidók ünnepe",
+            "title": "Zakariás könyve",
+            "reference": "Zak 14,16",
+            "excerpt": "évről évre feljön és leborul a Király, a Seregek Ura előtt, és megünnepli a sátoros ünnepet."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "a templomba, és tanított",
+            "title": "A jeruzsálemi templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "A külső udvarokban, az oszlopcsarnokok alatt tanítani is szoktak.",
+            "picture": "masodik-templom"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "a körülmetélésre",
+            "title": "A leviták könyve",
+            "reference": "Lev 12,3",
+            "excerpt": "A nyolcadik napon metéljék körül a gyermek előbőrét."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "senki sem fogja tudni",
+            "title": "Malakiás könyve",
+            "reference": "Mal 3,1",
+            "excerpt": "Hamarosan belép szentélyébe az Úr, akit kerestek, és a szövetség angyala, aki után vágyakoztok."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "a szórványban élő görögökhöz",
+            "title": "A Theodotosz-felirat",
+            "caption": "Jeruzsálem, Kr. u. 70 előtt",
+            "body": "Görög nyelvű kőfelirat egy jeruzsálemi zsinagógáról, amelyhez külföldről érkezőknek szállás is tartozott. 1913-ban találták meg Dávid városában.",
+            "source": "Theodotosz-felirat",
+            "picture": "theodotosz-felirat"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "Az ünnep utolsó, nagy napján",
+            "title": "A vízmerítés",
+            "caption": "A lépcsős medence, Jeruzsálem",
+            "body": "A misna szerint az ünnep napjain a Siloám-tóból merített vizet aranykorsóban vitték a templomba, és az oltárnál kiöntötték.",
+            "source": "Misna, Szukka 4,9",
+            "picture": "siloam-medence"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "jöjjön hozzám, és igyék",
+            "title": "Izajás könyve",
+            "reference": "Iz 55,1",
+            "excerpt": "Ti szomjazók, gyertek a vizekre mind"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "élő víz folyói fakadnak",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 47,9",
+            "excerpt": "minden élőlény, amely mozog, élni fog"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "belsejéből",
+            "title": "Mózes vizet fakaszt a sziklából",
+            "caption": "Jacob Jordaens, 1645–1650 körül",
+            "reference": "Szám 20,11",
+            "excerpt": "Bőséges víz fakadt belőle",
+            "picture": "jordaens-szikla"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 39,
+            "phrase": "a Lélekről mondta",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 694,
+            "excerpt": "a Lélek tehát személyesen is élő Víz, amely a megfeszített Krisztusból ered mint forrásából, és bennünk az örök életre szökell."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "Betlehem városából",
+            "title": "Betlehem",
+            "caption": "Betlehem, 1898",
+            "reference": "Mik 5,1",
+            "excerpt": "belőled születik majd nekem, aki uralkodni fog Izrael felett.",
+            "picture": "betlehem-1898"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "senki sem vetett rá kezet",
+            "title": "Senki sem emelt kezet rá",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-senki-sem-fogta-el"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 50,
+            "phrase": "Nikodémus",
+            "title": "Nikodémus (Nicodème)",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-nikodemus"
+        }
+    ],
+    "pictures": {
+        "pilichowski-szukkot": {
+            "file": "pilichowski-szukkot.jpg",
+            "title": "Szukkot",
+            "creator": "Leopold Pilichowski",
+            "date": "1894–1895",
+            "holder": null,
+            "alt": "Festmény: imakendős férfiak pálmaágat és citrusgyümölcsöt tartanak a sátoros ünnepen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leopold_Pilichowski_Sukkot.jpg",
+            "focus": [
+                30,
+                35
+            ]
+        },
+        "theodotosz-felirat": {
+            "file": "theodotosz-felirat.jpg",
+            "title": "A Theodotosz-felirat",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Kettétört, összeillesztett mészkőtábla görög felirattal.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Andrey Zeigarnik from Raanana, Israel",
+            "source_url": "https://commons.wikimedia.org/wiki/File:8V2A3067_(47715698331).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "siloam-medence": {
+            "file": "siloam-medence.jpg",
+            "title": "A Siloám-tó lépcsői",
+            "alt": "Vízzel borított ókori kőlépcsők.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Deror_avi",
+            "source_url": "https://commons.wikimedia.org/wiki/File:City_of_David_-_Pool_of_Siloam_IMG_5917.JPG",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "jordaens-szikla": {
+            "file": "jordaens-szikla.jpg",
+            "title": "Mózes vizet fakaszt a sziklából",
+            "creator": "Jacob Jordaens",
+            "date": "1645–1650 körül",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: emberek és tevék zsúfolt tömege, jobbra vörös köpenyes Mózes üt a sziklára.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Moses_Striking_Water_from_the_Rock_-_79.PA.136_-_J._Paul_Getty_Museum.jpg",
+            "focus": [
+                85,
+                45
+            ]
+        },
+        "tissot-senki-sem-fogta-el": {
+            "file": "tissot-senki-sem-fogta-el.jpg",
+            "title": "Senki sem emelt kezet rá",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: sisakos őrök figyelik a tömegnek beszélő, fehér ruhás Jézust.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_But_No_Man_Laid_Hands_Upon_Him_(Les_satellites_ne_prirent_point_J%C3%A9sus)_-_James_Tissot.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "tissot-nikodemus": {
+            "file": "tissot-nikodemus.jpg",
+            "title": "Nikodémus (Nicodème)",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: csíkos köpenybe burkolózó, szakállas férfi arcképe rácsos ablak előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Nicodemus_(Nicod%C3%A8me)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                55,
+                25
+            ]
+        }
+    }
+}

@@ -1,0 +1,186 @@
+{
+    "reference": "Jn 16",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Kizárnak benneteket a zsinagógákból",
+            "title": "A gamlai zsinagóga",
+            "caption": "Gamla, Kr. e. 1. – Kr. u. 1. század",
+            "body": "Az egyik legrégebbi feltárt zsinagóga. A falak mentén kőpadok futnak körbe, középen szabad tér maradt. A várost 67-ben pusztították el a rómaiak.",
+            "picture": "gamla-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "elküldöm",
+            "title": "Pünkösd",
+            "caption": "Jean Restout, 1732",
+            "picture": "restout-punkosd"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "meggyőzi a világot a bűnről",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1433,
+            "excerpt": "Húsvét óta a Szentlélek vádolja a világot a bűnről, tudniillik, hogy a nem hittek abban, akit az Atya küldött."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "elvezet benneteket a teljes igazságra",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 243,
+            "excerpt": "Mostantól kezdve a tanítványokkal marad és bennük lesz, hogy tanítsa és „bevezesse őket a teljes igazságba” (Jn 16,13)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "az Igazság Lelke",
+            "title": "A 143. zsoltár",
+            "reference": "Zsolt 143,10",
+            "excerpt": "A te jó lelked vezessen a sima úton"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "szomorúságotok örömre változik",
+            "title": "Emmauszi vacsora",
+            "caption": "Rembrandt, 1648",
+            "picture": "rembrandt-emmausz-1648"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "Az asszony is szomorú",
+            "title": "Izajás könyve",
+            "reference": "Iz 26,17",
+            "excerpt": "Amint a vajúdó asszony, aki közel van a szüléshez, felkiált gyötrő fájdalmában, úgy voltunk mi is, Uram színed előtt."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "örül a szívetek",
+            "title": "Izajás könyve",
+            "reference": "Iz 66,14",
+            "excerpt": "Ennek láttán örülni fog szívetek"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 24,
+            "phrase": "Kérjetek és kaptok",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2615,
+            "excerpt": "A Szentlélekben a keresztény imádság a szeretet közössége az Atyával, nem csupán Krisztus által, hanem Krisztusban is"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "visszatérek az Atyához",
+            "title": "Krisztus mennybemenetele",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-mennybemenetel"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "szétszéledtek",
+            "title": "Zakariás könyve",
+            "reference": "Zak 13,7",
+            "excerpt": "Lesújtok a pásztorra, és szétszélednek a juhok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "legyőztem a világot",
+            "title": "A feltámadás",
+            "caption": "Piero della Francesca, 1463–1465 körül",
+            "picture": "piero-feltamadas"
+        }
+    ],
+    "pictures": {
+        "gamla-zsinagoga": {
+            "file": "gamla-zsinagoga.jpg",
+            "title": "A gamlai zsinagóga",
+            "date": "Kr. e. 1. – Kr. u. 1. század",
+            "alt": "Oszlopcsonkokkal szegélyezett terem lépcsős kőpadokkal, mögötte hegy.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Davidbena",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Synagogue_at_Gamla.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "restout-punkosd": {
+            "file": "restout-punkosd.jpg",
+            "title": "Pünkösd",
+            "creator": "Jean Restout",
+            "date": "1732",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: oszlopos csarnok emelvényén Mária és az apostolok, fölöttük fénylő felhők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Restout_-_La_Pentec%C3%B4te_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "rembrandt-emmausz-1648": {
+            "file": "rembrandt-emmausz-1648.jpg",
+            "title": "Emmauszi vacsora",
+            "creator": "Rembrandt",
+            "date": "1648",
+            "holder": "Louvre, Párizs",
+            "alt": "Boltíves fülke előtt Jézus megtöri a kenyeret a fehér asztalnál, két tanítvány és egy felszolgáló figyeli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_The_Supper_at_Emmaus.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "tissot-mennybemenetel": {
+            "file": "tissot-mennybemenetel.jpg",
+            "title": "Krisztus mennybemenetele",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Fénysugarak közt a magasba emelkedő Jézus, alatta a hegyen fölfelé néző tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Ascension_(L%27Ascension)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                0
+            ]
+        },
+        "piero-feltamadas": {
+            "file": "piero-feltamadas.jpg",
+            "title": "A feltámadás",
+            "creator": "Piero della Francesca",
+            "date": "1463–1465 körül",
+            "holder": "Museo Civico, Sansepolcro",
+            "alt": "Falfestmény: sírjából zászlóval kilépő Krisztus, előtte négy alvó katona.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_Resurrection_-_WGA17609.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        }
+    }
+}

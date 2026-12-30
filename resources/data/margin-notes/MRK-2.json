@@ -1,0 +1,255 @@
+{
+    "reference": "Mk 2",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "engedték le a hordágyat",
+            "title": "A tetőn át",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-beteg-a-tetorol"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "kibontották fölötte a tetőt",
+            "title": "A lapos tető",
+            "reference": "MTörv 22,8",
+            "excerpt": "Amikor új házat építesz, a tetőre csinálj kerítést, különben vérnek bűne száll házadra, ha valaki leesik róla."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 5,
+            "phrase": "bűneid bocsánatot nyertek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1421,
+            "excerpt": "Az Úr Jézus Krisztus lelkünk és testünk orvosa, aki a bénának megbocsátotta bűneit, és visszaadta teste egészségét"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Ki bocsáthatja meg a bűnt",
+            "title": "Zsoltár a megbocsátásról",
+            "reference": "Zsolt 103,3",
+            "excerpt": "Megbocsátja minden bűnödet, és meggyógyítja minden gyöngeséged."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "fogta a hordágyat",
+            "title": "A meggyógyult viszi az ágyát",
+            "caption": "Dura Europosz, 232 körül",
+            "body": "A keresztelőkápolna falképe a legkorábbi ismert Krisztus-ábrázolások közé tartozik. A kutatók egy része a Bethesda-fürdőnél meggyógyított beteget látja benne (Jn 5).",
+            "source": "Yale University Art Gallery",
+            "picture": "dura-beteg-agya"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Kövess engem",
+            "title": "Máté meghívása",
+            "caption": "Hendrick ter Brugghen, 1616 körül",
+            "body": "Kafarnaum Heródes Antipász tartományának szélén feküdt, az átvitt áru után itt vámot szedtek.",
+            "picture": "ter-brugghen-mate-hivasa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Lévi házában",
+            "title": "Lakoma Lévi házában",
+            "caption": "Paolo Veronese, 1573",
+            "body": "A kép az utolsó vacsorának készült. Az inkvizíció kifogásolta a részleteit, ezért Veronese új címet adott neki.",
+            "source": "Gallerie dell’Accademia, Velence",
+            "picture": "veronese-levi-lakomaja"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "a bűnösöket",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 545,
+            "excerpt": "Jézus az Istenország asztalához hívja a bűnösöket"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "a násznép",
+            "title": "Izajás a vőlegényről",
+            "reference": "Iz 62,5",
+            "excerpt": "amint a vőlegény örül a menyasszonynak, úgy leli örömét benned Istened"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "régi tömlőbe",
+            "title": "Tömlő",
+            "caption": "Niko Piroszmani: Teherhordó tömlővel",
+            "body": "A tömlő egészben lenyúzott, összevarrt állatbőr. Piroszmani (1862–1918) grúz festő volt.",
+            "picture": "piroszmani-tomlo"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "Egy szombaton vetésen",
+            "title": "Kalásztépés szombaton",
+            "caption": "Marten van Valckenborch, 1580–1590",
+            "picture": "valckenborch-kalasztepes"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "tépdesték a kalászt",
+            "title": "Mózes törvénye",
+            "reference": "MTörv 23,26",
+            "excerpt": "Ha embertársad szántóföldjén jársz, kezeddel szedhetsz kalászt, de sarlót ne lendíts embertársad szántóföldjén."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "amilyet nem szabad",
+            "title": "Az aratás szombaton",
+            "reference": "Kiv 34,21",
+            "excerpt": "A vetés és az aratás idején is pihenned kell.",
+            "body": "A Misna 39 szombaton tiltott munkát sorol fel; a harmadik az aratás.",
+            "source": "Misna, Sabbat 7,2"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "a szent kenyereket",
+            "title": "A szent kenyerek asztala",
+            "caption": "Titusz diadalívének domborműve (másolat, Tel-Aviv), 81 körül",
+            "body": "A dombormű jobb szélén a jeruzsálemi templomból elvitt asztal, amelyen a szent kenyerek álltak, balra a hétágú gyertyatartó. Az eredeti Rómában, a Forum Romanum szélén áll.",
+            "picture": "titusz-diadaliv-asztal"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "megette a szent kenyereket",
+            "title": "Dávid és a szent kenyér",
+            "reference": "1Sám 21,7",
+            "excerpt": "Így a pap fölszentelt kenyeret adott neki, mert nem volt más kenyér, csak az áldozati kenyér",
+            "body": "Sámuel első könyvében Achimelech pap adja a kenyeret Dávidnak. Ebjatár az ő fia (1Sám 22,20)."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 27,
+            "phrase": "A szombat van az emberért",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2173,
+            "excerpt": "A szombat az Úr irgalmasságának és Isten tiszteletének a napja."
+        }
+    ],
+    "pictures": {
+        "tissot-beteg-a-tetorol": {
+            "file": "tissot-beteg-a-tetorol.jpg",
+            "title": "A bénát leengedik a tetőn át",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Négy ember kötélen hordágyat ereszt le a tető nyílásán egy zsúfolt terembe.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Palsied_Man_Let_Down_through_the_Roof_(Le_paralytique_descendu_du_toit)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "dura-beteg-agya": {
+            "file": "dura-beteg-agya.jpg",
+            "title": "A béna meggyógyítása",
+            "date": "232 körül",
+            "holder": "Yale University Art Gallery",
+            "alt": "Kopott falkép: jobbra ágyon fekszik egy ember, balra ágyát a hátán viszi, fölöttük Krisztus áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Baptistery_wall_painting,_Christ_Healing_the_Paralytic_-_1932.1202_-_Yale_University_Art_Gallery.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "ter-brugghen-mate-hivasa": {
+            "file": "ter-brugghen-mate-hivasa.jpg",
+            "title": "Máté meghívása",
+            "creator": "Hendrick ter Brugghen",
+            "date": "1616 körül",
+            "alt": "Krisztus egy pénzes asztalnál ülő, szakállas férfira mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hendrick_ter_Brugghen_-_The_Calling_of_St_Matthew_-_WGA22168.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "veronese-levi-lakomaja": {
+            "file": "veronese-levi-lakomaja.jpg",
+            "title": "Lakoma Lévi házában, részlet",
+            "creator": "Paolo Veronese",
+            "date": "1573",
+            "holder": "Gallerie dell’Accademia, Velence",
+            "alt": "Oszlopos csarnokban megterített asztal, középen Krisztus, körülötte vendégek és szolgák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_(edited_2).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "piroszmani-tomlo": {
+            "file": "piroszmani-tomlo.jpg",
+            "title": "Hordár borostömlővel",
+            "creator": "Niko Piroszmani",
+            "holder": "Szépművészeti Múzeum, Tbiliszi",
+            "alt": "Bajszos férfi nagy bőrtömlőt cipel a hátán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Niko_Pirosmani._Porter_with_a_Wineskin._Diptych._Oil_on_oil-cloth,_51x34_cm._The_State_Museum_of_Fine_Arts_of_Georgia,_Tbilisi.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "valckenborch-kalasztepes": {
+            "file": "valckenborch-kalasztepes.jpg",
+            "title": "Krisztus megvédi a kalászt tépő tanítványokat",
+            "creator": "Marten van Valckenborch",
+            "date": "1580–1590",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Nagy fa mellett Krisztus farizeusokkal beszél, mögöttük arató nép és falvak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marten_van_Valckenborch_-_Christ_defends_the_plucking_of_the_ears_of_grain_on_the_Sabbath_(August).jpg",
+            "focus": [
+                35,
+                60
+            ]
+        },
+        "titusz-diadaliv-asztal": {
+            "file": "titusz-diadaliv-asztal.jpg",
+            "title": "Titusz diadalívének domborműve, másolat",
+            "date": "81 körül",
+            "holder": "ANU – A zsidó nép múzeuma, Tel-Aviv",
+            "alt": "Koszorús férfiak hétágú gyertyatartót és jobbra trombitákkal keresztbe rakott asztalt visznek a vállukon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

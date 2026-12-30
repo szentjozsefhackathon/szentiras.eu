@@ -1,0 +1,304 @@
+{
+    "reference": "Mt 22",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "menyegzőt rendezett a fiának",
+            "title": "A királyi menyegző példabeszéde (részlet)",
+            "caption": "Pieter Aertsen, 1570–1575 körül",
+            "picture": "aertsen-kiralyi-menyegzo-reszlet"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 4,
+            "phrase": "a lakomát előkészítettem",
+            "title": "A példabeszédek könyve",
+            "reference": "Péld 9,5",
+            "excerpt": "Gyertek, egyetek a kenyeremből, igyatok a borból, amelyet kevertem!"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "gyertek a menyegzőre",
+            "title": "Étkezőhely",
+            "caption": "Triclinium Pompejiben, 1. század",
+            "body": "Az ünnepi étkezésen három oldalon, heverőkön feküdtek az asztal körül. A helyeknek rangsoruk volt.",
+            "picture": "triclinium"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "városaikat pedig fölégette",
+            "title": "Jeruzsálem pusztulása",
+            "caption": "Titusz diadalívének domborműve (másolat, Tel-Aviv), 81 körül",
+            "body": "A rómaiak 70-ben felgyújtották Jeruzsálemet. A dombormű a templom elhurcolt kincseit mutatja. Sok kutató a példabeszéd e mondatában erre való utalást lát.",
+            "picture": "titusz-diadaliv-asztal"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "az útkereszteződésekre",
+            "title": "A nagy lakoma",
+            "caption": "A braunschweigi monogramista, 1525 körül",
+            "picture": "braunschweigi-lakoma"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "Az elnémult",
+            "title": "Izajás könyve",
+            "reference": "Iz 61,10",
+            "excerpt": "az üdvösség ruhájába öltöztetett, s az igaz élet köntösébe burkolt, mint a vőlegényt, aki koszorút visel, és mint a menyasszonyt, aki ékszerekkel díszíti magát."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "egy dénárt",
+            "title": "Tiberius dénárja",
+            "caption": "Ezüstpénz, 14–37",
+            "body": "A latin körirat Tiberiust az isteni Augustus fiának nevezi.",
+            "picture": "denar"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "Kinek a képe",
+            "title": "Az adógaras",
+            "caption": "Peter Paul Rubens, 1612 körül",
+            "picture": "rubens-adogaras"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "ami a császáré",
+            "title": "Az adógaras",
+            "caption": "Tiziano, 1516",
+            "picture": "tiziano-adogaras"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "az Istennek, ami az Istené",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2242,
+            "excerpt": "Az állampolgárt lelkiismerete kötelezi arra, hogy ne engedelmeskedjék a polgári hatóságok előírásainak, amikor ezek ellenkeznek az erkölcsi rend követelményeivel"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "vegye el az özvegyet",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 25,5",
+            "excerpt": "Ha testvérek laknak együtt, s egyikük meghal anélkül, hogy gyermeket hagyna hátra, az elhunyt felesége ne menjen hozzá egy kívülről, idegen családból való férfihez. Menjen be hozzá a sógora, s vegye el"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "a halottak feltámadását",
+            "title": "Ezekiel látomása a csontokról",
+            "caption": "Francisco Collantes, 1630",
+            "reference": "Ez 37,12",
+            "excerpt": "kinyitom sírjaitokat és kihozlak benneteket sírjaitokból, én népem",
+            "picture": "collantes-ezekiel"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "Ábrahám Istene",
+            "title": "Mózes és az égő csipkebokor",
+            "caption": "Sébastien Bourdon, 1642–1645",
+            "reference": "Kiv 3,6",
+            "excerpt": "Én vagyok az Isten, atyáid Istene: Ábrahám Istene, Izsák Istene, Jákob Istene.",
+            "picture": "bourdon-egocsipkebokor"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "Szeresd Uradat",
+            "title": "A Nash-papirusz",
+            "caption": "Egyiptom, Kr. e. 2. század",
+            "body": "A tízparancsolatot és a „Halld, Izrael” kezdetét tartalmazza héberül. A holt-tengeri tekercsek felfedezéséig ez volt a legrégebbi ismert héber bibliai szöveg.",
+            "source": "Cambridge University Library, MS Or. 233",
+            "picture": "nash-papirusz-lap"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "teljes szívedből",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 6,4-5",
+            "excerpt": "Halld, Izrael! Az Úr, a mi Istenünk az egyetlen Úr! Szeresd Uradat, Istenedet szíved, lelked mélyéből, minden erőddel!"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "Szeresd felebarátodat",
+            "title": "A leviták könyve",
+            "reference": "Lev 19,18",
+            "excerpt": "Szeresd embertársadat úgy, mint magadat."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "Ülj a jobbomra",
+            "title": "A 110. zsoltár",
+            "reference": "Zsolt 110,1",
+            "excerpt": "Ülj jobbomra, és minden ellenségedet lábad elé teszem zsámolyul!"
+        }
+    ],
+    "pictures": {
+        "aertsen-kiralyi-menyegzo-reszlet": {
+            "file": "aertsen-kiralyi-menyegzo-reszlet.jpg",
+            "title": "A királyi menyegző példabeszéde (részlet)",
+            "creator": "Pieter Aertsen",
+            "date": "1570–1575 körül",
+            "alt": "Festmény: szolgák tányérokat visznek és nagy üstökből merik az ételt az utcai lakomán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Aertsen_-_The_Parable_of_the_Royal_Wedding_2020_NYR_18715_0016_102701.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "triclinium": {
+            "file": "triclinium.jpg",
+            "title": "Étkezőhely Julia Felix házában, Pompeji",
+            "alt": "Márványborítású fülkés terem, három oldalán lejtős fekvőhely az asztal körül.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Jamie Heath from United Kingdom",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Praedia_of_Julia_Felix_-_Pompeii_Scavi_(49347426587).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "titusz-diadaliv-asztal": {
+            "file": "titusz-diadaliv-asztal.jpg",
+            "title": "Titusz diadalívének domborműve, másolat",
+            "date": "81 körül",
+            "holder": "ANU – A zsidó nép múzeuma, Tel-Aviv",
+            "alt": "Koszorús férfiak hétágú gyertyatartót és jobbra trombitákkal keresztbe rakott asztalt visznek a vállukon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "braunschweigi-lakoma": {
+            "file": "braunschweigi-lakoma.jpg",
+            "title": "A nagy lakoma",
+            "creator": "A braunschweigi monogramista",
+            "date": "1525 körül",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: palota oszlopcsarnokában megterített asztal, a téren szegények és bénák érkeznek a lakomára.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brunswick_Monogrammist_Great_Banquet.jpg",
+            "focus": [
+                85,
+                50
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tiziano-adogaras": {
+            "file": "tiziano-adogaras.jpg",
+            "title": "Az adógaras",
+            "creator": "Tiziano",
+            "date": "1516",
+            "holder": "Gemäldegalerie Alte Meister, Drezda",
+            "alt": "Festmény: vörös ruhás Jézus és egy idősebb férfi arca közelről, a férfi pénzérmét nyújt felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_-_The_Tribute_Money_-_Google_Art_Project_(715452).jpg",
+            "focus": [
+                50,
+                20
+            ]
+        },
+        "rubens-adogaras": {
+            "file": "rubens-adogaras.jpg",
+            "title": "Az adógaras",
+            "creator": "Peter Paul Rubens",
+            "date": "1612 körül",
+            "holder": "Fine Arts Museums of San Francisco",
+            "alt": "Festmény: vörös köpenyes Jézus felfelé mutat, kezében pénzérme, előtte szakállas férfiak tolonganak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rubens_tribute_money.jpg",
+            "focus": [
+                75,
+                30
+            ]
+        },
+        "collantes-ezekiel": {
+            "file": "collantes-ezekiel.jpg",
+            "title": "Ezekiel látomása a csontokról",
+            "creator": "Francisco Collantes",
+            "date": "1630",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: romok között a próféta felemeli a karját, a sírokból emberek kelnek életre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Collantes,_Francisco_-_The_Vision_of_Ezekiel_-_1630.jpg",
+            "focus": [
+                42,
+                60
+            ]
+        },
+        "bourdon-egocsipkebokor": {
+            "file": "bourdon-egocsipkebokor.jpg",
+            "title": "Mózes és az égő csipkebokor",
+            "creator": "Sébastien Bourdon",
+            "date": "1642–1645",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "A térdelő Mózes a szeme elé emeli a kezét; a lángoló bokor fölött Isten alakja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bourdon,_S%C3%A9bastien_-_Burning_bush.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "nash-papirusz-lap": {
+            "file": "nash-papirusz-lap.jpg",
+            "title": "A Nash-papirusz",
+            "date": "Kr. e. 2. század",
+            "holder": "Cambridge University Library",
+            "alt": "Fekete-fehér felvétel: keskeny papiruszlap sűrű héber írással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2nd_century_Hebrew_decalogue.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        }
+    }
+}

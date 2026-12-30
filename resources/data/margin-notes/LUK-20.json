@@ -1,0 +1,303 @@
+{
+    "reference": "Lk 20",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "a templomban",
+            "title": "A jeruzsálemi templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "A külső udvarokban, az oszlopcsarnokok alatt tanítani is szoktak.",
+            "picture": "masodik-templom"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "bérbe adta szőlőműveseknek",
+            "title": "Borsajtó",
+            "caption": "Sziklába vájt borsajtó, Usa, Galilea",
+            "picture": "okori-borsajto"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "szőlőt ültetett",
+            "title": "Izajás éneke a szőlőről",
+            "reference": "Iz 5,1-2",
+            "excerpt": "A barátomnak volt egy szőlőskertje, termékeny domboldalon. Felásta földjét, a köveket kiszedte belőle, és nemes szőlőfajtákkal ültette be."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "megverték, és üres kézzel",
+            "title": "A gonosz szőlőművesek",
+            "caption": "Marten van Valckenborch, 1580–1590",
+            "picture": "valckenborch-gonosz-szolomuvesek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Kidobták hát a szőlőből",
+            "title": "A gonosz szőlőművesek",
+            "caption": "Domenico Fetti, 1620 körül",
+            "picture": "fetti-gonosz-szolomuvesek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "A kő, amelyet az építők",
+            "title": "A 118. zsoltár",
+            "reference": "Zsolt 118,22-23",
+            "excerpt": "A kő, amit az építők elvetettek, szegletkővé lett. Az Úr vitte végbe ezt: csodálatos dolog a szemünkben."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "szegletkővé",
+            "title": "A szegletkő",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-szegletko"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "egy dénárt",
+            "title": "Tiberius dénárja",
+            "caption": "Ezüstpénz, 14–37",
+            "body": "A latin körirat Tiberiust az isteni Augustus fiának nevezi.",
+            "picture": "denar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "Kinek a képe",
+            "title": "Az adógaras",
+            "caption": "Bernardo Strozzi, 1630-as évek",
+            "picture": "strozzi-adogaras"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "a császáré",
+            "title": "Az adógaras",
+            "caption": "Giovanni Serodine, 1625 körül",
+            "picture": "serodine-adogaras"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "támasszon utódot",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 25,5",
+            "excerpt": "Ha testvérek laknak együtt, s egyikük meghal anélkül, hogy gyermeket hagyna hátra"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "a halálból való feltámadásra",
+            "title": "A Makkabeusok második könyve",
+            "reference": "2Makk 7,9",
+            "excerpt": "Földi életünket elveheted, de a Mindenség Királya föltámaszt minket az örök életre"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "az angyalokhoz hasonlítanak",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 330,
+            "excerpt": "Mint tisztán szellemi teremtményeknek, értelmük és akaratuk van; személyes és halhatatlan teremtmények."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "a csipkebokorról",
+            "title": "Mózes és az égő csipkebokor",
+            "caption": "Sébastien Bourdon, 1642–1645",
+            "reference": "Kiv 3,6",
+            "excerpt": "Én vagyok az Isten, atyáid Istene: Ábrahám Istene, Izsák Istene, Jákob Istene.",
+            "picture": "bourdon-egocsipkebokor"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "Az Isten nem a holtaké",
+            "title": "Ezekiel látomása a csontokról",
+            "caption": "Francisco Collantes, 1630",
+            "picture": "collantes-ezekiel"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "Ezt mondta az Úr az én Uramnak",
+            "title": "A 110. zsoltár",
+            "reference": "Zsolt 110,1",
+            "excerpt": "Azt mondta az Úr az én Uramnak: „Ülj jobbomra, és minden ellenségedet lábad elé teszem zsámolyul!”"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "az első székeket",
+            "title": "Kőszék a korazini zsinagógából",
+            "caption": "Korazin, 3–5. század",
+            "body": "Arám felirata egy Judán nevű adományozót említ.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "korazini-koszek"
+        }
+    ],
+    "pictures": {
+        "okori-borsajto": {
+            "file": "okori-borsajto.jpg",
+            "title": "Borsajtó az ókori Usában",
+            "alt": "Sziklába vájt taposótér csatornával és gyűjtőmedencével.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "שועל",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Usha_-_wine_press.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "valckenborch-gonosz-szolomuvesek": {
+            "file": "valckenborch-gonosz-szolomuvesek.jpg",
+            "title": "A gonosz szőlőművesek (október)",
+            "creator": "Marten van Valckenborch",
+            "date": "1580–1590",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Szüretelők egy domboldali szőlőben, jobbra földre taszított ember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marten_van_Valckenborch_-_Parable_of_the_wicked_husbandmen_(October).jpg",
+            "focus": [
+                60,
+                65
+            ]
+        },
+        "fetti-gonosz-szolomuvesek": {
+            "file": "fetti-gonosz-szolomuvesek.jpg",
+            "title": "A gonosz szőlőművesek",
+            "creator": "Domenico Fetti",
+            "date": "1620 körül",
+            "holder": "Currier Museum of Art, Manchester",
+            "alt": "Udvarház előtt két férfi egy földön fekvő, rózsaszín ruhás ember fölött áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Parabola_dei_vignaioli_omicidi_-_Fetti.png",
+            "focus": [
+                60,
+                70
+            ]
+        },
+        "tissot-szegletko": {
+            "file": "tissot-szegletko.jpg",
+            "title": "A szegletkő",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "A fehér ruhás Jézus a templom falának sarkára mutat, előtte írástudók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Corner_Stone_(Le_pierre_angulaire)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "strozzi-adogaras": {
+            "file": "strozzi-adogaras.jpg",
+            "title": "Az adógaras",
+            "creator": "Bernardo Strozzi",
+            "date": "17. század első fele",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Festmény: vörös ruhás Jézus egy érmét mutató szakállas férfira néz, balra kíváncsiskodók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Tribute_Money_(Bernardo_Strozzi)_-_Nationalmuseum_-_17134.tif",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "serodine-adogaras": {
+            "file": "serodine-adogaras.jpg",
+            "title": "Az adógaras",
+            "creator": "Giovanni Serodine",
+            "date": "1625 körül",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Zsúfolt csoport egy pénzdarab körül, jobbra Jézus kinyújtja a karját.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Serodine_-_Render_unto_Caesar_(The_Tribute_Money).jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "bourdon-egocsipkebokor": {
+            "file": "bourdon-egocsipkebokor.jpg",
+            "title": "Mózes és az égő csipkebokor",
+            "creator": "Sébastien Bourdon",
+            "date": "1642–1645",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "A térdelő Mózes a szeme elé emeli a kezét; a lángoló bokor fölött Isten alakja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bourdon,_S%C3%A9bastien_-_Burning_bush.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "collantes-ezekiel": {
+            "file": "collantes-ezekiel.jpg",
+            "title": "Ezekiel látomása a csontokról",
+            "creator": "Francisco Collantes",
+            "date": "1630",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: romok között a próféta felemeli a karját, a sírokból emberek kelnek életre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Collantes,_Francisco_-_The_Vision_of_Ezekiel_-_1630.jpg",
+            "focus": [
+                42,
+                60
+            ]
+        },
+        "korazini-koszek": {
+            "file": "korazini-koszek.jpg",
+            "title": "Kőszék a korazini zsinagógából",
+            "date": "3–5. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott bazaltszék felülről, két karfával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chorazin_Synagogue_-_Stone_Seat.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

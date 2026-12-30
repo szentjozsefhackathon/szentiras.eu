@@ -1,0 +1,206 @@
+{
+    "reference": "Mk 8",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "itt a pusztában",
+            "title": "A manna",
+            "reference": "Kiv 16,4",
+            "excerpt": "Nézd, én kenyeret hullatok nektek az égből."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 6,
+            "phrase": "hálát adott, megtörte",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1329,
+            "excerpt": "Az első keresztények eucharisztikus összejöveteleiket „kenyértörésnek” nevezték."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "hét kosárral",
+            "title": "Kenyérszaporítás",
+            "caption": "Bartolomé Esteban Murillo, 1667 körül",
+            "picture": "murillo-kenyerszaporitas"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "Dalmanuta",
+            "title": "Kő a magdalai zsinagógából",
+            "caption": "Magdala, 70 előtt",
+            "body": "Dalmanuta helyét nem ismerjük; egyesek Magdala közelében keresik. A magdalai zsinagógát 2009-ben találták meg, a faragott kő oldalán a hétágú gyertyatartó látható.",
+            "picture": "magdala-ko"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "Van szemetek, és nem láttok",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 5,21",
+            "excerpt": "Mert van szemetek, de nem láttok, van fületek, de nem hallotok."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "Betszaidába értek",
+            "title": "Betszaida",
+            "reference": "Jn 1,44",
+            "excerpt": "Fülöp Betszaidából, András és Péter városából való volt.",
+            "body": "A város helye vitatott: a két jelölt Et-Tell és a tóhoz közelebbi El-Aradzs."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "rátette a kezét",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 699,
+            "excerpt": "Jézus a kezét rájuk téve gyógyított betegeket és áldotta meg a gyermekeket."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "a szemére tette a kezét",
+            "title": "Krisztus meggyógyítja a vakot",
+            "caption": "El Greco, 1570 körül",
+            "body": "A betszaidai vak meggyógyítása csak Márk evangéliumában szerepel.",
+            "picture": "el-greco-vak-gyogyitasa"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "Fülöp Cezáreájának",
+            "title": "Fülöp Cezáreája",
+            "caption": "Pán barlangszentélye, Baniász",
+            "body": "A várost Heródes fia, Fülöp építette ki, és a császárról nevezte el. A Jordán egyik forrásánál fekszik, a sziklafal barlangjában Pán istent tisztelték.",
+            "picture": "banias-pan-barlang"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "az Emberfiának sokat kell szenvednie",
+            "title": "Az Úr szenvedő szolgája",
+            "reference": "Iz 53,3",
+            "excerpt": "Megvetett volt, utolsó az emberek között, a fájdalmak férfia"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "Távozz tőlem sátán",
+            "title": "Távozz tőlem, sátán!",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-tavozz-satan"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "vegye fel keresztjét",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 618,
+            "excerpt": "Hívja Apostolait, hogy vegyék föl keresztjüket és kövessék Őt"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "Aki elveszíti értem",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2544,
+            "excerpt": "Jézus megparancsolja tanítványainak, hogy őt mindennél és mindenkinél jobban szeressék"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 37,
+            "phrase": "mit adhat cserébe az ember a lelkéért",
+            "title": "A 49. zsoltár",
+            "reference": "Zsolt 49,9",
+            "excerpt": "Az élet ára túl magas volna, meg nem fizetheti senki soha"
+        }
+    ],
+    "pictures": {
+        "murillo-kenyerszaporitas": {
+            "file": "murillo-kenyerszaporitas.jpg",
+            "title": "Kenyér- és halszaporítás",
+            "creator": "Bartolomé Esteban Murillo",
+            "date": "1667 körül",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Krisztus egy dombon ül a kenyerekkel, egy fiú kosarat nyújt felé; a mezőn nagy tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolomé_Esteban_Murillo_-_The_Miracle_of_the_Loaves_and_the_Fishes_-_NG_2796_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "magdala-ko": {
+            "file": "magdala-ko.jpg",
+            "title": "A magdalai kő",
+            "date": "70 előtt",
+            "alt": "Faragott kőtömb, oldalán hétágú gyertyatartó két korsó között.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Oren Rozen",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ginosar_090926_Magdala_Stone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "el-greco-vak-gyogyitasa": {
+            "file": "el-greco-vak-gyogyitasa.jpg",
+            "title": "Krisztus meggyógyítja a vakot",
+            "creator": "El Greco",
+            "date": "1570 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Krisztus egy térdelő ember szemét érinti, kétoldalt vitatkozó csoportok, háttérben oszlopos utca.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Healing_the_Blind_MET_DT407.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "banias-pan-barlang": {
+            "file": "banias-pan-barlang.jpg",
+            "title": "Pán barlangja Baniászban",
+            "alt": "Sziklafal nagy barlangnyílással, előtte folyó és zöld növényzet.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "gugganij",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Banias_Spring_Cliff_Pan's_Cave.JPG",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "tissot-tavozz-satan": {
+            "file": "tissot-tavozz-satan.jpg",
+            "title": "Távozz tőlem, sátán!",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Sziklás úton Krisztus fehér ruhában Péterhez fordul, a tanítványok távolabbról figyelnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Get_Thee_Behind_Me_Satan_(Rétire-toi_Satan)_-_James_Tissot.jpg",
+            "focus": [
+                70,
+                45
+            ]
+        }
+    }
+}

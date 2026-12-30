@@ -1,0 +1,306 @@
+{
+    "reference": "Lk 10",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "se sarut",
+            "title": "Római kori saru",
+            "caption": "Eszpartófűből font lábbeli",
+            "picture": "romai-saru"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Korozain",
+            "title": "Kőszék a korazini zsinagógából",
+            "caption": "Korazin, 3–5. század",
+            "body": "Korazin romjai Kafarnaumtól néhány kilométerre, a tó fölötti dombon vannak.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "korazini-koszek"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "Tírusznak",
+            "title": "Türosz",
+            "caption": "Római kori hippodrom, 2. század",
+            "body": "Föníciai kikötőváros a mai Libanonban, a tótól északnyugatra.",
+            "picture": "turosz-hippodrom"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "Kafarnaum",
+            "title": "A kafarnaumi zsinagóga",
+            "caption": "4–5. századi romok",
+            "body": "A várost a középkorra elhagyták. Romjait a 19. század óta tárják fel.",
+            "picture": "kafarnaumi-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "engem hallgat",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 87,
+            "excerpt": "A hívők emlékezvén Krisztusnak apostolaihoz intézett szavára: „Aki titeket hallgat, engem hallgat” (Lk 10,16), a tanítást és a törvényeket, melyet pásztoraik különféle formákban adnak eléjük, tanulékonyan fogadják."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "úgy bukott le az égből",
+            "title": "A lázadó angyalok bukása",
+            "caption": "Id. Pieter Bruegel, 1562",
+            "reference": "Iz 14,12",
+            "excerpt": "Hogy is hullottál le az égből, te fényes csillag, hajnalnak fia?",
+            "picture": "bruegel-lazado-angyalok"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "Dicsőítelek, Atyám",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2603,
+            "excerpt": "Jézus megvallja az Atyát, elismeri és áldja Őt azért, mert az Ország misztériumait elrejtette azok elől, akik bölcsnek gondolták magukat"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "Szeresd Uradat, Istenedet",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 6,5",
+            "excerpt": "Szeresd Uradat, Istenedet szíved, lelked mélyéből, minden erőddel!"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "felebarátodat pedig",
+            "title": "A leviták könyve",
+            "reference": "Lev 19,18",
+            "excerpt": "Szeresd embertársadat úgy, mint magadat."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Jeruzsálemből Jerikóba",
+            "title": "Az út Jerikó felé",
+            "caption": "A római út nyomvonala a Júdeai-sivatagban",
+            "body": "Az út mintegy 27 kilométeren több mint 1000 métert ereszkedik.",
+            "picture": "jeriko-ut-legifoto"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "megesett rajta a szíve",
+            "title": "János evangéliuma",
+            "reference": "Jn 4,9",
+            "excerpt": "„Hogyan? Zsidó létedre tőlem, szamáriai asszonytól kérsz inni?”"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 33,
+            "phrase": "egy szamariainak",
+            "title": "Az irgalmas szamaritánus",
+            "caption": "Max Liebermann, 1911",
+            "picture": "liebermann-szamaritanus"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "egy fogadóba",
+            "title": "Az irgalmas szamaritánus fogadója",
+            "caption": "Az út mentén, Jeruzsálem és Jerikó között",
+            "body": "Szent Jeromos már a 4. század végén ide helyezte a történetet. Ma mozaikmúzeum.",
+            "picture": "szamaritanus-fogado"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "felültette teherhordó állatára",
+            "title": "Az irgalmas szamaritánus",
+            "caption": "Vincent van Gogh, 1890",
+            "body": "Van Gogh Delacroix festménye nyomán készítette.",
+            "picture": "van-gogh-szamaritanus"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 34,
+            "phrase": "olajat és bort",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1293,
+            "excerpt": "az olaj a túláradó bőség és az öröm jele; megtisztít (fürdő előtti és utáni megkenés) és rugalmassá tesz (az atléták és birkózók megkenése); a gyógyulás jele, mert enyhíti a zúzódások és sebek fájdalmát"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "két dénárt",
+            "title": "Tiberius dénárja",
+            "caption": "Ezüstpénz, 14–37",
+            "body": "Máté példabeszédében egy dénár egy napszám (Mt 20,2).",
+            "picture": "denar"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "odaadta a fogadósnak",
+            "title": "Az irgalmas szamaritánus",
+            "caption": "A rossanói evangéliumoskönyv, 6. század",
+            "picture": "rossano-szamaritanus"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "tégy te is hasonlóképpen",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1825,
+            "excerpt": "Az Úr megköveteli tőlünk, hogy úgy szeressük, mint Ő, ellenségeinket is, hogy a legtávolabbinak is felebarátja legyünk"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "Egy Márta nevű asszony",
+            "title": "János evangéliuma",
+            "reference": "Jn 11,1",
+            "excerpt": "Betániában, Máriának és nővérének, Mártának a falujában volt egy beteg, Lázár."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "odaült az Úr lábához",
+            "title": "Krisztus Márta és Mária házában",
+            "caption": "Johannes Vermeer, 1654–1655",
+            "body": "Vermeer egyik legkorábbi ismert képe, és a legnagyobb.",
+            "picture": "vermeer-marta-maria"
+        }
+    ],
+    "pictures": {
+        "korazini-koszek": {
+            "file": "korazini-koszek.jpg",
+            "title": "Kőszék a korazini zsinagógából",
+            "date": "3–5. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott bazaltszék felülről, két karfával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chorazin_Synagogue_-_Stone_Seat.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "turosz-hippodrom": {
+            "file": "turosz-hippodrom.jpg",
+            "title": "Türosz romjai",
+            "date": "2. század",
+            "alt": "Füves lóversenypálya középen obeliszkkel, mögötte a mai város házai.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tyre_Roman_Circus_01.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "kafarnaumi-zsinagoga": {
+            "file": "kafarnaumi-zsinagoga.jpg",
+            "title": "A kafarnaumi zsinagóga romjai",
+            "alt": "Fehér kőből épült romos csarnok oszlopokkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "David Shankbone",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bruegel-lazado-angyalok": {
+            "file": "bruegel-lazado-angyalok.jpg",
+            "title": "A lázadó angyalok bukása",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1562",
+            "holder": "Belga Királyi Szépművészeti Múzeumok, Brüsszel",
+            "alt": "Fehér ruhás angyalok karddal a zuhanó, szörnnyé változó alakok sokasága fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Fall_of_the_Rebel_Angels_-_Google_Art_Project_edit.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "liebermann-szamaritanus": {
+            "file": "liebermann-szamaritanus.jpg",
+            "title": "Az irgalmas szamaritánus",
+            "creator": "Max Liebermann",
+            "date": "1911",
+            "holder": "Wallraf–Richartz Múzeum, Köln",
+            "alt": "Erdőben két ember a földön fekvő sebesültet ápolja, mögöttük szamár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Der_barmherzige_Samariter,_Max_Liebermann_(WRM_1187).jpg",
+            "focus": [
+                40,
+                70
+            ]
+        },
+        "szamaritanus-fogado": {
+            "file": "szamaritanus-fogado.jpg",
+            "title": "Az irgalmas szamaritánus fogadója (Khan al-Hatruri)",
+            "alt": "Alacsony, vörös tetős épületek a kopár hegyek közt.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Immanuel Giel",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Good_Samaritan_Inn_01.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "vermeer-marta-maria": {
+            "file": "vermeer-marta-maria.jpg",
+            "title": "Krisztus Márta és Mária házában",
+            "creator": "Johannes Vermeer",
+            "date": "1654–1655",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Jézus a karosszékben, lábánál Mária ül, Márta kenyereskosarat tesz az asztalra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

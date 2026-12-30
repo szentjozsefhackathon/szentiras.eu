@@ -1,0 +1,351 @@
+{
+    "reference": "Lk 2",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Augusztusz császár",
+            "title": "Augustus császár",
+            "caption": "Augustus szobra Prima Portából, 1. század eleje",
+            "body": "Kr. e. 27 és Kr. u. 14 között uralkodott. A szobrot 1863-ban találták meg a felesége, Livia villájában, Róma mellett.",
+            "source": "Vatikáni Múzeumok",
+            "picture": "augustus"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "hogy összeírják",
+            "title": "A betlehemi népszámlálás",
+            "caption": "Id. Pieter Bruegel, 1566",
+            "picture": "bruegel-nepszamlalas"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "Betlehembe",
+            "title": "Betlehem",
+            "caption": "Betlehem, 1898",
+            "body": "Dávid király szülővárosa (1Sám 16,1), Jeruzsálemtől délre. Josephus Flavius Quirinius összeírását Kr. u. 6-ra teszi; ennek és Jézus születésének az ideje közti kapcsolat vitatott.",
+            "source": "A zsidók története 18,1–2",
+            "picture": "betlehem-1898"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "Júdeába, Dávid városába",
+            "title": "Mikeás könyve",
+            "reference": "Mik 5,1",
+            "excerpt": "bár a legkisebb vagy Júda nemzetségei között, mégis belőled születik majd nekem, aki uralkodni fog Izrael felett."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "jászolba",
+            "title": "Jászol",
+            "caption": "Kőből faragott állatitató vagy jászol, Megiddó",
+            "body": "A „szállás” görög szava (katalüma) vendégszobát is jelent: ugyanez áll az utolsó vacsora termére is (Lk 22,11). Hogy itt fogadóról vagy ház vendégszobájáról van-e szó, vitatott.",
+            "picture": "kojaszol"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "bepólyálta",
+            "title": "Az újszülött",
+            "caption": "Georges de La Tour, 1640-es évek",
+            "picture": "la-tour-ujszulott"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "éjnek idején őrizték nyájukat",
+            "title": "Pásztor éjszaka a nyájával",
+            "caption": "Fénykép, 20. század első fele",
+            "picture": "pasztor-bottal"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "Pásztorok",
+            "title": "Dávid meghívása",
+            "reference": "1Sám 16,11",
+            "excerpt": "„A legkisebb nincs itt – válaszolta –, a nyájat őrzi.”"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "Ma megszületett a Megváltó",
+            "title": "Izajás könyve",
+            "reference": "Iz 9,5",
+            "excerpt": "Mert gyermek születik, fiú adatik nekünk, s az ő vállára kerül az uralom."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "megtalálták",
+            "title": "A pásztorok imádása",
+            "caption": "Gerard van Honthorst, 1622",
+            "picture": "honthorst-pasztorok"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "a pásztorok beszédén",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 525,
+            "excerpt": "Jézus egy istálló alázatosságában született, szegény családban; az esemény első tanúi egyszerű pásztorok voltak."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 21,
+            "phrase": "körülmetélték",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 527,
+            "excerpt": "Jézus körülmetélése nyolc nappal a születése után jele annak, hogy besorolódik Ábrahám leszármazottai közé, a Szövetség népébe"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "felvitték Jeruzsálembe",
+            "title": "A jeruzsálemi templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "Heródes Kr. e. 20 körül kezdte átépíttetni.",
+            "source": "Josephus Flavius: A zsidók története 15,11",
+            "picture": "masodik-templom"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "elsőszülött",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 13,2",
+            "excerpt": "Szentelj nekem minden elsőszülöttet."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "egy pár gerlicét",
+            "title": "Vadgerle",
+            "caption": "Vadgerle (Streptopelia turtur)",
+            "body": "A leviták könyve a galambot és a gerlét a szegények áldozataként írja elő.",
+            "picture": "vadgerle"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "két galambfiókát",
+            "title": "A leviták könyve",
+            "reference": "Lev 12,8",
+            "excerpt": "Ha nincs annyi pénze, hogy egy bárányt vegyen, akkor hozzon két gerlét vagy két galambot"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "karjába vette",
+            "title": "Simeon és Anna a templomban",
+            "caption": "Rembrandt, 1628 körül",
+            "picture": "rembrandt-simeon-anna"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "világosságul a pogányok megvilágosítására",
+            "title": "Izajás könyve",
+            "reference": "Iz 49,6",
+            "excerpt": "a nemzetek világosságává tettelek, hogy üdvösségem eljusson a föld határáig."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 34,
+            "phrase": "jel lesz",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 529,
+            "excerpt": "Simeonnal és Annával Izrael egész várakozása jön az Üdvözítőjével való találkozóra (a bizánci hagyomány ezt az ünnepet találkozásnak nevezi)."
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 39,
+            "phrase": "Názáretbe",
+            "title": "Názáret",
+            "caption": "Mária kútja, 1890 körül",
+            "body": "Zsidó falu volt Galileában. Az Ószövetség nem említi.",
+            "picture": "maria-kutja"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "ott ült a tanítók közt",
+            "title": "A tizenkét éves Jézus a templomban",
+            "caption": "Max Liebermann, 1879",
+            "picture": "liebermann-tizenket-eves"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 48,
+            "phrase": "szomorúan kerestünk",
+            "title": "Megtalálják Jézust a templomban",
+            "caption": "William Holman Hunt, 1854–1860",
+            "picture": "hunt-megtalalas-a-templomban"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 49,
+            "phrase": "Atyám dolgaiban",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 534,
+            "excerpt": "Jézus megtalálása a Templomban az egyetlen esemény, mely az evangéliumok Jézus rejtett életéről való hallgatását megtöri."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 51,
+            "phrase": "engedelmeskedett",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 531,
+            "excerpt": "Jézus életének legnagyobb részét úgy élte le, hogy osztozott a legtöbb ember sorsában"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 52,
+            "phrase": "gyarapodott bölcsességben",
+            "title": "Sámuel első könyve",
+            "reference": "1Sám 2,26",
+            "excerpt": "A kis Sámuel azonban gyarapodott bölcsességben, korban és kegyelemben az Úr és az emberek előtt."
+        }
+    ],
+    "pictures": {
+        "augustus": {
+            "file": "augustus.jpg",
+            "title": "Augustus szobra Prima Portából",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Páncélos, jobb karját fölemelő Augustus márványszobra.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Pablordas",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Augustus_from_Prima_Porta.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "bruegel-nepszamlalas": {
+            "file": "bruegel-nepszamlalas.jpg",
+            "title": "A betlehemi népszámlálás",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1566",
+            "holder": "Belga Királyi Szépművészeti Múzeumok, Brüsszel",
+            "alt": "Havas flamand falu; a bal oldali háznál tömeg gyűlt össze az összeíráshoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Numbering_at_Bethlehem_-_Google_Art_Project.jpg",
+            "focus": [
+                40,
+                65
+            ]
+        },
+        "kojaszol": {
+            "file": "kojaszol.jpg",
+            "title": "Kővályú Megiddóban",
+            "alt": "Téglalap alakú, kivájt kőtömb a romok között.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Ian Scott",
+            "source_url": "https://commons.wikimedia.org/wiki/File:One_of_the_troughs_from_the_storehouses_at_Megiddo_(20710104922).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "honthorst-pasztorok": {
+            "file": "honthorst-pasztorok.jpg",
+            "title": "A pásztorok imádása",
+            "creator": "Gerard van Honthorst",
+            "date": "1622",
+            "holder": "Wallraf–Richartz Múzeum, Köln",
+            "alt": "Sötét istállóban pásztorok hajolnak a jászolban fekvő, fénylő gyermek fölé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Adoration_of_the_shepherds,_by_Gerard_van_Honthorst.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "vadgerle": {
+            "file": "vadgerle.jpg",
+            "title": "Vadgerle",
+            "alt": "Rozsdabarna szárnyú gerle ül egy dróton.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Charles J. Sharp",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Turtle_dove_(Streptopelia_turtur_turtur)_Hungary.jpg",
+            "focus": [
+                65,
+                60
+            ]
+        },
+        "rembrandt-simeon-anna": {
+            "file": "rembrandt-simeon-anna.jpg",
+            "title": "Simeon és Anna a templomban",
+            "creator": "Rembrandt",
+            "date": "1628 körül",
+            "holder": "Hamburger Kunsthalle",
+            "alt": "Az ősz szakállú Simeon karjában a gyermek, mellette Mária, mögöttük Anna széttárja a kezét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Simeon_and_Anna_in_the_Temple@Kunsthalle_Hamburg.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "liebermann-tizenket-eves": {
+            "file": "liebermann-tizenket-eves.jpg",
+            "title": "A tizenkét éves Jézus a templomban",
+            "creator": "Max Liebermann",
+            "date": "1879",
+            "holder": "Hamburger Kunsthalle",
+            "alt": "Fehér ruhás fiú magyaráz a körülötte álló és ülő idős férfiaknak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Max_Liebermann_-_Der_zw%C3%B6lfj%C3%A4hrige_Jesus_im_Tempel_(1879).jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "hunt-megtalalas-a-templomban": {
+            "file": "hunt-megtalalas-a-templomban.jpg",
+            "title": "Megtalálják Jézust a templomban",
+            "creator": "William Holman Hunt",
+            "date": "1854–1860",
+            "holder": "Birmingham Museum and Art Gallery",
+            "alt": "Díszes csarnokban Mária átöleli a kék ruhás Jézust, balra ülő írástudók tekercsekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_The_Finding_of_the_Saviour_in_the_Temple_-_Google_Art_Project.jpg",
+            "focus": [
+                75,
+                50
+            ]
+        }
+    }
+}

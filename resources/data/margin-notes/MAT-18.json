@@ -1,0 +1,312 @@
+{
+    "reference": "Mt 18",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Odahívott egy gyereket",
+            "title": "Jézus és a kisgyermek",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-kisgyermek-jezussal"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "nem lesztek olyanok",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 526,
+            "excerpt": "Istenhez képest „gyermekké lenni” az Országba történő belépés föltétele; ehhez meg kell alázkodni, kicsivé kell válni"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 4,
+            "phrase": "megalázza magát",
+            "title": "A 131. zsoltár",
+            "reference": "Zsolt 131,2",
+            "excerpt": "Mint anyja ölén a gyermek, mint a gyermek, úgy pihen bennem a lelkem."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "malomkövet",
+            "title": "Malomkő",
+            "caption": "Szamárhajtású malom, Ostia",
+            "body": "A görög szöveg szamárral hajtott malom kövéről beszél, nem a kézi malom kis kövéről.",
+            "picture": "ostiai-malom"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "a pokol tüzére",
+            "title": "A Hinnom völgye",
+            "caption": "Jeruzsálem déli oldala",
+            "body": "A görög szövegben „gyehenna” áll. A szó a jeruzsálemi Hinnom völgyének nevéből származik, ahol a királyok korában gyermekeket áldoztak (Jer 7,31).",
+            "picture": "hinnom-volgye"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "angyalaik az égben",
+            "title": "Az őrangyal",
+            "caption": "Henri Decaisne, 1836 körül",
+            "reference": "Zsolt 34,8",
+            "excerpt": "Az Úr angyala védőfalat emel, s körülveszi az igazat, hogy oltalmazza.",
+            "picture": "decaisne-angyal"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "szüntelenül látják",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 336,
+            "excerpt": "Az emberi életet kezdetétől a halálig körülveszi őrségük és közbenjárásuk."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "az egy elveszettet",
+            "title": "A jó pásztor",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-jo-pasztor"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "száz juha van",
+            "title": "Nyáj a szurdokban",
+            "caption": "A Szentföldön, 20. század első fele",
+            "picture": "pasztor-szurdokban"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "sikerül neki megtalálnia",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 34,16",
+            "excerpt": "Megkeresem az elveszettet, visszaterelem az elszéledtet"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "figyelmeztesd négyszemközt",
+            "title": "A leviták könyve",
+            "reference": "Lev 19,17",
+            "excerpt": "Fedd meg embertársadat, s akkor nem osztozol bűnében."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 16,
+            "phrase": "két vagy három tanú",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 19,15",
+            "excerpt": "csak két vagy három tanú vallomása alapján szabad ítélni"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "amit megköttök a földön",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1445,
+            "excerpt": "azt, akit ti ismét visszafogadtok közösségetekbe, Isten is visszafogadja az övébe."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "ketten vagy hárman",
+            "title": "Ketten vagy hárman az én nevemben",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-ketten-harman"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 20,
+            "phrase": "ott vagyok közöttük",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1088,
+            "excerpt": "amikor könyörög és zsoltároz az Egyház, Ő van jelen, aki megígérte: »Ahol ketten vagy hárman összegyűlnek a nevemben, ott vagyok közöttük« (Mt 18,20)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "hetvenhétszer",
+            "title": "A teremtés könyve",
+            "reference": "Ter 4,24",
+            "excerpt": "Ha Kaint hétszer bosszulják meg, Lámechet hetvenhétszer."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "tízezer talentummal",
+            "title": "Eszter könyve",
+            "reference": "Eszt 3,9",
+            "excerpt": "leszámolok 10 000 talentum ezüstöt tisztviselői kezébe",
+            "body": "A talentum eredetileg súlymérték volt, az attikai kb. 26 kilogramm. Pénzként 6000 drachmát ért."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "száz dénárral",
+            "title": "Dénár",
+            "caption": "Tiberius császár ezüstpénze",
+            "body": "Máté evangéliumában egy dénár egy napi munkabér (Mt 20,2).",
+            "picture": "denar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "elkezdte fojtogatni",
+            "title": "Példabeszéd a könyörtelen szolgáról",
+            "caption": "Jan van Hemessen, 1556 körül",
+            "picture": "hemessen-konyortelen-szolga"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 33,
+            "phrase": "ahogy én megkönyörültem rajtad",
+            "title": "A 103. zsoltár",
+            "reference": "Zsolt 103,8",
+            "excerpt": "Az Úr irgalmas és könyörületes, szelíd a haragban és gazdag az irgalomban."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "meg nem bocsát szívből",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2843,
+            "excerpt": "a szív, amely fölajánlja magát a Szentléleknek, a sebet együttérzéssé alakítja át, és megtisztítja az emlékezetet azáltal, hogy a bántást közbenjárássá változtatja."
+        }
+    ],
+    "pictures": {
+        "tissot-kisgyermek-jezussal": {
+            "file": "tissot-kisgyermek-jezussal.jpg",
+            "title": "Jézus és a kisgyermek",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Lépcsőn ülő Krisztus gyermeket ölel magához, mellette állnak a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_and_the_Little_Child_(Jésus_et_le_petit_enfant)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                25,
+                60
+            ]
+        },
+        "ostiai-malom": {
+            "file": "ostiai-malom.jpg",
+            "title": "Szamárhajtású malom",
+            "holder": "Ostia Antica",
+            "alt": "Tölcsér alakú malomkő kúp alakú alsó kövön, téglafal előtt.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Chris 73",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Flower_mill_at_ostia_antica_01.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "hinnom-volgye": {
+            "file": "hinnom-volgye.jpg",
+            "title": "A Hinnom völgye",
+            "alt": "Zöld völgy fákkal és sziklás oldallal, felhős ég alatt.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Michal Levinsky",
+            "source_url": "https://commons.wikimedia.org/wiki/File:11-3000-115_גיא_בן_הינום.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "decaisne-angyal": {
+            "file": "decaisne-angyal.jpg",
+            "title": "Az őrangyal",
+            "creator": "Henri Decaisne",
+            "date": "1836 körül",
+            "holder": "Royal Museum of Fine Arts, Antwerpen",
+            "alt": "Festmény: szárnyas angyal hajol az alvó kisgyermek és a mellette elszunnyadt anya fölé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Henri_Decaisne_-_L%27Ange_gardien,_vers_1836.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "tissot-jo-pasztor": {
+            "file": "tissot-jo-pasztor.jpg",
+            "title": "A jó pásztor",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Pásztor nagy sziklákon ereszkedik le, a vállán bárány.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Good_Shepherd_(Le_bon_pasteur)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                10
+            ]
+        },
+        "tissot-ketten-harman": {
+            "file": "tissot-ketten-harman.jpg",
+            "title": "Ketten vagy hárman az én nevemben",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: három ülő alak, mögöttük halvány fehér alak tárja szét a köpenyét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Two_or_Three_Gathered_in_my_Name_(Deux_ou_trois_personnes_assembl%C3%A9es_en_mon_nom)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "hemessen-konyortelen-szolga": {
+            "file": "hemessen-konyortelen-szolga.jpg",
+            "title": "Példabeszéd a könyörtelen szolgáról",
+            "creator": "Jan van Hemessen",
+            "date": "1556 körül",
+            "holder": "University of Michigan Museum of Art",
+            "alt": "Festmény: asztal körül négy férfi, középen kettő iratok fölé hajol, jobbra vörös ruhás, szakállas férfi könyököl.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_van_Hemessen_-_The_Parable_of_the_Unmerciful_Servant.jpg",
+            "focus": [
+                30,
+                40
+            ]
+        }
+    }
+}

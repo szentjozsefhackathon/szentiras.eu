@@ -1,0 +1,260 @@
+{
+    "reference": "Jn 2",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "menyegzőt tartottak",
+            "title": "A kánai menyegző",
+            "caption": "Paolo Veronese, 1562–1563",
+            "picture": "veronese-kana"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a galileai Kánában",
+            "title": "A kánai forrás",
+            "caption": "David Roberts, 1839",
+            "body": "Kána helye vitatott. A hagyomány a 8. századtól Kafr Kannát tartja annak, a régészek közül többen a Názárettől északra fekvő Khirbet Kánát.",
+            "picture": "roberts-kana-forras"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "Nincs több boruk",
+            "title": "Izajás könyve",
+            "reference": "Iz 25,6",
+            "excerpt": "A Seregek Ura minden nemzetnek bőséges lakomát rendez e hegyen. Lakomát, ahol lesz finom bor, zsíros, legjava falat, és erős színbor."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "Tegyetek meg mindent",
+            "title": "József Egyiptomban",
+            "reference": "Ter 41,55",
+            "excerpt": "Menjetek Józsefhez, és tegyétek azt, amit mond."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "hat kőkorsó",
+            "title": "Kőedények",
+            "caption": "Terra Sancta Museum, Jeruzsálem",
+            "body": "A kőedényt a tisztasági szabályok szerint nem érte tisztátalanság. Egy mérő (metrétész) mintegy 40 liter.",
+            "picture": "koedenyek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "Töltsétek meg a korsókat",
+            "title": "A kánai menyegző",
+            "caption": "Juan de Flandes, 1500 körül",
+            "picture": "juan-de-flandes-kana"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "hívatta a násznagy",
+            "title": "A kánai menyegző",
+            "caption": "Hieronymus Bosch nyomán, 16. század második fele",
+            "picture": "bosch-kana"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 11,
+            "phrase": "csodajeleit a galileai Kánában",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1613,
+            "excerpt": "Az Egyház nagy jelentőséget tulajdonít Jézus részvételének a kánai menyegzőn, mert bizonyítékot lát benne arra, hogy a házasság jó"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "pénzváltókat",
+            "title": "Türoszi sékel",
+            "caption": "Melkart feje egy türoszi sékelen, Kr. e. 2–1. század",
+            "body": "A templomadót ebben a nagy tisztaságú ezüstpénzben szedték, ezért kellettek a pénzváltók. Az egyik oldalán Melkart, Türosz istene, a másikon sas látható.",
+            "picture": "turoszi-sekel"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "ökröt, juhot és galambot",
+            "title": "Az árusok kiűzése a templomból",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-arusok-a-templomban"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Kötélből ostort font",
+            "title": "Krisztus kiűzi a kufárokat a templomból",
+            "caption": "El Greco, 1570 körül",
+            "picture": "el-greco-templom"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "ne tegyétek Atyám házát",
+            "title": "Zakariás könyve",
+            "reference": "Zak 14,21",
+            "excerpt": "Nem lesznek többé kereskedők a Seregek Urának templomában azon a napon."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Emészt a házadért",
+            "title": "A 69. zsoltár",
+            "reference": "Zsolt 69,10",
+            "excerpt": "a buzgóság emésztett házadért"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 19,
+            "phrase": "Bontsátok le ezt a templomot",
+            "title": "Ozeás könyve",
+            "reference": "Oz 6,2",
+            "excerpt": "Két nap múlva életet ad, harmadnapra feltámaszt, hogy színe előtt éljünk."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "Negyvenhat esztendeig épült",
+            "title": "A jeruzsálemi templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "Heródes Kr. e. 20 körül kezdte átépíttetni.",
+            "source": "Josephus Flavius: A zsidók története 15,11",
+            "picture": "masodik-templom"
+        }
+    ],
+    "pictures": {
+        "veronese-kana": {
+            "file": "veronese-kana.jpg",
+            "title": "A kánai menyegző",
+            "creator": "Paolo Veronese",
+            "date": "1562–1563",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: oszlopos palotaudvaron népes lakoma, az asztal közepén Jézus ül, alul zenészek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_;_MR_384.jpg",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "roberts-kana-forras": {
+            "file": "roberts-kana-forras.jpg",
+            "title": "A kánai forrás",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: emberek ülnek és állnak egy faragott kövekből épült forrásnál.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Fountain_at_Cana_-_1927.121_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "koedenyek": {
+            "file": "koedenyek.jpg",
+            "title": "Kőedények",
+            "date": "1. század",
+            "holder": "Terra Sancta Museum, Jeruzsálem",
+            "alt": "Mészkőből faragott bögrék, fedő és tál egy tárlóban.",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Bukvoed",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Terra-Sancta-Museum-V1-511.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "juan-de-flandes-kana": {
+            "file": "juan-de-flandes-kana.jpg",
+            "title": "A kánai menyegző",
+            "creator": "Juan de Flandes",
+            "date": "1500 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: oszlopos csarnokban ülő násznép, elöl négy vizeskorsó és egy szolga.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Juan_de_Flandes_-_The_Marriage_Feast_at_Cana_-_WGA12055.jpg",
+            "focus": [
+                60,
+                65
+            ]
+        },
+        "bosch-kana": {
+            "file": "bosch-kana.jpg",
+            "title": "A kánai menyegző",
+            "creator": "Hieronymus Bosch nyomán",
+            "date": "16. század második fele",
+            "holder": "Museum Boijmans Van Beuningen, Rotterdam",
+            "alt": "Festmény: vendégek L alakú asztal körül, elöl egy szolga vizet önt a korsókba.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bosch_The_marriage-feast_at_Cana_(Boijmans_Van_Beuningen).jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "el-greco-templom": {
+            "file": "el-greco-templom.jpg",
+            "title": "Krisztus kiűzi a kufárokat a templomból",
+            "creator": "El Greco",
+            "date": "1570 körül",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Festmény: oszlopos csarnokban vörös ruhás Jézus ostort emel, körülötte árusok hátrálnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_Christ_Driving_the_Money_Changers_from_the_Temple.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "turoszi-sekel": {
+            "file": "turoszi-sekel.jpg",
+            "title": "Türoszi sékel",
+            "date": "Kr. e. 2–1. század",
+            "alt": "Ezüstérme babérkoszorús férfifejjel, pontsor szegéllyel.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Francesco Bini",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Monete_fenicie,_tyros,_Shekel_in_argento,_con_testa_laureata_del_dio_melquart,_II-I_secolo_ac.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-arusok-a-templomban": {
+            "file": "tissot-arusok-a-templomban.jpg",
+            "title": "Az árusok kiűzése a templomból",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: oszlopok közt ostort emelő Jézus, körülötte menekülő árusok, madarak és felborult kosarak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Merchants_Chased_from_the_Temple_(Les_vendeurs_chass%C3%A9s_du_Temple)_-_James_Tissot.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        }
+    }
+}

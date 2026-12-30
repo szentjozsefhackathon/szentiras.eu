@@ -1,0 +1,315 @@
+{
+    "reference": "Mk 9",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "egy magas hegyre",
+            "title": "A Tábor-hegy",
+            "caption": "Félix Bonfils fényképe, 1875 körül",
+            "body": "A hegy nevét az evangélium nem mondja meg. A Tábort a 4. század óta tartják a színeváltozás helyének, mások a Hermonra gondolnak.",
+            "source": "Jeruzsálemi Szent Cirill, Katekézisek 12,16",
+            "picture": "tabor-hegy"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Ott átváltozott előttük",
+            "title": "A színeváltozás",
+            "caption": "Novgorodi ikon, 16. század közepe",
+            "source": "Nasjonalmuseet, Oslo",
+            "picture": "novgorodi-szinevaltozas"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "semmiféle ványoló",
+            "title": "Ványolóműhely",
+            "caption": "Falkép, Pompeji, 1. század",
+            "body": "A ványoló a ruha mosását, fehérítését és tömörítését végezte. Ezt a képet egy pompeji ványolóműhely falára festették.",
+            "source": "Museo Archeologico Nazionale, Nápoly",
+            "picture": "vanyolok-falkep"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "Illés meg Mózes",
+            "title": "Mózes arca",
+            "reference": "Kiv 34,29",
+            "excerpt": "Mózes nem tudta, hogy arcának bőre ragyogott, mivel vele beszélt."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "verjünk három sátrat",
+            "title": "Urunk színeváltozása",
+            "caption": "Gerard David, 1500–1505 körül",
+            "picture": "gerard-david-szinevaltozas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "felhő ereszkedett alá",
+            "title": "A felhő a Sínai-hegyen",
+            "reference": "Kiv 24,16",
+            "excerpt": "az Úr dicsősége leereszkedett a Sínai-hegyre. A felhő hat napig takarta be."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 7,
+            "phrase": "őt hallgassátok",
+            "title": "Mózes szavai",
+            "reference": "MTörv 18,15",
+            "excerpt": "Neked prófétát támaszt az Úr körödből, testvéreid közül, mint engem, őrá hallgassatok."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "előbb el kell jönnie Illésnek",
+            "title": "Malakiás próféta",
+            "reference": "Mal 3,23",
+            "excerpt": "Nézzétek, elküldöm nektek Illés prófétát, mielőtt elérkeznék az én nagy és félelmetes napom."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "néma lélek szállt meg",
+            "title": "A beteg fiú és az apja",
+            "caption": "Raffaello: Krisztus színeváltozása, részlet, 1516–1520",
+            "body": "A festmény felső fele a színeváltozást, az alsó a beteg fiú történetét mutatja.",
+            "source": "Vatikáni Képtár",
+            "picture": "raffaello-beteg-fiu"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "Segíts hitetlenségemen",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 162,
+            "excerpt": "táplálnunk kell a hitet Isten Igéjével, és kérnünk kell az Úrtól, hogy növelje bennünk"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "a gyermek talpra állt",
+            "title": "A beteg fiú meggyógyítása",
+            "caption": "Axel Helsted, 1891",
+            "source": "Statens Museum for Kunst, Koppenhága",
+            "picture": "helsted-beteg-gyermek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "odahívott egy gyereket",
+            "title": "Jézus és a kisgyermek",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-kisgyermek-jezussal"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "nem tartozik közénk",
+            "title": "Mózes és Józsue",
+            "reference": "Szám 11,29",
+            "excerpt": "Bárcsak az egész népet prófétává tenné, s kiárasztaná rájuk lelkét az Úr!"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "malomkövet kötnének",
+            "title": "Malomkő",
+            "caption": "Szamárhajtású malom, Ostia",
+            "body": "A görög szöveg szamárral hajtott malom kövéről beszél, nem a kézi malom kis kövéről.",
+            "picture": "ostiai-malom"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 47,
+            "phrase": "a kárhozatra jutni",
+            "title": "A Hinnom völgye",
+            "caption": "Jeruzsálem déli oldala",
+            "body": "A görög szövegben „gyehenna” áll. A szó a jeruzsálemi Hinnom völgyének nevéből származik, ahol a királyok korában gyermekeket áldoztak (Jer 7,31).",
+            "picture": "hinnom-volgye"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 48,
+            "phrase": "ahol a férgük nem pusztul el",
+            "title": "Izajás könyvének utolsó verse",
+            "reference": "Iz 66,24",
+            "excerpt": "Férgük nem pusztul el, és tüzük nem alszik ki."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 49,
+            "phrase": "tűzzel sóznak",
+            "title": "Só az áldozaton",
+            "reference": "Lev 2,13",
+            "excerpt": "Minden ajándékoddal mutass be sót Uradnak, Istenednek."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 50,
+            "phrase": "A só jó",
+            "title": "Só a Holt-tengernél",
+            "caption": "Sókiválás a Holt-tenger partján",
+            "picture": "holt-tengeri-so"
+        }
+    ],
+    "pictures": {
+        "tabor-hegy": {
+            "file": "tabor-hegy.jpg",
+            "title": "A Tábor-hegy",
+            "creator": "Félix Bonfils",
+            "date": "1875 körül",
+            "alt": "Régi fénykép: lekerekített hegy a síkság fölött, elöl földút.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Felix_Bonfils_-_Mount_Tabor_and_Jezreel_Valley_Esdraelon_plain_68_MP_archival_photograph_(ca._1875,_Polona_F.20358_AFF.III-54).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "novgorodi-szinevaltozas": {
+            "file": "novgorodi-szinevaltozas.jpg",
+            "title": "Urunk színeváltozása",
+            "creator": "Novgorodi iskola",
+            "date": "16. század közepe",
+            "holder": "Nasjonalmuseet, Oslo",
+            "alt": "Ikon: csillag alakú fényben álló Krisztus, két oldalán Illés és Mózes, lent a földre bukó apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Novgorod_School_-_The_Transfiguration_of_Christ_-_NG.M.02421_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "vanyolok-falkep": {
+            "file": "vanyolok-falkep.jpg",
+            "title": "Ványolók munka közben",
+            "date": "1. század",
+            "holder": "Museo Archeologico Nazionale, Nápoly",
+            "alt": "Vörös alapú falkép: egy férfi ruhát kefél, egy másik vesszőkosarat és vödröt visz, balra két ülő és álló alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pompeii_-_Fullonica_of_Veranius_Hypsaeus_1_-_MAN.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "gerard-david-szinevaltozas": {
+            "file": "gerard-david-szinevaltozas.jpg",
+            "title": "Krisztus színeváltozása",
+            "creator": "Gerard David",
+            "date": "1500–1505 körül",
+            "holder": "Miasszonyunk-templom, Brugge",
+            "alt": "Fehér ruhás Krisztus a hegyen, felhőkben Mózes és Illés, lent három apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_David_-_The_transfiguration.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "raffaello-beteg-fiu": {
+            "file": "raffaello-beteg-fiu.jpg",
+            "title": "Krisztus színeváltozása, részlet: a beteg fiú",
+            "creator": "Raffaello",
+            "date": "1516–1520",
+            "holder": "Vatikáni Képtár",
+            "alt": "Kék ruhás fiú kiáltva, kitárt karral, apja fogja; előttük az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+            "focus": [
+                65,
+                40
+            ]
+        },
+        "helsted-beteg-gyermek": {
+            "file": "helsted-beteg-gyermek.jpg",
+            "title": "Krisztus meggyógyítja a beteg gyermeket",
+            "creator": "Axel Helsted",
+            "date": "1891",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Krisztus a földön fekvő fiú fölött áll, előtte térdelő apa és bámészkodók, háttérben hegyi város.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Axel_Helsted_-_Christ_Cures_the_Lunatic_Child_-_KMS1455_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "tissot-kisgyermek-jezussal": {
+            "file": "tissot-kisgyermek-jezussal.jpg",
+            "title": "Jézus és a kisgyermek",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Lépcsőn ülő Krisztus gyermeket ölel magához, mellette állnak a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_and_the_Little_Child_(Jésus_et_le_petit_enfant)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                25,
+                60
+            ]
+        },
+        "ostiai-malom": {
+            "file": "ostiai-malom.jpg",
+            "title": "Szamárhajtású malom",
+            "holder": "Ostia Antica",
+            "alt": "Tölcsér alakú malomkő kúp alakú alsó kövön, téglafal előtt.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Chris 73",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Flower_mill_at_ostia_antica_01.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "hinnom-volgye": {
+            "file": "hinnom-volgye.jpg",
+            "title": "A Hinnom völgye",
+            "alt": "Zöld völgy fákkal és sziklás oldallal, felhős ég alatt.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Michal Levinsky",
+            "source_url": "https://commons.wikimedia.org/wiki/File:11-3000-115_גיא_בן_הינום.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "holt-tengeri-so": {
+            "file": "holt-tengeri-so.jpg",
+            "title": "Sóképződmény a Holt-tenger partján",
+            "alt": "Göröngyös, gömb alakú fehér sótömb.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Anagoria",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20211122_Salt_Structure_at_the_Dead_Sea,_Ein_Bokek,_Israel_anagoria.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

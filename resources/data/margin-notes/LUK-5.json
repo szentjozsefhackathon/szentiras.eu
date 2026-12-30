@@ -1,0 +1,338 @@
+{
+    "reference": "Lk 5",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "a hálót mosták",
+            "title": "A háló rendbetétele",
+            "caption": "Galileai-tó, 1937–1940",
+            "body": "Halászok a hálóval a Galileai-tó partján, Én-Gév kibucnál.",
+            "picture": "halojavitas"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "az egyik bárkába",
+            "title": "Halászbárka",
+            "caption": "A Galileai-tóból, 1. század",
+            "body": "1986-ban, amikor a tó vízszintje alacsony volt, két halász találta meg az iszapban Ginoszárnál. A Kr. e. 1. és a Kr. u. 1. század közé keltezik.",
+            "source": "Izraeli Régiségügyi Hatóság",
+            "picture": "ginoszari-barka"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "kivetem a hálót",
+            "title": "Hálóvetés",
+            "caption": "Ginoszár, 1938–1940",
+            "body": "Hálót vető halász a 20. század első felében, Ginoszár kibucnál, a Galileai-tó mellett.",
+            "picture": "halovetes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "szakadozni kezdett a háló",
+            "title": "A csodálatos halfogás",
+            "caption": "Konrad Witz, 1444",
+            "body": "A háttérben a Genfi-tó partja látható: a táj azonosítható, valós helyszín.",
+            "picture": "witz-halfogas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "annyi halat fogtak",
+            "title": "A feltámadt Jézus a tónál",
+            "reference": "Jn 21,6",
+            "excerpt": "„Vessétek ki a bárka jobb oldalán a hálót, s ott majd találtok.” Kivetették a hálót, s alig bírták visszahúzni a tömérdek haltól."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "Jézus lábához borult",
+            "title": "A csodálatos halfogás",
+            "caption": "Raffaello, 1515–1516",
+            "body": "Falikárpit terve a Sixtus-kápolna számára.",
+            "picture": "raffaello-halfogas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "bűnös ember vagyok",
+            "title": "Izajás meghívása",
+            "reference": "Iz 6,5",
+            "excerpt": "„Jaj nekem, végem van, mert tisztátalan ajkú ember vagyok"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 10,
+            "phrase": "Ne félj",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 208,
+            "excerpt": "Isten titokzatos és vonzó jelenléte előtt az ember rádöbben a maga kicsiségére."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "leprával borított",
+            "title": "A leviták könyve",
+            "reference": "Lev 13,46",
+            "excerpt": "Ameddig a betegsége tart, addig tisztátalan, s mivel tisztátalan, lakjék elkülönülve, tartózkodjék a táboron kívül."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "kinyújtotta kezét",
+            "title": "A leprások gyógyítása Kafarnaumban",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-kafarnaumi-lepras"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "mutasd meg magad a papnak",
+            "title": "A leviták könyve",
+            "reference": "Lev 14,2",
+            "excerpt": "A leprásra megtisztulása napján ezt a törvényt kell alkalmazni: Vezessék a paphoz"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "elvonult a pusztába",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2602,
+            "excerpt": "Jézus gyakran vonul vissza a magányba, a hegyre, leginkább éjszaka, hogy imádkozzék."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "Galilea és Júdea különféle falvaiból",
+            "title": "Péter háza",
+            "caption": "Romok a mai templom alatt, Kafarnaum",
+            "body": "Lukács nem nevezi meg a várost, Márk szerint Kafarnaumban történt (Mk 2,1). A házat a hagyomány Péterének tartja.",
+            "picture": "peter-haza"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "a cseréptetőn át",
+            "title": "A beteget leengedik a tetőn át",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-beteg-a-tetorol"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "Ki más bocsáthatja meg a bűnöket",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1503,
+            "excerpt": "Jézusnak nemcsak a gyógyításhoz volt hatalma, hanem a bűnök megbocsátásához is"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "Kövess engem",
+            "title": "Máté meghívása",
+            "caption": "Caravaggio, 1599–1600",
+            "body": "Lukács és Márk Lévinek nevezi a vámost, Máté evangéliumában Máté a neve (Mt 9,9).",
+            "picture": "caravaggio-mate-elhivasa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "nagy lakomát rendezett",
+            "title": "Lakoma Lévi házában",
+            "caption": "Paolo Veronese, 1573",
+            "body": "A kép az utolsó vacsorának készült. Az inkvizíció kifogásolta a részleteit, ezért Veronese új címet adott neki.",
+            "picture": "veronese-levi-lakomaja"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 30,
+            "phrase": "a vámosokkal és a bűnösökkel",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 588,
+            "excerpt": "Jézus botrány volt a farizeusoknak amiatt, hogy a vámosokkal és a bűnösökkel éppoly családiasan étkezett, mint velük."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "régi tömlőkbe",
+            "title": "Tömlő",
+            "caption": "Niko Piroszmani: Teherhordó tömlővel",
+            "body": "A tömlő egészben lenyúzott, összevarrt állatbőr. Piroszmani (1862–1918) grúz festő volt.",
+            "picture": "piroszmani-tomlo"
+        }
+    ],
+    "pictures": {
+        "halojavitas": {
+            "file": "halojavitas.jpg",
+            "title": "Halászok a hálóval Én-Gévnél",
+            "date": "1937–1940",
+            "holder": "PikiWiki Israel",
+            "alt": "Fekete-fehér fénykép: három férfi hajol a kavicsos parton fekvő halászháló fölé.",
+            "license": "Közkincs",
+            "attribution": "Naftali Oppenheim",
+            "source_url": "https://commons.wikimedia.org/wiki/File:95239_kibbutz_ein_gev_PikiWiki_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "ginoszari-barka": {
+            "file": "ginoszari-barka.jpg",
+            "title": "A ginoszári bárka",
+            "holder": "Jigal Alon Központ, Ginoszár",
+            "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+            "license": "CC0",
+            "attribution": "Yong Woo Park",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "halovetes": {
+            "file": "halovetes.jpg",
+            "title": "Halász hálót vet Ginoszárnál",
+            "date": "1938–1940",
+            "holder": "Ginoszár kibuc archívuma, PikiWiki Israel",
+            "alt": "Fekete-fehér fénykép: sapkás halász levegőbe dobott hálója a víz fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:92959_kibbutz_ginosar_PikiWiki_Israel.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "witz-halfogas": {
+            "file": "witz-halfogas.jpg",
+            "title": "A csodálatos halfogás",
+            "creator": "Konrad Witz",
+            "date": "1444",
+            "holder": "Musée d’Art et d’Histoire, Genf",
+            "alt": "Piros köpenyes Krisztus a tó partján, a bárkában apostolok hálót húznak, háttérben hegyek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Konrad_Witz_-_Fischzug_Petri.jpeg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "raffaello-halfogas": {
+            "file": "raffaello-halfogas.jpg",
+            "title": "A csodálatos halfogás",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: két csónakban halászok hálót húznak, Péter a bal szélen ülő Jézus előtt térdel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Miraculous_Draft_of_Fishes_-_Google_Art_Project.jpg",
+            "focus": [
+                8,
+                60
+            ]
+        },
+        "tissot-kafarnaumi-lepras": {
+            "file": "tissot-kafarnaumi-lepras.jpg",
+            "title": "A leprások gyógyítása Kafarnaumban",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Széttárt karral térdelő férfi háttal, előtte a kövezett utcán a fehér ruhás Jézus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Healing_of_the_Lepers_at_Capernaum_(Gu%C3%A9rison_des_l%C3%A9preux_%C3%A0_Capernaum)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "peter-haza": {
+            "file": "peter-haza.jpg",
+            "title": "Péter háza és a fölé épült mai templom Kafarnaumban",
+            "alt": "Modern, lábakon álló templom, alatta ókori kőfalak.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Hoshvilim",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum,_Israel_10.jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "tissot-beteg-a-tetorol": {
+            "file": "tissot-beteg-a-tetorol.jpg",
+            "title": "A bénát leengedik a tetőn át",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Négy ember kötélen hordágyat ereszt le a tető nyílásán egy zsúfolt terembe.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Palsied_Man_Let_Down_through_the_Roof_(Le_paralytique_descendu_du_toit)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "caravaggio-mate-elhivasa": {
+            "file": "caravaggio-mate-elhivasa.jpg",
+            "title": "Szent Máté elhívása",
+            "creator": "Caravaggio",
+            "date": "1599–1600",
+            "holder": "San Luigi dei Francesi, Róma",
+            "alt": "Festmény: félhomályos szobában öt férfi ül az asztalnál, jobbról Jézus rájuk mutat, fölötte fénysáv esik a falra.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+            "focus": [
+                55,
+                85
+            ]
+        },
+        "veronese-levi-lakomaja": {
+            "file": "veronese-levi-lakomaja.jpg",
+            "title": "Lakoma Lévi házában, részlet",
+            "creator": "Paolo Veronese",
+            "date": "1573",
+            "holder": "Gallerie dell’Accademia, Velence",
+            "alt": "Oszlopos csarnokban megterített asztal, középen Krisztus, körülötte vendégek és szolgák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_(edited_2).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "piroszmani-tomlo": {
+            "file": "piroszmani-tomlo.jpg",
+            "title": "Hordár borostömlővel",
+            "creator": "Niko Piroszmani",
+            "holder": "Szépművészeti Múzeum, Tbiliszi",
+            "alt": "Bajszos férfi nagy bőrtömlőt cipel a hátán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Niko_Pirosmani._Porter_with_a_Wineskin._Diptych._Oil_on_oil-cloth,_51x34_cm._The_State_Museum_of_Fine_Arts_of_Georgia,_Tbilisi.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        }
+    }
+}

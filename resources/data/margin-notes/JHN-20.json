@@ -1,0 +1,302 @@
+{
+    "reference": "Jn 20",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "kiment a sírhoz",
+            "title": "Mária Magdolna az angyaloknál",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-magdolna-sirnal"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a követ elmozdították",
+            "title": "Sír gördíthető kővel",
+            "caption": "„Heródes családi sírja”, Jeruzsálem, Kr. e. 1. század",
+            "body": "Kerek zárókő kevés sírnál maradt meg, a legtöbbet szögletes kővel zárták.",
+            "picture": "herodes-csaladi-sir"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "a sírhoz. Észrevette",
+            "title": "A Szent Sír",
+            "caption": "Szent Sír-bazilika, Jeruzsálem",
+            "body": "A sírkápolnát 2016-ban felnyitották. A sziklapadot fedő márványlap alatti habarcs 345 körülről való.",
+            "picture": "szent-sir-kapolna"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "Mind a ketten futottak",
+            "title": "Péter és János a sírhoz siet",
+            "caption": "Eugène Burnand, 1898",
+            "picture": "burnand-peter-janos"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "föl kellett támadnia",
+            "title": "A 16. zsoltár",
+            "reference": "Zsolt 16,10",
+            "excerpt": "Nem adod lelkemet a holtak országának, s nem hagyod, hogy szented meglássa a sírt."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 12,
+            "phrase": "az egyik fejtől, a másik lábtól",
+            "title": "A szövetség ládája",
+            "reference": "Kiv 25,18",
+            "excerpt": "Készíts vert aranyból két kerubot az engesztelés táblájának két végére."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "a kertész",
+            "title": "Krisztus megjelenik Mária Magdolnának",
+            "caption": "Lavinia Fontana, 1581",
+            "picture": "fontana-noli-me-tangere"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 15,
+            "phrase": "Kit keresel",
+            "title": "Énekek éneke",
+            "reference": "Én 3,2",
+            "excerpt": "Hiába kerestem, nem találtam!"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "Jézus most nevén szólította",
+            "title": "Krisztus megjelenik Mária Magdolnának",
+            "caption": "Alekszandr Ivanov, 1835",
+            "picture": "ivanov-magdolna"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Engedj",
+            "title": "Noli me tangere",
+            "caption": "Fra Angelico, 1439–1443",
+            "picture": "angelico-noli-me"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "megjelent Jézus a tanítványoknak",
+            "title": "Krisztus megjelenik az utolsó vacsora termében",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-megjelenes-a-teremben"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "rájuk lehelt",
+            "title": "A teremtés könyve",
+            "reference": "Ter 2,7",
+            "excerpt": "Akkor az Úristen megalkotta az embert a föld porából, és orrába lehelte az élet leheletét. Így lett az ember élőlénnyé."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "Akinek megbocsátjátok bűneit",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1461,
+            "excerpt": "Mivel Krisztus a kiengesztelődés szolgálatát Apostolaira bízta, utódaik, a püspökök és azok munkatársai, a papok folytatják e szolgálatot."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "a szegek nyomát",
+            "title": "Egy keresztre feszített ember sarokcsontja",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1968-ban egy Jehohanan nevű férfi csontládájában találták meg, a vasszög benne maradt.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "sarokcsont"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "tedd oldalamba",
+            "title": "Szent Tamás hitetlensége",
+            "caption": "Caravaggio, 1601–1602",
+            "picture": "caravaggio-tamas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "Én Uram és Istenem",
+            "title": "A 35. zsoltár",
+            "reference": "Zsolt 35,23",
+            "excerpt": "Istenem és Uram"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 31,
+            "phrase": "az Isten Fia, s hogy a hit által",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 514,
+            "excerpt": "Sok dolog, ami érdekes lehetne Jézussal kapcsolatban az emberi tudásvágy számára, nem szerepel az evangéliumokban."
+        }
+    ],
+    "pictures": {
+        "tissot-magdolna-sirnal": {
+            "file": "tissot-magdolna-sirnal.jpg",
+            "title": "Mária Magdolna az angyaloknál",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: fehér ruhás angyalok a sírban, a bejáratban ülő Magdolna.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Mary_Magdalene_Questions_the_Angels_in_the_Tomb_(Madeleine_dans_le_tombeau_interroge_les_anges)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "herodes-csaladi-sir": {
+            "file": "herodes-csaladi-sir.jpg",
+            "title": "Heródes családi sírja",
+            "date": "Kr. e. 1. század",
+            "alt": "Sziklasír nyílása, mellette a falhoz támaszkodó kerek zárókő.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Alistair from Montreal, Canada",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Old_tomb_entrance_(4160525370).jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "burnand-peter-janos": {
+            "file": "burnand-peter-janos.jpg",
+            "title": "Péter és János a sírhoz siet",
+            "creator": "Eugène Burnand",
+            "date": "1898",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Két férfi előrehajolva siet a mezőn, mögöttük sárgás hajnali ég.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:BurnandJeanPierre.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "szent-sir-kapolna": {
+            "file": "szent-sir-kapolna.jpg",
+            "title": "A Szent Sír belseje",
+            "alt": "Márványlappal fedett sírpad, fölötte virágok, gyertyák és ikon.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "adriatikus en:commons:talk",
+            "source_url": "https://commons.wikimedia.org/wiki/File:5267-20080122-jerusalem-tomb-of-jesus.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "fontana-noli-me-tangere": {
+            "file": "fontana-noli-me-tangere.jpg",
+            "title": "Krisztus megjelenik Mária Magdolnának",
+            "creator": "Lavinia Fontana",
+            "date": "1581",
+            "holder": "Uffizi, Firenze",
+            "alt": "Mária Magdolna kenetes edénnyel térdel, előtte Krisztus kalapban, ásóval; hátul az angyal a sírnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lavinia_Fontana_-_Christ_appears_to_Mary_Magdalen._Noli_me_tangere,_1581_(cropped).jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "angelico-noli-me": {
+            "file": "angelico-noli-me.jpg",
+            "title": "Noli me tangere",
+            "creator": "Fra Angelico",
+            "date": "1439–1443",
+            "holder": "San Marco kolostor, Firenze",
+            "alt": "Freskó: a sír előtt térdelő Magdolna a fehér ruhás Jézus felé nyújtja a kezét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Angelico,_noli_me_tangere.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "ivanov-magdolna": {
+            "file": "ivanov-magdolna.jpg",
+            "title": "Krisztus megjelenik Mária Magdolnának",
+            "creator": "Alekszandr Ivanov",
+            "date": "1835",
+            "holder": "Orosz Múzeum, Szentpétervár",
+            "alt": "Festmény: a térdelő Magdolna felé Jézus kinyújtja a karját.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Alexander_Ivanov_-_Christ%27s_Appearance_to_Mary_Magdalene_after_the_Resurrection_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "tissot-megjelenes-a-teremben": {
+            "file": "tissot-megjelenes-a-teremben.jpg",
+            "title": "Krisztus megjelenik az utolsó vacsora termében",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Fehér ruhás, sebeit mutató Jézus az asztal mögött, kétoldalt leboruló tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Appearance_of_Christ_at_the_Cenacle_(Apparition_du_Christ_au_c%C3%A9nacle)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "caravaggio-tamas": {
+            "file": "caravaggio-tamas.jpg",
+            "title": "Szent Tamás hitetlensége",
+            "creator": "Caravaggio",
+            "date": "1601–1602",
+            "holder": "Bildergalerie, Potsdam",
+            "alt": "Festmény: Jézus Tamás ujját az oldalán lévő sebhez vezeti, két másik tanítvány figyeli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Incredulity_of_Saint_Thomas-Caravaggio_(1601-2).jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "sarokcsont": {
+            "file": "sarokcsont.jpg",
+            "title": "Sarokcsont vasszöggel",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Emberi sarokcsont, rajta keresztben hosszú rozsdás szög.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nail_%26_Heel_Bone_Only_Known_Evidence_of_Crucifixion,_Jerusalem,_1st_C._AD_(29347803498).jpg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

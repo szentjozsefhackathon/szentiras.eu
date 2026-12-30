@@ -1,0 +1,581 @@
+{
+    "reference": "Mt 27",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Pilátus helytartónak",
+            "title": "Pilátus felirata",
+            "caption": "Caesarea, 26–36",
+            "body": "1961-ben került elő a színház romjai közül. Latin felirata Poncius Pilátust Júdea prefektusának nevezi.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "pilatus-ko"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "visszavitte a harminc ezüstöt",
+            "title": "Júdás visszaadja a harminc ezüstöt (részlet)",
+            "caption": "Rembrandt, 1629",
+            "picture": "rembrandt-judas-ezustje-reszlet"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "felakasztotta magát",
+            "title": "Júdás lelkifurdalása",
+            "caption": "José Ferraz de Almeida Júnior, 1880",
+            "picture": "almeida-judas"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 5,
+            "phrase": "az ezüstöt beszórta a templomba",
+            "title": "Zakariás könyve",
+            "reference": "Zak 11,13",
+            "excerpt": "Fogtam hát a harminc sékel ezüstöt, és bedobtam az Úr házának kincstárába."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "Vérmezőnek",
+            "title": "Vérmező",
+            "caption": "Hakeldama, Jeruzsálem",
+            "body": "Hakeldama arámi név, jelentése: a vér mezeje. A hagyomány a Hinnom-völgybe teszi, ahol ókori sziklasírok is vannak.",
+            "picture": "hakeldama"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "Jeremiás próféta",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 32,9",
+            "excerpt": "megvettem az anatoti szántóföldet Hanamel unokaöcsémtől, és kifizettem neki az árát: 17 ezüstsékelt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "a helytartó elé állították",
+            "title": "Krisztus Pilátus előtt",
+            "caption": "Munkácsy Mihály, 1881",
+            "picture": "munkacsy-pilatus"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "a felesége üzenetet küldött",
+            "title": "Pilátus feleségének üzenete",
+            "caption": "James Tissot, 1886–1894",
+            "body": "Pilátus feleségének álmáról csak Máté ír.",
+            "picture": "tissot-pilatus-felesege"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "megmosta kezét",
+            "title": "Pilátus kezet mos",
+            "caption": "Bernhard Strigel, 1495–1500 körül",
+            "picture": "strigel-pilatus-kezmosas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "én ártatlan vagyok",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 21,7",
+            "excerpt": "Nem a mi kezünk ontotta ki ezt a vért"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "Vére rajtunk",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 597,
+            "excerpt": "a jeruzsálemi zsidók egyetemességét nem lehet felelőssé tenni"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "Tövisből koszorút fontak",
+            "title": "A töviskoszorúzás",
+            "caption": "Anthony van Dyck, 1618–1620",
+            "picture": "van-dyck-toviskoszoru"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "Simon nevű",
+            "title": "Krisztus és a cirenei Simon",
+            "caption": "Tiziano, 1565 körül",
+            "picture": "tiziano-keresztut-cirenei"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "cirenei emberrel",
+            "title": "Cirene",
+            "caption": "A város romjai, Líbia",
+            "body": "Észak-afrikai görög város, jelentős zsidó közösséggel. Romjai a világörökség részei.",
+            "picture": "cirene"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 34,
+            "phrase": "epével kevert bort",
+            "title": "A 69. zsoltár",
+            "reference": "Zsolt 69,22",
+            "excerpt": "Ételembe epét kevertek, szomjúságomban ecettel itattak."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "keresztre feszítették",
+            "title": "Gúnyrajz a keresztre feszítettről",
+            "caption": "Róma, Palatinus, 200 körül",
+            "body": "A falba karcolt rajzon szamárfejű alak függ a kereszten. A görög felirat: „Alexamenosz tiszteli istenét.”",
+            "source": "Museo Palatino, Róma",
+            "picture": "alexamenosz-rajz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "megosztoztak ruháján",
+            "title": "A 22. zsoltár",
+            "reference": "Zsolt 22,19",
+            "excerpt": "elosztják maguk közt ruhámat, köntösömre pedig sorsot vetnek."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "fejüket csóválva",
+            "title": "A 22. zsoltár",
+            "reference": "Zsolt 22,8",
+            "excerpt": "Mind, aki lát, gúnyt űz belőlem, elhúzza száját és csóválja fejét."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 43,
+            "phrase": "Az Istenben bízott",
+            "title": "A bölcsesség könyve",
+            "reference": "Bölcs 2,18",
+            "excerpt": "Mert ha az igaz az Isten gyermeke, akkor az Isten pártjára kel, és kiszabadítja ellenségei kezéből."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 45,
+            "phrase": "sötétség borult",
+            "title": "Ámosz könyve",
+            "reference": "Ám 8,9",
+            "excerpt": "Azon a napon – mondja az Úr, az Isten – délben kell majd a napnak lenyugodnia; nappal is sötétséget borítok a földre."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "Éli, Éli",
+            "title": "Éli, Éli, lama szabaktani",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-eli-eli"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "miért hagytál el engem",
+            "title": "A 22. zsoltár",
+            "reference": "Zsolt 22,2",
+            "excerpt": "Istenem, Istenem, miért hagytál el"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 50,
+            "phrase": "kilehelte lelkét",
+            "title": "A megfeszített Krisztus",
+            "caption": "Diego Velázquez, 1632 körül",
+            "picture": "velazquez-megfeszitett"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 51,
+            "phrase": "a templom függönye",
+            "title": "A templom függönye",
+            "caption": "A jeruzsálemi templom makettje",
+            "body": "A függöny a szentélyt választotta el. Josephus Flavius kék, bíbor, skarlát és fehér függönyt ír le a bejáratnál. Hogy az evangélium a külső vagy a belső függönyre gondol, vitatott.",
+            "source": "A zsidó háború 5,5,4–5",
+            "picture": "masodik-templom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 52,
+            "phrase": "sírok nyíltak meg",
+            "title": "A holtak megjelennek Jeruzsálemben",
+            "caption": "James Tissot, 1886–1894",
+            "body": "A sírok megnyílásáról csak Máté ír.",
+            "picture": "tissot-holtak"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 52,
+            "phrase": "feltámadt a teste",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 37,12",
+            "excerpt": "Nézzétek, kinyitom sírjaitokat és kihozlak benneteket sírjaitokból, én népem"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 54,
+            "phrase": "Ez valóban Isten Fia volt",
+            "title": "A százados a kereszt alatt",
+            "caption": "Lucas Cranach, 1539",
+            "body": "A német felirat a százados szavait idézi.",
+            "picture": "cranach-szazados"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 59,
+            "phrase": "József levette a testet",
+            "title": "Sírbatétel",
+            "caption": "Caravaggio, 1603–1604",
+            "picture": "caravaggio-sirbatetel"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 60,
+            "phrase": "nagy követ hengerített",
+            "title": "Sír gördíthető kővel",
+            "caption": "„Heródes családi sírja”, Jeruzsálem, Kr. e. 1. század",
+            "body": "Kerek zárókő kevés sírnál maradt meg, a legtöbbet szögletes kővel zárták.",
+            "picture": "herodes-csaladi-sir"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 60,
+            "phrase": "új sírboltjába",
+            "title": "Izajás könyve",
+            "reference": "Iz 53,9",
+            "excerpt": "A gonoszok közt adtak neki sírboltot, és a gazdagok mellé temették el"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 64,
+            "phrase": "őrizzék a sírt",
+            "title": "Rendelet a sírokról",
+            "caption": "A názáreti felirat, görög nyelvű márványtábla",
+            "body": "A felirat megtiltja a sírok megbolygatását. Kapcsolata Jézus sírjával kétséges: a márvány egy 2020-as vizsgálat szerint Kósz szigetéről való.",
+            "source": "Francia Nemzeti Könyvtár, Párizs",
+            "picture": "nazareti-felirat"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 66,
+            "phrase": "őrséget állítottak a sírhoz",
+            "title": "Az őrség a sírnál",
+            "caption": "James Tissot, 1886–1894",
+            "body": "A sír őrzéséről csak Máté ír.",
+            "picture": "tissot-orseg-a-sirnal"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 66,
+            "phrase": "lepecsételték a követ",
+            "title": "Dániel könyve",
+            "reference": "Dán 6,18",
+            "excerpt": "Aztán hoztak egy követ és a barlang szájához tették. Lepecsételték a király gyűrűjével és a főemberek gyűrűjével, nehogy valami is történjen, ami változtatna Dániel sorsán."
+        }
+    ],
+    "pictures": {
+        "pilatus-ko": {
+            "file": "pilatus-ko.jpg",
+            "title": "Pilátus felirata",
+            "date": "26–36",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Törött mészkőtömb három sor latin felirattal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pontius_Pilate_Inscription.JPG",
+            "focus": [
+                48,
+                45
+            ]
+        },
+        "rembrandt-judas-ezustje-reszlet": {
+            "file": "rembrandt-judas-ezustje-reszlet.jpg",
+            "title": "Júdás visszaadja a harminc ezüstöt (részlet)",
+            "creator": "Rembrandt",
+            "date": "1629",
+            "alt": "Festmény: térdelő, kezét tördelő Júdás az ülő főpap előtt, a padlón szétszórt pénz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Judas_returning_the_thirty_pieces_of_silver,_by_Rembrandt.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "almeida-judas": {
+            "file": "almeida-judas.jpg",
+            "title": "Júdás lelkifurdalása",
+            "creator": "José Ferraz de Almeida Júnior",
+            "date": "1880",
+            "holder": "Museu Nacional de Belas Artes, Rio de Janeiro",
+            "alt": "Festmény: vörös ruhás férfi ül a falnál, homlokát a kezébe temeti.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Remorso_de_Judas,_1880.jpg",
+            "focus": [
+                55,
+                30
+            ]
+        },
+        "hakeldama": {
+            "file": "hakeldama.jpg",
+            "title": "Hakeldama, Jeruzsálem",
+            "creator": "Seetheholyland.net",
+            "date": "2007",
+            "alt": "Fénykép: fallal körülvett kolostor a Hinnom-völgy oldalában, mögötte város.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Seetheholyland.net",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Akeldama_(12780084274).jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "munkacsy-pilatus": {
+            "file": "munkacsy-pilatus.jpg",
+            "title": "Krisztus Pilátus előtt",
+            "creator": "Munkácsy Mihály",
+            "date": "1881",
+            "holder": "Déri Múzeum, Debrecen",
+            "alt": "Festmény: fehér ruhás Jézus megkötött kézzel áll a magas székben ülő Pilátus előtt, körülöttük kiáltozó tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Munkacsy_-_Christ_in_front_of_Pilate.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "tissot-pilatus-felesege": {
+            "file": "tissot-pilatus-felesege.jpg",
+            "title": "Pilátus feleségének üzenete",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: a széken ülő Pilátushoz hátulról egy fehér kendős nő hajol, mögöttük két katona.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Message_of_Pilate%27s_Wife._Pilate_-_James_Tissot.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "strigel-pilatus-kezmosas": {
+            "file": "strigel-pilatus-kezmosas.jpg",
+            "title": "Pilátus kezet mos",
+            "creator": "Bernhard Strigel",
+            "date": "1495–1500 körül",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Táblakép: az ülő Pilátus kezére vizet öntenek, előtte katonák közt áll a megkötözött Jézus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bernhard_Strigel_-_Pilate_Washing_His_Hands_of_Guilt_for_Christ%27s_Death_-_Walters_37665.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "van-dyck-toviskoszoru": {
+            "file": "van-dyck-toviskoszoru.jpg",
+            "title": "A töviskoszorúzás",
+            "creator": "Anthony van Dyck",
+            "date": "1618–1620",
+            "holder": "Prado, Madrid",
+            "alt": "A megkötözött Krisztus fejére páncélos katona töviskoszorút tesz, körülötte gúnyolódók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Crowning_with_Thorns_-_WGA07433.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tiziano-keresztut-cirenei": {
+            "file": "tiziano-keresztut-cirenei.jpg",
+            "title": "Krisztus és a cirenei Simon",
+            "creator": "Tiziano",
+            "date": "1565 körül",
+            "holder": "Prado, Madrid",
+            "alt": "Töviskoszorús Krisztus a kereszt gerendájával a vállán, mögötte ősz szakállas Simon segít.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian,_Christ_Carrying_the_Cross._Oil_on_canvas,_67_x_77_cm,_c._1565._Madrid,_Museo_Nacional_del_Prado.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "cirene": {
+            "file": "cirene.jpg",
+            "title": "Zeusz temploma Cirenében",
+            "alt": "Dór oszlopos görög templom romjai.",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "David Stanley",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Zeus_-_Cyrene.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "alexamenosz-rajz": {
+            "file": "alexamenosz-rajz.jpg",
+            "title": "Az Alexamenosz-graffito",
+            "date": "200 körül",
+            "holder": "Museo Palatino, Róma",
+            "alt": "Falba karcolt rajz: keresztre feszített szamárfejű alak, mellette egy férfi, alatta görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jesus_graffito.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tissot-eli-eli": {
+            "file": "tissot-eli-eli.jpg",
+            "title": "Éli, Éli, lama szabaktani",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: három kereszt a dombtetőn sötét ég alatt, elöl három férfi háttal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_My_God_My_God_why_hast_thou_forsaken_me_(Eli_Eli_lama_sabactani)_-_James_Tissot.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "velazquez-megfeszitett": {
+            "file": "velazquez-megfeszitett.jpg",
+            "title": "A megfeszített Krisztus",
+            "creator": "Diego Velázquez",
+            "date": "1632 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: a megfeszített Jézus sötét háttér előtt, lehajtott fejjel, fölötte a háromnyelvű felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg",
+            "focus": [
+                50,
+                6
+            ]
+        },
+        "tissot-holtak": {
+            "file": "tissot-holtak.jpg",
+            "title": "A holtak megjelennek Jeruzsálemben",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: boltíves sikátorban fehér lepelbe burkolt alakok járnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Dead_Appear_in_Jerusalem_(Les_morts_apparaissent_dans_J%C3%A9rusalem)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "cranach-szazados": {
+            "file": "cranach-szazados.jpg",
+            "title": "A százados a kereszt alatt",
+            "creator": "Lucas Cranach",
+            "date": "1539",
+            "holder": "Staatsgalerie, Aschaffenburg",
+            "alt": "Három kereszt, a középsőn Krisztus; alatta fehér lovon páncélos százados néz fel rá.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.Ä._-_Der_Hauptmann_Longinus_unter_den_Kreuzen_Christi_und_der_beiden_Schächer_(Aschaffenburg).jpg",
+            "focus": [
+                45,
+                72
+            ]
+        },
+        "caravaggio-sirbatetel": {
+            "file": "caravaggio-sirbatetel.jpg",
+            "title": "Sírbatétel",
+            "creator": "Caravaggio",
+            "date": "1603–1604",
+            "holder": "Vatikáni Képtár",
+            "alt": "Két férfi kőlap fölött tartja Krisztus testét, mögöttük gyászoló asszonyok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Entombment_of_Christ-Caravaggio_(c.1602-3).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "herodes-csaladi-sir": {
+            "file": "herodes-csaladi-sir.jpg",
+            "title": "Heródes családi sírja",
+            "date": "Kr. e. 1. század",
+            "alt": "Sziklasír nyílása, mellette a falhoz támaszkodó kerek zárókő.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Alistair from Montreal, Canada",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Old_tomb_entrance_(4160525370).jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "tissot-orseg-a-sirnal": {
+            "file": "tissot-orseg-a-sirnal.jpg",
+            "title": "Az őrség a sírnál",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: a sír nyílása előtt katonák ülnek és alszanak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Watch_Over_the_Tomb_(La_garde_du_Tombeau)_-_James_Tissot.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "nazareti-felirat": {
+            "file": "nazareti-felirat.jpg",
+            "title": "A názáreti felirat",
+            "date": "1. század",
+            "holder": "Francia Nemzeti Könyvtár, Párizs",
+            "alt": "Márványtábla sűrű görög felirattal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nazareth_Inscription.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

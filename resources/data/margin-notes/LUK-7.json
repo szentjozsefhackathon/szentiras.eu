@@ -1,0 +1,413 @@
+{
+    "reference": "Lk 7",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "egy századosnak",
+            "title": "Római százados",
+            "caption": "Marcus Caelius síremléke, Xanten, Kr. u. 9 után",
+            "body": "A Teutoburgi-erdőben elesett százados kezében szőlővesszőből való pálca, a rangja jelvénye.",
+            "source": "LVR-LandesMuseum, Bonn",
+            "picture": "caelius"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "a zsinagógát is ő építette",
+            "title": "A kafarnaumi zsinagóga",
+            "caption": "4–5. századi romok",
+            "body": "Az ásatók a fehér mészkő romok alatt egy korábbi, 1. századi zsinagóga maradványait azonosították. A keltezés vitatott.",
+            "picture": "kafarnaumi-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "a százados elé küldte a barátait",
+            "title": "Krisztus és a százados",
+            "caption": "Claes Moeyaert, 1632",
+            "picture": "moeyaert-szazados"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "ekkora hittel",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2616,
+            "excerpt": "Jézus meghallgatja a hívő imádságot"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "egy halottat hoztak ki",
+            "title": "A naimi ifjú feltámasztása",
+            "caption": "James Tissot, 1886–1894",
+            "body": "Naim falu ma is áll, Názárettől délkeletre.",
+            "picture": "tissot-naimi-ifju"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 13,
+            "phrase": "megesett rajta a szíve",
+            "title": "A naimi ifjú feltámasztása",
+            "caption": "Paolo Veronese, 1565–1570 körül",
+            "picture": "veronese-naimi-ifju"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Ifjú, mondom neked, kelj föl",
+            "title": "A naimi ifjú feltámasztása",
+            "caption": "A Darmstadti passió mestere, 1450 körül",
+            "picture": "darmstadti-naimi-ifju"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "átadta anyjának",
+            "title": "Illés és az özvegy fia",
+            "caption": "Ford Madox Brown, 1864",
+            "reference": "1Kir 17,23",
+            "excerpt": "Akkor Illés fogta a fiút, levitte a fenti szobából a házba, átadta anyjának, és azt mondta: „Nézd, él a fiad!”",
+            "picture": "brown-illes-fiu"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "János magához hívatta",
+            "title": "Makhérusz",
+            "caption": "Heródes erődje a Holt-tengernél",
+            "body": "Josephus Flavius szerint Heródes Antipász itt tartotta fogva Jánost.",
+            "source": "A zsidók története 18,5,2",
+            "picture": "makherusz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "elküldte őket az Úrhoz",
+            "title": "Két tanítvány Jánosnál a börtönben",
+            "caption": "Giovanni di Paolo, 1455–1460",
+            "picture": "paolo-janos-borton"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 21,
+            "phrase": "különféle bajokból",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 547,
+            "excerpt": "Ezek bizonyítják, hogy Jézus a megígért Messiás."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "vakok látnak",
+            "title": "Izajás könyve",
+            "reference": "Iz 35,5-6",
+            "excerpt": "Akkor megnyílik a vakok szeme, s a süketek füle hallani fog. Ugrándozik majd a sánta, mint a szarvas"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "a királyi palotákban",
+            "title": "Heródes Antipász pénze",
+            "caption": "„Heródes tetrarkha”",
+            "body": "Galilea és Perea ura Kr. e. 4-től 39-ig. A fővárosa a tó partján épült Tibériás volt.",
+            "picture": "antipasz-erem-elolap"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "elküldöm követemet",
+            "title": "Malakiás könyve",
+            "reference": "Mal 3,1",
+            "excerpt": "Nézzétek, elküldöm hírnökömet, hogy elkészítse előttem az utat."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "nagyobb volna Jánosnál",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 719,
+            "excerpt": "János zárja le a prófétáknak Illéssel kezdődött ciklusát."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 36,
+            "phrase": "Egy farizeus",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 575,
+            "excerpt": "ismételten vendég volt farizeusoknál."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "alabástrom edényben",
+            "title": "Alabástrom illatszeres edény",
+            "caption": "Alabasztron, ókori",
+            "body": "Idősebb Plinius szerint a kenet alabástromban tartja meg legjobban a minőségét.",
+            "source": "A természet históriája 13,3",
+            "picture": "alabastrom-edeny"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "sírva fakadt",
+            "title": "Krisztus Simon farizeus házában",
+            "caption": "Dieric Bouts, 1460 körül",
+            "picture": "bouts-simon-farizeus"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "ötszáz dénárral",
+            "title": "Tiberius dénárja",
+            "caption": "Ezüstpénz, 14–37",
+            "body": "Egy dénár egy szőlőmunkás napi bére volt a példabeszédben (Mt 20,2).",
+            "picture": "denar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "Látod ezt az asszonyt",
+            "title": "A farizeus háza",
+            "caption": "Peter Paul Rubens, 1618–1620 körül",
+            "picture": "rubens-simon-farizeus"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 48,
+            "phrase": "Bűneid bocsánatot nyernek",
+            "title": "Simon farizeus háza",
+            "caption": "Jean Béraud, 1891",
+            "body": "A szereplők 19. század végi párizsi ruhát viselnek.",
+            "picture": "beraud-simon-farizeus"
+        }
+    ],
+    "pictures": {
+        "caelius": {
+            "file": "caelius.jpg",
+            "title": "Marcus Caelius síremléke",
+            "date": "Kr. u. 9 után",
+            "holder": "LVR-LandesMuseum, Bonn",
+            "alt": "Dombormű: páncélos, kitüntetéseket viselő százados pálcával, két oldalán egy-egy mellszobor.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato from FRANKFURT, Germany",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cenotaph_of_Marcus_Caelius,_1st_centurion_of_Legio_XVIII,_who_fell_in_the_war_of_Varus_(Battle_in_the_Teutoburg_Forest_(9_AD),_LVR-LandesMuseum_Bonn_(9510859222).jpg",
+            "focus": [
+                50,
+                22
+            ]
+        },
+        "kafarnaumi-zsinagoga": {
+            "file": "kafarnaumi-zsinagoga.jpg",
+            "title": "A kafarnaumi zsinagóga romjai",
+            "alt": "Fehér kőből épült romos csarnok oszlopokkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "David Shankbone",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "moeyaert-szazados": {
+            "file": "moeyaert-szazados.jpg",
+            "title": "Krisztus és a százados",
+            "creator": "Claes Moeyaert",
+            "date": "1632",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Balra Krisztus a tanítványokkal, előtte térdelő katona, jobbra díszes lovas.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolaes_Cornelisz_Moyaert_-_Christ_with_the_Centurion_-_2012.84.5_-_Minneapolis_Institute_of_Arts.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "tissot-naimi-ifju": {
+            "file": "tissot-naimi-ifju.jpg",
+            "title": "A naimi ifjú feltámasztása",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "A városkapu előtt nagy tömeg veszi körül Jézust és a hordágyat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Resurrection_of_the_Widow%27s_Son_at_Nain_(La_r%C3%A9surrection_du_fils_de_la_veuve_de_Na%C3%AFm)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "veronese-naimi-ifju": {
+            "file": "veronese-naimi-ifju.jpg",
+            "title": "A naimi ifjú feltámasztása",
+            "creator": "Paolo Veronese",
+            "date": "1565–1570 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Az anya díszes ruhában térdel a lépcsőn álló Jézus előtt, lent a fiú alakja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paolo_Caliari,_gen._Veronese,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_Erweckung_des_J%C3%BCnglings_zu_Nain_-_GG_52_-_Kunsthistorisches_Museum.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "darmstadti-naimi-ifju": {
+            "file": "darmstadti-naimi-ifju.jpg",
+            "title": "A naimi ifjú feltámasztása",
+            "creator": "A Darmstadti passió mestere",
+            "date": "1450 körül",
+            "holder": "Bajor Állami Festménygyűjtemények, München",
+            "alt": "Városkapu előtt Jézus kézen fogja a hordágyon felülő gyermeket.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Meister_der_Darmst%C3%A4dter_Passion_-_Die_Erweckung_des_J%C3%BCnglings_von_Nain_-_9443_-_Bavarian_State_Painting_Collections.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "brown-illes-fiu": {
+            "file": "brown-illes-fiu.jpg",
+            "title": "Illés és az özvegy fia",
+            "creator": "Ford Madox Brown",
+            "date": "1864",
+            "holder": "Birmingham Museum and Art Gallery",
+            "alt": "Illés a karján viszi le a lépcsőn a fiút, lent összetett kézzel térdelő anya.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_Elijah_and_the_Widow%27s_Son_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "makherusz": {
+            "file": "makherusz.jpg",
+            "title": "Makhérusz, Jordánia",
+            "alt": "Kopár, csonkakúp alakú hegy, oldalán út kanyarog.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Machaerus,_Jordan_(34163138844).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "paolo-janos-borton": {
+            "file": "paolo-janos-borton.jpg",
+            "title": "Két tanítvány Keresztelő Jánosnál a börtönben",
+            "creator": "Giovanni di Paolo",
+            "date": "1455–1460",
+            "holder": "Art Institute of Chicago",
+            "alt": "János rácsos ablak mögött, előtte két tanítvány áll, jobbra kutya fekszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_di_Paolo_-_Saint_John_the_Baptist_in_Prison_Visited_by_Two_Disciples_-_Google_Art_Project.jpg",
+            "focus": [
+                30,
+                65
+            ]
+        },
+        "antipasz-erem-elolap": {
+            "file": "antipasz-erem-elolap.jpg",
+            "title": "Heródes Antipász bronzérméje, Tibériás",
+            "holder": "American Numismatic Society",
+            "alt": "Zöldes bronzérme pálmaággal, körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_Coin_of_Herod_Antipas,_Tiberias,_4_BCE%E2%80%9339._1944.100.62830_(Obverse_and_reverse).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "alabastrom-edeny": {
+            "file": "alabastrom-edeny.jpg",
+            "title": "Alabástrom kenetes edény",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Hosszúkás, széles peremű alabástromedény.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Alabastron_MET_LC-x_248_5.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "bouts-simon-farizeus": {
+            "file": "bouts-simon-farizeus.jpg",
+            "title": "Krisztus Simon farizeus házában",
+            "creator": "Dieric Bouts",
+            "date": "1460 körül",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Terített asztalnál ülő férfiak; balra egy asszony a hajával törli Jézus lábát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dierick_Bouts_(1410_-_6.5.1475)_-_Christ_in_the_House_of_the_Pharisee_Simon_-_533A_-_Gem%C3%A4ldegalerie.jpg",
+            "focus": [
+                25,
+                60
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "rubens-simon-farizeus": {
+            "file": "rubens-simon-farizeus.jpg",
+            "title": "Lakoma Simon farizeus házában",
+            "creator": "Peter Paul Rubens",
+            "date": "1618–1620",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: megrakott asztalnál vendégek, jobbra vörös ruhás Jézus ül, egy nő a lábát a hajával törli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rubens-Feast_of_Simon_the_Pharisee.jpg",
+            "focus": [
+                85,
+                60
+            ]
+        },
+        "beraud-simon-farizeus": {
+            "file": "beraud-simon-farizeus.jpg",
+            "title": "Mária Magdolna Simon farizeus házában",
+            "creator": "Jean Béraud",
+            "date": "1891",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Fekete öltönyös férfiak közt ülő Jézus, lábánál fehér ruhás nő fekszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Beraud_Simon_the_Pharisee.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        }
+    }
+}

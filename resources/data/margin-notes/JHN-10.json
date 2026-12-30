@@ -1,0 +1,224 @@
+{
+    "reference": "Jn 10",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a juhok aklába",
+            "title": "Juhakol holdfényben",
+            "caption": "Jean-François Millet, 1856–1860",
+            "picture": "millet-akol"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "a juhok pásztora",
+            "title": "A jó pásztor",
+            "caption": "Priscilla-katakomba, Róma, 3. század",
+            "picture": "jo-pasztor-priscilla"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "Nevükön szólítja juhait",
+            "title": "Izajás könyve",
+            "reference": "Iz 43,1",
+            "excerpt": "neveden szólítalak: az enyém vagy."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "elindul előttük",
+            "title": "Pásztor a nyájával",
+            "caption": "Fénykép, 20. század első fele",
+            "picture": "pasztor-bottal"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "Én vagyok a kapu",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 754,
+            "excerpt": "Az Egyház ugyanis akol, melynek egyetlen és megkerülhetetlen ajtaja Krisztus."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "Én vagyok a jó pásztor",
+            "title": "A gyermek Jézus mint jó pásztor",
+            "caption": "Murillo nyomán, 18. századi másolat",
+            "picture": "murillo-jo-pasztor"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "életét adja juhaiért",
+            "title": "A jó pásztor, mozaik",
+            "caption": "5. század",
+            "picture": "ravenna-jo-pasztor"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 14,
+            "phrase": "ismerem enyéimet",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 34,11",
+            "excerpt": "magam gondoskodom nyájamról, és magam ügyelek rájuk."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "egy nyáj lesz és egy pásztor",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 34,23",
+            "excerpt": "Egyetlen pásztort rendelek föléjük, aki majd legelteti őket: szolgámat, Dávidot. Ő legelteti őket, és ő lesz a pásztoruk."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 18,
+            "phrase": "magam adom oda",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 609,
+            "excerpt": "szenvedését és halálát szabadon fogadta el"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "A templomszentelés ünnepét",
+            "title": "Hanuka-mécses",
+            "caption": "17. század",
+            "body": "A hanuka ünnepe. Arra emlékezik, hogy Makkabeus Júdás Kr. e. 164-ben újraszentelte a megszentségtelenített templomot.",
+            "reference": "1Makk 4,59",
+            "excerpt": "minden esztendőben megünneplik öröm és ujjongás közepette",
+            "picture": "hanuka-mecses"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "Salamon csarnokában",
+            "title": "Jézus Salamon csarnokában",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-salamon-csarnoka"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "éppen a templomban járt",
+            "title": "Salamon csarnoka",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "A templomtér keleti oldalán húzódó fedett oszlopcsarnok volt.",
+            "picture": "masodik-templom"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 33,
+            "phrase": "a káromlásért",
+            "title": "A leviták könyve",
+            "reference": "Lev 24,16",
+            "excerpt": "Aki az Úr nevét káromolja, haljon meg, kövezze meg az egész közösség."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 34,
+            "phrase": "istenek vagytok",
+            "title": "A 82. zsoltár",
+            "reference": "Zsolt 82,6",
+            "excerpt": "Bár azt mondtam: „Isteneknek mondanak titeket, és a Magasságbeli fiai vagytok mind.”"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 40,
+            "phrase": "a Jordánon túlra",
+            "title": "A Jordán",
+            "caption": "A folyó kanyarulatai, 1938",
+            "picture": "jordan-1938"
+        }
+    ],
+    "pictures": {
+        "millet-akol": {
+            "file": "millet-akol.jpg",
+            "title": "Juhakol holdfényben",
+            "creator": "Jean-François Millet",
+            "date": "1856–1860",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: telihold alatt a pásztor beereszti a nyájat a kerítéssel körülvett akolba.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Sheepfold,_Moonlight_-_Walters_3730.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "jo-pasztor-priscilla": {
+            "file": "jo-pasztor-priscilla.jpg",
+            "title": "A jó pásztor",
+            "date": "3. század",
+            "holder": "Priscilla-katakomba, Róma",
+            "alt": "Mennyezetfreskó: kör alakú mezőben férfi, vállán egy állattal, két oldalán juhok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Good_shepherd_01_small.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "murillo-jo-pasztor": {
+            "file": "murillo-jo-pasztor.jpg",
+            "title": "A gyermek Jézus mint jó pásztor",
+            "creator": "Murillo nyomán",
+            "date": "18. századi másolat",
+            "holder": "Dulwich Picture Gallery, London",
+            "alt": "Festmény: pásztorbotos kisfiú bárányok között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Murillo,_Bartolom%C3%A9_Est%C3%A9ban_-_The_Infant_Christ_as_the_Good_Shepherd_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "hanuka-mecses": {
+            "file": "hanuka-mecses.jpg",
+            "title": "Hanuka-mécses",
+            "creator": "",
+            "date": "17. század",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Ezüst: ezüst mécses virágmintás háttérlappal, alul nyolc olajtartóval.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hanukkah_lamp_MET_DP236471.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tissot-salamon-csarnoka": {
+            "file": "tissot-salamon-csarnoka.jpg",
+            "title": "Jézus Salamon csarnokában",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: hosszú oszlopcsarnokban Jézus a tanítványaival sétál, körülöttük ülő emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Walks_in_the_Portico_of_Solomon_(J%C3%A9sus_se_prom%C3%A8ne_dans_le_portique_de_Salomon)_-_James_Tissot.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        }
+    }
+}

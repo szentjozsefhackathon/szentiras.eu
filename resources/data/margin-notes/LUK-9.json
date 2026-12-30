@@ -1,0 +1,410 @@
+{
+    "reference": "Lk 9",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "elküldte őket",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 551,
+            "excerpt": "Részt adott nekik hatalmából „és elküldte őket, hogy hirdessék Isten országát és gyógyítsanak betegeket” (Lk 9,2)."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "se pénzt",
+            "title": "Tiberius dénárja",
+            "caption": "Ezüstpénz, 14–37",
+            "picture": "denar"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "Heródes negyedes fejedelem",
+            "title": "Heródes Antipász pénze",
+            "caption": "„Heródes tetrarkha”",
+            "body": "Bronzérme Tibériásból. A görög felirat Heródest nem királynak, hanem tetrarkhának nevezi.",
+            "picture": "antipasz-erem-elolap"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "Jánost lefejeztettem",
+            "title": "Keresztelő János lefejezése",
+            "caption": "Caravaggio, 1608",
+            "body": "A máltai Vallettában, a Szent János-társszékesegyházban látható.",
+            "picture": "caravaggio-lefejezes"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "Betszaida városának",
+            "title": "Betszaida",
+            "caption": "Romok a Galileai-tó északi partja közelében",
+            "body": "A város helye vitatott: et-Tellt és a tóhoz közelebb fekvő el-Aradzsot is Betszaidának tartják.",
+            "picture": "betszaida"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Telepítsétek le őket",
+            "title": "A kenyérszaporítás",
+            "caption": "Abraham Bloemaert, 1628",
+            "picture": "bloemaert-kenyerek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "az öt kenyeret",
+            "title": "A tabgai mozaik",
+            "caption": "5. század, Galileai-tó",
+            "body": "A kenyérszaporítás temploma Tabgában, a tó partján áll. Az oltár előtti mozaik két hal között kosarat ábrázol, benne négy kenyérrel.",
+            "picture": "tabgha-mozaik"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "maradékot",
+            "title": "Elizeus és a húsz kenyér",
+            "reference": "2Kir 4,43-44",
+            "excerpt": "„Esztek és még marad is.” Erre eléjük tette, ettek, s még maradt is, ahogy az Úr mondta."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 18,
+            "phrase": "egyedül imádkozott",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2600,
+            "excerpt": "Jézus küldetésének minden döntő lépése előtt imádkozik"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "vegye fel keresztjét",
+            "title": "Egy keresztre feszített ember sarokcsontja",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1968-ban egy Jehohanan nevű férfi csontládájában találták meg, a vasszög benne maradt.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "sarokcsont"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "mindennap",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1435,
+            "excerpt": "A bűnbánat legbiztosabb útja minden nap fölvenni a keresztet, és követni Jézust."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "a hegyre imádkozni",
+            "title": "A Tábor-hegy",
+            "caption": "Félix Bonfils fényképe, 1875 körül",
+            "body": "A hegy nevét az evangélium nem mondja meg. A Tábort a 4. század óta tartják a színeváltozás helyének, mások a Hermonra gondolnak.",
+            "source": "Jeruzsálemi Szent Cirill, Katekézisek 12,16",
+            "picture": "tabor-hegy"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 29,
+            "phrase": "külseje teljesen átváltozott",
+            "title": "Mózes a Sínai-hegyen",
+            "reference": "Kiv 34,29",
+            "excerpt": "Mózes nem tudta, hogy arcának bőre ragyogott, mivel vele beszélt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Mózes és Illés",
+            "title": "Krisztus színeváltozása",
+            "caption": "Novgorodi ikon, 16. század közepe",
+            "picture": "novgorodi-szinevaltozas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 33,
+            "phrase": "Csinálunk három sátrat",
+            "title": "Krisztus színeváltozása",
+            "caption": "Gerard David, 1500–1505 körül",
+            "picture": "gerard-david-szinevaltozas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "őt hallgassátok",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 18,15",
+            "excerpt": "Neked prófétát támaszt az Úr körödből, testvéreid közül, mint engem, őrá hallgassatok."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "meggyógyította a fiút",
+            "title": "A beteg fiú",
+            "caption": "Raffaello: Krisztus színeváltozása, részlet, 1516–1520",
+            "body": "A festmény felső fele a színeváltozást, az alsó a beteg fiú történetét mutatja.",
+            "picture": "raffaello-beteg-fiu"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 47,
+            "phrase": "odahívott egy gyereket",
+            "title": "Jézus és a kisgyermek",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-kisgyermek-jezussal"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 51,
+            "phrase": "szilárdan elhatározta",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 557,
+            "excerpt": "E döntésével Jézus jelezte, hogy a halálra készen megy föl Jeruzsálembe."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 52,
+            "phrase": "a szamáriaiak egyik falujába",
+            "title": "Szamária",
+            "caption": "Az ókori Szamária romjai",
+            "body": "A tartomány Galilea és Júdea között feküdt. Josephus Flavius szerint a galileaiak ezen át szoktak az ünnepekre Jeruzsálembe menni.",
+            "source": "A zsidók története 20,6,1",
+            "picture": "szamaria"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 54,
+            "phrase": "lehívjuk az égből a tüzet",
+            "title": "Illés próféta",
+            "reference": "2Kir 1,10",
+            "excerpt": "szálljon alá tűz az égből, és pusztítson el ötven (embereddel) együtt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 61,
+            "phrase": "elbúcsúzzam a családomtól",
+            "title": "Elizeus meghívása",
+            "reference": "1Kir 19,20",
+            "excerpt": "Engedd, hadd adjak előbb búcsúcsókot apámnak meg anyámnak, aztán követlek."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 62,
+            "phrase": "az eke szarvára",
+            "title": "Szántás faekével",
+            "caption": "A Szentföldön, 20. század első fele",
+            "picture": "faeke"
+        }
+    ],
+    "pictures": {
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "antipasz-erem-elolap": {
+            "file": "antipasz-erem-elolap.jpg",
+            "title": "Heródes Antipász bronzérméje, Tibériás",
+            "holder": "American Numismatic Society",
+            "alt": "Zöldes bronzérme pálmaággal, körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_Coin_of_Herod_Antipas,_Tiberias,_4_BCE%E2%80%9339._1944.100.62830_(Obverse_and_reverse).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "caravaggio-lefejezes": {
+            "file": "caravaggio-lefejezes.jpg",
+            "title": "Keresztelő János lefejezése",
+            "creator": "Caravaggio",
+            "date": "1608",
+            "holder": "Szent János-társszékesegyház, Valletta",
+            "alt": "Festmény: börtönudvaron a földön fekvő János fölé hajol a hóhér, egy leány tálat tart.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_021.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "betszaida": {
+            "file": "betszaida.jpg",
+            "title": "Az et-Tell-i városkapu romjai",
+            "alt": "Bazaltfalak, előttük álló kőtábla szarvas alakkal.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Chmee2",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Bethsaida_village_in_summer_2011_(7).JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bloemaert-kenyerek": {
+            "file": "bloemaert-kenyerek.jpg",
+            "title": "A kenyérszaporítás csodája",
+            "creator": "Abraham Bloemaert",
+            "date": "1593",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Festmény: nagy fa körül heverő emberek, a háttérben Jézus az ötezer ember között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abraham_Bloemaert_-_The_Miracle_of_the_loaves_(Jesus_feeds_the_five_thousand)_-_NG_2824_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "tabgha-mozaik": {
+            "file": "tabgha-mozaik.jpg",
+            "title": "Mozaik a kenyérszaporítás templomában, Tabga",
+            "date": "5. század",
+            "alt": "Padlómozaik: kosár kenyerekkel, két oldalán egy-egy hal.",
+            "license": "Közkincs",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brotvermehrungskirche_BW_3-2.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "sarokcsont": {
+            "file": "sarokcsont.jpg",
+            "title": "Sarokcsont vasszöggel",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Emberi sarokcsont, rajta keresztben hosszú rozsdás szög.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nail_%26_Heel_Bone_Only_Known_Evidence_of_Crucifixion,_Jerusalem,_1st_C._AD_(29347803498).jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tabor-hegy": {
+            "file": "tabor-hegy.jpg",
+            "title": "A Tábor-hegy",
+            "creator": "Félix Bonfils",
+            "date": "1875 körül",
+            "alt": "Régi fénykép: lekerekített hegy a síkság fölött, elöl földút.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Felix_Bonfils_-_Mount_Tabor_and_Jezreel_Valley_Esdraelon_plain_68_MP_archival_photograph_(ca._1875,_Polona_F.20358_AFF.III-54).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "novgorodi-szinevaltozas": {
+            "file": "novgorodi-szinevaltozas.jpg",
+            "title": "Urunk színeváltozása",
+            "creator": "Novgorodi iskola",
+            "date": "16. század közepe",
+            "holder": "Nasjonalmuseet, Oslo",
+            "alt": "Ikon: csillag alakú fényben álló Krisztus, két oldalán Illés és Mózes, lent a földre bukó apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Novgorod_School_-_The_Transfiguration_of_Christ_-_NG.M.02421_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "gerard-david-szinevaltozas": {
+            "file": "gerard-david-szinevaltozas.jpg",
+            "title": "Krisztus színeváltozása",
+            "creator": "Gerard David",
+            "date": "1500–1505 körül",
+            "holder": "Miasszonyunk-templom, Brugge",
+            "alt": "Fehér ruhás Krisztus a hegyen, felhőkben Mózes és Illés, lent három apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_David_-_The_transfiguration.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "raffaello-beteg-fiu": {
+            "file": "raffaello-beteg-fiu.jpg",
+            "title": "Krisztus színeváltozása, részlet: a beteg fiú",
+            "creator": "Raffaello",
+            "date": "1516–1520",
+            "holder": "Vatikáni Képtár",
+            "alt": "Kék ruhás fiú kiáltva, kitárt karral, apja fogja; előttük az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+            "focus": [
+                65,
+                40
+            ]
+        },
+        "tissot-kisgyermek-jezussal": {
+            "file": "tissot-kisgyermek-jezussal.jpg",
+            "title": "Jézus és a kisgyermek",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Lépcsőn ülő Krisztus gyermeket ölel magához, mellette állnak a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_and_the_Little_Child_(Jésus_et_le_petit_enfant)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                25,
+                60
+            ]
+        },
+        "szamaria": {
+            "file": "szamaria.jpg",
+            "title": "Az ókori Szamária romjai",
+            "alt": "Faragott kövekből rakott kerek torony alapja.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ovedc",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2016_WLM_-_OVEDC_-_Shomron_capital_of_the_Kingdom_of_Israel_042.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "faeke": {
+            "file": "faeke.jpg",
+            "title": "Szántás tehénnel és szamárral, Palesztina",
+            "alt": "Fekete-fehér fénykép: férfi faekével szánt, előtte két állat igában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Man_plowing_with_a_cow_and_an_ass,_Palestine_LCCN2002709409.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        }
+    }
+}

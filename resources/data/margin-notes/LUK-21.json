@@ -1,0 +1,319 @@
+{
+    "reference": "Lk 21",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "két fillért",
+            "title": "Lepton",
+            "caption": "Alexandrosz Jannaiosz bronzpénze, Kr. e. 1. század",
+            "body": "A görög szöveg a „lepton” szót használja, a legkisebb bronzpénz nevét. Hogy pontosan melyik érmét dobta be az özvegy, nem tudjuk.",
+            "picture": "lepton"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "szegény özvegy",
+            "title": "Az özvegy két fillérje",
+            "caption": "João Zeferino da Costa, 1876",
+            "picture": "zeferino-ozvegy"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "többet dobott be",
+            "title": "Az özvegy fillérei",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-ozvegy-fillere"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "egész megélhetését",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2544,
+            "excerpt": "Kevéssel szenvedése előtt példaként állította eléjük a jeruzsálemi özvegyasszonyt, aki szegénységéből mindent odaadott, egész megélhetését."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "milyen szép kövekkel",
+            "title": "A jeruzsálemi templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "Josephus Flavius szerint a homlokzatát vastag aranylemezek borították, a többi része hófehér volt.",
+            "source": "A zsidó háború 5,5,6",
+            "picture": "masodik-templom"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "követ kövön",
+            "title": "Leomlott kövek a templomhegy lábánál",
+            "caption": "Jeruzsálem, a nyugati fal melletti utca",
+            "body": "A kövek az 1. századi utca burkolatán fekszenek. Többnyire a templom 70-es lerombolásához kötik őket, de van, aki a 363-as földrengéshez.",
+            "picture": "templomhegy-kovek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "mind lerombolják",
+            "title": "Jézus megjövendöli a templom pusztulását",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-templom-joslata"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 6,
+            "phrase": "nem hagynak követ",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 585,
+            "excerpt": "Jézus azonban szenvedésének küszöbén megjövendölte ennek a csodálatos építménynek a romlását, melyből nem fognak követ kövön hagyni."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "Én vagyok",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 675,
+            "excerpt": "Krisztus eljövetele előtt az Egyháznak át kell mennie egy utolsó próbatételen, mely sokak hitét meg fogja ingatni."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "börtönbe vetnek",
+            "title": "Péter a börtönben",
+            "reference": "ApCsel 12,4",
+            "excerpt": "Elfogatta, börtönbe záratta, és rábízta négy, egyenként négy katonából álló őrségre."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "seregek veszik körül",
+            "title": "A tizedik légió bélyege",
+            "caption": "LEG X F bélyegző egy téglán, 1–2. század",
+            "body": "A légió részt vett Jeruzsálem 70-es ostromában, utána a romvárosban állomásozott.",
+            "source": "Josephus Flavius: A zsidó háború 7,1,2",
+            "picture": "fretensis-belyeg"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "fogságba hurcolják",
+            "title": "Judaea Capta",
+            "caption": "Vespasianus pénze, 71 után",
+            "body": "A pálmafa mellett fogoly és gyászoló nő, a legyőzött Júdea jelképe. A felirat jelentése: „az elfoglalt Júdea”.",
+            "picture": "judaea-capta"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "Jeruzsálemet pogányok fogják tiporni",
+            "title": "A templom kincsei Rómában",
+            "caption": "Titusz diadalívének domborműve (másolat, Tel-Aviv), 81 körül",
+            "body": "A római katonák a jeruzsálemi templom hétágú gyertyatartóját és asztalát viszik. Az eredeti Rómában áll.",
+            "picture": "titusz-diadaliv-asztal"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "meglátják az Emberfiát",
+            "title": "Az utolsó ítélet",
+            "caption": "Fra Angelico, 1431 körül",
+            "picture": "angelico-itelet"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "eljön a felhőben",
+            "title": "Dániel könyve",
+            "reference": "Dán 7,13",
+            "excerpt": "az ég felhőin valaki közeledik. Olyan volt, mint az Emberfia."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "megváltásotok ideje",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 671,
+            "excerpt": "„Jöjj el, Urunk!” (Jel 22,20)."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Amikor már kihajtanak",
+            "title": "Fügefa",
+            "caption": "Fügefa ága márciusban",
+            "body": "A fügefa télen lehullatja a levelét, tavasszal hajt ki újra.",
+            "picture": "fugefa-hajtas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "imádkozzatok szüntelenül",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2612,
+            "excerpt": "A tanítvány az imádságban éberen figyel Őrá, aki van és aki eljön"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "az Olajfák hegyére",
+            "title": "Az Olajfák hegye",
+            "caption": "Jeruzsálemtől keletre",
+            "picture": "olajfak-hegye"
+        }
+    ],
+    "pictures": {
+        "lepton": {
+            "file": "lepton.jpg",
+            "title": "Alexandrosz Jannaiosz bronzpénze",
+            "date": "Kr. e. 1. század",
+            "holder": "Bibliothèque nationale de France, Párizs",
+            "alt": "Kis bronzérme: két bőségszaru, közöttük gránátalma.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Prutah,_bronze,_J%C3%A9rusalem,_Jud%C3%A9e,_Alexandre_Jann%C3%A9e_-_btv1b8498458m_(2_of_2).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "zeferino-ozvegy": {
+            "file": "zeferino-ozvegy.jpg",
+            "title": "Az özvegyasszony fillérje",
+            "creator": "João Zeferino da Costa",
+            "date": "1876",
+            "holder": "Museu Nacional de Belas Artes, Rio de Janeiro",
+            "alt": "Festmény: templom lépcsőjén kendős asszony kisgyermekével pénzt dob a perselybe, Jézus a háttérből rámutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Zeferino_da_Costa_-_O_%C3%B3bolo_da_vi%C3%BAva,_1876.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "tissot-ozvegy-fillere": {
+            "file": "tissot-ozvegy-fillere.jpg",
+            "title": "Az özvegy fillérei",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "A templom udvarán szürke ruhás asszony, karján gyermekkel; mögötte ülő férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Widow%27s_Mite_(Le_denier_de_la_veuve)_-_James_Tissot.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "templomhegy-kovek": {
+            "file": "templomhegy-kovek.jpg",
+            "title": "Leomlott kövek a nyugati fal lábánál",
+            "alt": "Nagy, faragott kőtömbök egymásra dőlve egy magas kőfal tövében.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:NinthAvStonesWesternWall.JPG",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tissot-templom-joslata": {
+            "file": "tissot-templom-joslata.jpg",
+            "title": "A templom pusztulásának megjövendölése",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Fa alatt ülő fehér ruhás Krisztus a szeme elé emeli kezét, mellette tanítványok, háttérben a templom fala.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Prophecy_of_the_Destruction_of_the_Temple_(La_prédication_de_la_ruine_du_Temple)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "fretensis-belyeg": {
+            "file": "fretensis-belyeg.jpg",
+            "title": "A tizedik légió téglabélyege",
+            "date": "1–2. század",
+            "alt": "Négyzetes tégla, közepén keretbe foglalt latin betűk: LEG X F.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brick_Stamp-Impressions_of_the_Legio_X_Fretensis-g6.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "judaea-capta": {
+            "file": "judaea-capta.jpg",
+            "title": "Vespasianus sestertiusa",
+            "date": "71",
+            "alt": "Érme két oldala: Vespasianus feje; pálmafa alatt fogoly és ülő asszony, IVDEA CAPTA felirat.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "CNG",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sestertius_-_Vespasiano_-_Iudaea_Capta-RIC_0424.jpg",
+            "focus": [
+                100,
+                50
+            ]
+        },
+        "titusz-diadaliv-asztal": {
+            "file": "titusz-diadaliv-asztal.jpg",
+            "title": "Titusz diadalívének domborműve, másolat",
+            "date": "81 körül",
+            "holder": "ANU – A zsidó nép múzeuma, Tel-Aviv",
+            "alt": "Koszorús férfiak hétágú gyertyatartót és jobbra trombitákkal keresztbe rakott asztalt visznek a vállukon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "angelico-itelet": {
+            "file": "angelico-itelet.jpg",
+            "title": "Az utolsó ítélet",
+            "creator": "Fra Angelico",
+            "date": "1431 körül",
+            "holder": "San Marco Múzeum, Firenze",
+            "alt": "Festmény: felhőn ülő bíró Krisztus, alatta nyitott sírok, balra kertben körtáncoló üdvözültek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_%E2%80%94_The_Last_Judgment.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "fugefa-hajtas": {
+            "file": "fugefa-hajtas.jpg",
+            "title": "Fügefa ága",
+            "alt": "Karéjos zöld levelek, köztük éretlen füge.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ryan Hodnett",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Common_Fig_(Fico)_(Ficus_carica)_-_Cagliari,_Italy_2024-03-26.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

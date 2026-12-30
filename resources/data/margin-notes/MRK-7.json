@@ -1,0 +1,254 @@
+{
+    "reference": "Mk 7",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "mossák a kezüket könyökig",
+            "title": "Rituális fürdő",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "A főpapi negyed házaiban több ilyen, lépcsős medencét tártak fel.",
+            "picture": "rituralis-furdo"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "a poharak, korsók",
+            "title": "Kőedények",
+            "caption": "Terra Sancta Museum, Jeruzsálem",
+            "body": "A kőedényt a tisztasági szabályok szerint nem érte tisztátalanság. Kafarnaumban 277 kőedény töredékét találták meg.",
+            "picture": "koedenyek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Ez a nép ajkával tisztel",
+            "title": "Izajás könyve",
+            "reference": "Iz 29,13",
+            "excerpt": "Ez a nép csak a szájával közeledik hozzám, és csak az ajkával dicsőít, a szíve azonban távol van tőlem"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "Tiszteld apádat és anyádat",
+            "title": "A tízparancsolat",
+            "reference": "Kiv 20,12",
+            "excerpt": "Tiszteld apádat és anyádat, hogy sokáig élj azon a földön, amelyet az Úr, a te Istened ad neked."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "hogy korbán",
+            "title": "„Korbán” felirat",
+            "reference": "Szám 30,3",
+            "excerpt": "Ha valaki fogadalmat tesz az Úrnak, vagy esküvel megtartóztatásra kötelezi magát, ne szegje meg a szavát",
+            "body": "A jeruzsálemi Templom-hegy déli falánál egy kőedény töredéke került elő a „korbán” felirattal és két madár rajzával. A szó csontládák feliratán is olvasható."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "hogy valamit is tegyen apjáért vagy anyjáért",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2218,
+            "excerpt": "Amennyiben lehetőségük van rá, anyagi és erkölcsi támogatást kell nyújtaniuk nekik öreg korukban vagy betegségükben, magányukban vagy ínségükben."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "tisztának minősített minden ételt",
+            "title": "Péter látomása",
+            "reference": "ApCsel 10,15",
+            "excerpt": "Amit az Isten tisztává tett, azt te ne tartsd tisztátalannak."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "az ember szívéből",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1764,
+            "excerpt": "Urunk az emberi szívet jelölte meg forrásként, amelyből a szenvedélyek indulata fakad."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "Itt betért egy házba",
+            "title": "Türosz",
+            "caption": "A római kori hippodrom romjai, 2. század",
+            "picture": "turosz-lovarda"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "Tírusz és Szidón környékére",
+            "title": "Illés Szidón földjén",
+            "reference": "1Kir 17,9",
+            "excerpt": "Kelj útra, és menj el a Szidónhoz tartozó Careftába, és maradj ott. Nézd, ott megparancsoltam egy özvegyasszonynak, hogy gondoskodjék rólad."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "a lába elé borult",
+            "title": "A kánaáni asszony",
+            "caption": "Pieter Lastman, 1617",
+            "source": "Rijksmuseum, Amszterdam",
+            "picture": "lastman-kanaani-asszony"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "a kiskutyának dobni",
+            "title": "Kutya egy római mozaikon",
+            "caption": "Pompeji, 1. század",
+            "picture": "romai-kutya-mozaik"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "a kiskutyák is esznek",
+            "title": "Krisztus és a kánaáni asszony",
+            "caption": "Annibale Carracci, 1595 körül",
+            "source": "Pinacoteca Stuard, Parma",
+            "picture": "carracci-kanaani-no"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "fülébe dugta az ujját",
+            "title": "A süketnéma meggyógyítása",
+            "caption": "Philippe de Champaigne, 1650–1660 körül",
+            "body": "Az „effata” arám szó görög betűkkel leírva. A felnőttek keresztségét előkészítő szertartások egyikét ma is erről nevezik el.",
+            "picture": "champaigne-suketnema"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 33,
+            "phrase": "megnyálazott ujjával",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1504,
+            "excerpt": "Jeleket alkalmazott a gyógyításnál: nyálat és kézrátételt, sarat és lemosást."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "a némáknak beszélőképességüket",
+            "title": "Izajás jövendölése",
+            "reference": "Iz 35,5",
+            "excerpt": "Akkor megnyílik a vakok szeme, s a süketek füle hallani fog."
+        }
+    ],
+    "pictures": {
+        "rituralis-furdo": {
+            "file": "rituralis-furdo.jpg",
+            "title": "Rituális fürdő Jeruzsálemben",
+            "alt": "Sziklába vágott medence lefelé vezető lépcsőkkel.",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Bukvoed",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Herodian-Quarter-719.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "koedenyek": {
+            "file": "koedenyek.jpg",
+            "title": "Kőedények",
+            "date": "1. század",
+            "holder": "Terra Sancta Museum, Jeruzsálem",
+            "alt": "Mészkőből faragott bögrék, fedő és tál egy tárlóban.",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Bukvoed",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Terra-Sancta-Museum-V1-511.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "turosz-lovarda": {
+            "file": "turosz-lovarda.jpg",
+            "title": "Türosz: a hippodrom",
+            "date": "2. század",
+            "alt": "Füves lóversenypálya romjai, távolban obeliszk.",
+            "license": "CC BY 2.5",
+            "license_url": "https://creativecommons.org/licenses/by/2.5/",
+            "attribution": "No machine-readable author provided. Matze187 assumed (based on copyright claims).",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Al-Bass_Arch_Site_Hippodrome.JPG",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "lastman-kanaani-asszony": {
+            "file": "lastman-kanaani-asszony.jpg",
+            "title": "Krisztus és a kánaáni asszony",
+            "creator": "Pieter Lastman",
+            "date": "1617",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Romok előtt Krisztus és tanítványai, előttük térdelő asszony két kutyával és gyerekekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christus_en_de_vrouw_uit_Kanaän_Rijksmuseum_SK-A-1533.jpeg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "carracci-kanaani-no": {
+            "file": "carracci-kanaani-no.jpg",
+            "title": "Krisztus és a kánaáni asszony",
+            "creator": "Annibale Carracci",
+            "date": "1595 körül",
+            "holder": "Pinacoteca Stuard, Parma",
+            "alt": "Kék köpenyes Krisztus a térdelő asszony felé nyújtja a kezét; az asszony mellett egy kis fehér kutya.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci,_Cristo_e_la_Cananea,_1595,_Parma.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "romai-kutya-mozaik": {
+            "file": "romai-kutya-mozaik.jpg",
+            "title": "Láncra kötött kutya",
+            "date": "1. század",
+            "holder": "Pompeji",
+            "alt": "Fekete-fehér padlómozaik: fekvő kutya piros nyakörvvel és lánccal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pompeii_-_Casa_di_Paquius_Proculus_-_Watchdog.jpg",
+            "focus": [
+                55,
+                75
+            ]
+        },
+        "champaigne-suketnema": {
+            "file": "champaigne-suketnema.jpg",
+            "title": "Krisztus meggyógyítja a süketnémát, részlet",
+            "creator": "Philippe de Champaigne",
+            "date": "1650–1660 körül",
+            "holder": "University of Michigan Museum of Art, Ann Arbor",
+            "alt": "Tóparton Krisztus két tanítványával egy térdelő férfihoz hajol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_-_Christ_Healing_the_Deaf-Mute_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

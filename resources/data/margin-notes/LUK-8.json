@@ -1,0 +1,419 @@
+{
+    "reference": "Lk 8",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "magdalai",
+            "title": "Kő a magdalai zsinagógából",
+            "caption": "Magdala, 70 előtt",
+            "body": "Magdala a tó nyugati partján feküdt. A zsinagógáját 2009-ben találták meg, a faragott kő oldalán a hétágú gyertyatartó látható.",
+            "picture": "magdala-ko"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "Heródes intézőjének",
+            "title": "Heródes Antipász pénze",
+            "caption": "„Heródes tetrarkha”",
+            "body": "Johanna férje annak a Heródesnek az intézője volt, aki Galileát kormányozta (Lk 3,1).",
+            "picture": "antipasz-erem-elolap"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Kiment a magvető",
+            "title": "A magvető",
+            "caption": "Albrecht Dürernek tulajdonítják, 1500 körül",
+            "picture": "durer-magveto"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "szúrós bogáncs közé hulltak",
+            "title": "Máriatövis",
+            "caption": "A máriatövis levelei",
+            "body": "A Galilea szántóföldjein ma is gyakori tövises növény. Hogy a görög szó pontosan melyik növényt jelöli, nem tudjuk.",
+            "picture": "mariatovis"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "jó földbe hullott",
+            "title": "A magvető",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-magveto-szantofold"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "nézzenek, de ne lássanak",
+            "title": "Izajás meghívása",
+            "reference": "Iz 6,9",
+            "excerpt": "Hallván halljatok, de ne értsetek, látván lássatok, de ne fogjátok föl."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 15,
+            "phrase": "kitartásukkal gyümölcsöt teremnek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2668,
+            "excerpt": "„őrzi az Igét és gyümölcsöt terem állhatatosságban”."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "gyújt világot",
+            "title": "Olajlámpás",
+            "caption": "Cserép olajlámpás",
+            "picture": "olajlampa"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "bárkába szállt",
+            "title": "Halászbárka",
+            "caption": "A Galileai-tóból, 1. század",
+            "body": "1986-ban találta meg két halász az iszapban, Ginoszárnál. A Kr. e. 1. és a Kr. u. 1. század közé keltezik.",
+            "source": "Izraeli Régiségügyi Hatóság",
+            "picture": "ginoszari-barka"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "életveszélyben forogtak",
+            "title": "Krisztus a Galileai-tavon",
+            "caption": "Eugène Delacroix, 1841",
+            "picture": "delacroix-vihar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "Itt veszünk",
+            "title": "Vihar a Galileai-tavon",
+            "caption": "Ludolf Backhuysen, 1695",
+            "reference": "Zsolt 107,29",
+            "excerpt": "A vihart szellővé szelídítette, s a tenger hullámai elcsitultak.",
+            "picture": "backhuysen-vihar"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "A gerazaiak vidékére",
+            "title": "Kurszi",
+            "caption": "Bizánci bazilika, 5–6. század",
+            "body": "A tó keleti partján álló kolostortemplomot a hagyomány ehhez az eseményhez köti. A pontos hely vitatott: a kéziratokban gadarai, gerazai és gergezai is olvasható.",
+            "picture": "kursi-bazilika"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 29,
+            "phrase": "a tisztátalan léleknek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 550,
+            "excerpt": "A Jézus által végzett ördögűzések megszabadítják az embereket a gonosz lelkek hatalmától."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Légió",
+            "title": "A tizedik légió bélyege",
+            "caption": "LEG X F bélyegző egy téglán, 1–2. század",
+            "body": "Egy légióban mintegy ötezer katona szolgált. A Jeruzsálemet elfoglaló tizedik légió egyik jelvénye a vadkan volt.",
+            "picture": "fretensis-belyeg"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "megszállták a sertéseket",
+            "title": "A megszállott meggyógyítása",
+            "caption": "Reichenau, Szent György-templom, 10. század",
+            "body": "A falkép egy nyolcképes sorozat része Jézus csodáiról.",
+            "picture": "reichenau-geraza"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "a zsinagóga feje",
+            "title": "A gamlai zsinagóga",
+            "caption": "Gamla, Kr. e. 1. – Kr. u. 1. század",
+            "body": "A tó keleti oldala fölötti hegyi város zsinagógája. A falak mentén kőpadok futnak körbe.",
+            "picture": "gamla-zsinagoga"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "ruhája szegélyét",
+            "title": "Ruhabojt",
+            "caption": "Rojt a ruha szegélyén",
+            "body": "A Szentírás előírja, hogy a zsidó férfiak rojtot viseljenek a ruhájuk szegélyén (Szám 15,38).",
+            "picture": "ruhabojt"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "elállt a vérfolyása",
+            "title": "A vérfolyásos asszony",
+            "caption": "Egbert-kódex, 980–993",
+            "picture": "egbert-kodex-verfolyasos"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 46,
+            "phrase": "erő áradt ki belőlem",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1116,
+            "excerpt": "Az „erők, amelyek kimentek” a mindig élő és éltető Krisztus Testéből"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 52,
+            "phrase": "Mindenki sírt",
+            "title": "Jairus lánya",
+            "caption": "Carl Bloch, 1863",
+            "picture": "bloch-jairus"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 54,
+            "phrase": "megfogta a kezét",
+            "title": "Jairus leánya",
+            "caption": "Gabriel von Max, 1881",
+            "picture": "max-jairus-lanya"
+        }
+    ],
+    "pictures": {
+        "magdala-ko": {
+            "file": "magdala-ko.jpg",
+            "title": "A magdalai kő",
+            "date": "70 előtt",
+            "alt": "Faragott kőtömb, oldalán hétágú gyertyatartó két korsó között.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Oren Rozen",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ginosar_090926_Magdala_Stone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "antipasz-erem-elolap": {
+            "file": "antipasz-erem-elolap.jpg",
+            "title": "Heródes Antipász bronzérméje, Tibériás",
+            "holder": "American Numismatic Society",
+            "alt": "Zöldes bronzérme pálmaággal, körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_Coin_of_Herod_Antipas,_Tiberias,_4_BCE%E2%80%9339._1944.100.62830_(Obverse_and_reverse).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "durer-magveto": {
+            "file": "durer-magveto.jpg",
+            "title": "A magvető példabeszéde",
+            "creator": "Albrecht Dürernek tulajdonítják",
+            "date": "1500 körül",
+            "alt": "Fametszet: a magvető köténnyel a barázdákon lép, mögötte madarak csipegetik a magot.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht-Durer-The-Parable-of-the-Sower.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "mariatovis": {
+            "file": "mariatovis.jpg",
+            "title": "Máriatövis",
+            "alt": "Tüskés szélű, fehéren erezett zöld levelek fű között.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20190525Silybum_marianum1.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-magveto-szantofold": {
+            "file": "tissot-magveto-szantofold.jpg",
+            "title": "A magvető",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Felszántott földön lépkedő férfi széles mozdulattal magot szór, körülötte madarak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Sower_(Le_semeur)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "ginoszari-barka": {
+            "file": "ginoszari-barka.jpg",
+            "title": "A ginoszári bárka",
+            "holder": "Jigal Alon Központ, Ginoszár",
+            "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+            "license": "CC0",
+            "attribution": "Yong Woo Park",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "delacroix-vihar": {
+            "file": "delacroix-vihar.jpg",
+            "title": "Krisztus a Galileai-tengeren",
+            "creator": "Eugène Delacroix",
+            "date": "1841",
+            "holder": "Nelson-Atkins Museum of Art, Kansas City",
+            "alt": "Festmény: sötét hullámokon evezős csónak dülöngél, a tanítványok kiáltoznak, Jézus a csónak elején alszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Christ_on_the_Sea_of_Galilee_-_Google_Art_Project.jpg",
+            "focus": [
+                40,
+                40
+            ]
+        },
+        "backhuysen-vihar": {
+            "file": "backhuysen-vihar.jpg",
+            "title": "Krisztus a viharban a Galileai-tavon",
+            "creator": "Ludolf Backhuysen",
+            "date": "1695",
+            "holder": "Indianapolis Museum of Art",
+            "alt": "Hullámok közt megdőlő vitorlás bárka sötét ég alatt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Backhuysen,_Ludolf,_I_-_Christ_in_the_Storm_on_the_Sea_of_Galilee_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                65
+            ]
+        },
+        "kursi-bazilika": {
+            "file": "kursi-bazilika.jpg",
+            "title": "A kurszi templom",
+            "alt": "Sötét bazaltból rakott boltív, mögötte száraz hegyoldal.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Adam Jones from Kelowna, BC, Canada",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Byzantine_Arch_with_Golan_Hills_at_Rear_-_Kursi_National_Park_-_Galilee_-_(5710819104).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fretensis-belyeg": {
+            "file": "fretensis-belyeg.jpg",
+            "title": "A tizedik légió téglabélyege",
+            "date": "1–2. század",
+            "alt": "Négyzetes tégla, közepén keretbe foglalt latin betűk: LEG X F.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brick_Stamp-Impressions_of_the_Legio_X_Fretensis-g6.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "reichenau-geraza": {
+            "file": "reichenau-geraza.jpg",
+            "title": "A gerazai megszállott",
+            "date": "10. század",
+            "holder": "Szent György-templom, Reichenau-Oberzell",
+            "alt": "Falkép: balra Krisztus, jobbra disznókon ülő démonok rohannak a tóba, fölöttük város.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Reichenau_Oberzell_Fresko1.jpeg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "gamla-zsinagoga": {
+            "file": "gamla-zsinagoga.jpg",
+            "title": "A gamlai zsinagóga",
+            "date": "Kr. e. 1. – Kr. u. 1. század",
+            "alt": "Oszlopcsonkokkal szegélyezett terem lépcsős kőpadokkal, mögötte hegy.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Davidbena",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Synagogue_at_Gamla.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "ruhabojt": {
+            "file": "ruhabojt.jpg",
+            "title": "Mai cicit",
+            "alt": "Fehér, csomózott zsinór egy ruha sarkán.",
+            "license": "Közkincs",
+            "attribution": "DRosenbach",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tzitzis_Shot.JPG",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "egbert-kodex-verfolyasos": {
+            "file": "egbert-kodex-verfolyasos.jpg",
+            "title": "A vérfolyásos asszony meggyógyítása",
+            "creator": "Reichenaui festő",
+            "date": "980–993",
+            "holder": "Stadtbibliothek, Trier",
+            "alt": "Krisztus hátrafordul a lábánál kuporgó asszonyhoz, aki a ruhája szegélyét fogja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:CodexEgberti-Fol024v-HealingOfABleedingWomen.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "bloch-jairus": {
+            "file": "bloch-jairus.jpg",
+            "title": "Jairus lánya",
+            "creator": "Carl Bloch",
+            "date": "1863",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Az ágyon fekvő lány mellett virrasztó anya, az ajtóban Jézus alakja közeledik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Bloch,_Jairi_datter,_1863,_KMS835,_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                30,
+                50
+            ]
+        },
+        "max-jairus-lanya": {
+            "file": "max-jairus-lanya.jpg",
+            "title": "Jairus leánya",
+            "creator": "Gabriel von Max",
+            "date": "1881",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Fehér ruhás lány felül az ágyon, a sötétből Jézus fogja a kezét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gabriel_Max_-_The_Raising_of_the_Daughter_of_Jairus_-_Walters_37170.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        }
+    }
+}

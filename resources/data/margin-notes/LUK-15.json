@@ -1,0 +1,273 @@
+{
+    "reference": "Lk 15",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "a kilencvenkilencet",
+            "title": "Nyáj a szurdokban",
+            "caption": "A Szentföldön, 20. század első fele",
+            "picture": "pasztor-szurdokban"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "száz juha",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 34,16",
+            "excerpt": "Megkeresem az elveszettet, visszaterelem az elszéledtet, bekötözöm a sérültet, ápolom a beteget"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "vállára veszi",
+            "title": "A jó pásztor",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-jo-pasztor"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "egy megtérő bűnösön",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 545,
+            "excerpt": "„örömöt”, mely „az égben lesz egyetlen megtérő bűnös miatt” (Lk 15,7)."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "tíz drachmája",
+            "title": "Drachma",
+            "caption": "Nagy Sándor nevével vert ezüstpénz",
+            "body": "A drachma görög ezüstpénz. Értéke a dénáréhoz állt közel.",
+            "picture": "drachma"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "világot",
+            "title": "Olajlámpás",
+            "caption": "Cserép olajlámpás",
+            "picture": "olajlampa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "nem keresi-e gondosan",
+            "title": "Az elveszett drachma",
+            "caption": "Godfried Schalcken, 1680–1685 körül",
+            "picture": "schalcken-drachma"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "elveszett drachmámat",
+            "title": "Az elveszett drachma",
+            "caption": "Domenico Fetti, 1618–1622 körül",
+            "picture": "fetti-drachma"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "az örökség rám eső részét",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 21,17",
+            "excerpt": "két részt juttatva neki. Mert férfierejének ez a fiú az első gyümölcse, őt illeti az elsőszülöttségi jog."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "a sertéseket őrizni",
+            "title": "A tékozló fiú",
+            "caption": "Albrecht Dürer, 1496 körül",
+            "reference": "MTörv 14,8",
+            "excerpt": "Továbbá a sertést is, mert bár hasított patájú, de nem kérődző, tartsátok tisztátalannak.",
+            "picture": "durer-tekozlo-fiu"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "azzal az eledellel",
+            "title": "Szentjánoskenyér",
+            "caption": "A szentjánoskenyérfa termése",
+            "body": "A görög szó „szarvacskát” jelent. A legtöbben a szentjánoskenyérfa hüvelyes termésével azonosítják.",
+            "picture": "szentjanoskenyer"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "magába szállt",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1439,
+            "excerpt": "A megtérés és bűnbánat folyamatát Jézus csodálatosan írja le a „tékozló fiú” példabeszédében, melynek középpontja az „irgalmas Atya”"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 18,
+            "phrase": "vétkeztem az ég ellen",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2839,
+            "excerpt": "Most ebben az új kérésben hozzá fordulunk, mint a tékozló fiú, és bűnösnek valljuk magunkat előtte, mint a vámos."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 20,
+            "phrase": "Eléje sietett",
+            "title": "A tékozló fiú hazatérése",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-tekozlo-hazater"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "a fiú megszólalt",
+            "title": "A tékozló fiú hazatérése",
+            "caption": "Rembrandt, 1668 körül",
+            "picture": "rembrandt-tekozlo-fiu"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "a legdrágább ruhát",
+            "title": "A tékozló fiú hazatérése",
+            "caption": "Guercino, 1619",
+            "picture": "guercino-tekozlo-ruha"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 24,
+            "phrase": "életre kelt",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1468,
+            "excerpt": "Az Istennel történő kiengesztelődés szentsége ugyanis igazi „lelki föltámadást” hoz"
+        }
+    ],
+    "pictures": {
+        "tissot-jo-pasztor": {
+            "file": "tissot-jo-pasztor.jpg",
+            "title": "A jó pásztor",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Pásztor nagy sziklákon ereszkedik le, a vállán bárány.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Good_Shepherd_(Le_bon_pasteur)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                10
+            ]
+        },
+        "drachma": {
+            "file": "drachma.jpg",
+            "title": "Nagy Sándor ezüstdrachmája",
+            "alt": "Ezüstérme két oldala: Héraklész feje oroszlánbőrrel, trónon ülő Zeusz.",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "The Portable Antiquities Scheme, Helena Costas",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Greek_coin,_silver_drachm_of_Alexander_III_(FindID_981490).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "schalcken-drachma": {
+            "file": "schalcken-drachma.jpg",
+            "title": "Az elveszett drachma",
+            "creator": "Godfried Schalcken",
+            "date": "1680–1685 körül",
+            "holder": "Leiden Collection, New York",
+            "alt": "Gyertyafénynél asszony mutatja a megtalált pénzt örvendező társnőinek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Godefridus_Schalcken_-_Parable_of_the_Lost_Piece_of_Silver_-_GS-108_-_Leiden_Collection.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fetti-drachma": {
+            "file": "fetti-drachma.jpg",
+            "title": "Az elveszett drachma",
+            "creator": "Domenico Fetti",
+            "date": "1618–1622 körül",
+            "alt": "Üres szobában lehajló asszony mécsessel világít a padlóra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Parable_of_the_Lost_Drachma_by_Fetti.jpg",
+            "focus": [
+                60,
+                75
+            ]
+        },
+        "durer-tekozlo-fiu": {
+            "file": "durer-tekozlo-fiu.jpg",
+            "title": "A tékozló fiú a sertések közt",
+            "creator": "Albrecht Dürer",
+            "date": "1496 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Rézmetszet: falusi udvaron térdelő férfi disznók között.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Prodigal_Son,_c._1496,_NGA_6577.jpg",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "szentjanoskenyer": {
+            "file": "szentjanoskenyer.jpg",
+            "title": "A szentjánoskenyérfa termése",
+            "alt": "Sötétbarna, hosszú hüvelyek.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Felagund",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Carob_ripe_fruit.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-tekozlo-hazater": {
+            "file": "tissot-tekozlo-hazater.jpg",
+            "title": "A tékozló fiú hazatérése",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Boltíves udvaron az idős apa átöleli a térdelő, rongyos fiát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Return_of_the_Prodigal_Son_(Le_retour_de_l%27enfant_prodigue)_-_James_Tissot.jpg",
+            "focus": [
+                65,
+                60
+            ]
+        },
+        "guercino-tekozlo-ruha": {
+            "file": "guercino-tekozlo-ruha.jpg",
+            "title": "A tékozló fiú hazatérése",
+            "creator": "Guercino",
+            "date": "1619",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Az apa a háttal álló, félmeztelen fiúra ad ruhát, jobbról szolga tartja az új öltözetet.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Francesco_Barbieri,_gen._Il_Guercino_-_Gleichnis_vom_verlorenen_Sohn_-_GG_253_-_Kunsthistorisches_Museum.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

@@ -1,0 +1,319 @@
+{
+    "reference": "Mt 15",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "farizeusok és írástudók",
+            "title": "Krisztus és a farizeusok",
+            "caption": "Jacob Jordaens, 1660 körül",
+            "picture": "jordaens-farizeusok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "nem mossák meg a kezüket",
+            "title": "Kőedények",
+            "caption": "Terra Sancta Museum, Jeruzsálem",
+            "body": "A kőedényt a tisztasági szabályok szerint nem érte tisztátalanság. Kafarnaumban 277 kőedény töredékét találták meg.",
+            "picture": "koedenyek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "Tiszteld apádat és anyádat",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 20,12",
+            "excerpt": "Tiszteld apádat és anyádat, hogy sokáig élj azon a földön, amelyet az Úr, a te Istened ad neked."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 4,
+            "phrase": "halállal lakoljon",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 21,17",
+            "excerpt": "Aki apjával vagy anyjával méltatlanul bánik, azt halálra kell ítélni."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "ajkával tisztel engem",
+            "title": "Izajás könyve",
+            "reference": "Iz 29,13",
+            "excerpt": "Ez a nép csak a szájával közeledik hozzám, és csak az ajkával dicsőít, a szíve azonban távol van tőlem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "vak vezet világtalant",
+            "title": "Vak vezet világtalant",
+            "caption": "Idősebb Pieter Bruegel, 1568",
+            "picture": "bruegel-vakok"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "a gonosz gondolatok",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2517,
+            "excerpt": "A szív az erkölcsi személyiség székhelye"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "Tírusz és Szidón vidékére",
+            "title": "Türosz",
+            "caption": "Római kori hippodrom, 2. század",
+            "body": "Föníciai kikötőváros a mai Libanonban, a tótól északnyugatra. Romjai 1984 óta a világörökség részei.",
+            "picture": "turosz-hippodrom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "egy kánaáni asszony",
+            "title": "Krisztus és a kánaáni asszony",
+            "caption": "Pieter Lastman, 1617",
+            "picture": "lastman-kanaani-asszony"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "elveszett juhaihoz",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 34,5",
+            "excerpt": "Így aztán szétszéledtek juhaim, mert nem volt pásztoruk, és a mezei vadak zsákmányává lettek és szétszéledtek."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "borult le előtte",
+            "title": "Krisztus és a kánaáni asszony",
+            "caption": "Annibale Carracci, 1595 körül",
+            "picture": "carracci-kanaani-asszony"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "a kiskutyáknak",
+            "title": "Kutya egy római mozaikon",
+            "caption": "Pompeji, 1. század",
+            "body": "A görög szöveg kicsinyítő képzős szót használ: kiskutya, házikutya.",
+            "picture": "romai-kutya-mozaik"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "Fölment a hegyre",
+            "title": "Jézus vakokat és sántákat gyógyít a hegyen",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-vakok-santak-hegyen"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "a némák beszélnek",
+            "title": "Izajás könyve",
+            "reference": "Iz 35,6",
+            "excerpt": "Ugrándozik majd a sánta, mint a szarvas, és a némák nyelve ujjongva ujjong."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "a hét kenyeret",
+            "title": "Kenyér- és halszaporítás",
+            "caption": "Bartolomé Esteban Murillo, 1667 körül",
+            "body": "A festmény az öt kenyér és két hal csodáját ábrázolja.",
+            "picture": "murillo-kenyerszaporitas"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "hét kosár maradékot",
+            "title": "A tabgai mozaik",
+            "caption": "5. század, Galileai-tó",
+            "body": "A kenyérszaporítás temploma Tabgában, a tó partján áll. Az oltár előtti mozaik két hal között kosarat ábrázol, benne négy kenyérrel.",
+            "picture": "tabgha-mozaik"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "Magadán",
+            "title": "Kő a magdalai zsinagógából",
+            "caption": "Magdala, 70 előtt",
+            "body": "Magadán helyét nem ismerjük. Sokan Magdalával azonosítják, amelynek zsinagógáját 2009-ben találták meg.",
+            "picture": "magdala-ko"
+        }
+    ],
+    "pictures": {
+        "koedenyek": {
+            "file": "koedenyek.jpg",
+            "title": "Kőedények",
+            "date": "1. század",
+            "holder": "Terra Sancta Museum, Jeruzsálem",
+            "alt": "Mészkőből faragott bögrék, fedő és tál egy tárlóban.",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Bukvoed",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Terra-Sancta-Museum-V1-511.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "jordaens-farizeusok": {
+            "file": "jordaens-farizeusok.jpg",
+            "title": "Krisztus és a farizeusok",
+            "creator": "Jacob Jordaens",
+            "date": "1660 körül",
+            "holder": "Palais des Beaux-Arts, Lille",
+            "alt": "Festmény: vörös köpenyes Jézus felemelt kézzel beszél, körülötte tekercseket tartó, vitatkozó férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Christ_and_the_Pharisees.jpg",
+            "focus": [
+                58,
+                35
+            ]
+        },
+        "bruegel-vakok": {
+            "file": "bruegel-vakok.jpg",
+            "title": "Vak vezet világtalant",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1568",
+            "holder": "Museo di Capodimonte, Nápoly",
+            "alt": "Festmény: hat egymásba kapaszkodó vak férfi megy sorban, az első már az árokba esett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bruegel,_Pieter_(I)_-_Blind_leading_the_blind_Google_Art_Project.jpeg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "turosz-hippodrom": {
+            "file": "turosz-hippodrom.jpg",
+            "title": "Türosz romjai",
+            "date": "2. század",
+            "alt": "Füves lóversenypálya középen obeliszkkel, mögötte a mai város házai.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tyre_Roman_Circus_01.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "lastman-kanaani-asszony": {
+            "file": "lastman-kanaani-asszony.jpg",
+            "title": "Krisztus és a kánaáni asszony",
+            "creator": "Pieter Lastman",
+            "date": "1617",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Romok előtt Krisztus és tanítványai, előttük térdelő asszony két kutyával és gyerekekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christus_en_de_vrouw_uit_Kanaän_Rijksmuseum_SK-A-1533.jpeg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "carracci-kanaani-asszony": {
+            "file": "carracci-kanaani-asszony.jpg",
+            "title": "Krisztus és a kánaáni asszony",
+            "creator": "Annibale Carracci",
+            "date": "1595 körül",
+            "holder": "Palazzo del Comune, Parma",
+            "alt": "Festmény: sárga ruhás asszony térdel a kék köpenyes Jézus előtt, mellettük egy kiskutya.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci,_Cristo_e_la_Cananea,_1595,_Parma.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "romai-kutya-mozaik": {
+            "file": "romai-kutya-mozaik.jpg",
+            "title": "Láncra kötött kutya",
+            "date": "1. század",
+            "holder": "Pompeji",
+            "alt": "Fekete-fehér padlómozaik: fekvő kutya piros nyakörvvel és lánccal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pompeii_-_Casa_di_Paquius_Proculus_-_Watchdog.jpg",
+            "focus": [
+                55,
+                75
+            ]
+        },
+        "tissot-vakok-santak-hegyen": {
+            "file": "tissot-vakok-santak-hegyen.jpg",
+            "title": "Jézus vakokat és sántákat gyógyít a hegyen",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: hegyoldalon betegek sora, köztük Jézus, háttérben a tó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Heals_the_Blind_and_Lame_on_the_Mountain_(Sur_la_montagne_J%C3%A9sus_gu%C3%A9rit_les_aveugles_et_les_boiteux)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                70,
+                60
+            ]
+        },
+        "murillo-kenyerszaporitas": {
+            "file": "murillo-kenyerszaporitas.jpg",
+            "title": "Kenyér- és halszaporítás",
+            "creator": "Bartolomé Esteban Murillo",
+            "date": "1667 körül",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Krisztus egy dombon ül a kenyerekkel, egy fiú kosarat nyújt felé; a mezőn nagy tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolomé_Esteban_Murillo_-_The_Miracle_of_the_Loaves_and_the_Fishes_-_NG_2796_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "tabgha-mozaik": {
+            "file": "tabgha-mozaik.jpg",
+            "title": "Mozaik a kenyérszaporítás templomában, Tabga",
+            "date": "5. század",
+            "alt": "Padlómozaik: kosár kenyerekkel, két oldalán egy-egy hal.",
+            "license": "Közkincs",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brotvermehrungskirche_BW_3-2.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "magdala-ko": {
+            "file": "magdala-ko.jpg",
+            "title": "A magdalai kő",
+            "date": "70 előtt",
+            "alt": "Faragott kőtömb, oldalán hétágú gyertyatartó két korsó között.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Oren Rozen",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ginosar_090926_Magdala_Stone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

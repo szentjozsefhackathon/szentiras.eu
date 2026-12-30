@@ -1,0 +1,292 @@
+{
+    "reference": "Mk 16",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "illatszereket vásároltak",
+            "title": "Illatszerek a temetéshez",
+            "reference": "Jn 19,40",
+            "excerpt": "Fogták Jézus testét, és a fűszerekkel együtt gyolcsba göngyölték. Így szoktak a zsidók temetni."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Mária Magdolna, Mária, Jakab anyja, és Szalome",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 641,
+            "excerpt": "Így Krisztus föltámadásának első hírnökei az apostolok számára az asszonyok voltak."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "kimentek a sírhoz",
+            "title": "A három Mária a sírnál",
+            "caption": "Hubert vagy Jan van Eyck, 1425–1435 körül",
+            "source": "Museum Boijmans Van Beuningen, Rotterdam",
+            "picture": "van-eyck-harom-maria"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "a kő el van hengerítve",
+            "title": "Jeruzsálemi sír gördíthető kővel",
+            "caption": "„Heródes családi sírja”, Kr. e. 1. század",
+            "picture": "herodes-csaladi-sir"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "fehér ruhába öltözött ifjút",
+            "title": "Az angyal a sírnál",
+            "caption": "Duccio, 1308–1311",
+            "source": "Museo dell’Opera, Siena",
+            "picture": "duccio-harom-maria"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "itt a hely ahová tették",
+            "title": "A Szent Sír",
+            "caption": "Szent Sír-bazilika, Jeruzsálem",
+            "body": "A sírkápolnát 2016-ban felnyitották. A sziklapadot fedő márványlap alatti habarcs 345 körülről való.",
+            "picture": "szent-sir-kapolna"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "Feltámadt, nincs itt",
+            "title": "A 16. zsoltár",
+            "reference": "Zsolt 16,10",
+            "excerpt": "Nem adod lelkemet a holtak országának, s nem hagyod, hogy szented meglássa a sírt."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "félelem és szorongás",
+            "title": "Szent asszonyok a sírnál",
+            "caption": "William-Adolphe Bouguereau, 1890",
+            "source": "Koninklijk Museum voor Schone Kunsten, Antwerpen",
+            "picture": "bouguereau-asszonyok-a-sirnal"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "senkinek sem szóltak semmiről",
+            "title": "A 8. vers után",
+            "caption": "Codex Vaticanus, 4. század",
+            "body": "A két legrégebbi teljes kéziratban, a Codex Vaticanusban és a Codex Sinaiticusban az evangélium itt ér véget. A 9–20. verset Szent Iréneusz már 180 körül idézi.",
+            "picture": "markus-vege-vaticanus"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "először Mária Magdolnának jelent meg",
+            "title": "Krisztus megjelenik Mária Magdolnának",
+            "caption": "Lavinia Fontana, 1581",
+            "source": "Uffizi, Firenze",
+            "picture": "fontana-noli-me-tangere"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "amikor vidékre mentek",
+            "title": "Úton Emmauszba",
+            "caption": "Fritz von Uhde, 1891",
+            "source": "Galerie Neue Meister, Drezda",
+            "picture": "uhde-emmausz"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "jelent meg közülük kettőnek",
+            "title": "Az emmauszi tanítványok",
+            "reference": "Lk 24,15",
+            "excerpt": "egyszer csak maga Jézus közeledett, és csatlakozott hozzájuk"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "hirdessétek az evangéliumot",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 888,
+            "excerpt": "A püspököknek munkatársaikkal, a papokkal együtt „első teendője, hogy Isten evangéliumát mindenkinek hirdessék”"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "új nyelveken beszélnek",
+            "title": "Pünkösd",
+            "reference": "ApCsel 2,4",
+            "excerpt": "Mindannyiukat eltöltötte a Szentlélek, és különböző nyelveken kezdtek beszélni"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "kígyókat vehetnek kezükbe",
+            "title": "Pál Málta szigetén",
+            "reference": "ApCsel 28,5",
+            "excerpt": "Ő azonban lerázta az állatot a tűzbe, és semmi baja nem történt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "fölment a mennybe",
+            "title": "Krisztus mennybemenetele",
+            "caption": "Jan Matejko, 1884",
+            "source": "Nemzeti Múzeum, Varsó",
+            "picture": "matejko-mennybemenetel"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "az Isten jobbján",
+            "title": "A 110. zsoltár",
+            "reference": "Zsolt 110,1",
+            "excerpt": "Azt mondta az Úr az én Uramnak: „Ülj jobbomra"
+        }
+    ],
+    "pictures": {
+        "van-eyck-harom-maria": {
+            "file": "van-eyck-harom-maria.jpg",
+            "title": "A három Mária a sírnál",
+            "creator": "Hubert vagy Jan van Eyck",
+            "date": "1425–1435 körül",
+            "holder": "Museum Boijmans Van Beuningen, Rotterdam",
+            "alt": "Nyitott kősír fedelén angyal ül, balra három asszony, elöl alvó katonák, háttérben Jeruzsálem.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hubert_van_Eyck_or_Jan_van_Eyck_or_both_-_The_Three_Marys_at_the_Tomb_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "herodes-csaladi-sir": {
+            "file": "herodes-csaladi-sir.jpg",
+            "title": "Heródes családi sírja",
+            "date": "Kr. e. 1. század",
+            "alt": "Sziklasír nyílása, mellette a falhoz támaszkodó kerek zárókő.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Alistair from Montreal, Canada",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Old_tomb_entrance_(4160525370).jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "szent-sir-kapolna": {
+            "file": "szent-sir-kapolna.jpg",
+            "title": "A Szent Sír belseje",
+            "alt": "Márványlappal fedett sírpad, fölötte virágok, gyertyák és ikon.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "adriatikus en:commons:talk",
+            "source_url": "https://commons.wikimedia.org/wiki/File:5267-20080122-jerusalem-tomb-of-jesus.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "duccio-harom-maria": {
+            "file": "duccio-harom-maria.jpg",
+            "title": "A három Mária a sírnál",
+            "creator": "Duccio di Buoninsegna",
+            "date": "1308–1311",
+            "holder": "Museo dell’Opera, Siena",
+            "alt": "A nyitott koporsón fehér ruhás angyal ül, balra három asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_The_Three_Marys_at_the_Tomb_-_WGA06817.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "bouguereau-asszonyok-a-sirnal": {
+            "file": "bouguereau-asszonyok-a-sirnal.jpg",
+            "title": "A szent asszonyok a sírnál",
+            "creator": "William-Adolphe Bouguereau",
+            "date": "1890",
+            "holder": "Koninklijk Museum voor Schone Kunsten, Antwerpen",
+            "alt": "Három asszony a sír bejáratánál, bent fénylő angyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_Le_saintes_femmes_au_tombeau_(1890)_img_2.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "markus-vege-vaticanus": {
+            "file": "markus-vege-vaticanus.jpg",
+            "title": "Márk evangéliumának vége a Codex Vaticanusban",
+            "date": "4. század",
+            "holder": "Vatikáni Apostoli Könyvtár",
+            "alt": "Görög kézirat utolsó sorai, alattuk díszítés és a „Márk szerint” felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mark16-B.JPG",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "fontana-noli-me-tangere": {
+            "file": "fontana-noli-me-tangere.jpg",
+            "title": "Krisztus megjelenik Mária Magdolnának",
+            "creator": "Lavinia Fontana",
+            "date": "1581",
+            "holder": "Uffizi, Firenze",
+            "alt": "Mária Magdolna kenetes edénnyel térdel, előtte Krisztus kalapban, ásóval; hátul az angyal a sírnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lavinia_Fontana_-_Christ_appears_to_Mary_Magdalen._Noli_me_tangere,_1581_(cropped).jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "uhde-emmausz": {
+            "file": "uhde-emmausz.jpg",
+            "title": "Úton Emmauszba",
+            "creator": "Fritz von Uhde",
+            "date": "1891",
+            "holder": "Galerie Neue Meister, Drezda",
+            "alt": "Három férfi hátulról, egy réten át vezető ösvényen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fritz_von_Uhde_-_Der_Gang_nach_Emmaus_(1891).jpg",
+            "focus": [
+                65,
+                45
+            ]
+        },
+        "matejko-mennybemenetel": {
+            "file": "matejko-mennybemenetel.jpg",
+            "title": "Krisztus mennybemenetele",
+            "creator": "Jan Matejko",
+            "date": "1884",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Kitárt karú Krisztus lángszínű fényben a magasba emelkedik, lent az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Matejko_-_Ascension_-_128918_-_National_Museum_in_Warsaw.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

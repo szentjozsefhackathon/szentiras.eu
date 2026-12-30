@@ -1,0 +1,254 @@
+{
+    "reference": "Mk 3",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a zsinagógába",
+            "title": "A gamlai zsinagóga",
+            "caption": "Gamla, Kr. e. 1. – Kr. u. 1. század",
+            "body": "Az egyik legrégebbi feltárt zsinagóga. A falak mentén kőpadok futnak körbe, középen szabad tér maradt. A várost 67-ben pusztították el a rómaiak.",
+            "picture": "gamla-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 4,
+            "phrase": "Szabad szombaton jót vagy rosszat tenni",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2173,
+            "excerpt": "Krisztus a részvéttel együtt megmutatta, hogy neki van hatalma szombaton jót tenni és nem rosszat, életet menteni és nem elveszejteni."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Nyújtsd ki a kezed",
+            "title": "A béna kezű ember",
+            "caption": "Egbert-kódex, 980–993",
+            "source": "Stadtbibliothek, Trier",
+            "picture": "egbert-kodex-beteg-kez"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "Tírusz és Szidón környékéről",
+            "title": "Türosz",
+            "caption": "Római kori hippodrom, 2. század",
+            "body": "Föníciai kikötőváros a mai Libanonban, a tótól északnyugatra. Romjai 1984 óta a világörökség részei.",
+            "picture": "turosz-hippodrom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "egy bárkát",
+            "title": "Tanítás a bárkából",
+            "caption": "Id. Jan Brueghel, 1606",
+            "picture": "brueghel-predikacio-a-barkabol"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "hirdetni az igét",
+            "title": "Jézus az apostolokkal",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-apostolok-kikuldese"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "akiket apostoloknak nevezett",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 858,
+            "excerpt": "Ettől kezdve ők az Ő „küldöttei” (a görög aposztoloi szó ezt jelenti)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "Tizenkettőt rendelt",
+            "title": "A Jelenések könyve",
+            "reference": "Jel 21,14",
+            "excerpt": "A város falának tizenkét alapköve volt, rajtuk a Bárány tizenkét apostolának tizenkét neve."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 16,
+            "phrase": "akinek a Péter nevet adta",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 552,
+            "excerpt": "A Tizenkettő kollégiumában Simon Péteré az első hely."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "Boanergesznek",
+            "title": "Boanergesz",
+            "reference": "Lk 9,54",
+            "excerpt": "Uram, ha akarod, lehívjuk az égből a tüzet, hadd pusztítsa el őket!",
+            "body": "Ezt a melléknevet csak Márk említi. Az első fele a „fiai” jelentésű arám szó; hogy a második fele pontosan melyik szóból származik, vitatott."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "Beelzebul szállta meg",
+            "title": "Baal, a vihar istene",
+            "caption": "Ugarit, Kr. e. 15–13. század",
+            "body": "A névben a kánaáni isten, Baal neve rejlik. A „zebul” jelentése fejedelem vagy magas; a pontos eredet vitatott.",
+            "source": "Louvre, Párizs",
+            "picture": "baal-villammal"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "űzi ki az ördögöket",
+            "title": "Ekron istene",
+            "reference": "2Kir 1,2",
+            "excerpt": "Menjetek, kérdezzétek meg Baál-Zebubot, Ekron istenét"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "Hogy űzhetné ki sátán",
+            "title": "A vak és néma megszállott",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-vak-nema-megszallott"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "az erős ember házába",
+            "title": "Izajás könyve",
+            "reference": "Iz 49,25",
+            "excerpt": "Az erőstől megszabadulnak a foglyok, és a vitéz harcostól elveszik a zsákmányt."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 29,
+            "phrase": "aki a Szentlelket káromolja",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1864,
+            "excerpt": "Isten irgalmasságának nincsenek határai, de aki szándékosan megtagadja, hogy a bűnbánatban elfogadja, az visszautasítja bűnei bocsánatát"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "Anyád és testvéreid kint vannak",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 500,
+            "excerpt": "Az Egyház mindig úgy értette ezeket a szentírási helyeket, hogy nem Szűz Mária további gyermekeiről van szó."
+        }
+    ],
+    "pictures": {
+        "gamla-zsinagoga": {
+            "file": "gamla-zsinagoga.jpg",
+            "title": "A gamlai zsinagóga",
+            "date": "Kr. e. 1. – Kr. u. 1. század",
+            "alt": "Oszlopcsonkokkal szegélyezett terem lépcsős kőpadokkal, mögötte hegy.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Davidbena",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Synagogue_at_Gamla.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "egbert-kodex-beteg-kez": {
+            "file": "egbert-kodex-beteg-kez.jpg",
+            "title": "A béna kezű ember meggyógyítása",
+            "creator": "Reichenaui festő",
+            "date": "980–993",
+            "holder": "Stadtbibliothek, Trier",
+            "alt": "Krisztus tanítványaival egy sorvadt kezét mutató férfira mutat, balra a vének.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:CodexEgberti-Fol023v-HealingOfTheManWithTheWitheredHand.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "brueghel-predikacio-a-barkabol": {
+            "file": "brueghel-predikacio-a-barkabol.jpg",
+            "title": "Krisztus a bárkából tanít, részlet",
+            "creator": "Idősebb Jan Brueghel",
+            "date": "1606",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Tóparton nagy, színes tömeg, a vízen bárkák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Preaching_from_the_Boat_(Jan_Bruegel_d.ä.)_-_Nationalmuseum_-_19013.tif",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "turosz-hippodrom": {
+            "file": "turosz-hippodrom.jpg",
+            "title": "Türosz romjai",
+            "date": "2. század",
+            "alt": "Füves lóversenypálya középen obeliszkkel, mögötte a mai város házai.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tyre_Roman_Circus_01.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "tissot-apostolok-kikuldese": {
+            "file": "tissot-apostolok-kikuldese.jpg",
+            "title": "Jézus az apostolokhoz beszél",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Krisztus egy nagy fa alatt ül, körülötte félkörben az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Exhortation_to_the_Apostles_(Recommandation_aux_apôtres)_-_James_Tissot.jpg",
+            "focus": [
+                35,
+                60
+            ]
+        },
+        "baal-villammal": {
+            "file": "baal-villammal.jpg",
+            "title": "Baál villámmal",
+            "date": "Kr. e. 15–13. század",
+            "holder": "Louvre, Párizs",
+            "alt": "Mészkő sztélé: szarvas sisakú isten buzogányt emel, másik kezében villámot jelképező lándzsa.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Baal_thunderbolt_Louvre_AO15775.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "tissot-vak-nema-megszallott": {
+            "file": "tissot-vak-nema-megszallott.jpg",
+            "title": "A vak és néma megszállott",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Lépcső aljában Krisztus egy férfihoz hajol, a tornácról emberek nézik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Blind_and_Mute_Man_Possessed_by_Devils_(Le_démoniaque_aveugle_et_muet)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        }
+    }
+}

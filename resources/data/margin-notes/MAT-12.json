@@ -1,0 +1,339 @@
+{
+    "reference": "Mt 12",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "tépdesni kezdték a kalászt",
+            "title": "Krisztus megvédi a szombati kalászszedést (Augusztus)",
+            "caption": "Marten van Valckenborch, 1580–1590",
+            "picture": "valckenborch-kalaszszedes"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "eszegették",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 23,26",
+            "excerpt": "Ha embertársad szántóföldjén jársz, kezeddel szedhetsz kalászt, de sarlót ne lendíts embertársad szántóföldjén."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "mit tett Dávid is",
+            "title": "Ahimelek odaadja Dávidnak Góliát kardját",
+            "caption": "Arent de Gelder, 1680-as évek",
+            "picture": "de-gelder-ahimelek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "a szent kenyereket",
+            "title": "A szent kenyerek asztala",
+            "caption": "Titusz diadalívének domborműve (másolat, Tel-Aviv), 81 körül",
+            "body": "A dombormű jobb szélén a jeruzsálemi templomból elvitt asztal, amelyen a szent kenyerek álltak, balra a hétágú gyertyatartó. Az eredeti Rómában, a Forum Romanum szélén áll.",
+            "picture": "titusz-diadaliv-asztal"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 5,
+            "phrase": "a papok a templomban",
+            "title": "A számok könyve",
+            "reference": "Szám 28,9",
+            "excerpt": "Szombati napon két egyéves hibátlan bárányt"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "nem pedig áldozatot",
+            "title": "Ozeás könyve",
+            "reference": "Oz 6,6",
+            "excerpt": "Mert nem az áldozat kell nekem, hanem a szeretet, nem az égőáldozat, hanem az Isten ismerete."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 8,
+            "phrase": "ura a szombatnak",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2173,
+            "excerpt": "Az evangélium több esetet elbeszél, amikor Jézust a szombat megszegésével vádolják. Jézus azonban soha nem sértette meg e nap szentségét."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "a zsinagógájukba",
+            "title": "A gamlai zsinagóga",
+            "caption": "Gamla, Kr. e. 1. – Kr. u. 1. század",
+            "body": "Az egyik legrégebbi feltárt zsinagóga. A falak mentén kőpadok futnak körbe, középen szabad tér maradt. A várost 67-ben pusztították el a rómaiak.",
+            "picture": "gamla-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "béna kezű ember",
+            "title": "A száradt kezű ember",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-szaradt-kezu"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "az én szolgám",
+            "title": "Izajás könyve",
+            "reference": "Iz 42,1",
+            "excerpt": "Nézzétek, a szolgám, akit támogatok, a választottam, akiben kedvem telik. Kiárasztom rá lelkemet, hogy igazságot vigyen a nemzeteknek."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "vak és néma embert",
+            "title": "A vak és néma megszállott",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-vak-nema-megszallott"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "Beelzebulnak",
+            "title": "Baal, a vihar istene",
+            "caption": "Ugarit, Kr. e. 15–13. század",
+            "body": "A névben a kánaáni isten, Baal neve rejlik. A „zebul” jelentése fejedelem vagy magas; a pontos eredet vitatott.",
+            "source": "Louvre, Párizs",
+            "picture": "baal-villammal"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "elérkezett hozzátok az Isten országa",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 550,
+            "excerpt": "Isten országának eljövetele a Sátán országának veresége"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 29,
+            "phrase": "az erős ember házába",
+            "title": "Izajás könyve",
+            "reference": "Iz 49,24-25",
+            "excerpt": "Az erőstől megszabadulnak a foglyok, és a vitéz harcostól elveszik a zsákmányt."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 31,
+            "phrase": "a Lélek káromlása",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1864,
+            "excerpt": "Isten irgalmasságának nincsenek határai, de aki szándékosan megtagadja, hogy a bűnbánatban elfogadja, az visszautasítja bűnei bocsánatát és a Szentlélek által fölajánlott üdvösséget."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 40,
+            "phrase": "a hal gyomrában",
+            "title": "Jónás és a cethal",
+            "caption": "Pieter Lastman, 1621",
+            "picture": "lastman-jonas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "bűnbánatot tartottak Jónás szavára",
+            "title": "Jónás könyve",
+            "reference": "Jón 3,5",
+            "excerpt": "Ninive lakói hittek az Istennek. Böjtöt hirdettek, nagyok és kicsik egyaránt zsákruhát öltöttek."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "A ninivei férfiak",
+            "title": "Ninive",
+            "caption": "Feltárt asszír palota, Austen Henry Layard, 1853",
+            "body": "Az asszír főváros a mai Moszul területén feküdt. Kr. e. 612-ben pusztították el.",
+            "picture": "layard-ninive"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "Dél királynője",
+            "title": "Sába királynőjének látogatása Salamon királynál",
+            "caption": "Edward Poynter, 1890",
+            "picture": "poynter-saba"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 42,
+            "phrase": "a föld végső határáról",
+            "title": "A királyok első könyve",
+            "reference": "1Kir 10,1",
+            "excerpt": "Amikor Sába királynője… értesült Salamon hírnevéről, eljött, hogy találós kérdésekkel próbára tegye."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 50,
+            "phrase": "testvérem, nővérem és anyám",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2233,
+            "excerpt": "Jézus tanítványává válni annyit jelent, mint elfogadni az Isten családjához tartozás meghívását, az Ő életmódja szerinti életet"
+        }
+    ],
+    "pictures": {
+        "valckenborch-kalaszszedes": {
+            "file": "valckenborch-kalaszszedes.jpg",
+            "title": "Krisztus megvédi a szombati kalászszedést (Augusztus)",
+            "creator": "Marten van Valckenborch",
+            "date": "1580–1590",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: mezei úton Jézus és tanítványai vitatkoznak a farizeusokkal, mögöttük aratók és falu.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marten_van_Valckenborch_-_Christ_defends_the_plucking_of_the_ears_of_grain_on_the_Sabbath_(August).jpg",
+            "focus": [
+                25,
+                60
+            ]
+        },
+        "titusz-diadaliv-asztal": {
+            "file": "titusz-diadaliv-asztal.jpg",
+            "title": "Titusz diadalívének domborműve, másolat",
+            "date": "81 körül",
+            "holder": "ANU – A zsidó nép múzeuma, Tel-Aviv",
+            "alt": "Koszorús férfiak hétágú gyertyatartót és jobbra trombitákkal keresztbe rakott asztalt visznek a vállukon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "de-gelder-ahimelek": {
+            "file": "de-gelder-ahimelek.jpg",
+            "title": "Ahimelek odaadja Dávidnak Góliát kardját",
+            "creator": "Arent de Gelder",
+            "date": "1680-as évek",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: fátylas, díszes papi ruhát viselő öregember kardot nyújt át a kalapos Dávidnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aert_de_Gelder_(Dutch_-_Ahimelech_Giving_the_Sword_of_Goliath_to_David_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "tissot-szaradt-kezu": {
+            "file": "tissot-szaradt-kezu.jpg",
+            "title": "A száradt kezű ember",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: Jézus csíkos ruhás férfi előtt áll a zsinagógában, körülöttük figyelő férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Man_with_the_Withered_Hand_(L%27homme_%C3%A0_la_main_dess%C3%A9ch%C3%A9e)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "gamla-zsinagoga": {
+            "file": "gamla-zsinagoga.jpg",
+            "title": "A gamlai zsinagóga",
+            "date": "Kr. e. 1. – Kr. u. 1. század",
+            "alt": "Oszlopcsonkokkal szegélyezett terem lépcsős kőpadokkal, mögötte hegy.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Davidbena",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Synagogue_at_Gamla.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tissot-vak-nema-megszallott": {
+            "file": "tissot-vak-nema-megszallott.jpg",
+            "title": "A vak és néma megszállott",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Lépcső aljában Krisztus egy férfihoz hajol, a tornácról emberek nézik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Blind_and_Mute_Man_Possessed_by_Devils_(Le_démoniaque_aveugle_et_muet)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "baal-villammal": {
+            "file": "baal-villammal.jpg",
+            "title": "Baál villámmal",
+            "date": "Kr. e. 15–13. század",
+            "holder": "Louvre, Párizs",
+            "alt": "Mészkő sztélé: szarvas sisakú isten buzogányt emel, másik kezében villámot jelképező lándzsa.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Baal_thunderbolt_Louvre_AO15775.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "lastman-jonas": {
+            "file": "lastman-jonas.jpg",
+            "title": "Jónás és a cethal",
+            "creator": "Pieter Lastman",
+            "date": "1621",
+            "holder": "Museum Kunstpalast, Düsseldorf",
+            "alt": "Festmény: hatalmas hal mellett vörös leples férfi kitárt karral a sziklás partra zuhan.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Lastman_-_Jonah_and_the_Whale_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "layard-ninive": {
+            "file": "layard-ninive.jpg",
+            "title": "Feltárt asszír palota Ninivében",
+            "creator": "Austen Henry Layard",
+            "date": "1853",
+            "holder": null,
+            "alt": "Metszet: emberek egy föld alatti folyosónál, amelynek falán domborművek vannak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Layard-subterranean-excavations.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "poynter-saba": {
+            "file": "poynter-saba.jpg",
+            "title": "Sába királynőjének látogatása Salamon királynál",
+            "creator": "Edward Poynter",
+            "date": "1890",
+            "holder": "Art Gallery of New South Wales, Sydney",
+            "alt": "Festmény: vörös oszlopos trónteremben Sába királynője felmegy az oroszlánokkal díszített lépcsőn Salamonhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Edward_John_Poynter_-_The_visit_of_the_Queen_of_Sheba_to_King_Solomon_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        }
+    }
+}

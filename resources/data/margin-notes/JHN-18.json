@@ -1,0 +1,369 @@
+{
+    "reference": "Jn 18",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a Kidron-patakon",
+            "title": "A Kidron-völgy",
+            "caption": "Kilátás Jeruzsálem óvárosából",
+            "body": "Jeruzsálem és az Olajfák hegye között húzódik. A patak többnyire száraz, csak esőzés után van benne víz.",
+            "reference": "2Sám 15,23",
+            "excerpt": "A király megállt a Kidron-patak völgyében",
+            "picture": "kidron"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Ott volt egy kert",
+            "title": "A kert",
+            "caption": "Jeruzsálem",
+            "body": "János nem nevezi meg a kertet, Máté és Márk Getszemáninak hívja.",
+            "picture": "getszemani-olajfa"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "Én vagyok",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 3,14",
+            "excerpt": "Én vagyok, aki vagyok."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "a földre rogytak",
+            "title": "Az őrök a földre rogynak",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-orok-foldre-esnek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "levágta a jobb fülét",
+            "title": "Malkus meggyógyítása",
+            "caption": "James Tissot, 1886–1894",
+            "body": "A szolga nevét csak János közli, a fül meggyógyítását csak Lukács (Lk 22,51).",
+            "picture": "tissot-malkus-gyogyitasa"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "a kelyhet",
+            "title": "Krisztus az Olajfák hegyén",
+            "caption": "El Greco, 1590-es évek",
+            "picture": "el-greco-getszemani"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "elfogták Jézust",
+            "title": "Krisztus elfogatása",
+            "caption": "Caravaggio, 1602",
+            "picture": "caravaggio-elfogatas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Először Annáshoz vitték",
+            "title": "Annás ítélőszéke",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-annas"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Kaifás volt a főpap",
+            "title": "Kajafás csontládája",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1990-ben találták meg. A „József, Kajafás fia” feliratot a legtöbben a főpappal azonosítják, de az olvasata vitatott.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "kaifas-csontlada"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "A kapunál őrködő szolgáló",
+            "title": "Szent Péter tagadása",
+            "caption": "Caravaggio, 1610 körül",
+            "picture": "caravaggio-peter-tagadasa"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "arcul ütötte Jézust",
+            "title": "Izajás könyve",
+            "reference": "Iz 50,6",
+            "excerpt": "Hátamat odaadtam azoknak, akik vertek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "megszólalt a kakas",
+            "title": "Péter megtagadja Krisztust",
+            "caption": "Gerard Seghers, 1620–1625 körül",
+            "picture": "seghers-peter-tagadasa"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "a helytartóságra vitték",
+            "title": "A helytartó",
+            "caption": "Caesarea, 26–36",
+            "body": "1961-ben került elő a színház romjai közül. Latin felirata Poncius Pilátust Júdea prefektusának nevezi.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "pilatus-ko"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "Te vagy a zsidók királya",
+            "title": "Papirusz 52",
+            "caption": "Jn 18,31–33 töredéke, 2. század",
+            "body": "Gyakran az Újszövetség legrégebbi fennmaradt kéziratának tartják. Egyiptomból való, a hátoldalán a 37–38. vers részletei olvashatók.",
+            "source": "John Rylands Könyvtár, Manchester",
+            "picture": "papirusz-52"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "megkérdezte tőle",
+            "title": "Krisztus Pilátus előtt",
+            "caption": "Munkácsy Mihály, 1881",
+            "picture": "munkacsy-pilatus"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 36,
+            "phrase": "nem ebből a világból való",
+            "title": "Dániel könyve",
+            "reference": "Dán 7,14",
+            "excerpt": "Hatalma örök hatalom volt, amely nem enyészik el soha, és királysága nem megy veszendőbe."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "tanúságot tegyek az igazságról",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 217,
+            "excerpt": "Isten igaz akkor is, amikor kinyilatkoztatja önmagát: a tanítás, mely Istentől jön, „az igazság Törvénye”"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "Mi az igazság",
+            "title": "Mi az igazság?",
+            "caption": "Nyikolaj Ge, 1890",
+            "picture": "ge-igazsag"
+        }
+    ],
+    "pictures": {
+        "kidron": {
+            "file": "kidron.jpg",
+            "title": "A Kidron-völgy",
+            "creator": "Mark A. Wilson",
+            "date": "2007",
+            "alt": "Fénykép: fákkal benőtt völgy Jeruzsálem óvárosából nézve, a túloldalon házak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:KidronValleyFromOldCity.JPG",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "getszemani-olajfa": {
+            "file": "getszemani-olajfa.jpg",
+            "title": "Olajfák a Getszemáni-kertben",
+            "alt": "Öreg, vastag törzsű olajfák, köztük kavicsos ösvény.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:East_Jerusalem_Batch_1_(809).jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "tissot-orok-foldre-esnek": {
+            "file": "tissot-orok-foldre-esnek.jpg",
+            "title": "Az őrök a földre rogynak",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: éjszakai kertben fehér ruhás Jézus áll, körülötte hátrazuhanó emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Guards_Falling_Backwards_(Les_gardes_tombant_%C3%A0_la_renverse)_-_James_Tissot.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "caravaggio-elfogatas": {
+            "file": "caravaggio-elfogatas.jpg",
+            "title": "Krisztus elfogatása",
+            "creator": "Caravaggio",
+            "date": "1602",
+            "holder": "National Gallery of Ireland, Dublin",
+            "alt": "Festmény: éjszaka páncélos katonák ragadják meg Jézust, akit Júdás átölel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_The_Taking_of_Christ_restored.jpg",
+            "focus": [
+                35,
+                30
+            ]
+        },
+        "tissot-malkus-gyogyitasa": {
+            "file": "tissot-malkus-gyogyitasa.jpg",
+            "title": "Malkus meggyógyítása",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Lándzsás katonák gyűrűjében Jézus kinyújtja a kezét a szolga felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Healing_of_Malchus_(La_gu%C3%A9rison_de_Malchus)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "el-greco-getszemani": {
+            "file": "el-greco-getszemani.jpg",
+            "title": "Krisztus az Olajfák hegyén",
+            "creator": "El Greco",
+            "date": "1590-es évek",
+            "holder": "Toledo Museum of Art, Ohio",
+            "alt": "Krisztus vörös ruhában térdel, balra kelyhet tartó angyal, alatta az alvó tanítványok, jobbra közeledő fegyveresek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Agony_in_the_Garden_-_WGA10484.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-annas": {
+            "file": "tissot-annas.jpg",
+            "title": "Annás ítélőszéke",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: oszlopos teremben dulakodó tömeg veszi körül Jézust, hátul bírák ülnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Tribunal_of_Annas_(Le_tribunal_d%27Anne)_-_James_Tissot.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "kaifas-csontlada": {
+            "file": "kaifas-csontlada.jpg",
+            "title": "Kajafás csontládája",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott mészkő láda, elején két nagy kör rozettákkal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kayafa's_Ossuary_1.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "caravaggio-peter-tagadasa": {
+            "file": "caravaggio-peter-tagadasa.jpg",
+            "title": "Szent Péter tagadása",
+            "creator": "Caravaggio",
+            "date": "1610 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: félhomályban sisakos katona és egy nő mutat az idős Péterre, aki magára mutatva tiltakozik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Denial_of_Saint_Peter-Caravaggio_(1610).jpg",
+            "focus": [
+                75,
+                25
+            ]
+        },
+        "seghers-peter-tagadasa": {
+            "file": "seghers-peter-tagadasa.jpg",
+            "title": "Péter megtagadja Krisztust",
+            "creator": "Gerard Seghers",
+            "date": "1620–1625 körül",
+            "holder": "North Carolina Museum of Art, Raleigh",
+            "alt": "Gyertyafényes asztalnál katonák ülnek, balra egy szolgáló Péterre mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_Seghers_The_Denial_of_St._Peter_NCMA_Raleigh.jpg",
+            "focus": [
+                30,
+                45
+            ]
+        },
+        "pilatus-ko": {
+            "file": "pilatus-ko.jpg",
+            "title": "Pilátus felirata",
+            "date": "26–36",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Törött mészkőtömb három sor latin felirattal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pontius_Pilate_Inscription.JPG",
+            "focus": [
+                48,
+                45
+            ]
+        },
+        "papirusz-52": {
+            "file": "papirusz-52.jpg",
+            "title": "Papirusz 52",
+            "date": "2. század",
+            "holder": "John Rylands Könyvtár, Manchester",
+            "alt": "Kis papirusztöredék hét sor görög írással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Manchester,_John_Rylands_Library_Ms_Greek_P_457_(Papyrus_52)_recto_John_18,_31-33.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "munkacsy-pilatus": {
+            "file": "munkacsy-pilatus.jpg",
+            "title": "Krisztus Pilátus előtt",
+            "creator": "Munkácsy Mihály",
+            "date": "1881",
+            "holder": "Déri Múzeum, Debrecen",
+            "alt": "Festmény: fehér ruhás Jézus megkötött kézzel áll a magas székben ülő Pilátus előtt, körülöttük kiáltozó tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Munkacsy_-_Christ_in_front_of_Pilate.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "ge-igazsag": {
+            "file": "ge-igazsag.jpg",
+            "title": "Mi az igazság?",
+            "creator": "Nyikolaj Ge",
+            "date": "1890",
+            "holder": "Tretyakov Képtár, Moszkva",
+            "alt": "Festmény: fényben álló tógás Pilátus kinyújtja a kezét az árnyékban álló Jézus felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:What-is-truth02.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

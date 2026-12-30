@@ -1,0 +1,398 @@
+{
+    "reference": "Lk 22",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "pénzt adnak neki",
+            "title": "Türoszi sékel",
+            "caption": "Melkart feje egy türoszi sékelen, Kr. e. 2–1. század",
+            "body": "Az összeget csak Máté mondja meg: harminc ezüst (Mt 26,15). A templomban a türoszi ezüst volt az elfogadott pénz.",
+            "picture": "turoszi-sekel"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "feláldozni a húsvéti bárányt",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 12,6",
+            "excerpt": "Akkor Izrael közösségének egész gyülekezete a két este között vágja le."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "emeleti helyiséget",
+            "title": "Az utolsó vacsora terme",
+            "caption": "Jeruzsálem, Sion-hegy",
+            "body": "A ma látható gótikus terem a 12–14. században épült. A hagyomány ezen a helyen tartja számon az utolsó vacsorát.",
+            "picture": "utolso-vacsora-terme"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "asztalhoz telepedett",
+            "title": "Az utolsó vacsora",
+            "caption": "Ugolino di Nerio, 1325–1330 körül",
+            "picture": "ugolino-utolso-vacsora"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 15,
+            "phrase": "Vágyva vágytam rá",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1130,
+            "excerpt": "A liturgia Jézus vágyában vesz részt"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "Ez az én testem",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 11,23-24",
+            "excerpt": "Urunk Jézus elárulásának éjszakáján fogta a kenyeret, hálát adott, megtörte, és így szólt: „Vegyétek és egyétek, ez az én testem értetek."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "Ezt tegyétek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 611,
+            "excerpt": "Az Eucharisztia, amelyet Jézus ebben az órában alapít, áldozatának „emlékezetévé” lesz."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "új szövetség",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 31,31",
+            "excerpt": "jönnek napok – mondja az Úr –, amikor új szövetséget kötök Izrael házával és Júda házával."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "az áruló keze",
+            "title": "Az utolsó vacsora",
+            "caption": "Leonardo da Vinci, 1495–1498",
+            "body": "Falkép a milánói Santa Maria delle Grazie kolostorának ebédlőjében.",
+            "picture": "leonardo-utolso-vacsora"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "az asztalon",
+            "title": "A 41. zsoltár",
+            "reference": "Zsolt 41,10",
+            "excerpt": "Még a barátom is, akiben megbíztam, aki együtt ette kenyeremet velem, az is ellenem emelte a sarkát."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "mintha a szolgátok volnék",
+            "title": "János evangéliuma",
+            "reference": "Jn 13,4",
+            "excerpt": "levetette felsőruháját, fogott egy vászonkendőt, és maga elé kötötte."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "megrostáljon",
+            "title": "Ámosz könyve",
+            "reference": "Ám 9,9",
+            "excerpt": "mint amikor rostál az ember, anélkül, hogy egy szem is a földre esnék."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "erősíted majd meg testvéreidet",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 552,
+            "excerpt": "Az lesz a küldetése, hogy ezt a hitet őrizze, nehogy valaha megfogyatkozzon, és megerősítse benne testvéreit."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "A gonosztevők közé számították",
+            "title": "Izajás könyve",
+            "reference": "Iz 53,12",
+            "excerpt": "amiért életét halálra adta, és a gonosztevők közé sorolták, noha sokak vétkeit hordozta"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "elindult az Olajfák hegyére",
+            "title": "A Getszemáni-kert olajfái",
+            "caption": "Jeruzsálem",
+            "body": "Lukács nem nevezi meg a kertet, Máté és Márk Getszemáninak hívja. A nyolc öreg fa közül hármat vizsgáltak meg: a törzsük a 12. századból való.",
+            "picture": "getszemani-olajfa"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 42,
+            "phrase": "ne az én akaratom teljesüljön",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2605,
+            "excerpt": "Jézus, amikor eljött az óra, amelyben beteljesíti az Atya szeretetének tervét, bepillantást enged fiúi imádságának kifürkészhetetlen mélységébe"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 43,
+            "phrase": "egy angyal",
+            "title": "Krisztus az Olajfák hegyén",
+            "caption": "Benczúr Gyula, 1919",
+            "body": "Az angyalról az evangélisták közül csak Lukács ír. A 43–44. vers több régi kéziratból hiányzik.",
+            "picture": "benczur-olajfak-hegyen"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 48,
+            "phrase": "csókkal árulod el",
+            "title": "Júdás csókja",
+            "caption": "Retascóni mester, 15. század eleje",
+            "picture": "retascon-judas-csokja"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 51,
+            "phrase": "meggyógyította",
+            "title": "Malkus meggyógyítása",
+            "caption": "James Tissot, 1886–1894",
+            "body": "A fül meggyógyításáról csak Lukács ír. A szolga nevét János közli (Jn 18,10).",
+            "picture": "tissot-malkus-gyogyitasa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 56,
+            "phrase": "Egy szolgáló",
+            "title": "Péter tagadása",
+            "caption": "Caravaggio, 1610 körül",
+            "picture": "caravaggio-peter-tagadasa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 61,
+            "phrase": "rátekintett Péterre",
+            "title": "Péter harmadik tagadása",
+            "caption": "James Tissot, 1886–1894",
+            "body": "A tekintetet csak Lukács említi.",
+            "picture": "tissot-harmadik-tagadas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 62,
+            "phrase": "keserves sírásra",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1429,
+            "excerpt": "Jézus végtelenül irgalmas tekintete váltja ki a bánat könnyeit"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 64,
+            "phrase": "Befödték a fejét",
+            "title": "Izajás könyve",
+            "reference": "Iz 50,6",
+            "excerpt": "Nem rejtettem el arcomat azok elől, akik gyaláztak és leköpdöstek."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 66,
+            "phrase": "a főpapok",
+            "title": "Kajafás csontládája",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1990-ben találták meg. A „József, Kajafás fia” feliratot a legtöbben a főpappal azonosítják, de az olvasata vitatott.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "kaifas-csontlada"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 69,
+            "phrase": "Isten hatalmának jobbján",
+            "title": "A 110. zsoltár",
+            "reference": "Zsolt 110,1",
+            "excerpt": "Azt mondta az Úr az én Uramnak: „Ülj jobbomra"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 70,
+            "phrase": "az Isten Fia",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 443,
+            "excerpt": "Jézus a főtanács előtt vádlói kérdésére: „Tehát te vagy az Isten fia?” válaszolta: „Ti mondjátok, hogy én vagyok” (Lk 22,70)."
+        }
+    ],
+    "pictures": {
+        "turoszi-sekel": {
+            "file": "turoszi-sekel.jpg",
+            "title": "Türoszi sékel",
+            "date": "Kr. e. 2–1. század",
+            "alt": "Ezüstérme babérkoszorús férfifejjel, pontsor szegéllyel.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Francesco Bini",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Monete_fenicie,_tyros,_Shekel_in_argento,_con_testa_laureata_del_dio_melquart,_II-I_secolo_ac.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "utolso-vacsora-terme": {
+            "file": "utolso-vacsora-terme.jpg",
+            "title": "Az utolsó vacsora termének épülete",
+            "alt": "Csipkés kőívű kapu, mögötte boltozott átjáró.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Chris06",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abendmahlssahl_Cenacle_(Jerusalem)_(01).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "ugolino-utolso-vacsora": {
+            "file": "ugolino-utolso-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Ugolino di Nerio",
+            "date": "1325–1330 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Asztal körül ülő, arany dicsfényű apostolok, bal szélen Jézus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1%D0%B3_Ugolino_di_Nerio._The_Last_Supper_Metropolitan_mus._N-Y.jpg",
+            "focus": [
+                25,
+                50
+            ]
+        },
+        "leonardo-utolso-vacsora": {
+            "file": "leonardo-utolso-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Leonardo da Vinci",
+            "date": "1495–1498",
+            "holder": "Santa Maria delle Grazie, Milánó",
+            "alt": "Falfestmény: hosszú asztal közepén Jézus ül széttárt karral, két oldalán hármas csoportokban a tizenkét apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "getszemani-olajfa": {
+            "file": "getszemani-olajfa.jpg",
+            "title": "Olajfák a Getszemáni-kertben",
+            "alt": "Öreg, vastag törzsű olajfák, köztük kavicsos ösvény.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:East_Jerusalem_Batch_1_(809).jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "benczur-olajfak-hegyen": {
+            "file": "benczur-olajfak-hegyen.jpg",
+            "title": "Krisztus az Olajfák hegyén",
+            "creator": "Benczúr Gyula",
+            "date": "1919",
+            "alt": "A földre hajló, narancssárga ruhás Krisztus előtt fényben álló angyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bencz%C3%BAr_Christ_on_the_Mount_of_Olives_1919.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "retascon-judas-csokja": {
+            "file": "retascon-judas-csokja.jpg",
+            "title": "Júdás csókja",
+            "creator": "Retascóni mester",
+            "date": "15. század eleje",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Fegyveresek gyűrűjében Júdás átöleli Krisztust, jobbra lent Péter kardot emel egy szolgára.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Master_of_Retascón_-_The_Kiss_of_Judas_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tissot-malkus-gyogyitasa": {
+            "file": "tissot-malkus-gyogyitasa.jpg",
+            "title": "Malkus meggyógyítása",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Lándzsás katonák gyűrűjében Jézus kinyújtja a kezét a szolga felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Healing_of_Malchus_(La_gu%C3%A9rison_de_Malchus)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "caravaggio-peter-tagadasa": {
+            "file": "caravaggio-peter-tagadasa.jpg",
+            "title": "Szent Péter tagadása",
+            "creator": "Caravaggio",
+            "date": "1610 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: félhomályban sisakos katona és egy nő mutat az idős Péterre, aki magára mutatva tiltakozik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Denial_of_Saint_Peter-Caravaggio_(1610).jpg",
+            "focus": [
+                75,
+                25
+            ]
+        },
+        "tissot-harmadik-tagadas": {
+            "file": "tissot-harmadik-tagadas.jpg",
+            "title": "Péter harmadik tagadása. Jézus tekintete",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Az udvaron egy szolgáló Péterre mutat, a lépcsőn a megkötözött Jézus feléje néz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Third_Denial_of_Peter._Jesus%27_Look_of_Reproach_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "kaifas-csontlada": {
+            "file": "kaifas-csontlada.jpg",
+            "title": "Kajafás csontládája",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott mészkő láda, elején két nagy kör rozettákkal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kayafa's_Ossuary_1.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

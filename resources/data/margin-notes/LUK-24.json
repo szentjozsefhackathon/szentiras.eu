@@ -1,0 +1,461 @@
+{
+    "reference": "Lk 24",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "az előkészített illatszereket",
+            "title": "Asszonyok a sírnál",
+            "caption": "Annibale Carracci, 1590-es évek",
+            "picture": "carracci-asszonyok-sir"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "a kő el volt a sírtól hengerítve",
+            "title": "Sír gördíthető kővel",
+            "caption": "„Heródes családi sírja”, Jeruzsálem, Kr. e. 1. század",
+            "body": "Kerek zárókő kevés sírnál maradt meg, a legtöbbet szögletes kővel zárták.",
+            "picture": "herodes-csaladi-sir"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "két férfi",
+            "title": "A három Mária a sírnál",
+            "caption": "Duccio, 1308–1311",
+            "picture": "duccio-harom-maria"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Miért keresitek az élőt",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 640,
+            "excerpt": "A húsvéti események között az első elem, amit megtalálnak, az üres sír."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "Mária Magdolna",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 641,
+            "excerpt": "Így Krisztus föltámadásának első hírnökei az apostolok számára az asszonyok voltak."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "a sírhoz futott",
+            "title": "Péter és János a sírhoz siet",
+            "caption": "Eugène Burnand, 1898",
+            "body": "Lukács itt csak Pétert említi, János evangéliuma szerint ketten futottak (Jn 20,3–4).",
+            "picture": "burnand-peter-janos"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Emmausz nevű helységbe",
+            "title": "Emmausz",
+            "caption": "Emmausz Nikopolisz romjai",
+            "body": "A falu helye vitatott. A legtöbb kézirat hatvan, néhány százhatvan stádiumot ír. Emmausz Nikopolisz mintegy 160 stádiumra van Jeruzsálemtől; mások el-Qubeibát vagy Mocát javasolják.",
+            "picture": "emmausz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "maga Jézus közeledett",
+            "title": "Krisztus és a tanítványok az emmauszi úton",
+            "caption": "John Runciman, 1760-as évek",
+            "picture": "runciman-emmausz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "elszenvednie a Messiásnak",
+            "title": "Izajás könyve",
+            "reference": "Iz 53,11",
+            "excerpt": "„Majd ha véget ér lelkének gyötrelme, látni fogja a világosságot"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "az összes prófétánál",
+            "title": "Izajás könyve",
+            "caption": "Qumráni tekercs, Kr. e. 2. század",
+            "body": "Izajás könyvének ezen a részén olvasható a szenvedő Szolga éneke (Iz 52,13–53,12).",
+            "picture": "izajas-53"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 29,
+            "phrase": "esteledik",
+            "title": "Emmauszi vacsora",
+            "caption": "Léon Lhermitte, 1892",
+            "picture": "lhermitte-emmausz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "kezébe vette a kenyeret",
+            "title": "Emmauszi vacsora",
+            "caption": "Rembrandt, 1648",
+            "picture": "rembrandt-emmausz-1648"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "megtörte",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1347,
+            "excerpt": "Nemde ugyanaz a folyamat játszódik le itt, mint a föltámadott Jézus tanítványaival elköltött húsvéti lakomáján?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "felismerték",
+            "title": "Emmauszi vacsora",
+            "caption": "Caravaggio, 1601",
+            "picture": "caravaggio-emmausz"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "nem lángolt a szívünk",
+            "title": "Konyhai jelenet az emmauszi vacsorával",
+            "caption": "Diego Velázquez, 1617–1618 körül",
+            "body": "A háttérben, az ablakon át látszik az emmauszi vacsora. Ez a részlet egy 1933-as tisztításkor került elő.",
+            "picture": "velazquez-emmausz-konyha"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "megjelent Simonnak",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 15,4-5",
+            "excerpt": "eltemették, és harmadnap feltámadt, az Írások szerint. Megjelent Péternek, majd a tizenkettőnek."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "a kenyértöréskor",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1329,
+            "excerpt": "E cselekedetről ismerik fel Őt föltámadása után a tanítványok."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "Nézzétek meg a kezem",
+            "title": "Krisztus megjelenik az utolsó vacsora termében",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-megjelenes-a-teremben"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "húsa és csontja",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 645,
+            "excerpt": "A föltámadott Jézus közvetlen kapcsolatokba lép tanítványaival a tapintás által és azáltal, hogy eledelükből eszik."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 43,
+            "phrase": "evett belőle",
+            "title": "Apostolok cselekedetei",
+            "reference": "ApCsel 10,41",
+            "excerpt": "akik ettünk és ittunk vele halálából való feltámadása után."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "harmadnap fel kell támadnia",
+            "title": "Ozeás könyve",
+            "reference": "Oz 6,2",
+            "excerpt": "Két nap múlva életet ad, harmadnapra feltámaszt, hogy színe előtt éljünk."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 47,
+            "phrase": "bűnbocsánatot",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 981,
+            "excerpt": "Krisztus föltámadása után elküldte Apostolait, hogy hirdessék „az Ő nevében a bűnbánatot a bűnök bocsánatára minden népnek” (Lk 24,47)."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 49,
+            "phrase": "a magasságból való erőt",
+            "title": "Apostolok cselekedetei",
+            "reference": "ApCsel 2,3-4",
+            "excerpt": "Majd lángnyelvek jelentek meg nekik szétoszolva, és leereszkedtek mindegyikükre. Mindannyiukat eltöltötte a Szentlélek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 50,
+            "phrase": "kivezette őket Betánia közelébe",
+            "title": "A Mennybemenetel kápolnája",
+            "caption": "Olajfák hegye, Jeruzsálem",
+            "body": "Az első, kerek templomot a 4. században építették ide. A nyolcszögű épület a keresztesektől való, 1187 után mecset lett.",
+            "picture": "mennybemenetel-kapolna"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 51,
+            "phrase": "fölemelkedett az égbe",
+            "title": "Krisztus mennybemenetele",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-mennybemenetel"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 51,
+            "phrase": "megvált tőlük",
+            "title": "Apostolok cselekedetei",
+            "reference": "ApCsel 1,9",
+            "excerpt": "a szemük láttára fölemelkedett, és felhő takarta el szemük elől."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 52,
+            "phrase": "Leborulva imádták",
+            "title": "Krisztus mennybemenetele",
+            "caption": "Jan Matejko, 1884",
+            "picture": "matejko-mennybemenetel"
+        }
+    ],
+    "pictures": {
+        "carracci-asszonyok-sir": {
+            "file": "carracci-asszonyok-sir.jpg",
+            "title": "Szent asszonyok Krisztus sírjánál",
+            "creator": "Annibale Carracci",
+            "date": "1590-es évek",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Három asszony a nyitott sír szélén ülő fehér ruhás angyal előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_Holy_Women_at_Christ%27_s_Tomb_-_WGA4454.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "herodes-csaladi-sir": {
+            "file": "herodes-csaladi-sir.jpg",
+            "title": "Heródes családi sírja",
+            "date": "Kr. e. 1. század",
+            "alt": "Sziklasír nyílása, mellette a falhoz támaszkodó kerek zárókő.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Alistair from Montreal, Canada",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Old_tomb_entrance_(4160525370).jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "duccio-harom-maria": {
+            "file": "duccio-harom-maria.jpg",
+            "title": "A három Mária a sírnál",
+            "creator": "Duccio di Buoninsegna",
+            "date": "1308–1311",
+            "holder": "Museo dell’Opera, Siena",
+            "alt": "A nyitott koporsón fehér ruhás angyal ül, balra három asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_-_The_Three_Marys_at_the_Tomb_-_WGA06817.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "burnand-peter-janos": {
+            "file": "burnand-peter-janos.jpg",
+            "title": "Péter és János a sírhoz siet",
+            "creator": "Eugène Burnand",
+            "date": "1898",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Két férfi előrehajolva siet a mezőn, mögöttük sárgás hajnali ég.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:BurnandJeanPierre.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "emmausz": {
+            "file": "emmausz.jpg",
+            "title": "Emmausz Nikopolisz templomának romjai",
+            "alt": "Kőből épült félköríves apszis maradványa fák között.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Avi1111 dr. avishai teicher",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Emmaus_Nicopolis.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "runciman-emmausz": {
+            "file": "runciman-emmausz.jpg",
+            "title": "Krisztus és a tanítványok az emmauszi úton",
+            "creator": "John Runciman",
+            "date": "1760-as évek",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Három alak beszélgetve megy egy fás úton.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Runciman_-_Christ_with_his_Disciples_on_the_Road_to_Emmaus_-_NG_793_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "izajas-53": {
+            "file": "izajas-53.jpg",
+            "title": "A Nagy Izajás-tekercs részlete (Iz 52–53)",
+            "date": "Kr. e. 2. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Megbarnult pergamen sűrű héber kézírással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "lhermitte-emmausz": {
+            "file": "lhermitte-emmausz.jpg",
+            "title": "Emmauszi vacsora",
+            "creator": "Léon Lhermitte",
+            "date": "1892",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Egyszerű szobában fehér ruhás Jézus az asztalnál két munkásemberrel, mögöttük felszolgálók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Friend_of_the_Humble_(Supper_at_Emmaus)._1892._L%C3%A9on-Augustin_L%27hermitte.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "rembrandt-emmausz-1648": {
+            "file": "rembrandt-emmausz-1648.jpg",
+            "title": "Emmauszi vacsora",
+            "creator": "Rembrandt",
+            "date": "1648",
+            "holder": "Louvre, Párizs",
+            "alt": "Boltíves fülke előtt Jézus megtöri a kenyeret a fehér asztalnál, két tanítvány és egy felszolgáló figyeli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_The_Supper_at_Emmaus.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "caravaggio-emmausz": {
+            "file": "caravaggio-emmausz.jpg",
+            "title": "Vacsora Emmauszban",
+            "creator": "Caravaggio",
+            "date": "1606",
+            "holder": "Pinacoteca di Brera, Milánó",
+            "alt": "Festmény: sötét szobában Jézus az asztalnál megáldja a kenyeret, két tanítványa és a fogadós figyeli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_Supper_at_Emmaus.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "velazquez-emmausz-konyha": {
+            "file": "velazquez-emmausz-konyha.jpg",
+            "title": "Konyhai jelenet az emmauszi vacsorával",
+            "creator": "Diego Velázquez",
+            "date": "1617–1618 körül",
+            "holder": "National Gallery of Ireland, Dublin",
+            "alt": "Fehér kendős szolgáló edények között; balra a háttérben kis ablakon át asztalnál ülők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:La_mulata,_by_Diego_Vel%C3%A1zquez.jpg",
+            "focus": [
+                30,
+                50
+            ]
+        },
+        "tissot-megjelenes-a-teremben": {
+            "file": "tissot-megjelenes-a-teremben.jpg",
+            "title": "Krisztus megjelenik az utolsó vacsora termében",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Fehér ruhás, sebeit mutató Jézus az asztal mögött, kétoldalt leboruló tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Appearance_of_Christ_at_the_Cenacle_(Apparition_du_Christ_au_c%C3%A9nacle)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "mennybemenetel-kapolna": {
+            "file": "mennybemenetel-kapolna.jpg",
+            "title": "A Mennybemenetel kápolnája",
+            "alt": "Nyolcszögű, kupolás kis kőépület udvaron.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Ascension_in_Jerusalem.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-mennybemenetel": {
+            "file": "tissot-mennybemenetel.jpg",
+            "title": "Krisztus mennybemenetele",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Fénysugarak közt a magasba emelkedő Jézus, alatta a hegyen fölfelé néző tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Ascension_(L%27Ascension)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                0
+            ]
+        },
+        "matejko-mennybemenetel": {
+            "file": "matejko-mennybemenetel.jpg",
+            "title": "Krisztus mennybemenetele",
+            "creator": "Jan Matejko",
+            "date": "1884",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Kitárt karú Krisztus lángszínű fényben a magasba emelkedik, lent az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Matejko_-_Ascension_-_128918_-_National_Museum_in_Warsaw.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

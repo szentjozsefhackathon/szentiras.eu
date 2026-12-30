@@ -1,0 +1,311 @@
+{
+    "reference": "Jn 8",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "az Olajfák hegyére",
+            "title": "Az Olajfák hegye",
+            "caption": "Jeruzsálemtől keletre, 19. század vége",
+            "picture": "olajfak-hegye"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "egy házasságtörésen ért asszonyt",
+            "title": "Hiányzó sorok",
+            "caption": "Papirusz 66, 200 körül",
+            "body": "A házasságtörő asszony története (7,53–8,11) a legrégebbi görög kéziratokból, köztük ebből is hiányzik. A katolikus egyház a szentírási szöveg részének tartja.",
+            "picture": "papirusz-66"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "Odaállították középre",
+            "title": "Krisztus és a házasságtörő asszony",
+            "caption": "Ifjabb Pieter Brueghel, 1600 körül",
+            "body": "Az ifjabb Pieter Bruegel apja képe nyomán festette. A földre írt szöveg hollandul Jn 8,7 szavait kezdi.",
+            "picture": "bruegel-hazassagtoro"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "meg kell kövezni",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 22,22",
+            "excerpt": "mindketten haljanak meg, a férfi is, aki együtt hált az asszonnyal, meg az asszony is."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "írni kezdett a földön",
+            "title": "Krisztus a földre ír",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-foldre-ir"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 7,
+            "phrase": "Az vesse rá az első követ",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 17,7",
+            "excerpt": "Először a tanúk emeljék föl megkövezésre a kezüket"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "Én sem ítéllek el",
+            "title": "Jézus és a házasságtörő asszony",
+            "caption": "Eero Järnefelt, 1908",
+            "picture": "jarnefelt-hazassagtoro"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "a világ világossága",
+            "title": "A világ világossága",
+            "caption": "William Holman Hunt, 1853–1854",
+            "picture": "hunt-vilag"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "nem jár többé sötétségben",
+            "title": "A 27. zsoltár",
+            "reference": "Zsolt 27,1",
+            "excerpt": "Világosságom és üdvösségem az Úr – kitől félnék?"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "Én vagyok a világ",
+            "title": "Az ünnepi fény",
+            "caption": "Hellenisztikus és római kori mécsesek",
+            "body": "A misna szerint a sátoros ünnep idején a templom asszonyudvarában óriási arany mécstartókat gyújtottak meg.",
+            "source": "Misna, Szukka 5,2–3",
+            "picture": "antik-mecsesek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "két embernek a tanúsága",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 19,15",
+            "excerpt": "csak két vagy három tanú vallomása alapján szabad ítélni."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "a kincstár mellett",
+            "title": "Jézus a kincstárnál beszél",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-kincstarnal"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "a kincstár",
+            "title": "A kincstár",
+            "caption": "Alexandrosz Jannaiosz bronzpénze, Kr. e. 1. század",
+            "body": "A misna szerint a templomban tizenhárom, kürt alakú perselybe dobták az adományokat.",
+            "source": "Misna, Sekálím 6,5",
+            "picture": "lepton"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "fölmagasztaltatik az Emberfia",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 211,
+            "excerpt": "Jézus föláldozza az életét, hogy megszabadítson minket a bűntől, s így kinyilatkoztatja, hogy Ő maga is viseli az isteni nevet: „Amikor majd a magasba emelik az Emberfiát, akkor majd megtudjátok, hogy »Én vagyok«” (Jn 8,28)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "az igazság szabaddá tesz",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1741,
+            "excerpt": "Őbenne közösségben vagyunk az igazsággal, mely szabaddá tesz bennünket."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 44,
+            "phrase": "a hazugság atyja",
+            "title": "A teremtés könyve",
+            "reference": "Ter 3,4",
+            "excerpt": "Semmi esetre sem fogtok meghalni."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 56,
+            "phrase": "Ábrahám, a ti atyátok",
+            "title": "Ábrahám megvendégeli a három angyalt",
+            "caption": "Rembrandt, 1646",
+            "picture": "rembrandt-abraham-angyalok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 58,
+            "phrase": "én vagyok",
+            "title": "Mózes és az égő csipkebokor",
+            "caption": "Sébastien Bourdon, 1642–1645",
+            "reference": "Kiv 3,14",
+            "excerpt": "Én vagyok, aki vagyok.",
+            "picture": "bourdon-egocsipkebokor"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 59,
+            "phrase": "követ ragadtak",
+            "title": "Köveket ragadtak",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-koveket-ragadtak"
+        }
+    ],
+    "pictures": {
+        "bruegel-hazassagtoro": {
+            "file": "bruegel-hazassagtoro.jpg",
+            "title": "Krisztus és a házasságtörő asszony",
+            "creator": "Ifjabb Pieter Brueghel",
+            "date": "1600 körül",
+            "holder": "Philadelphia Museum of Art",
+            "alt": "Festmény: Jézus lehajolva a földre ír, körülötte az asszony és a vádlók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brueghel_II,_Pieter_-_Christ_and_the_Woman_Taken_in_Adultery_1600.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "tissot-foldre-ir": {
+            "file": "tissot-foldre-ir.jpg",
+            "title": "Krisztus a földre ír",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: az épület lépcsőjénél lehajló Jézus a földre ír, körülötte férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Adulterous_Woman--Christ_Writing_upon_the_Ground_(La_femme_adult%C3%A8re--Christ_%C3%A9crit_par_terre)_-_James_Tissot.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "jarnefelt-hazassagtoro": {
+            "file": "jarnefelt-hazassagtoro.jpg",
+            "title": "Jézus és a házasságtörő asszony",
+            "creator": "Eero Järnefelt",
+            "date": "1908",
+            "holder": "A lietói templom, Finnország",
+            "alt": "Festmény: fal előtt fehér ruhás Jézus lehajtott fejjel áll a földre borult asszony mellett, balra vádlók és gyerekek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:J%C3%A4rnefelt,_Jeesus_ja_aviorikoksesta_tavattu_nainen.jpg",
+            "focus": [
+                70,
+                40
+            ]
+        },
+        "hunt-vilag": {
+            "file": "hunt-vilag.jpg",
+            "title": "A világ világossága",
+            "creator": "William Holman Hunt",
+            "date": "1853–1854",
+            "holder": "Keble College, Oxford",
+            "alt": "Festmény: töviskoronás, lámpást tartó Krisztus benőtt ajtón kopogtat éjszaka.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hunt,_William_Homan_-_The_Light_of_the_World_-_1853-54.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "tissot-kincstarnal": {
+            "file": "tissot-kincstarnal.jpg",
+            "title": "Jézus a kincstárnál beszél",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: a templom udvarán a földön ülő Jézus körül hallgatók ülnek és állnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Speaks_Near_the_Treasury_(J%C3%A9sus_parle_pr%C3%A8s_du_tr%C3%A9sor)_-_James_Tissot.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "lepton": {
+            "file": "lepton.jpg",
+            "title": "Alexandrosz Jannaiosz bronzpénze",
+            "date": "Kr. e. 1. század",
+            "holder": "Bibliothèque nationale de France, Párizs",
+            "alt": "Kis bronzérme: két bőségszaru, közöttük gránátalma.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Prutah,_bronze,_J%C3%A9rusalem,_Jud%C3%A9e,_Alexandre_Jann%C3%A9e_-_btv1b8498458m_(2_of_2).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "rembrandt-abraham-angyalok": {
+            "file": "rembrandt-abraham-angyalok.jpg",
+            "title": "Ábrahám megvendégeli a három angyalt",
+            "creator": "Rembrandt",
+            "date": "1646",
+            "holder": "magángyűjtemény",
+            "alt": "Festmény: nagy fa alatt fénylő, szárnyas vendégek ülnek, Ábrahám mellettük, Sára az ajtóból figyel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Abraham_Serving_the_Three_Angels.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "bourdon-egocsipkebokor": {
+            "file": "bourdon-egocsipkebokor.jpg",
+            "title": "Mózes és az égő csipkebokor",
+            "creator": "Sébastien Bourdon",
+            "date": "1642–1645",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "A térdelő Mózes a szeme elé emeli a kezét; a lángoló bokor fölött Isten alakja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bourdon,_S%C3%A9bastien_-_Burning_bush.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-koveket-ragadtak": {
+            "file": "tissot-koveket-ragadtak.jpg",
+            "title": "Köveket ragadtak",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: gerendák közt távozó Jézus, mögötte kövekért hajoló tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Jews_Took_Up_Rocks_to_Stone_Jesus_(Les_juifs_prirent_des_pierres_pour_lapider_J%C3%A9sus)_-_James_Tissot.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        }
+    }
+}

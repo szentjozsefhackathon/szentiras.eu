@@ -1,0 +1,340 @@
+{
+    "reference": "Lk 3",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Tibériusz császár",
+            "title": "Tiberius dénárja",
+            "caption": "Ezüstpénz, 14–37",
+            "body": "Tiberius Augustus halála után, Kr. u. 14-ben lett császár. Uralkodásának 15. évét a legtöbben 28–29-re teszik.",
+            "picture": "denar"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Poncius Pilátus",
+            "title": "Pilátus felirata",
+            "caption": "Caesarea, 26–36",
+            "body": "1961-ben került elő a színház romjai közül. Latin felirata Poncius Pilátust Júdea prefektusának nevezi.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "pilatus-ko"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Kaifás",
+            "title": "Kajafás csontládája",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1990-ben találták meg. A „József, Kajafás fia” feliratot a legtöbben a főpappal azonosítják, de az olvasata vitatott.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "kaifas-csontlada"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "a Jordán egész környékét",
+            "title": "A Jordán",
+            "caption": "A folyó kanyarulatai, 1938",
+            "picture": "jordan-1938"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "A pusztába kiáltónak a szava",
+            "title": "Izajás könyve",
+            "reference": "Iz 40,3",
+            "excerpt": "Egy hang kiált: „Készítsetek utat a pusztában az Úrnak, egyengessétek Istenünk ösvényét a sivatagon át."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "így beszélt a néphez",
+            "title": "János prédikál",
+            "caption": "Id. Pieter Bruegel, 1566",
+            "body": "A festmény Budapesten, a Szépművészeti Múzeumban látható.",
+            "picture": "bruegel-janos-predikal"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "megkérdezte a tömeg",
+            "title": "János prédikál",
+            "caption": "Pieter Lastman, 1627",
+            "picture": "lastman-janos-predikal"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "Akinek két ruhája van",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2447,
+            "excerpt": "Az irgalmasság cselekedetei azok a karitatív cselekedetek, melyekkel felebarátunk segítségére sietünk testi és lelki szükségleteiben."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 12,
+            "phrase": "a vámosok",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 535,
+            "excerpt": "Bűnösök vámosok és katonák, farizeusok és szadduceusok és utcanők sokasága jött, hogy megkeresztelkedjék nála."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "saruszíját",
+            "title": "A saru megoldása",
+            "caption": "Római kori saru",
+            "body": "Rabszolgák feladata volt. A Talmud szerint a tanítvány mindent megtesz a mesterének, amit a szolga, a saru leoldását kivéve.",
+            "source": "Babiloni Talmud, Ketubbót 96a",
+            "picture": "romai-saru"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "tűzben",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 696,
+            "excerpt": "Míg a víz a Szentlélekben adott élet születését és termékenységét jelezte, a tűz a Szentlélek cselekedeteinek átalakító erejét szimbolizálja."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Szórólapátja",
+            "title": "Gabonaszórás",
+            "caption": "Libanon, 20. század első fele",
+            "body": "A kicsépelt gabonát feldobták a levegőbe: a szél a könnyű pelyvát elvitte, a mag visszahullott a szérűre.",
+            "picture": "gabonaszoras"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "Heródes negyedes fejedelmet",
+            "title": "Heródes Antipász pénze",
+            "caption": "„Heródes tetrarkha”",
+            "body": "Bronzérme Tibériásból. A görög felirat Heródest nem királynak, hanem tetrarkhának nevezi.",
+            "picture": "antipasz-erem-elolap"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "Heródiás miatt",
+            "title": "János Heródes és Heródiás előtt",
+            "caption": "Jacob Adriaensz. Backer, 1633",
+            "picture": "backer-janos-herodes"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "börtönbe vetette",
+            "title": "Makhérusz",
+            "caption": "Heródes erődje a Holt-tengernél",
+            "body": "Josephus Flavius szerint Heródes ide küldte fogságba Jánost, és itt végeztette ki. Az erőd romjai Jordániában, a Holt-tengertől keletre állnak.",
+            "source": "A zsidók története 18,5,2",
+            "picture": "makherusz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "megnyílt az ég",
+            "title": "Krisztus megkeresztelése",
+            "caption": "Piero della Francesca, 1448–1450 körül",
+            "picture": "piero-keresztseg"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "fölvette a keresztséget",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 536,
+            "excerpt": "A keresztség Jézus részéről a szenvedő Szolga küldetésének elfogadása és kezdete."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "az én szeretett Fiam",
+            "title": "A 2. zsoltár",
+            "reference": "Zsolt 2,7",
+            "excerpt": "A Fiam vagy, ma adtam neked életet."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "benned telik kedvem",
+            "title": "Izajás könyve",
+            "reference": "Iz 42,1",
+            "excerpt": "Nézzétek, a szolgám, akit támogatok, a választottam, akiben kedvem telik. Kiárasztom rá lelkemet"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "ez Dávidé",
+            "title": "Jessze fája",
+            "caption": "Geertgen tot Sint Jans köre, 1500 körül",
+            "body": "Az Izájtól induló családfa ágain Júda királyai láthatók.",
+            "picture": "geertgen-jessze-faja"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "ez Obedé",
+            "title": "Rút könyve",
+            "reference": "Rút 4,17",
+            "excerpt": "elnevezték Obednek. Ő lett az atyja Dávid atyjának, Izájnak."
+        }
+    ],
+    "pictures": {
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "pilatus-ko": {
+            "file": "pilatus-ko.jpg",
+            "title": "Pilátus felirata",
+            "date": "26–36",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Törött mészkőtömb három sor latin felirattal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pontius_Pilate_Inscription.JPG",
+            "focus": [
+                48,
+                45
+            ]
+        },
+        "kaifas-csontlada": {
+            "file": "kaifas-csontlada.jpg",
+            "title": "Kajafás csontládája",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott mészkő láda, elején két nagy kör rozettákkal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kayafa's_Ossuary_1.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "bruegel-janos-predikal": {
+            "file": "bruegel-janos-predikal.jpg",
+            "title": "Keresztelő Szent János prédikációja",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1566",
+            "holder": "Szépművészeti Múzeum, Budapest",
+            "alt": "Festmény: erdő szélén nagy, tarka tömeg hallgatja a háttérben prédikáló Jánost.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "lastman-janos-predikal": {
+            "file": "lastman-janos-predikal.jpg",
+            "title": "Keresztelő János prédikál",
+            "creator": "Pieter Lastman",
+            "date": "1627",
+            "holder": "Mauritshuis, Hága",
+            "alt": "Fák alatt a magasban álló János beszél, körülötte ülő és lovas hallgatóság.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Lastman_-_St_John_the_Baptist_Preaching_-_1219_-_Mauritshuis.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "gabonaszoras": {
+            "file": "gabonaszoras.jpg",
+            "title": "Gabonaszórás Libanonban",
+            "alt": "Fekete-fehér fénykép: két férfi villával a levegőbe dobja a gabonát, a szél viszi a pelyvát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Characters_and_industries,_etc._Winnowing_grain_in_the_Lebanon_LOC_matpc.02210_(cropped).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "antipasz-erem-elolap": {
+            "file": "antipasz-erem-elolap.jpg",
+            "title": "Heródes Antipász bronzérméje, Tibériás",
+            "holder": "American Numismatic Society",
+            "alt": "Zöldes bronzérme pálmaággal, körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_Coin_of_Herod_Antipas,_Tiberias,_4_BCE%E2%80%9339._1944.100.62830_(Obverse_and_reverse).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "backer-janos-herodes": {
+            "file": "backer-janos-herodes.jpg",
+            "title": "Keresztelő János megfeddi Heródest és Heródiást",
+            "creator": "Jacob Adriaensz. Backer",
+            "date": "1633",
+            "holder": "Fries Museum, Leeuwarden",
+            "alt": "Szőrruhás János Heródesre és a díszes ruhájú Heródiásra mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Adriaensz._Backer_-_Johannes_de_Doper_beschuldigt_Herodes_en_Herodias_-_S1983-058_-_Fries_Museum.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "makherusz": {
+            "file": "makherusz.jpg",
+            "title": "Makhérusz, Jordánia",
+            "alt": "Kopár, csonkakúp alakú hegy, oldalán út kanyarog.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Machaerus,_Jordan_(34163138844).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "geertgen-jessze-faja": {
+            "file": "geertgen-jessze-faja.jpg",
+            "title": "Jessze fája",
+            "creator": "Geertgen tot Sint Jans köre",
+            "date": "1500 körül",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "A fekvő Izájból fa nő ki, ágain színes ruhás királyok, mellette fehér ruhás apáca térdel.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:De_boom_van_Jesse,_SK-A-3901.jpg",
+            "focus": [
+                50,
+                75
+            ]
+        }
+    }
+}

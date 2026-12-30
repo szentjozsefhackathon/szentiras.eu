@@ -1,0 +1,335 @@
+{
+    "reference": "Lk 11",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "taníts meg minket imádkozni",
+            "title": "A Miatyánk-templom",
+            "caption": "Olajfák hegye, Jeruzsálem",
+            "body": "Falain több mint száz nyelven olvasható a Miatyánk. Mellette egy 4. századi bazilika romjai vannak, amelyet Nagy Konstantin építtetett.",
+            "picture": "miatyank-templom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "éppen imádkozott",
+            "title": "A Miatyánk",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-miatyank"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "mint ahogy János is",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2601,
+            "excerpt": "A Fiút szemlélve és hallgatva tanulnak meg a gyermekek imádkozni az Atyához."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Szenteltessék meg a neved",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2759,
+            "excerpt": "Szent Lukács A Miatyánknak rövid szövegét adja (öt kéréssel), Szent Máté egy bővebb változatot (hét kéréssel)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "Atyánk",
+            "title": "Máté evangéliuma",
+            "reference": "Mt 6,9-10",
+            "excerpt": "Mi Atyánk, aki a mennyekben vagy, szenteltessék meg a neved, jöjjön el az országod, legyen meg az akaratod, amint a mennyben, úgy a földön is."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "adj kölcsön nekem három kenyeret",
+            "title": "A kitartó barát",
+            "caption": "William Holman Hunt, 1895",
+            "picture": "hunt-kitarto-barat"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "nem tágít",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2613,
+            "excerpt": "Az első, „az alkalmatlankodó barát”, a sürgető imádságra buzdít"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "kiűzött egy néma ördögöt",
+            "title": "A vak és néma megszállott",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-vak-nema-megszallott"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Beelzebullal",
+            "title": "Baal, a vihar istene",
+            "caption": "Ugarit, Kr. e. 15–13. század",
+            "body": "A névben a kánaáni isten, Baal neve rejlik. A „zebul” jelentése fejedelem vagy magas; a pontos eredet vitatott.",
+            "source": "Louvre, Párizs",
+            "picture": "baal-villammal"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "az Isten ujjával",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 8,15",
+            "excerpt": "A varázslók azt mondták a fáraónak: ez az Isten ujja."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "közel van hozzátok",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 700,
+            "excerpt": "Az ujj. Jézus az Isten ujjával űzi ki a gonosz lelkeket."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "Jónás próféta jelét",
+            "title": "Jónás és a hal",
+            "caption": "Pieter Lastman, 1621",
+            "picture": "lastman-jonas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "Dél királynője",
+            "title": "Sába királynője Salamonnál",
+            "caption": "Edward John Poynter, 1890",
+            "reference": "1Kir 10,1",
+            "excerpt": "Amikor Sába királynője… értesült Salamon hírnevéről, eljött, hogy találós kérdésekkel próbára tegye.",
+            "picture": "poynter-saba"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "bűnbánatot tartottak",
+            "title": "Jónás könyve",
+            "reference": "Jón 3,5",
+            "excerpt": "Ninive lakói hittek az Istennek. Böjtöt hirdettek, nagyok és kicsik egyaránt zsákruhát öltöttek."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "a tartóra teszi",
+            "title": "Olajlámpás",
+            "caption": "Cserép olajlámpás",
+            "picture": "olajlampa"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "a pohár és a tál külsejét",
+            "title": "Kőedények",
+            "caption": "Terra Sancta Museum, Jeruzsálem",
+            "body": "A kőedényt a tisztasági szabályok szerint nem érte tisztátalanság. Kafarnaumban 277 kőedény töredékét találták meg.",
+            "picture": "koedenyek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 43,
+            "phrase": "a főhelyeket a zsinagógában",
+            "title": "Kőszék a korazini zsinagógából",
+            "caption": "Korazin, 3–5. század",
+            "body": "Arám felirata egy Judán nevű adományozót említ.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "korazini-koszek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 47,
+            "phrase": "síremlékeket emeltek",
+            "title": "Zakariás sírja",
+            "caption": "Kidron-völgy, Jeruzsálem",
+            "body": "Egyetlen darabban a sziklából faragott síremlék, sírkamra nincs benne. A legtöbben az 1. századra teszik; a nevét a hagyomány adta.",
+            "picture": "zakarias-sir"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 51,
+            "phrase": "megölt Zakariás",
+            "title": "Zakariás halála",
+            "caption": "James Tissot, 1886–1894",
+            "reference": "2Krón 24,21",
+            "excerpt": "Erre összefogtak ellene, és a király parancsára megkövezték a templom udvarán.",
+            "picture": "tissot-zakarias-halala"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 51,
+            "phrase": "Ábel vérétől",
+            "title": "A teremtés könyve",
+            "reference": "Ter 4,8",
+            "excerpt": "Kain rátámadt testvérére, Ábelre, és agyonütötte."
+        }
+    ],
+    "pictures": {
+        "miatyank-templom": {
+            "file": "miatyank-templom.jpg",
+            "title": "A Miatyánk-templom kerengője",
+            "alt": "Oszlopos kerengő pálmafával, balra harangtorony.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Magrietha Knight",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Pater_Noster_by_Madelien_Knight.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "hunt-kitarto-barat": {
+            "file": "hunt-kitarto-barat.jpg",
+            "title": "A kitartó barát (The Importunate Neighbour)",
+            "creator": "William Holman Hunt",
+            "date": "1895",
+            "holder": "National Gallery of Victoria, Melbourne",
+            "alt": "Festmény: éjszaka egy férfi meggörnyedve kopogtat egy ház ajtaján, mellette kutya iszik egy tálból.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Importunate_neighbour.jpg",
+            "focus": [
+                82,
+                40
+            ]
+        },
+        "tissot-vak-nema-megszallott": {
+            "file": "tissot-vak-nema-megszallott.jpg",
+            "title": "A vak és néma megszállott",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Lépcső aljában Krisztus egy férfihoz hajol, a tornácról emberek nézik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Blind_and_Mute_Man_Possessed_by_Devils_(Le_démoniaque_aveugle_et_muet)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "baal-villammal": {
+            "file": "baal-villammal.jpg",
+            "title": "Baál villámmal",
+            "date": "Kr. e. 15–13. század",
+            "holder": "Louvre, Párizs",
+            "alt": "Mészkő sztélé: szarvas sisakú isten buzogányt emel, másik kezében villámot jelképező lándzsa.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Baal_thunderbolt_Louvre_AO15775.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "lastman-jonas": {
+            "file": "lastman-jonas.jpg",
+            "title": "Jónás és a cethal",
+            "creator": "Pieter Lastman",
+            "date": "1621",
+            "holder": "Museum Kunstpalast, Düsseldorf",
+            "alt": "Festmény: hatalmas hal mellett vörös leples férfi kitárt karral a sziklás partra zuhan.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Lastman_-_Jonah_and_the_Whale_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "poynter-saba": {
+            "file": "poynter-saba.jpg",
+            "title": "Sába királynőjének látogatása Salamon királynál",
+            "creator": "Edward Poynter",
+            "date": "1890",
+            "holder": "Art Gallery of New South Wales, Sydney",
+            "alt": "Festmény: vörös oszlopos trónteremben Sába királynője felmegy az oroszlánokkal díszített lépcsőn Salamonhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Edward_John_Poynter_-_The_visit_of_the_Queen_of_Sheba_to_King_Solomon_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "koedenyek": {
+            "file": "koedenyek.jpg",
+            "title": "Kőedények",
+            "date": "1. század",
+            "holder": "Terra Sancta Museum, Jeruzsálem",
+            "alt": "Mészkőből faragott bögrék, fedő és tál egy tárlóban.",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Bukvoed",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Terra-Sancta-Museum-V1-511.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "korazini-koszek": {
+            "file": "korazini-koszek.jpg",
+            "title": "Kőszék a korazini zsinagógából",
+            "date": "3–5. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott bazaltszék felülről, két karfával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chorazin_Synagogue_-_Stone_Seat.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "zakarias-sir": {
+            "file": "zakarias-sir.jpg",
+            "title": "Zakariás sírja a Kidron-völgyben",
+            "alt": "Sziklából faragott, oszlopos, gúla tetejű síremlék.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Remi Jouan",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_-_Pyramide_de_Zacharie.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tissot-zakarias-halala": {
+            "file": "tissot-zakarias-halala.jpg",
+            "title": "Zakariás halála",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "A templom lépcsőjén fehér ruhás pap fekszik holtan, balra az oltár sarka.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Zacharias_Killed_Between_the_Temple_and_the_Altar_(Zacharie_tu%C3%A9_entre_le_temple_et_l%27autel)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                85
+            ]
+        }
+    }
+}

@@ -1,0 +1,162 @@
+{
+    "reference": "Jn 17",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "az égre emelte tekintetét",
+            "title": "Az imádkozó",
+            "caption": "3. század",
+            "body": "Az ókorban állva, kitárt vagy fölemelt kézzel imádkoztak.",
+            "picture": "priscilla-orans"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "így imádkozott",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2747,
+            "excerpt": "A keresztény hagyomány méltán nevezi Jézus „papi” imájának. A mi Főpapunk imája ez, elválaszthatatlan áldozatától, az Atyához való átmenetelétől („pászkájától”, 'húsvétjától'), melyben teljes önmagát egészen az Atyának „szenteli”."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 3,
+            "phrase": "hogy ismerjenek téged",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 31,34",
+            "excerpt": "mindnyájan ismerni fognak a legkisebbtől a legnagyobbig"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "mielőtt a világ lett",
+            "title": "A példabeszédek könyve",
+            "reference": "Péld 8,23",
+            "excerpt": "Az idők előtt alkotott, a kezdet kezdetén, a föld születése előtt."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "Kinyilatkoztattam nevedet",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 3,15",
+            "excerpt": "Azután még ezt mondta Isten Mózesnek: „Jahve, atyáitok Istene, Ábrahám Istene, Izsák Istene, Jákob Istene küldött hozzátok. Ez az én nevem minden időkre, s így kell neveznetek nemzedékről nemzedékre.”"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "a kárhozat fia",
+            "title": "Júdás elhagyja a cenákulumot",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-judas-tavozik"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "úgy küldöm én is őket",
+            "title": "Krisztus megbízza Pétert",
+            "caption": "Raffaello, 1515–1516",
+            "picture": "raffaello-megbizas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "Értük szentelem magamat",
+            "title": "A főpap homloklemeze",
+            "reference": "Kiv 28,36",
+            "excerpt": "Csinálj továbbá egy lemezt tiszta aranyból, s vésd rá a pecsétmetsző írásával: »Az Úr fölszenteltje«."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "Legyenek mindnyájan egyek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 820,
+            "excerpt": "az Egyháznak mindig imádkoznia és dolgoznia kell a megőrzéséért, hogy a Krisztus által akart egységet megtartsa, erősítse és tökéletessé tegye"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "te, Atyám bennem vagy",
+            "title": "Szentháromság",
+            "caption": "Andrej Rubljov, 1425–1427",
+            "picture": "rubljov-szentharomsag"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "lássák dicsőségemet",
+            "title": "Krisztus színeváltozása",
+            "caption": "Raffaello, 1516–1520",
+            "picture": "raffaello-szinevaltozas"
+        }
+    ],
+    "pictures": {
+        "tissot-judas-tavozik": {
+            "file": "tissot-judas-tavozik.jpg",
+            "title": "Júdás elhagyja a cenákulumot",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: köpenyes férfi lép ki a sötét szobából egy félig nyitott ajtón.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Judas_Leaves_the_Cenacle_(Judas_quitte_le_C%C3%A9nacle)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "rubljov-szentharomsag": {
+            "file": "rubljov-szentharomsag.jpg",
+            "title": "Szentháromság",
+            "creator": "Andrej Rubljov",
+            "date": "1425–1427",
+            "alt": "Ikon: három angyal ül egy asztal körül, középen kehely.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "raffaello-megbizas": {
+            "file": "raffaello-megbizas.jpg",
+            "title": "Krisztus megbízza Pétert",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: a feltámadt Jézus a juhnyájra mutat, a kulcsot tartó Péter előtte térdel, mögötte az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:V%26A_-_Raphael,_Christ%27s_Charge_to_Peter_(1515).jpg",
+            "focus": [
+                18,
+                45
+            ]
+        },
+        "raffaello-szinevaltozas": {
+            "file": "raffaello-szinevaltozas.jpg",
+            "title": "Krisztus színeváltozása",
+            "creator": "Raffaello",
+            "date": "1516–1520",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Festmény: fehér ruhás Jézus lebeg a fényes felhők előtt két alak között, a hegyen három tanítvány a földön, alattuk izgatott tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+            "focus": [
+                50,
+                0
+            ]
+        }
+    }
+}

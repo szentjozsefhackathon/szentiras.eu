@@ -1,0 +1,242 @@
+{
+    "reference": "Mk 4",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "kiment a magvető vetni",
+            "title": "A magvető",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-magveto-szantofold"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "bogáncsok közé hullottak",
+            "title": "Máriatövis",
+            "caption": "A máriatövis levelei",
+            "body": "A Galilea szántóföldjein ma is gyakori tövises növény. Hogy a görög szó pontosan melyik növényt jelöli, nem tudjuk.",
+            "picture": "mariatovis"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "jó földbe hullott",
+            "title": "A magvető példabeszéde",
+            "caption": "Marten van Valckenborch, 1580–1590",
+            "picture": "valckenborch-magveto"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "mindent példabeszédben kapnak",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 546,
+            "excerpt": "A példabeszédek szinte tükröt tartanak az ember elé"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "Nézzenek, de ne lássanak",
+            "title": "Izajás küldetése",
+            "reference": "Iz 6,9",
+            "excerpt": "Hallván halljatok, de ne értsetek, látván lássatok, de ne fogjátok föl."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "A magvető a tanítást veti",
+            "title": "Izajás a magról és az igéről",
+            "reference": "Iz 55,10",
+            "excerpt": "hogy magot adjon a magvetőnek és kenyeret az éhezőnek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "gyújtanak lámpát",
+            "title": "Olajlámpás",
+            "caption": "Cserép olajlámpás",
+            "picture": "olajlampa"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 29,
+            "phrase": "mert itt az aratás",
+            "title": "Sarló",
+            "caption": "Vassarló Hispániából, Kr. e. 2–1. század",
+            "body": "A magától növekvő vetés példabeszéde (4,26–29) csak Márknál szerepel.",
+            "picture": "sarlo"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 29,
+            "phrase": "rögtön fogja a sarlót",
+            "title": "Joel próféta",
+            "reference": "Joel 4,13",
+            "excerpt": "Lendítsétek meg a sarlót, mert beért a vetés"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "a mustármag",
+            "title": "Fekete mustár",
+            "caption": "Brassica nigra",
+            "body": "A magja 1–3 milliméteres, a növény kedvező helyen két méternél is magasabbra nőhet. A legtöbben ezzel a fajjal azonosítják a példabeszéd növényét.",
+            "picture": "fekete-mustar"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "az égi madarak árnyékában tanyáznak",
+            "title": "Ezekiel cédrusa",
+            "reference": "Ez 17,23",
+            "excerpt": "Mindenféle madár alatta lakik, és mindenfajta szárnyas ágai árnyékában pihen meg."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "a bárkában",
+            "title": "Galileai halászbárka",
+            "caption": "Kr. e. 1. – Kr. u. 1. század",
+            "body": "A tó iszapjából került elő 1986-ban. Nyolc méternél valamivel hosszabb.",
+            "source": "Jigal Allon Központ, Ginószár",
+            "picture": "ginoszari-barka"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "Nagy szélvihar támadt",
+            "title": "Vihar a Galileai-tavon",
+            "caption": "Rembrandt, 1633",
+            "body": "Rembrandt egyetlen ismert tengeri képe. 1990-ben ellopták a bostoni Gardner Múzeumból, azóta sem került elő.",
+            "picture": "rembrandt-vihar-a-tavon"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "nem törődöl vele, hogy elveszünk",
+            "title": "Jónás a hajón",
+            "reference": "Jón 1,6",
+            "excerpt": "Miért alszol? Kelj fel, és imádkozz Istenhez! Talán megemlékezik rólunk, s nem kell elvesznünk!"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "nagy nyugalom lett",
+            "title": "A 107. zsoltár",
+            "reference": "Zsolt 107,29",
+            "excerpt": "A vihart szellővé szelídítette, s a tenger hullámai elcsitultak."
+        }
+    ],
+    "pictures": {
+        "tissot-magveto-szantofold": {
+            "file": "tissot-magveto-szantofold.jpg",
+            "title": "A magvető",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Felszántott földön lépkedő férfi széles mozdulattal magot szór, körülötte madarak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Sower_(Le_semeur)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "valckenborch-magveto": {
+            "file": "valckenborch-magveto.jpg",
+            "title": "A magvető példabeszéde (szeptember)",
+            "creator": "Marten van Valckenborch",
+            "date": "1580–1590",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Tóparton bárkából tanító Krisztus, elöl magot szóró paraszt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marten_van_Valckenborch_-_Parable_of_the_sower_(September).jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "mariatovis": {
+            "file": "mariatovis.jpg",
+            "title": "Máriatövis",
+            "alt": "Tüskés szélű, fehéren erezett zöld levelek fű között.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20190525Silybum_marianum1.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "sarlo": {
+            "file": "sarlo.jpg",
+            "title": "Vassarló",
+            "date": "Kr. e. 2–1. század",
+            "holder": "Museo Arqueológico Nacional, Madrid",
+            "alt": "Ívelt, rozsdás vassarló penge.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Dorieo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hoz_celtíbera_de_hierro_forjado,_procente_de_Izana._Siglos_II-I_a._C._-_M.A.N.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "fekete-mustar": {
+            "file": "fekete-mustar.jpg",
+            "title": "Fekete mustár",
+            "alt": "Sárga virágú növény, fűszerű szárakkal és levelekkel.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Rudolphous",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brassica_nigra_(Zwarte_mosterd)_-_Noordwijk,_South_Holland,_NL.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "ginoszari-barka": {
+            "file": "ginoszari-barka.jpg",
+            "title": "A ginoszári bárka",
+            "holder": "Jigal Alon Központ, Ginoszár",
+            "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+            "license": "CC0",
+            "attribution": "Yong Woo Park",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "rembrandt-vihar-a-tavon": {
+            "file": "rembrandt-vihar-a-tavon.jpg",
+            "title": "Vihar a Galileai-tavon",
+            "creator": "Rembrandt",
+            "date": "1633",
+            "holder": "Ellopva 1990-ben az Isabella Stewart Gardner Museumból (Boston)",
+            "alt": "Hullámok közt megdőlt vitorlás bárka, a tanítványok kapaszkodnak, Krisztus a tatnál ül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        }
+    }
+}

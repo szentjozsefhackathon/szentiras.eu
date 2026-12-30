@@ -1,0 +1,314 @@
+{
+    "reference": "Mt 19",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a Jordánon túlra",
+            "title": "A Jordán",
+            "caption": "A folyó kanyarulatai, 1938",
+            "body": "A Jordánon túli terület, Perea, Heródes Antipász uralma alá tartozott.",
+            "picture": "jordan-1938"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "férfinak és nőnek teremtette",
+            "title": "A teremtés könyve",
+            "reference": "Ter 1,27",
+            "excerpt": "Isten megteremtette az embert, saját képmására, az Isten képmására teremtette őt, férfinak és nőnek teremtette őket."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "egy test lesz a kettő",
+            "title": "A teremtés könyve",
+            "reference": "Ter 2,24",
+            "excerpt": "Ezért a férfi elhagyja apját és anyját, és feleségéhez ragaszkodik, s a kettő egy test lesz."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Isten egybekötött",
+            "title": "Zsidó esküvő",
+            "caption": "Moritz Daniel Oppenheim, 1866",
+            "body": "Moritz Daniel Oppenheim az 1800 körüli frankfurti zsidó élet jeleneteit festette meg.",
+            "picture": "oppenheim-eskuvo"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "ember ne válassza szét",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1640,
+            "excerpt": "A házasság kötelékét tehát maga Isten köti össze, így a megkeresztelt felek között megkötött és bevégzett házasság soha nem bontható föl."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "adjunk válólevelet",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 24,1",
+            "excerpt": "Válólevelet ír hát neki, kezébe adja, és elbocsátja házából."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "önként mond le a házasságról",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1618,
+            "excerpt": "Az Egyház kezdete óta voltak férfiak és nők, akik lemondtak a házasság nagy javáról azért, hogy kövessék a Bárányt, bárhova megy"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "gyermekeket vittek hozzá",
+            "title": "Krisztus megáldja a gyermekeket",
+            "caption": "Idősebb Lucas Cranach, 1537 után",
+            "picture": "cranach-gyermekek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "hadd jöjjenek hozzám",
+            "title": "Krisztus fogadja a gyermekeket",
+            "caption": "Sébastien Bourdon, 1655",
+            "picture": "bourdon-gyermekek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "rájuk tette kezét",
+            "title": "Jákob megáldja Efraimot és Manasszét",
+            "caption": "Rembrandt, 1656",
+            "reference": "Ter 48,14",
+            "excerpt": "Izrael kinyújtotta jobbját, és Efraim fejére tette",
+            "picture": "rembrandt-jakob-aldasa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "odalépett hozzá valaki",
+            "title": "Krisztus és a gazdag ifjú",
+            "caption": "Heinrich Hofmann, 1889",
+            "picture": "hofmann-gazdag-ifju"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "Ne ölj",
+            "title": "A Nash-papirusz",
+            "caption": "Egyiptom, Kr. e. 2. század",
+            "body": "A tízparancsolatot és a „Halld, Izrael” kezdetét tartalmazza héberül. A holt-tengeri tekercsek felfedezéséig ez volt a legrégebbi ismert héber bibliai szöveg.",
+            "source": "Cambridge University Library, MS Or. 233",
+            "picture": "nash-papirusz-lap"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "az ifjú szomorúan távozott",
+            "title": "A gazdag ifjú szomorúan távozik",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-gazdag-ifju-tavozik"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "a tű fokán",
+            "title": "Tű",
+            "caption": "Római kori csonttű, 2–5. század",
+            "body": "Gyakran olvasni egy „Tű foka” nevű jeruzsálemi kapuról. Ilyen kapunak nincs ókori nyoma, a magyarázat a középkorban jelent meg.",
+            "picture": "romai-csonttuk"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "a tevének",
+            "title": "Teve",
+            "caption": "Karaván a Sínai-sivatagban, 1898–1914",
+            "picture": "fenykep-karavan"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "Istennek azonban minden lehetséges",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 32,17",
+            "excerpt": "Te alkottad az eget és a földet nagy hatalmaddal és kinyújtott karoddal. Neked semmi sem lehetetlen."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "dicsőséges trónjára ül",
+            "title": "Dániel könyve",
+            "reference": "Dán 7,9",
+            "excerpt": "trónokat állítottak fel, és az Ősöreg leült"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Sokan lesznek elsőkből utolsók",
+            "title": "Az elsőkből utolsók lesznek",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-elsok-utolsok"
+        }
+    ],
+    "pictures": {
+        "oppenheim-eskuvo": {
+            "file": "oppenheim-eskuvo.jpg",
+            "title": "Az esküvő",
+            "creator": "Moritz Daniel Oppenheim",
+            "date": "1866",
+            "holder": "The Jewish Museum, New York",
+            "alt": "Szürke árnyalatú festmény: udvaron baldachin alatt imakendős vőlegény és menyasszony, körülöttük a násznép.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_The_Wedding_(Die_Trauung)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "cranach-gyermekek": {
+            "file": "cranach-gyermekek.jpg",
+            "title": "Krisztus megáldja a gyermekeket",
+            "creator": "Idősebb Lucas Cranach",
+            "date": "1537 után",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény: Jézus kisgyermeket tart az arcához, körülötte anyák csecsemőkkel és kisgyermekekkel tolonganak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Christ_Blessing_the_Children_-_KMS2087_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                48,
+                30
+            ]
+        },
+        "bourdon-gyermekek": {
+            "file": "bourdon-gyermekek.jpg",
+            "title": "Krisztus fogadja a gyermekeket",
+            "creator": "Sébastien Bourdon",
+            "date": "1655",
+            "holder": "Art Institute of Chicago",
+            "alt": "Festmény: klasszikus épületek előtt fehér ruhás Jézus, akihez anyák viszik gyermekeiket, mellette vörös ruhás tanítvány.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Bourdon_-_Christ_Receiving_the_Children_-_1959.57_-_Art_Institute_of_Chicago.jpg",
+            "focus": [
+                68,
+                55
+            ]
+        },
+        "rembrandt-jakob-aldasa": {
+            "file": "rembrandt-jakob-aldasa.jpg",
+            "title": "Jákob megáldja Efraimot és Manasszét",
+            "creator": "Rembrandt",
+            "date": "1656",
+            "holder": "Gemäldegalerie Alte Meister, Kassel",
+            "alt": "Festmény: az ágyban ülő idős Jákob kezét unokái fejére teszi, József és felesége mellette áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Jacob_blessing_Ephraim_and_Manasseh_(Gem%C3%A4ldegalerie_Alte_Meister_Kassel).jpg",
+            "focus": [
+                48,
+                40
+            ]
+        },
+        "hofmann-gazdag-ifju": {
+            "file": "hofmann-gazdag-ifju.jpg",
+            "title": "Krisztus és a gazdag ifjú",
+            "creator": "Heinrich Hofmann",
+            "date": "1889",
+            "holder": "Riverside Church, New York",
+            "alt": "Festmény: Jézus két szegényre mutat, mellette díszes ruhás fiatalember lesüti a szemét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hoffman-ChristAndTheRichYoungRuler.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "nash-papirusz-lap": {
+            "file": "nash-papirusz-lap.jpg",
+            "title": "A Nash-papirusz",
+            "date": "Kr. e. 2. század",
+            "holder": "Cambridge University Library",
+            "alt": "Fekete-fehér felvétel: keskeny papiruszlap sűrű héber írással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2nd_century_Hebrew_decalogue.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "tissot-gazdag-ifju-tavozik": {
+            "file": "tissot-gazdag-ifju-tavozik.jpg",
+            "title": "A gazdag ifjú szomorúan távozik",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Díszes ruhás férfi egyedül jön egy hegyi úton, mögötte a távolban Krisztus és tanítványai.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Rich_Young_Man_Went_Away_Sorrowful_(Le_jeune_homme_riche_s'en_alla_triste)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                75,
+                55
+            ]
+        },
+        "romai-csonttuk": {
+            "file": "romai-csonttuk.jpg",
+            "title": "Római csonttű",
+            "date": "2–5. század",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Hosszú csonttű három lyukkal a fokán.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bone_needle_MET_DP121106.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "fenykep-karavan": {
+            "file": "fenykep-karavan.jpg",
+            "title": "Karaván a Sínai-sivatagban",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1914",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: tevék és emberek egy magányos fa alatt a sivatagban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sinai._Caravan_in_the_heart_of_the_desert_of_el-Ka%27a_(Wilderness_of_Sin)_LOC_matpc.07275.jpg",
+            "focus": [
+                45,
+                70
+            ]
+        },
+        "tissot-elsok-utolsok": {
+            "file": "tissot-elsok-utolsok.jpg",
+            "title": "Az elsőkből utolsók lesznek",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: pálmák alatt ülő emberek között Jézus áll, fehér ruhában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_First_Shall_Be_Last_(Le_premier_sera_le_dernier)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        }
+    }
+}

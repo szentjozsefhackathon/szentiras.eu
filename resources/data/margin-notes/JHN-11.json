@@ -1,0 +1,340 @@
+{
+    "reference": "Jn 11",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Betániában",
+            "title": "Betánia",
+            "caption": "Al-Eizarija, 1890 körül",
+            "body": "Jeruzsálemtől mintegy három kilométerre, az Olajfák hegyének délkeleti lejtőjén fekszik. Arab neve, al-Eizarija, Lázár nevét őrzi.",
+            "picture": "betania-foto"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Máriának és nővérének, Mártának",
+            "title": "Krisztus Márta és Mária házában",
+            "caption": "Johannes Vermeer, 1654–1655",
+            "body": "A festmény Lk 10,38–42 jelenetét ábrázolja.",
+            "picture": "vermeer-marta-maria"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "Lázár elaludt",
+            "title": "Dániel könyve",
+            "reference": "Dán 12,2",
+            "excerpt": "Akik a föld porában alszanak, azok közül sokan feltámadnak"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "Tudom, hogy feltámad",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 37,12",
+            "excerpt": "kinyitom sírjaitokat és kihozlak benneteket sírjaitokból, én népem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "Én vagyok a feltámadás és az élet",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 994,
+            "excerpt": "Jézus a föltámadásba vetett hitet összekapcsolja saját személyével: „Én vagyok a föltámadás és az élet” (Jn 11,25). Maga Jézus fogja föltámasztani az utolsó napon azokat, akik Benne hittek, s akik ették az Ő testét és itták az Ő vérét."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "Jézus könnyekre fakadt",
+            "title": "Jézus sírt",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-jezus-sirt"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "egy kővel eltorlaszolt barlang",
+            "title": "Lázár sírja",
+            "caption": "Al-Eizarija, 20. század eleje",
+            "body": "Al-Eizarijában lépcsősor vezet le a sírkamrához. A hagyomány a 4. század óta tartja Lázár sírjának.",
+            "picture": "lazar-sirja"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "hálát adok neked",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2604,
+            "excerpt": "A hálaadás megelőzi az eseményt: „Atyám, hálát adok neked, mert meghallgattál”"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 43,
+            "phrase": "Lázár, jöjj ki",
+            "title": "Lázár feltámasztása",
+            "caption": "Henry Ossawa Tanner, 1896",
+            "picture": "tanner-lazar"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 43,
+            "phrase": "hangosan beszólt",
+            "title": "Lázár feltámasztása",
+            "caption": "Rembrandt, 1630–1632 körül",
+            "picture": "rembrandt-lazar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "a halott kijött",
+            "title": "Lázár feltámasztása",
+            "caption": "Duccio di Buoninsegna, 1310–1311",
+            "picture": "duccio-lazar"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 44,
+            "phrase": "be volt pólyázva",
+            "title": "Sziklasír",
+            "caption": "„Heródes családi sírja”, Jeruzsálem, Kr. e. 1. század",
+            "body": "A sziklába vágott sírkamrák bejáratát kővel zárták el.",
+            "picture": "herodes-csaladi-sir"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 44,
+            "phrase": "tudjon járni",
+            "title": "Illés és az özvegy fia",
+            "reference": "1Kir 17,21",
+            "excerpt": "Uram és Istenem, engedd, hogy visszatérjen a lélek ebbe a fiúba!"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 48,
+            "phrase": "jönnek a rómaiak",
+            "title": "Jeruzsálem pusztulása",
+            "caption": "Titusz diadalívének domborműve (másolat, Tel-Aviv), 81 körül",
+            "body": "A rómaiak 70-ben lerombolták a templomot. A dombormű az onnan elhurcolt kincseket mutatja.",
+            "picture": "titusz-diadaliv-asztal"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 49,
+            "phrase": "Kaifás",
+            "title": "Kajafás csontládája",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1990-ben találták meg. A „József, Kajafás fia” feliratot a legtöbben a főpappal azonosítják, de az olvasata vitatott.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "kaifas-csontlada"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 52,
+            "phrase": "szétszóródott gyermekeit egybegyűjtse",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 37,21",
+            "excerpt": "aztán így beszélj: Ezt mondja az Úr, az Isten: Lám, kiragadom Izrael fiait a népek közül, ahová elhurcolták őket. Összegyűjtöm őket mindenhonnan, és a saját földjükre viszem őket."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 54,
+            "phrase": "Efraimba",
+            "title": "Úton Efraim felé",
+            "caption": "James Tissot, 1886–1894",
+            "body": "Efraimot többnyire a mai Taibe faluval azonosítják, Jeruzsálemtől északkeletre.",
+            "picture": "tissot-efraim"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 55,
+            "phrase": "hogy megtisztuljanak",
+            "title": "Rituális fürdő",
+            "caption": "Jeruzsálem, 1. század",
+            "picture": "rituralis-furdo"
+        }
+    ],
+    "pictures": {
+        "betania-foto": {
+            "file": "betania-foto.jpg",
+            "title": "Betánia",
+            "creator": "Félix Bonfils",
+            "date": "1890 körül",
+            "alt": "Fénykép: lapos tetejű kőházak a dombon, elöl olajfák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:AN_ARAB_VILLAGE_NEAR_JERUSALEM_AND_BEYOND_IT,_THE_JUDEAN_DESERT,_PHOTOGRAPHED_BY_IN_THE_LATE_19TH_CENTURY_BY_FRENCH_PHOTOGRAPHER,_BONFILS._%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%A6%D7%91%D7%A2_%D7%9E%D7%A1%D7%95%D7%A3_%D7%94%D7%9E%D7%90%D7%94_%D7%9419_%D7%A9%D7%9C_%D7%94%D7%A6%D7%9C%D7%9D_%D7%94%D7%A6%D7%A8%D7%A4.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "vermeer-marta-maria": {
+            "file": "vermeer-marta-maria.jpg",
+            "title": "Krisztus Márta és Mária házában",
+            "creator": "Johannes Vermeer",
+            "date": "1654–1655",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Jézus a karosszékben, lábánál Mária ül, Márta kenyereskosarat tesz az asztalra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-jezus-sirt": {
+            "file": "tissot-jezus-sirt.jpg",
+            "title": "Jézus sírt",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: fehér köpenyes Jézus arcát kezébe temeti, előtte gyászoló asszonyok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Wept_(J%C3%A9sus_pleura)_-_James_Tissot.jpg",
+            "focus": [
+                35,
+                55
+            ]
+        },
+        "lazar-sirja": {
+            "file": "lazar-sirja.jpg",
+            "title": "Lázár sírja",
+            "creator": "A. E. Breen",
+            "date": "1906 körül",
+            "alt": "Fénykép: férfiak egy kőfalba nyíló alacsony, sötét bejárat körül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lazarus_tomb_1906.jpg",
+            "focus": [
+                45,
+                65
+            ]
+        },
+        "tanner-lazar": {
+            "file": "tanner-lazar.jpg",
+            "title": "Lázár feltámasztása",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1896",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: sziklasírban Jézus áll a földön fekvő, lepelbe csavart Lázár mellett, körben döbbent emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Resurrection_of_Lazarus_by_Henry_Ossawa_Tanner.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "duccio-lazar": {
+            "file": "duccio-lazar.jpg",
+            "title": "Lázár feltámasztása",
+            "creator": "Duccio di Buoninsegna",
+            "date": "1310–1311",
+            "holder": "Kimbell Art Museum, Fort Worth",
+            "alt": "Táblakép: Jézus a tömeg élén, vele szemben a sziklasír ajtajában álló, pólyába tekert Lázár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Raising_of_Lazarus%27,_tempera_and_gold_on_panel_by_Duccio_di_Buoninsegna,_1310%E2%80%9311,_Kimbell_Art_Museum.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "rembrandt-lazar": {
+            "file": "rembrandt-lazar.jpg",
+            "title": "Lázár feltámasztása",
+            "creator": "Rembrandt",
+            "date": "1630–1632 körül",
+            "holder": "Los Angeles County Museum of Art",
+            "alt": "Festmény: Jézus felemelt kézzel áll a sír szélén, Lázár felül a sírban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_The_Raising_of_Lazarus_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "herodes-csaladi-sir": {
+            "file": "herodes-csaladi-sir.jpg",
+            "title": "Heródes családi sírja",
+            "date": "Kr. e. 1. század",
+            "alt": "Sziklasír nyílása, mellette a falhoz támaszkodó kerek zárókő.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Alistair from Montreal, Canada",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Old_tomb_entrance_(4160525370).jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "kaifas-csontlada": {
+            "file": "kaifas-csontlada.jpg",
+            "title": "Kajafás csontládája",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott mészkő láda, elején két nagy kör rozettákkal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kayafa's_Ossuary_1.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "titusz-diadaliv-asztal": {
+            "file": "titusz-diadaliv-asztal.jpg",
+            "title": "Titusz diadalívének domborműve, másolat",
+            "date": "81 körül",
+            "holder": "ANU – A zsidó nép múzeuma, Tel-Aviv",
+            "alt": "Koszorús férfiak hétágú gyertyatartót és jobbra trombitákkal keresztbe rakott asztalt visznek a vállukon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tissot-efraim": {
+            "file": "tissot-efraim.jpg",
+            "title": "Úton Efraim felé",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: köves völgyben gyalogló, fehér köpenyes Jézus, mögötte a tanítványai.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_He_Went_on_His_Way_to_Ephraim_(Il_s%27en_alla_%C3%A0_Ephrem)_-_James_Tissot.jpg",
+            "focus": [
+                40,
+                55
+            ]
+        },
+        "rituralis-furdo": {
+            "file": "rituralis-furdo.jpg",
+            "title": "Rituális fürdő Jeruzsálemben",
+            "alt": "Sziklába vágott medence lefelé vezető lépcsőkkel.",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Bukvoed",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Herodian-Quarter-719.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

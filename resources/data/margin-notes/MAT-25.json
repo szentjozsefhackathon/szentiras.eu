@@ -1,0 +1,262 @@
+{
+    "reference": "Mt 25",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "tíz szűzhöz",
+            "title": "Az okos és a balga szüzek (befejezetlen)",
+            "caption": "Peter von Cornelius, 1813–1816",
+            "picture": "cornelius-okos-szuzek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a vőlegény elé mentek",
+            "title": "Esküvői menet",
+            "caption": "A Szentföldön, 1900 körül",
+            "picture": "fenykep-menyasszonykiseret"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "olajat is vittek",
+            "title": "A tíz szűz",
+            "caption": "A rossanói evangéliumoskönyv, 6. század",
+            "picture": "rossano-tiz-szuz"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "Az okosak lámpásukkal",
+            "title": "Olajlámpa",
+            "caption": "Ókori agyaglámpa",
+            "body": "Az agyaglámpa testébe felül öntötték az olajat, a kanóc a csőrén égett.",
+            "picture": "olajlampa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "bevonultak vele a menyegzőre",
+            "title": "Az okos szüzek",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-okos-szuzek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "öt talentumot adott",
+            "title": "A királyok első könyve",
+            "reference": "1Kir 9,14",
+            "excerpt": "Hirám küldött a királynak 120 aranytalentumot.",
+            "body": "A talentum eredetileg súlymérték volt, az attikai kb. 26 kilogramm. Pénzként 6000 drachmát ért."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "rátermettsége szerint",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1937,
+            "excerpt": "akiknek pedig különleges „talentumai” vannak, osszák meg értékeiket azokkal, akik rászorulnak ezekre."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "helyet foglal fönséges trónján",
+            "title": "Az utolsó ítélet",
+            "caption": "Fra Angelico, 1431 körül",
+            "picture": "angelico-itelet"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "eljön dicsőségében az Emberfia",
+            "title": "Dániel könyve",
+            "reference": "Dán 7,14",
+            "excerpt": "Hatalmat, méltóságot és királyságot adott neki. Minden népnek, nemzetnek és nyelvnek neki kellett szolgálnia. Hatalma örök hatalom volt, amely nem enyészik el soha, és királysága nem megy veszendőbe."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "a juhokat a kosoktól",
+            "title": "Krisztus különválasztja a juhokat a kosoktól, mozaik",
+            "caption": "6. század eleje",
+            "body": "A ravennai mozaikon Krisztus jobbján vannak a juhok.",
+            "picture": "ravenna-juhok-kosok"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "különválasztja őket egymástól",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 34,17",
+            "excerpt": "Ami meg titeket illet, juhaim – mondja az Úr, az Isten –, nézzétek, igazságot teszek a juhok között, a kosok és a bakok között."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "ahogy a pásztor",
+            "title": "Pásztor a nyájával",
+            "caption": "Fénykép, 20. század első fele",
+            "picture": "pasztor-bottal"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "adtatok ennem",
+            "title": "A szeretet",
+            "caption": "Id. Pieter Bruegel, 1559",
+            "body": "Az irgalmasság hét testi cselekedetéből hat ezen a szakaszon alapul. A hetedik a halottak eltemetése, Tóbit könyve nyomán (Tób 1,17).",
+            "picture": "bruegel-irgalom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "felruháztatok",
+            "title": "Szent Márton megosztja köpenyét",
+            "caption": "Anthonis van Dyck, 1621 körül",
+            "picture": "van-dyck-marton"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "Börtönben voltam",
+            "title": "Az irgalmasság hét cselekedete",
+            "caption": "Caravaggio, 1607",
+            "picture": "caravaggio-irgalmassag"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 40,
+            "phrase": "velem tettétek",
+            "title": "A példabeszédek könyve",
+            "reference": "Péld 19,17",
+            "excerpt": "Aki megszánja a szegényt, az Úrnak ad kölcsön, és ő megfizeti a jótéteményét."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 41,
+            "phrase": "az örök tűzre",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1035,
+            "excerpt": "A pokol legsúlyosabb kínja az örök elszakítottság Istentől, akiben egyedül talál az ember életet és boldogságot, melyre teremtetett és amire vágyakozik."
+        }
+    ],
+    "pictures": {
+        "cornelius-okos-szuzek": {
+            "file": "cornelius-okos-szuzek.jpg",
+            "title": "Az okos és a balga szüzek (befejezetlen)",
+            "creator": "Peter von Cornelius",
+            "date": "1813–1816",
+            "holder": "Museum Kunstpalast, Düsseldorf",
+            "alt": "Festmény: kapu előtt fényes ruhájú alak lámpást tartó nőket fogad, jobbra a többi nő tanácstalanul áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_von_Cornelius_-_The_Parable_of_Wise_and_Foolish_Virgins_(unfinished)_-_Google_Art_Project.jpg",
+            "focus": [
+                22,
+                40
+            ]
+        },
+        "fenykep-menyasszonykiseret": {
+            "file": "fenykep-menyasszonykiseret.jpg",
+            "title": "A menyasszony kísérete",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: lovon ülő menyasszonyt kísérő menet egy falusi úton.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Costumes,_characters,_etc._Bringing_in_the_bride_LOC_matpc.05633.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "tissot-okos-szuzek": {
+            "file": "tissot-okos-szuzek.jpg",
+            "title": "Az okos szüzek",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: öt fehér ruhás nő alszik a fal mellett, előttük égő mécsesek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Wise_Virgins_(Les_vierges_sages)_-_James_Tissot.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "angelico-itelet": {
+            "file": "angelico-itelet.jpg",
+            "title": "Az utolsó ítélet",
+            "creator": "Fra Angelico",
+            "date": "1431 körül",
+            "holder": "San Marco Múzeum, Firenze",
+            "alt": "Festmény: felhőn ülő bíró Krisztus, alatta nyitott sírok, balra kertben körtáncoló üdvözültek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_%E2%80%94_The_Last_Judgment.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "bruegel-irgalom": {
+            "file": "bruegel-irgalom.jpg",
+            "title": "A szeretet",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1559",
+            "holder": "Museum Boijmans Van Beuningen, Rotterdam",
+            "alt": "Tollrajz: emberek kenyeret, ruhát és italt osztanak a szegényeknek egy utcán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Caritas_(Charity)_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "van-dyck-marton": {
+            "file": "van-dyck-marton.jpg",
+            "title": "Szent Márton megosztja köpenyét",
+            "creator": "Anthonis van Dyck",
+            "date": "1621 körül",
+            "holder": "Szent Márton-templom, Zaventem",
+            "alt": "Festmény: fehér lovon ülő katona kardjával kettévágja vörös köpenyét egy meztelen hátú koldusnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Saint_Martin_sharing_his_cloak_with_a_beggar.jpg",
+            "focus": [
+                45,
+                35
+            ]
+        },
+        "caravaggio-irgalmassag": {
+            "file": "caravaggio-irgalmassag.jpg",
+            "title": "Az irgalmasság hét cselekedete",
+            "creator": "Caravaggio",
+            "date": "1607",
+            "holder": "Pio Monte della Misericordia, Nápoly",
+            "alt": "Festmény: éjszakai utcán rászorulókon segítő emberek, fölöttük angyalok és Mária a gyermekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Seven_Works_of_Mercy-Caravaggio_(1607).jpg",
+            "focus": [
+                55,
+                60
+            ]
+        }
+    }
+}

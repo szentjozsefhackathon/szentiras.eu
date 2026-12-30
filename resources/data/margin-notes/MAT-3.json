@@ -1,0 +1,209 @@
+{
+    "reference": "Mt 3",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Júdea pusztájában",
+            "title": "Júdea pusztája",
+            "caption": "A Júdeai-sivatag",
+            "body": "Jeruzsálem és a Holt-tenger között húzódik.",
+            "picture": "judeai-sivatag"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Keresztelő János",
+            "title": "Keresztelő Szent János prédikációja",
+            "caption": "Idősebb Pieter Bruegel, 1566",
+            "body": "Bruegel hallgatósága 16. századi ruhát visel. A kép Budapesten, a Szépművészeti Múzeumban látható.",
+            "picture": "bruegel-janos-predikal"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "Készítsétek az Úr útját",
+            "title": "Izajás könyve",
+            "reference": "Iz 40,3",
+            "excerpt": "Készítsetek utat a pusztában az Úrnak, egyengessétek Istenünk ösvényét a sivatagon át."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "teveszőrből készült ruhát",
+            "title": "Illés próféta",
+            "reference": "2Kir 1,8",
+            "excerpt": "Szőrruha volt rajta, a derekán pedig bőröv"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "sáska és vadméz",
+            "title": "Sáskajárás",
+            "caption": "Palesztina, 20. század első fele",
+            "body": "Mózes törvénye megengedte a sáska fogyasztását.",
+            "reference": "Lev 11,22",
+            "excerpt": "ezeket ehetitek meg: a vándorsáska különféle fajtáit",
+            "picture": "fenykep-saskajaras"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "a Jordán folyóban",
+            "title": "A Jordán",
+            "caption": "Keresztények a folyónál, 1913",
+            "body": "Al-Maghtasz, a Jordán keleti partja. A hagyomány ide helyezi Jézus megkeresztelését.",
+            "picture": "zarandokok-1913"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "farizeus és szadduceus",
+            "title": "Keresztelő János és a farizeusok",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-janos-farizeusok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "A fejsze már",
+            "title": "A fejsze a fa gyökerén",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-fejsze"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "a saruját hordozzam",
+            "title": "A saru",
+            "caption": "Római kori saru",
+            "body": "A saru levétele és hordozása a rabszolga dolga volt. A Talmud szerint a tanítvány mindent megtesz a mesterének, amit a szolga, a saru leoldását kivéve.",
+            "source": "Babiloni Talmud, Ketubbót 96a",
+            "picture": "romai-saru"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "Szórólapátja",
+            "title": "Gabonaszórás",
+            "caption": "Libanon, 20. század első fele",
+            "body": "A kicsépelt gabonát feldobták a levegőbe: a szél a könnyű pelyvát elvitte, a mag visszahullott a szérűre.",
+            "picture": "gabonaszoras"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "hogy megkeresztelkedjék",
+            "title": "Krisztus megkeresztelése",
+            "caption": "Joachim Patinir, 1510–1520",
+            "picture": "patinir-keresztseg"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "Hagyd ezt most",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 536,
+            "excerpt": "teljesen aláveti magát Atyja akaratának: szeretetből vállalja magára a halál keresztségét bűneink bocsánatára"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "mint galamb leszállt",
+            "title": "Krisztus megkeresztelése",
+            "caption": "Piero della Francesca, 1448–1450 körül",
+            "picture": "piero-keresztseg"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "akiben kedvem telik",
+            "title": "Izajás könyve",
+            "reference": "Iz 42,1",
+            "excerpt": "a választottam, akiben kedvem telik. Kiárasztom rá lelkemet"
+        }
+    ],
+    "pictures": {
+        "bruegel-janos-predikal": {
+            "file": "bruegel-janos-predikal.jpg",
+            "title": "Keresztelő Szent János prédikációja",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1566",
+            "holder": "Szépművészeti Múzeum, Budapest",
+            "alt": "Festmény: erdő szélén nagy, tarka tömeg hallgatja a háttérben prédikáló Jánost.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "fenykep-saskajaras": {
+            "file": "fenykep-saskajaras.jpg",
+            "title": "Sáskajárás Palesztinában",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: sáskaraj a felhős égen a dombok fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Locust_in_the_sky_LOC_matpc.10285.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "tissot-janos-farizeusok": {
+            "file": "tissot-janos-farizeusok.jpg",
+            "title": "Keresztelő János és a farizeusok",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: sziklán álló János kinyújtott karral szól a köntösös férfiakhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Saint_John_the_Baptist_and_the_Pharisees_(Saint_Jean-Baptiste_et_les_pharisiens)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "tissot-fejsze": {
+            "file": "tissot-fejsze.jpg",
+            "title": "A fejsze a fa gyökerén",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: vastag fatörzsbe vágott fejsze kopár, köves tájon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Axe_in_the_Trunk_of_the_Tree_(La_cogn%C3%A9e_dans_le_tronc_de_l%27arbre)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                55,
+                30
+            ]
+        },
+        "gabonaszoras": {
+            "file": "gabonaszoras.jpg",
+            "title": "Gabonaszórás Libanonban",
+            "alt": "Fekete-fehér fénykép: két férfi villával a levegőbe dobja a gabonát, a szél viszi a pelyvát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Characters_and_industries,_etc._Winnowing_grain_in_the_Lebanon_LOC_matpc.02210_(cropped).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

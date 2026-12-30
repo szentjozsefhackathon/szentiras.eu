@@ -1,0 +1,260 @@
+{
+    "reference": "Lk 18",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "szüntelen kell imádkozni",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2098,
+            "excerpt": "Az imádság elengedhetetlen föltétele annak, hogy engedelmeskedni tudjunk Isten parancsolatainak."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "özvegyasszony",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 24,17",
+            "excerpt": "Az idegent és az árvát ne csorbítsd jogában, és az özvegy ruháját ne vedd el zálogba."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "éjjel-nappal hozzá kiáltanak",
+            "title": "Sirák fia könyve",
+            "reference": "Sirák 35,17",
+            "excerpt": "A nyomorgók jajszava áthatol a felhőkön, és nem csendesül, amíg el nem éri célját."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "talál-e hitet",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2613,
+            "excerpt": "A második, „az alkalmatlankodó özvegyasszony” példázatának központjában az imádság egyik tulajdonsága áll"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "fölment a templomba",
+            "title": "A jeruzsálemi templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "A templom magaslaton állt, ezért „mentek föl” hozzá. A nyilvános imádság ideje a reggeli és a délutáni áldozathoz kapcsolódott.",
+            "picture": "masodik-templom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "az egyik farizeus volt",
+            "title": "A farizeus és a vámos",
+            "caption": "Barent Fabritius, 1661",
+            "picture": "fabritius-farizeus-vamos-reszlet"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "irgalmazz nekem",
+            "title": "Az 51. zsoltár",
+            "reference": "Zsolt 51,3",
+            "excerpt": "Könyörülj rajtam, Istenem, hiszen irgalmas és jóságos vagy"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "aki megalázza magát",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2559,
+            "excerpt": "Aki magát megalázza, az fölmagasztaltatik. Az alázat az imádság alapja."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Gyerekeket vittek hozzá",
+            "title": "Jézus megáldja a gyermekeket",
+            "caption": "Idősebb Lucas Cranach, 1537 után",
+            "picture": "cranach-gyermekek-aldasa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "odahívta őket",
+            "title": "Engedjétek hozzám a kisdedeket",
+            "caption": "Jacob Jordaens, 1615–1616 körül",
+            "picture": "jordaens-gyermekek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "mint a gyermek",
+            "title": "Krisztus megáldja a gyermekeket",
+            "caption": "Benjamin Robert Haydon, 1837",
+            "picture": "haydon-gyermekek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "igen elszomorodott",
+            "title": "A gazdag ifjú távozik",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-gazdag-ifju-tavozik"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "a tű fokán",
+            "title": "Tű",
+            "caption": "Római kori csonttű, 2–5. század",
+            "body": "Gyakran olvasni egy „Tű foka” nevű jeruzsálemi kapuról. Ilyen kapunak nincs ókori nyoma, a magyarázat a középkorban jelent meg.",
+            "picture": "romai-csonttuk"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "kigúnyolják",
+            "title": "Izajás könyve",
+            "reference": "Iz 50,6",
+            "excerpt": "Hátamat odaadtam azoknak, akik vertek, arcomat meg, akik tépáztak."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "Jerikóhoz",
+            "title": "Jerikó",
+            "caption": "Jerikó környéke a levegőből, 20. század első fele",
+            "body": "A tengerszint alatt mintegy 250 méterrel fekszik.",
+            "picture": "jeriko-ut-legifoto"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "Dávid fia",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2667,
+            "excerpt": "„Jézus Krisztus, Isten Fia, Úr, irgalmazz nekünk, bűnösöknek!”"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 40,
+            "phrase": "vezessék elé",
+            "title": "A jerikói vak meggyógyítása",
+            "caption": "Lucas van Leyden, 1531",
+            "picture": "lucas-van-leyden-jeriko-vak"
+        }
+    ],
+    "pictures": {
+        "fabritius-farizeus-vamos-reszlet": {
+            "file": "fabritius-farizeus-vamos-reszlet.jpg",
+            "title": "A farizeus és a vámos (részlet)",
+            "creator": "Barent Fabritius",
+            "date": "1661",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "A templomban az oltár előtt térdelő farizeus, az oszlop mögött a mellére tett kezű vámos.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:De_Farizee%C3%ABr_en_de_tollenaar_Rijksmuseum_SK-A-2959.jpeg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "cranach-gyermekek-aldasa": {
+            "file": "cranach-gyermekek-aldasa.jpg",
+            "title": "Krisztus megáldja a gyermekeket",
+            "creator": "Idősebb Lucas Cranach",
+            "date": "1537 után",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Krisztus karján csecsemő, körülötte anyák kisgyermekekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.Ä._-_Christ_Blessing_the_Children_-_KMS2087_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "jordaens-gyermekek": {
+            "file": "jordaens-gyermekek.jpg",
+            "title": "Engedjétek hozzám a gyermekeket",
+            "creator": "Jacob Jordaens",
+            "date": "1660-as évek",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény: magas trónon ülő Jézushoz anyák viszik kisgyermekeiket, körben nézők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Christ_blessing_little_Children._Suffer_Little_Children_to_Come_unto_me_-_KMSsp234_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "haydon-gyermekek": {
+            "file": "haydon-gyermekek.jpg",
+            "title": "Krisztus megáldja a gyermekeket",
+            "creator": "Benjamin Robert Haydon",
+            "date": "1837",
+            "holder": "Walker Art Gallery, Liverpool",
+            "alt": "Vörös köpenyes Jézus előtt anyák gyermekekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Benjamin_Robert_Haydon_-_Christ_Blessing_the_Little_Children_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tissot-gazdag-ifju-tavozik": {
+            "file": "tissot-gazdag-ifju-tavozik.jpg",
+            "title": "A gazdag ifjú szomorúan távozik",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Díszes ruhás férfi egyedül jön egy hegyi úton, mögötte a távolban Krisztus és tanítványai.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Rich_Young_Man_Went_Away_Sorrowful_(Le_jeune_homme_riche_s'en_alla_triste)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                75,
+                55
+            ]
+        },
+        "romai-csonttuk": {
+            "file": "romai-csonttuk.jpg",
+            "title": "Római csonttű",
+            "date": "2–5. század",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Hosszú csonttű három lyukkal a fokán.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bone_needle_MET_DP121106.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "lucas-van-leyden-jeriko-vak": {
+            "file": "lucas-van-leyden-jeriko-vak.jpg",
+            "title": "A jerikói vak meggyógyítása",
+            "creator": "Lucas van Leyden",
+            "date": "1531",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Fák előtt színes ruhás tömeg, középen Krisztus előtt egy vak, akit gyermek vezet.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leyden,_Lucas_van_—_Healing_of_Blind_Man_of_Jericho_(triptych)_—_Hermitage_Museum,_ГЭ-407.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

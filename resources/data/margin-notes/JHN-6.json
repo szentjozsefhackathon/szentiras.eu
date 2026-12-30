@@ -1,0 +1,364 @@
+{
+    "reference": "Jn 6",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Tibériás taván",
+            "title": "Tibériás tava",
+            "caption": "Ginoszár, 1938–1940",
+            "body": "A tó másik nevét Tibériás városáról kapta, amelyet Heródes Antipász alapított és Tiberius császárról nevezett el.",
+            "picture": "halovetes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "hogy nagy sereg ember tódul",
+            "title": "Az öt kenyér és két hal csodája",
+            "caption": "Idősebb Lucas Cranach, 1520-as évek",
+            "picture": "cranach-kenyerek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Kétszáz dénár árú kenyér",
+            "title": "Mózes a pusztában",
+            "reference": "Szám 11,22",
+            "excerpt": "Lehet annyi juhot meg marhát vágni nekik, hogy elég legyen számukra, vagy ki kell fogniuk a tengerből az összes halat, hogy annyi ideig tartson nekik?!"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "öt árpakenyere",
+            "title": "A tabgai mozaik",
+            "caption": "5. század, Galileai-tó",
+            "body": "A kenyérszaporítás temploma Tabgában, a tó partján áll. Az oltár előtti mozaik két hal között kosarat ábrázol, benne négy kenyérrel.",
+            "picture": "tabgha-mozaik"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "két hala",
+            "title": "Kenyér- és halszaporítás",
+            "caption": "Bartolomé Esteban Murillo, 1667 körül",
+            "picture": "murillo-kenyerszaporitas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "kiosztotta",
+            "title": "Elizeus próféta",
+            "reference": "2Kir 4,43",
+            "excerpt": "Adj csak az embereknek enni!"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "erőszakkal meg akarják tenni királynak",
+            "title": "Királlyá akarják tenni Jézust",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-kiralya-tennek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "bárkába szálltak",
+            "title": "Halászbárka",
+            "caption": "A Galileai-tóból, 1. század",
+            "body": "1986-ban, amikor a tó vízszintje alacsony volt, két halász találta meg az iszapban Ginoszárnál. A Kr. e. 1. és a Kr. u. 1. század közé keltezik.",
+            "source": "Izraeli Régiségügyi Hatóság",
+            "picture": "ginoszari-barka"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "Kafarnaum felé",
+            "title": "Kafarnaum",
+            "caption": "4–5. századi romok",
+            "body": "A fehér mészkő romok az ásatók szerint a 4–5. századból valók, ezt a keltezést nem minden kutató fogadja el. Alattuk egy korábbi, 1. századi zsinagóga maradványait azonosították.",
+            "picture": "kafarnaumi-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "a vízen járva",
+            "title": "A tanítványok meglátják a vízen járó Krisztust",
+            "caption": "Henry Ossawa Tanner, 1907 körül",
+            "picture": "tanner-vizen-jaras"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "mannát ettek a pusztában, amint",
+            "title": "A mannagyűjtés",
+            "caption": "Dieric Bouts, 1464–1467",
+            "reference": "Zsolt 78,24",
+            "excerpt": "égi kenyeret adott nekik.",
+            "picture": "bouts-manna"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "az igazi mennyei kenyeret",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1094,
+            "excerpt": "a manna a pusztában az Eucharisztiára, „a mennyből való igazi kenyérre” utalt (Jn 6,32)."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "az élet kenyere",
+            "title": "A manna gyűjtése",
+            "caption": "Francesco Bacchiacca, 1540–1555 között",
+            "picture": "bacchiacca-manna"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 45,
+            "phrase": "Isten tanítványai lesznek",
+            "title": "Izajás könyve",
+            "reference": "Iz 54,13",
+            "excerpt": "Fiaid mindnyájan az Úr tanítványai lesznek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 51,
+            "phrase": "mennyből alászállott élő kenyér",
+            "title": "Az utolsó vacsora",
+            "caption": "Juan de Juanes, 1562 körül",
+            "picture": "juanes-utolso-vacsora"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 53,
+            "phrase": "nem eszitek az Emberfia testét",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1384,
+            "excerpt": "Az Úr sürgető meghívással fordul felénk, hogy az Eucharisztia szentségében magunkhoz vegyük Őt"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 59,
+            "phrase": "a zsinagógában",
+            "title": "Krisztus tanít Kafarnaumban",
+            "caption": "Maurycy Gottlieb, 1878–1879",
+            "picture": "gottlieb-kafarnaum"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 60,
+            "phrase": "Kemény beszéd",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1336,
+            "excerpt": "Az Eucharisztia első bejelentése megosztotta a tanítványokat, miként a szenvedés bejelentése megbotránkoztatta őket"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 68,
+            "phrase": "kihez mennénk",
+            "title": "Jézus átadja a kulcsokat Szent Péternek",
+            "caption": "Jean-Auguste-Dominique Ingres, 1820",
+            "body": "A festmény Mt 16,19 jelenetét ábrázolja.",
+            "picture": "ingres-kulcsok"
+        }
+    ],
+    "pictures": {
+        "halovetes": {
+            "file": "halovetes.jpg",
+            "title": "Halász hálót vet Ginoszárnál",
+            "date": "1938–1940",
+            "holder": "Ginoszár kibuc archívuma, PikiWiki Israel",
+            "alt": "Fekete-fehér fénykép: sapkás halász levegőbe dobott hálója a víz fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:92959_kibbutz_ginosar_PikiWiki_Israel.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "cranach-kenyerek": {
+            "file": "cranach-kenyerek.jpg",
+            "title": "Az öt kenyér és két hal csodája",
+            "creator": "Idősebb Lucas Cranach",
+            "date": "1520-as évek",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Festmény: Jézus és a tanítványok egy gyermek kenyereit nézik, jobbra nagy tömeg ül a fűben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_miracle_of_the_five_loaves_and_two_fish_(Lucas_Cranach_d.%C3%A4.)_-_Nationalmuseum_-_34936.tif",
+            "focus": [
+                22,
+                30
+            ]
+        },
+        "tabgha-mozaik": {
+            "file": "tabgha-mozaik.jpg",
+            "title": "Mozaik a kenyérszaporítás templomában, Tabga",
+            "date": "5. század",
+            "alt": "Padlómozaik: kosár kenyerekkel, két oldalán egy-egy hal.",
+            "license": "Közkincs",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brotvermehrungskirche_BW_3-2.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "murillo-kenyerszaporitas": {
+            "file": "murillo-kenyerszaporitas.jpg",
+            "title": "Kenyér- és halszaporítás",
+            "creator": "Bartolomé Esteban Murillo",
+            "date": "1667 körül",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Krisztus egy dombon ül a kenyerekkel, egy fiú kosarat nyújt felé; a mezőn nagy tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolomé_Esteban_Murillo_-_The_Miracle_of_the_Loaves_and_the_Fishes_-_NG_2796_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "tissot-kiralya-tennek": {
+            "file": "tissot-kiralya-tennek.jpg",
+            "title": "Királlyá akarják tenni Jézust",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: emberek másznak a sziklás hegyoldalon, lent a síkság és a tó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_People_Seek_Jesus_to_Make_Him_King_(On_cherche_J%C3%A9sus_pour_le_faire_roi)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                35,
+                60
+            ]
+        },
+        "tanner-vizen-jaras": {
+            "file": "tanner-vizen-jaras.jpg",
+            "title": "A tanítványok meglátják a vízen járó Krisztust",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1907 körül",
+            "holder": "Des Moines Art Center",
+            "alt": "Festmény kék árnyalatokban: bárka a holdfényes vízen, a távolban világos alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Disciples_See_Christ_Walking_on_the_Water,_by_Henry_Ossawa_Tanner.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "ginoszari-barka": {
+            "file": "ginoszari-barka.jpg",
+            "title": "A ginoszári bárka",
+            "holder": "Jigal Alon Központ, Ginoszár",
+            "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+            "license": "CC0",
+            "attribution": "Yong Woo Park",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "kafarnaumi-zsinagoga": {
+            "file": "kafarnaumi-zsinagoga.jpg",
+            "title": "A kafarnaumi zsinagóga romjai",
+            "alt": "Fehér kőből épült romos csarnok oszlopokkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "David Shankbone",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bouts-manna": {
+            "file": "bouts-manna.jpg",
+            "title": "A mannagyűjtés",
+            "creator": "Dieric Bouts",
+            "date": "1464–1467",
+            "holder": "Szent Péter-templom, Leuven",
+            "alt": "Táblakép: díszes ruhás emberek hajolva szedik a mannát, hegyes tájban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dieric_Bouts_-_The_Gathering_of_the_Manna_-_WGA03012.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "bacchiacca-manna": {
+            "file": "bacchiacca-manna.jpg",
+            "title": "A manna gyűjtése",
+            "creator": "Francesco Bacchiacca",
+            "date": "1540–1555 között",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: tarka ruhás tömeg edényekbe gyűjti a mannát nagy fák alatt, köztük zsiráf és más állatok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Gathering_of_Manna-1540_1555-Bacchiacca.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "juanes-utolso-vacsora": {
+            "file": "juanes-utolso-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Juan de Juanes",
+            "date": "1562 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: asztal közepén ostyát felmutató Jézus, előtte kehely, körülötte az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%C3%9Altima_Cena_-_Juan_de_Juanes.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "gottlieb-kafarnaum": {
+            "file": "gottlieb-kafarnaum.jpg",
+            "title": "Krisztus tanít Kafarnaumban",
+            "creator": "Maurycy Gottlieb",
+            "date": "1878–1879",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: oszlopos zsinagógában Jézus felemelt kézzel beszél az emelvényen, körülötte férfiak és asszonyok hallgatják.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Christ_teaching_in_Capernaum_-_MP_431_-_National_Museum_in_Warsaw.jpg",
+            "focus": [
+                40,
+                35
+            ]
+        },
+        "ingres-kulcsok": {
+            "file": "ingres-kulcsok.jpg",
+            "title": "Jézus átadja a kulcsokat Szent Péternek",
+            "creator": "Jean-Auguste-Dominique Ingres",
+            "date": "1820",
+            "holder": "Musée Ingres Bourdelle, Montauban",
+            "alt": "Festmény: kék köpenyes Jézus az égre mutat, a sárga köpenyes Péter előtte térdel, mögöttük a többi apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ingres,_Jean_-_Jesus_Returning_the_Keys_to_St._Peter_-_1820.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        }
+    }
+}

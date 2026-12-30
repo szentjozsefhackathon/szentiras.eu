@@ -1,0 +1,397 @@
+{
+    "reference": "Mt 21",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "az Olajfák hegyéhez",
+            "title": "Az Olajfák hegye",
+            "caption": "Jeruzsálemtől keletre, 19. század vége",
+            "picture": "olajfak-hegye"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "a csikajával",
+            "title": "A betfagéi szamárcsikó",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-szamarcsiko"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "királyod jön hozzád",
+            "title": "Zakariás könyve",
+            "reference": "Zak 9,9",
+            "excerpt": "Nézd, közeleg királyod: igaz és győzedelmes, alázatos, szamáron jő, szamár hátán, szamárnak csikaján."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "az útra szórták",
+            "title": "Bevonulás Jeruzsálembe",
+            "caption": "Giotto, 1305 körül",
+            "picture": "giotto-bevonulas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "eléje terítették ruhájukat",
+            "title": "Jehu királlyá kiáltása",
+            "reference": "2Kir 9,13",
+            "excerpt": "Erre gyorsan vették a köntösüket, és a lábhoz tették a puszta lépcsőre."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "Áldott, aki az Úr nevében jön",
+            "title": "A 118. zsoltár",
+            "reference": "Zsolt 118,26",
+            "excerpt": "Áldott, aki az Úr nevében jön!"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "beért Jeruzsálembe",
+            "title": "Krisztus bevonulása Jeruzsálembe",
+            "caption": "Anthony van Dyck, 1617",
+            "picture": "van-dyck-bevonulas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "A pénzváltók asztalait",
+            "title": "Krisztus kiűzi a pénzváltókat a templomból",
+            "caption": "Rembrandt, 1626",
+            "picture": "rembrandt-penzvaltok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "bement a templomba",
+            "title": "A jeruzsálemi templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "A külső udvart és oszlopcsarnokait idegenek is látogathatták.",
+            "picture": "masodik-templom"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "A pénzváltók asztalait",
+            "title": "Türoszi sékel",
+            "caption": "Melkart feje egy türoszi sékelen, Kr. e. 2–1. század",
+            "body": "A templomadót ebben a nagy tisztaságú ezüstpénzben szedték, ezért kellettek a pénzváltók. Az egyik oldalán Melkart, Türosz istene, a másikon sas látható.",
+            "picture": "turoszi-sekel"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "az imádság házának",
+            "title": "Izajás könyve",
+            "reference": "Iz 56,7",
+            "excerpt": "házam minden nép számára az imádság háza lesz"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "rablók barlangjává",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 7,11",
+            "excerpt": "Hát rablók barlangjának tartjátok ezt a házat, amely az én nevemet viseli?"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "csecsemők ajkával",
+            "title": "A 8. zsoltár",
+            "reference": "Zsolt 8,3",
+            "excerpt": "a gyermekek és a kicsinyek ajka. Védőbástyát emeltél elleneid ellen, hogy elhallgattasd az ellenszegülőt és a lázadót."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "A fügefa",
+            "title": "Az elátkozott fügefa",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-atkozott-fugefa"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "látott egy fügefát",
+            "title": "Fügefa",
+            "caption": "Fügefa ága márciusban",
+            "body": "A fügefa télen lehullatja a levelét, tavasszal hajt ki újra.",
+            "picture": "fugefa-hajtas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "Miféle hatalom birtokában",
+            "title": "A főpapok megkérdezik Jézust, milyen hatalommal teszi ezt",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-milyen-hatalommal"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "szőlőt telepített",
+            "title": "Izajás könyve",
+            "reference": "Iz 5,1-2",
+            "excerpt": "A barátomnak volt egy szőlőskertje, termékeny domboldalon. Felásta földjét, a köveket kiszedte belőle, és nemes szőlőfajtákkal ültette be. A közepére tornyot épített, és sajtót is vágott benne. Aztán várta, hogy szőlőt teremjen"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "sajtót ásott",
+            "title": "Borsajtó",
+            "caption": "Sziklába vájt borsajtó, Usa, Galilea",
+            "picture": "okori-borsajto"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "őrtornyot épített",
+            "title": "Őrtorony",
+            "caption": "Kőből rakott mezei őrtorony",
+            "body": "A szőlőkben ma is állnak kőből rakott őrtornyok.",
+            "picture": "ortorony"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "nekiestek a szolgáknak",
+            "title": "A gonosz szőlőművesek (október)",
+            "caption": "Marten van Valckenborch, 1580–1590",
+            "picture": "valckenborch-gonosz-szolomuvesek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "az örökös",
+            "title": "A szőlő gazdájának fia",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-szolo-fia"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "A kő, amelyet az építők elvetettek",
+            "title": "A 118. zsoltár",
+            "reference": "Zsolt 118,22",
+            "excerpt": "A kő, amit az építők elvetettek, szegletkővé lett."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 42,
+            "phrase": "szegletkővé lett",
+            "title": "A szegletkő",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-szegletko"
+        }
+    ],
+    "pictures": {
+        "tissot-szamarcsiko": {
+            "file": "tissot-szamarcsiko.jpg",
+            "title": "A betfagéi szamárcsikó",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: két férfi szamarakkal egy kapu előtt, a gazda az ajtóban áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Foal_of_Bethpage_(L%27%C3%A2non_de_Bethphag%C3%A9)_-_James_Tissot.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "giotto-bevonulas": {
+            "file": "giotto-bevonulas.jpg",
+            "title": "Bevonulás Jeruzsálembe",
+            "creator": "Giotto",
+            "date": "1305 körül",
+            "holder": "Scrovegni-kápolna, Padova",
+            "alt": "Krisztus szamárháton a városkapu felé, az emberek köpenyüket terítik elé, ketten fára másztak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._26_Scenes_from_the_Life_of_Christ_-_10._Entry_into_Jerusalem_-_WGA09206.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "van-dyck-bevonulas": {
+            "file": "van-dyck-bevonulas.jpg",
+            "title": "Krisztus bevonulása Jeruzsálembe",
+            "creator": "Anthony van Dyck",
+            "date": "1617",
+            "holder": "Indianapolis Museum of Art",
+            "alt": "Festmény: vörös köpenyes Jézus szamáron ül, előtte egy férfi ágat terít az útra, mögötte a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Entry_of_Christ_into_Jerusalem_by_Anthony_van_Dyck.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "rembrandt-penzvaltok": {
+            "file": "rembrandt-penzvaltok.jpg",
+            "title": "Krisztus kiűzi a pénzváltókat a templomból",
+            "creator": "Rembrandt",
+            "date": "1626",
+            "holder": "Puskin Múzeum, Moszkva",
+            "alt": "Krisztus ostort emel a pénzváltók asztala fölött, a férfiak ijedten húzódnak el.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_Driving_the_Money_Changers_from_the_Temple.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "turoszi-sekel": {
+            "file": "turoszi-sekel.jpg",
+            "title": "Türoszi sékel",
+            "date": "Kr. e. 2–1. század",
+            "alt": "Ezüstérme babérkoszorús férfifejjel, pontsor szegéllyel.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Francesco Bini",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Monete_fenicie,_tyros,_Shekel_in_argento,_con_testa_laureata_del_dio_melquart,_II-I_secolo_ac.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-atkozott-fugefa": {
+            "file": "tissot-atkozott-fugefa.jpg",
+            "title": "Az elátkozott fügefa",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Krisztus fehér lepelben, kezével a homlokát árnyékolva néz a lombos fügefa felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Accursed_Fig_Tree_(Le_figuier_maudit)_-_James_Tissot.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "fugefa-hajtas": {
+            "file": "fugefa-hajtas.jpg",
+            "title": "Fügefa ága",
+            "alt": "Karéjos zöld levelek, köztük éretlen füge.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ryan Hodnett",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Common_Fig_(Fico)_(Ficus_carica)_-_Cagliari,_Italy_2024-03-26.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "tissot-milyen-hatalommal": {
+            "file": "tissot-milyen-hatalommal.jpg",
+            "title": "A főpapok megkérdezik Jézust, milyen hatalommal teszi ezt",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: Jézus felemelt ujjal beszél a korlát mögött álló papokhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Chief_Priests_Ask_Jesus_by_What_Right_Does_He_Act_in_This_Way_-_James_Tissot.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "okori-borsajto": {
+            "file": "okori-borsajto.jpg",
+            "title": "Borsajtó az ókori Usában",
+            "alt": "Sziklába vájt taposótér csatornával és gyűjtőmedencével.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "שועל",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Usha_-_wine_press.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "ortorony": {
+            "file": "ortorony.jpg",
+            "title": "Mezei őrtorony Jeruzsálem mellett",
+            "alt": "Terméskőből rakott, félig romos torony fenyők között.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Tombah",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Agricultural_watchtower_(%22Shomera%22)_near_Jerusalem,_Israel.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "valckenborch-gonosz-szolomuvesek": {
+            "file": "valckenborch-gonosz-szolomuvesek.jpg",
+            "title": "A gonosz szőlőművesek (október)",
+            "creator": "Marten van Valckenborch",
+            "date": "1580–1590",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Szüretelők egy domboldali szőlőben, jobbra földre taszított ember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marten_van_Valckenborch_-_Parable_of_the_wicked_husbandmen_(October).jpg",
+            "focus": [
+                60,
+                65
+            ]
+        },
+        "tissot-szolo-fia": {
+            "file": "tissot-szolo-fia.jpg",
+            "title": "A szőlő gazdájának fia",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: kövek közt fekvő halott, háttérben a szőlő fala és távozó férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Son_of_the_Vineyard_(Le_fils_de_la_vigne)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tissot-szegletko": {
+            "file": "tissot-szegletko.jpg",
+            "title": "A szegletkő",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "A fehér ruhás Jézus a templom falának sarkára mutat, előtte írástudók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Corner_Stone_(Le_pierre_angulaire)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

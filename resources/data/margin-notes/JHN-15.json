@@ -1,0 +1,232 @@
+{
+    "reference": "Jn 15",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "az igazi szőlőtő",
+            "title": "Krisztus, az igazi szőlőtő, ikon",
+            "caption": "Ismeretlen ikonfestő, 16. század",
+            "picture": "igazi-szoloto"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Atyám a szőlőműves",
+            "title": "Szőlőszedés",
+            "caption": "A Szentföldön, 1934–1939",
+            "picture": "fenykep-szuret"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Én vagyok",
+            "title": "A 80. zsoltár",
+            "reference": "Zsolt 80,9",
+            "excerpt": "Kihoztál Egyiptomból egy szőlőtövet, és népeket űztél el, hogy elültesd."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 1,
+            "phrase": "szőlőtő, s Atyám",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 2,21",
+            "excerpt": "Mint nemes szőlővesszőt, úgy ültettelek el, mint egészen kiváló fajtát. Hogy is lett belőled vadszőlő, vadszőlőnek fattyú hajtása?"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "nem hoz gyümölcsöt, lemetsz",
+            "title": "A szőlőben",
+            "caption": "Jean-François Millet, 1852–1853",
+            "picture": "millet-szolo"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "bő termést hoz",
+            "title": "A vörös szőlőskert",
+            "caption": "Vincent van Gogh, 1888",
+            "picture": "van-gogh-voros-szolo"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "nélkülem semmit sem tehettek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2074,
+            "excerpt": "Az itt említett termés a Krisztussal való egyesülés által megtermékenyített élet szentsége."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "mint a szőlővesszőt, ha elszárad",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 15,4",
+            "excerpt": "Nézd, a tűzre vetik, hadd égjen el."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "szeressétek egymást, amint",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1823,
+            "excerpt": "A tanítványok egymást szeretve Jézus szeretetét utánozzák, amelyet ők is kapnak."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "életét adja barátaiért",
+            "title": "A megfeszített Krisztus",
+            "caption": "Diego Velázquez, 1632 körül",
+            "picture": "velazquez-megfeszitett"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "Barátaimnak mondalak",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 33,11",
+            "excerpt": "Az Úr szemtől szemben beszélt Mózessel, ahogy az ember a barátjával beszél."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "titeket is üldözni fognak",
+            "title": "Gúnyrajz egy keresztényről",
+            "caption": "Róma, Palatinus, 200 körül",
+            "body": "A falba karcolt rajzon szamárfejű alak függ a kereszten. A görög felirat: „Alexamenosz tiszteli istenét.”",
+            "source": "Museo Palatino, Róma",
+            "picture": "alexamenosz-rajz"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "Ok nélkül gyűlöltek",
+            "title": "A 69. zsoltár",
+            "reference": "Zsolt 69,5",
+            "excerpt": "Többen vannak, mint fejemen a hajszál, akik ok nélkül gyűlölnek."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "az Igazság Lelke",
+            "title": "Pünkösd",
+            "caption": "El Greco, 1600 körül",
+            "picture": "el-greco-punkosd"
+        }
+    ],
+    "pictures": {
+        "igazi-szoloto": {
+            "file": "igazi-szoloto.jpg",
+            "title": "Krisztus, az igazi szőlőtő, ikon",
+            "creator": "Ismeretlen ikonfestő",
+            "date": "16. század",
+            "holder": "Bizánci és Keresztény Múzeum, Athén",
+            "alt": "Ikon: aranyszínű háttéren szőlőtő, közepén Jézus nyitott könyvvel, az ágakon a tizenkét apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_the_True_Vine_icon_(Athens,_16th_century).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "fenykep-szuret": {
+            "file": "fenykep-szuret.jpg",
+            "title": "Szőlőszedés",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1934–1939",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: fehér ruhás férfi áll a szőlőtőkék közt, mögötte őrtorony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gathering_grapes_in_a_vineyard_LOC_matpc.04200.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "millet-szolo": {
+            "file": "millet-szolo.jpg",
+            "title": "A szőlőben",
+            "creator": "Jean-François Millet",
+            "date": "1852–1853",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: kalapos férfi karóhoz kötözi a szőlőt a zöld tőkék között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_In_the_Vineyard_-_17.1487_-_Museum_of_Fine_Arts.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "van-gogh-voros-szolo": {
+            "file": "van-gogh-voros-szolo.jpg",
+            "title": "A vörös szőlőskert",
+            "creator": "Vincent van Gogh",
+            "date": "1888",
+            "holder": "Puskin Múzeum, Moszkva",
+            "alt": "Festmény: szüretelők hajolnak a vöröslő szőlőtőkék között, jobbra a lemenő nap fénye a vízen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Red_Vineyard_at_Arles_(1888).jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "velazquez-megfeszitett": {
+            "file": "velazquez-megfeszitett.jpg",
+            "title": "A megfeszített Krisztus",
+            "creator": "Diego Velázquez",
+            "date": "1632 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: a megfeszített Jézus sötét háttér előtt, lehajtott fejjel, fölötte a háromnyelvű felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg",
+            "focus": [
+                50,
+                6
+            ]
+        },
+        "alexamenosz-rajz": {
+            "file": "alexamenosz-rajz.jpg",
+            "title": "Az Alexamenosz-graffito",
+            "date": "200 körül",
+            "holder": "Museo Palatino, Róma",
+            "alt": "Falba karcolt rajz: keresztre feszített szamárfejű alak, mellette egy férfi, alatta görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jesus_graffito.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "el-greco-punkosd": {
+            "file": "el-greco-punkosd.jpg",
+            "title": "Pünkösd",
+            "creator": "El Greco",
+            "date": "1600 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: Mária és az apostolok fölött lángnyelvek, legfelül fényben galamb.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pentecost%C3%A9s_(El_Greco,_c._1600)_Prado.jpg",
+            "focus": [
+                50,
+                22
+            ]
+        }
+    }
+}

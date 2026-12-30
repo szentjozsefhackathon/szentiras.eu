@@ -1,0 +1,247 @@
+{
+    "reference": "Lk 12",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "két fillérért",
+            "title": "Bronzpénz",
+            "caption": "Poncius Pilátus bronzpénze, 26–36",
+            "body": "A görög szövegben két asszárion áll. Az asszárion a dénár tizenhatod részét érő római bronzpénz, az as görög neve.",
+            "picture": "pilatus-penz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "mint a verebek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 342,
+            "excerpt": "Isten minden teremtményét szereti, mindnek gondját viseli, még a verébnek is."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "a Szentlelket káromolja",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1864,
+            "excerpt": "Isten irgalmasságának nincsenek határai, de aki szándékosan megtagadja, hogy a bűnbánatban elfogadja, az visszautasítja bűnei bocsánatát"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "lebontom csűreimet",
+            "title": "Heródes raktárai",
+            "caption": "Maszada, Kr. e. 1. század",
+            "body": "Az erőd hosszú raktárfolyosóiban gabonát, bort és olajat tároltak.",
+            "source": "Josephus Flavius: A zsidó háború 7,8,4",
+            "picture": "maszada-raktar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "Pihenj, egyél",
+            "title": "Sirák fia könyve",
+            "reference": "Sirák 11,19",
+            "excerpt": "amely napon mondja, „végre nyugalmam van, mostantól már csak javaimat élvezem”, nem tudja, még mennyi ideje van hátra"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "Esztelen",
+            "title": "A gazdag ember",
+            "caption": "Rembrandt, 1627",
+            "picture": "rembrandt-gazdag-bolond"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "a hollókról",
+            "title": "Holló",
+            "caption": "Corvus corax",
+            "picture": "hollo"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "Isten táplálja őket",
+            "title": "A 147. zsoltár",
+            "reference": "Zsolt 147,9",
+            "excerpt": "Ellátja táplálékkal az állatokat, a rikácsoló hollófiakat."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "a liliomokról",
+            "title": "Koronás szellőrózsa",
+            "caption": "Tavasszal virágzik Galileában",
+            "body": "A görög szó nem biztos, hogy a mai liliomot jelöli. Sokan a szellőrózsára gondolnak.",
+            "picture": "szellorozsa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "Salamon dicsősége",
+            "title": "Sába királynője Salamonnál",
+            "reference": "1Kir 10,7",
+            "excerpt": "bölcsességed és gazdagságod fölülmúlja a hírt, ami eljutott hozzám."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "te kisded nyáj",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 764,
+            "excerpt": "Ennek az országnak a csírája és kezdete azok „kisded nyája” (Lk 12,32), akiket Jézus maga köré gyűjt, s akiknek Ő a pásztora."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "égjen a lámpásotok",
+            "title": "Mécsesek",
+            "caption": "Hellenisztikus és római kori mécsesek",
+            "picture": "antik-mecsesek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "felövezve",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 12,11",
+            "excerpt": "Így fogyasszátok: a derekatok felövezve, saru a lábatokon, bot a kezetekben."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "urukra várnak",
+            "title": "A tíz szűz",
+            "caption": "A rossanói evangéliumoskönyv, 6. század",
+            "body": "A menyegzőről érkező vőlegényt váró szüzek példabeszéde Máténál olvasható (Mt 25,1–13).",
+            "picture": "rossano-tiz-szuz"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 37,
+            "phrase": "megy, hogy kiszolgálja",
+            "title": "János evangéliuma",
+            "reference": "Jn 13,5",
+            "excerpt": "Aztán vizet öntött egy mosdótálba, majd hozzáfogott, hogy sorra megmossa, s a derekára kötött kendővel megtörölje tanítványainak a lábát."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "jön a tolvaj",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2849,
+            "excerpt": "„Íme, én úgy jövök el, mint a tolvaj. Boldog, aki virraszt.” (Jel 16,15)"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 49,
+            "phrase": "tüzet dobjak",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 696,
+            "excerpt": "A Szentlélek „lángnyelvek alakjában” száll a tanítványokra pünkösd reggelén, és tölti el őket."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 53,
+            "phrase": "Meghasonlik az apa a fiával",
+            "title": "Mikeás könyve",
+            "reference": "Mik 7,6",
+            "excerpt": "Mert a fiú szidalmazza az apját, a lány anyja ellen támad, az új asszony meg anyósa ellen"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 59,
+            "phrase": "az utolsó fillért",
+            "title": "Lepton",
+            "caption": "Alexandrosz Jannaiosz bronzpénze, Kr. e. 1. század",
+            "body": "A görög szövegben itt a lepton áll, a legkisebb bronzpénz.",
+            "picture": "lepton"
+        }
+    ],
+    "pictures": {
+        "pilatus-penz": {
+            "file": "pilatus-penz.jpg",
+            "title": "Poncius Pilátus bronzpénze",
+            "date": "26–36",
+            "alt": "Bronzérme spirális végű pálcával (lituus), körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Pontius_Pilate_Jerusalem_mint_26_36_AD.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "maszada-raktar": {
+            "file": "maszada-raktar.jpg",
+            "title": "Maszada raktárai",
+            "alt": "Kőfalú folyosók sora az erőd tetején, háttérben a Holt-tenger.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Zairon",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Masada_Massada_Lagerhallen_03.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "rembrandt-gazdag-bolond": {
+            "file": "rembrandt-gazdag-bolond.jpg",
+            "title": "A gazdag ember példázata",
+            "creator": "Rembrandt",
+            "date": "1627",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: gyertyafénynél idős, szemüveges férfi pénzérmét vizsgál könyvek és iratok halmai között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Parable_of_the_Rich_Fool.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "hollo": {
+            "file": "hollo.jpg",
+            "title": "Holló",
+            "alt": "Fekete holló egy fatörzsön.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Corvus_corax_(FWS).jpg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "lepton": {
+            "file": "lepton.jpg",
+            "title": "Alexandrosz Jannaiosz bronzpénze",
+            "date": "Kr. e. 1. század",
+            "holder": "Bibliothèque nationale de France, Párizs",
+            "alt": "Kis bronzérme: két bőségszaru, közöttük gránátalma.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Monnaie_-_Prutah,_bronze,_J%C3%A9rusalem,_Jud%C3%A9e,_Alexandre_Jann%C3%A9e_-_btv1b8498458m_(2_of_2).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

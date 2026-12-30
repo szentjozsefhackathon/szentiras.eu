@@ -1,0 +1,287 @@
+{
+    "reference": "Mk 5",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a gadaraiak vidékére",
+            "title": "Kurszi",
+            "caption": "Bizánci bazilika, 5–6. század",
+            "body": "A tó keleti partján álló kolostortemplomot a hagyomány ehhez az eseményhez köti. A pontos hely vitatott: a kéziratokban gadarai, gerazai és gergezai is olvasható.",
+            "picture": "kursi-bazilika"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "megszállott ember",
+            "title": "A gerazai megszállott",
+            "caption": "Reichenau, Szent György-templom, 10. század",
+            "body": "A falkép egy nyolcképes sorozat része Jézus csodáiról.",
+            "picture": "reichenau-geraza"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 3,
+            "phrase": "A sírboltokban lakott",
+            "title": "Izajás könyve",
+            "reference": "Iz 65,4",
+            "excerpt": "a sírboltokban tanyázik; zugokban éjszakázik; disznóhúst eszik"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "Légiónak hívnak",
+            "title": "A tizedik légió bélyege",
+            "caption": "LEG X F bélyegző egy téglán, 1–2. század",
+            "body": "Egy légióban mintegy ötezer katona szolgált. A Jeruzsálemet elfoglaló tizedik légió egyik jelvénye a vadkan volt.",
+            "picture": "fretensis-belyeg"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "egy nagy sertéskonda",
+            "title": "Mózes törvénye",
+            "reference": "Lev 11,7",
+            "excerpt": "Tartsátok tisztátalannak a sertést, mert bár hasított körme, villás patája van, de nem kérődzik."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "a tóba rohant",
+            "title": "A tóba rohanó sertések",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-sertesek-a-toban"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "Dekapoliszban",
+            "title": "Hipposz",
+            "caption": "Hipposz (Szuszita) hegye a tó fölött",
+            "body": "A Dekapolisz, a „tíz város” egyike, romjai a tó keleti partja fölötti hegytetőn vannak.",
+            "picture": "hipposz-hegy"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "vérfolyásban szenvedett",
+            "title": "A tisztasági törvény",
+            "reference": "Lev 15,25",
+            "excerpt": "Ha egy nőnek a szabályos időn kívül több napon át vérfolyása van, vagy a havivérzése hosszabbá válik, akkor az ilyen vérfolyás tartama alatt éppúgy tisztátalan"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "megérintette a ruháját",
+            "title": "A vérfolyásos asszony",
+            "caption": "Egbert-kódex, 980–993",
+            "source": "Stadtbibliothek, Trier",
+            "picture": "egbert-kodex-verfolyasos"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "a ruháját érintem",
+            "title": "Ruhabojt",
+            "caption": "Rojt a ruha szegélyén",
+            "picture": "ruhabojt"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 34,
+            "phrase": "hited meggyógyított",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2616,
+            "excerpt": "Jézus mindig válaszol az imádságra, mely hittel fordul hozzá"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "sok siratót",
+            "title": "Siratóasszonyok és fuvolások",
+            "reference": "Jer 9,16",
+            "excerpt": "Hívassátok a siratóasszonyokat, hadd jöjjenek",
+            "body": "A Misna szerint a legszegényebb ember is legalább két fuvolást és egy siratóasszonyt fogadott a felesége temetésére.",
+            "source": "Misna, Ketubbót 4,4"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "nem halt meg, csak alszik",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 994,
+            "excerpt": "Ennek már most jelét és zálogát adja azzal, hogy néhány halottnak visszaadja az életet"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 40,
+            "phrase": "ahol a kislány feküdt",
+            "title": "Jairus lánya",
+            "caption": "Gyárfás Jenő rajza, 1880 körül",
+            "source": "Magyar Nemzeti Galéria",
+            "picture": "gyarfas-jairus-lanya"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "Megfogta a kislány kezét",
+            "title": "Jairus lányának feltámasztása",
+            "caption": "Edwin Long, 1889",
+            "picture": "long-jairus-lanya"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "Talita kum",
+            "title": "Péter és Tabita",
+            "reference": "ApCsel 9,40",
+            "excerpt": "Aztán a halotthoz fordult és felszólította: „Tabita, kelj fel!”"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 42,
+            "phrase": "A kislány fölkelt",
+            "title": "Elizeus és a halott fiú",
+            "reference": "2Kir 4,35",
+            "excerpt": "Végül tüsszentett a fiú, és kinyitotta a szemét."
+        }
+    ],
+    "pictures": {
+        "kursi-bazilika": {
+            "file": "kursi-bazilika.jpg",
+            "title": "A kurszi templom",
+            "alt": "Sötét bazaltból rakott boltív, mögötte száraz hegyoldal.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Adam Jones from Kelowna, BC, Canada",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Byzantine_Arch_with_Golan_Hills_at_Rear_-_Kursi_National_Park_-_Galilee_-_(5710819104).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "reichenau-geraza": {
+            "file": "reichenau-geraza.jpg",
+            "title": "A gerazai megszállott",
+            "date": "10. század",
+            "holder": "Szent György-templom, Reichenau-Oberzell",
+            "alt": "Falkép: balra Krisztus, jobbra disznókon ülő démonok rohannak a tóba, fölöttük város.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Reichenau_Oberzell_Fresko1.jpeg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fretensis-belyeg": {
+            "file": "fretensis-belyeg.jpg",
+            "title": "A tizedik légió téglabélyege",
+            "date": "1–2. század",
+            "alt": "Négyzetes tégla, közepén keretbe foglalt latin betűk: LEG X F.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brick_Stamp-Impressions_of_the_Legio_X_Fretensis-g6.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-sertesek-a-toban": {
+            "file": "tissot-sertesek-a-toban.jpg",
+            "title": "A tóba rohanó sertések",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Meredek hegyoldalon sertések rohannak a tó felé, elöl Krisztus előtt egy férfi térdel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Swine_Driven_into_the_Sea_(Les_porcs_précipités_dans_la_mer)_-_James_Tissot.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "hipposz-hegy": {
+            "file": "hipposz-hegy.jpg",
+            "title": "Hipposz hegye",
+            "alt": "Lapos tetejű hegy a romokkal, mögötte párás tó, elöl száraz domboldal.",
+            "license": "CC BY-SA 2.5",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+            "attribution": "Abraham ofm",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hippos_od_strony_Golanu.JPG",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "egbert-kodex-verfolyasos": {
+            "file": "egbert-kodex-verfolyasos.jpg",
+            "title": "A vérfolyásos asszony meggyógyítása",
+            "creator": "Reichenaui festő",
+            "date": "980–993",
+            "holder": "Stadtbibliothek, Trier",
+            "alt": "Krisztus hátrafordul a lábánál kuporgó asszonyhoz, aki a ruhája szegélyét fogja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:CodexEgberti-Fol024v-HealingOfABleedingWomen.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "ruhabojt": {
+            "file": "ruhabojt.jpg",
+            "title": "Mai cicit",
+            "alt": "Fehér, csomózott zsinór egy ruha sarkán.",
+            "license": "Közkincs",
+            "attribution": "DRosenbach",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tzitzis_Shot.JPG",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "gyarfas-jairus-lanya": {
+            "file": "gyarfas-jairus-lanya.jpg",
+            "title": "Jairus lányának feltámasztása",
+            "creator": "Gyárfás Jenő",
+            "date": "1880 körül",
+            "holder": "Magyar Nemzeti Galéria, Budapest",
+            "alt": "Rajz: Krisztus az ágyban fekvő lány felé nyújtja kezét, körülöttük a szülők és a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gyárfás,_Jenő_-_The_Ressurrection_of_the_Daughter_of_Jairus_(ca_1880).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "long-jairus-lanya": {
+            "file": "long-jairus-lanya.jpg",
+            "title": "Jairus lányának feltámasztása",
+            "creator": "Edwin Long",
+            "date": "1889",
+            "holder": "Victoria Art Gallery, Bath",
+            "alt": "Sötét szobában Krisztus a fekvő kislány fölé hajol, és megfogja a kezét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Edwin_Long_(1829-1891)_-_The_Raising_of_Jairus'_Daughter_-_BATVG_,_P_,_1900.6_-_Victoria_Art_Gallery.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

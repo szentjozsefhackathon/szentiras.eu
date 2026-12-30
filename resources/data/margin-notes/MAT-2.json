@@ -1,0 +1,262 @@
+{
+    "reference": "Mt 2",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Betlehemben",
+            "title": "Betlehem",
+            "caption": "Betlehem, 1898",
+            "body": "Jeruzsálemtől légvonalban mintegy 8 km-re délre fekszik. Dávid király szülővárosa volt (1Sám 16,1).",
+            "picture": "betlehem-1898"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "bölcsek jöttek",
+            "title": "A bölcsek",
+            "caption": "Severa sírfelirata, 3. század (öntvény)",
+            "body": "Az evangélium görög szava a magosz. A perzsa papokat hívták így, később a csillagok keleti tudósait is.",
+            "picture": "severa-sirfelirat"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Láttuk csillagát",
+            "title": "Csillagfigyelők",
+            "caption": "Babiloni ékírásos tábla, Kr. e. 164",
+            "body": "A babiloni csillagászok táblákon jegyezték fel az égi jelenségeket. Ez a tábla a Halley-üstökös megjelenését rögzíti.",
+            "picture": "babiloni-tabla"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "napkeleten",
+            "title": "A számok könyve",
+            "reference": "Szám 24,17",
+            "excerpt": "Csillag tűnik fel Jákob (törzséből), jogar sarjad Izraelből."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "Heródes király",
+            "title": "Nagy Heródes",
+            "caption": "Heródes bronzpénze, Kr. e. 40–37 körül",
+            "body": "Júdea királya volt Róma jóváhagyásával, Kr. e. 37-től 4-ig. Három fiát is kivégeztette.",
+            "source": "Josephus Flavius: A zsidók története 16–17",
+            "picture": "herodes-penz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Júda földje",
+            "title": "Mikeás könyve",
+            "reference": "Mik 5,1",
+            "excerpt": "mégis belőled születik majd nekem, aki uralkodni fog Izrael felett."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "magához hívatta a bölcseket",
+            "title": "A bölcsek Heródes házában",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-bolcsek-herodesnel"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "vezette őket",
+            "title": "A bölcsek útja",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-bolcsek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "Leborultak",
+            "title": "A királyok imádása",
+            "caption": "Bartolomé Esteban Murillo, 1655–1660",
+            "picture": "murillo-kiralyok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "tömjént",
+            "title": "Tömjén",
+            "caption": "A Boswellia-fák gyantája",
+            "body": "Arábia déli részéről és Kelet-Afrikából hozták, füstölőnek használták.",
+            "picture": "tomjen"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "aranyat",
+            "title": "Izajás könyve",
+            "reference": "Iz 60,6",
+            "excerpt": "Mind Sábából jönnek; aranyat és tömjént hoznak és az Úr dicsőségét zengik."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "elmenekült Egyiptomba",
+            "title": "Menekülés Egyiptomba",
+            "caption": "Adam Elsheimer, 1609",
+            "picture": "elsheimer-menekules"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "még akkor éjszaka",
+            "title": "Egyiptom",
+            "caption": "Fiú képmása, Fajjúm, 2. század",
+            "body": "Kr. e. 30 óta római tartomány volt, Heródes hatalma nem terjedt ki rá. Alexandriában nagy zsidó közösség élt.",
+            "picture": "fajjumi-fiu"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "Egyiptomból hívtam",
+            "title": "Ozeás könyve",
+            "reference": "Oz 11,1",
+            "excerpt": "Gyermek volt még Izrael, amikor megszerettem, Egyiptomból hívtam meg a fiamat."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "minden fiúgyermeket megöletett",
+            "title": "A betlehemi gyermekgyilkosság (részlet)",
+            "caption": "Idősebb Pieter Bruegel, 1565–1567",
+            "body": "Bruegel a jelenetet egy havas németalföldi faluba helyezte. A megölt gyermekeket később átfestették: batyuk, állatok és élelem került a helyükre.",
+            "picture": "bruegel-gyermekgyilkossag"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "a környékén",
+            "title": "Heródion",
+            "caption": "Heródes palotaerődje Betlehem közelében",
+            "body": "Betlehemtől mintegy 5 km-re délkeletre áll. Josephus Flavius szerint ide temették Heródest. A gyermekek megöléséről az 1. századi források közül csak Máté evangéliuma ír.",
+            "source": "A zsidók története 17,8,3",
+            "picture": "herodion"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "nem akar vigasztalódni",
+            "title": "Jelenet a betlehemi gyermekgyilkosságból",
+            "caption": "Léon Cogniet, 1824",
+            "picture": "cogniet-anya"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "Ráchel siratja fiait",
+            "title": "Ráhel sírja",
+            "caption": "Betlehem mellett, 1900–1910 között",
+            "reference": "Ter 35,19",
+            "excerpt": "Ráchel meghalt, és az Efráta, azaz Betlehem felé vezető út mellett temették el.",
+            "picture": "rahel-sirja"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 20,
+            "phrase": "meghaltak, akik",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 4,19",
+            "excerpt": "Menj, térj vissza Egyiptomba, mert már meghaltak, akik életedre törtek."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "Izrael földjére ment",
+            "title": "Visszatérés Egyiptomból",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-visszateres-egyiptombol"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "Archelausz",
+            "title": "Arkhelaosz pénze",
+            "caption": "Heródes Arkhelaosz bronzpénze, Kr. e. 4 – Kr. u. 6",
+            "body": "Augustus nem adott neki királyi címet, csak az ethnarkhoszét, és Kr. u. 6-ban száműzte.",
+            "source": "Josephus Flavius: A zsidók története 17,11–13",
+            "picture": "arkhelaosz-penz"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "Názáret városában",
+            "title": "Názáret",
+            "caption": "Mária kútja, 1890 körül",
+            "body": "Zsidó falu volt Galileában. Az Ószövetség nem említi.",
+            "picture": "maria-kutja"
+        }
+    ],
+    "pictures": {
+        "tissot-bolcsek-herodesnel": {
+            "file": "tissot-bolcsek-herodesnel.jpg",
+            "title": "A bölcsek Heródes házában",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: kendős férfiak ülnek Heródes körül, előttük kis asztal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Magi_in_the_House_of_Herod_(Les_rois_mages_chez_H%C3%A9rode)_-_James_Tissot.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "tissot-visszateres-egyiptombol": {
+            "file": "tissot-visszateres-egyiptombol.jpg",
+            "title": "Visszatérés Egyiptomból",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: köves úton Mária és József gyalogol, köztük a gyermek szamáron ül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Return_from_Egypt_(Retour_d%27%C3%89gypte)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                42,
+                45
+            ]
+        },
+        "arkhelaosz-penz": {
+            "file": "arkhelaosz-penz.jpg",
+            "title": "Heródes Arkhelaosz bronzpénze",
+            "date": "Kr. e. 4 – Kr. u. 6",
+            "alt": "Érme két oldala: bőségszaruk, illetve evezős hajó, görög betűkkel.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "CNG",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Herod_Archelaus.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

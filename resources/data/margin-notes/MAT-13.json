@@ -1,0 +1,369 @@
+{
+    "reference": "Mt 13",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "beszállt egy bárkába",
+            "title": "Krisztus a bárkából tanít, részlet",
+            "caption": "Idősebb Jan Brueghel, 1606",
+            "picture": "brueghel-predikacio-a-barkabol"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "egy bárkába",
+            "title": "Halászbárka",
+            "caption": "A Galileai-tóból, 1. század",
+            "body": "1986-ban, amikor a tó vízszintje alacsony volt, két halász találta meg az iszapban Ginoszárnál. A Kr. e. 1. és a Kr. u. 1. század közé keltezik.",
+            "source": "Izraeli Régiségügyi Hatóság",
+            "picture": "ginoszari-barka"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "kiment a magvető vetni",
+            "title": "A magvető",
+            "caption": "Vincent van Gogh, 1888",
+            "picture": "van-gogh-magveto"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "szúrós bogáncsok",
+            "title": "Máriatövis",
+            "caption": "A máriatövis levelei",
+            "body": "A Galilea szántóföldjein ma is gyakori tövises növény. Hogy a görög szó pontosan melyik növényt jelöli, nem tudjuk.",
+            "picture": "mariatovis"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "százszorosat",
+            "title": "A teremtés könyve",
+            "reference": "Ter 26,12",
+            "excerpt": "Izsák vetett a földön, és abban az esztendőben százszorosan aratott, mivel Isten megáldotta."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "a mennyek országának titkait",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 546,
+            "excerpt": "A példabeszédek szinte tükröt tartanak az ember elé, melyben fölismerheti: sziklás talajként vagy jó földként fogadja-e be az igét?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Hallván hallotok",
+            "title": "Izajás könyve",
+            "reference": "Iz 6,9",
+            "excerpt": "Hallván halljatok, de ne értsetek, látván lássatok, de ne fogjátok föl."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "az országról szóló tanítást",
+            "title": "A magvető példabeszéde (szeptember)",
+            "caption": "Marten van Valckenborch, 1580–1590",
+            "picture": "valckenborch-magveto"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "jött az ellensége",
+            "title": "Példabeszéd a búzáról és a konkolyról",
+            "caption": "Abraham Bloemaert, 1624",
+            "picture": "bloemaert-konkoly"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "konkolyt szórt",
+            "title": "Konkoly (szédítő vadóc)",
+            "caption": "Lolium temulentum",
+            "body": "A konkoly a kalászosodásig nagyon hasonlít a búzára. A lisztbe kerülve mérgező. A legtöbben ezzel a fajjal azonosítják a példabeszéd növényét.",
+            "picture": "konkoly"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "a konkoly is felütötte a fejét",
+            "title": "Az ellenség, aki vet",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-ellenseg-vet"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "mustármaghoz",
+            "title": "Fekete mustár",
+            "caption": "Brassica nigra",
+            "body": "A magja 1–3 milliméteres, a növény kedvező helyen két méternél is magasabbra nőhet. A legtöbben ezzel a fajjal azonosítják a példabeszéd növényét.",
+            "picture": "fekete-mustar"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "fészket raknak ágai között",
+            "title": "Ezekiel cédrusa",
+            "reference": "Ez 17,23",
+            "excerpt": "pompás cédrussá fejlődik. Mindenféle madár alatta lakik, és mindenfajta szárnyas ágai árnyékában pihen meg."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 33,
+            "phrase": "egész megkelt",
+            "title": "Ábrahám vendégei",
+            "reference": "Ter 18,6",
+            "excerpt": "Végy gyorsan három adag lisztet, keleszd meg, és süss lepényt."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 35,
+            "phrase": "Példabeszédre nyitom ajkam",
+            "title": "A 78. zsoltár",
+            "reference": "Zsolt 78,2",
+            "excerpt": "Példabeszédre nyitom meg ajkam, ősidők titkait hirdetem nektek"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 43,
+            "phrase": "ragyogni fognak",
+            "title": "Dániel könyve",
+            "reference": "Dán 12,3",
+            "excerpt": "Akkor az érteni tudók ragyogni fognak, mint a fénylő égbolt, s akik igazságra tanítottak sokakat, tündökölnek örökkön-örökké, miként a csillagok."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "elrejtett kincshez",
+            "title": "Példabeszéd az elrejtett kincsről",
+            "caption": "Rembrandt vagy Gerard Dou, 1630 körül",
+            "picture": "rembrandt-elrejtett-kincs"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 44,
+            "phrase": "eladta mindenét",
+            "title": "A példabeszédek könyve",
+            "reference": "Péld 2,4-5",
+            "excerpt": "ha mint ezüst után, úgy kutatsz utána, és mint a kincsnek, úgy keresed nyomát, akkor érted meg az Úrnak félelmét"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 47,
+            "phrase": "a tengerbe vetett hálóhoz",
+            "title": "A csodálatos halfogás",
+            "caption": "Raffaello, 1515–1516",
+            "picture": "raffaello-halfogas"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 54,
+            "phrase": "Visszament városába",
+            "title": "Názáret",
+            "caption": "Mária kútja, 1890 körül",
+            "body": "Az Ószövetség nem említi. Egy Caesareában talált, késő ókori zsinagógai felirat az egyik papi osztály lakóhelyeként sorolja fel.",
+            "picture": "maria-kutja"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 55,
+            "phrase": "az ácsnak a fia",
+            "title": "Krisztus szülei házában (Az ácsműhely)",
+            "caption": "John Everett Millais, 1849–1850",
+            "body": "Márk magát Jézust nevezi ácsnak (Mk 6,3).",
+            "picture": "millais-acsmuhely"
+        }
+    ],
+    "pictures": {
+        "brueghel-predikacio-a-barkabol": {
+            "file": "brueghel-predikacio-a-barkabol.jpg",
+            "title": "Krisztus a bárkából tanít, részlet",
+            "creator": "Idősebb Jan Brueghel",
+            "date": "1606",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Tóparton nagy, színes tömeg, a vízen bárkák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Preaching_from_the_Boat_(Jan_Bruegel_d.ä.)_-_Nationalmuseum_-_19013.tif",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "ginoszari-barka": {
+            "file": "ginoszari-barka.jpg",
+            "title": "A ginoszári bárka",
+            "holder": "Jigal Alon Központ, Ginoszár",
+            "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+            "license": "CC0",
+            "attribution": "Yong Woo Park",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "van-gogh-magveto": {
+            "file": "van-gogh-magveto.jpg",
+            "title": "A magvető",
+            "creator": "Vincent van Gogh",
+            "date": "1888",
+            "holder": "Kröller-Müller Museum, Otterlo",
+            "alt": "Festmény: nagy sárga nap előtt szántóföldön lépkedő, magot szóró férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Sower_-_painting_by_Van_Gogh.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "mariatovis": {
+            "file": "mariatovis.jpg",
+            "title": "Máriatövis",
+            "alt": "Tüskés szélű, fehéren erezett zöld levelek fű között.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20190525Silybum_marianum1.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "valckenborch-magveto": {
+            "file": "valckenborch-magveto.jpg",
+            "title": "A magvető példabeszéde (szeptember)",
+            "creator": "Marten van Valckenborch",
+            "date": "1580–1590",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Tóparton bárkából tanító Krisztus, elöl magot szóró paraszt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marten_van_Valckenborch_-_Parable_of_the_sower_(September).jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "bloemaert-konkoly": {
+            "file": "bloemaert-konkoly.jpg",
+            "title": "Példabeszéd a búzáról és a konkolyról",
+            "creator": "Abraham Bloemaert",
+            "date": "1624",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: galambdúcos tanya mellett alvó parasztok, a háttérben az ellenség konkolyt vet a szántóföldre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abraham_Bloemaert_-_Parable_of_the_Wheat_and_the_Tares_-_Walters_372505.jpg",
+            "focus": [
+                35,
+                20
+            ]
+        },
+        "tissot-ellenseg-vet": {
+            "file": "tissot-ellenseg-vet.jpg",
+            "title": "Az ellenség, aki vet",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: lehajolva futó férfi magot szór a szántóföldre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Enemy_Who_Sows_(L%27Ennemi_qui_s%C3%A8me)_-_James_Tissot.jpg",
+            "focus": [
+                62,
+                68
+            ]
+        },
+        "konkoly": {
+            "file": "konkoly.jpg",
+            "title": "Konkoly (szédítő vadóc)",
+            "creator": "H. Zell",
+            "date": "2009",
+            "alt": "Fénykép: zöld fűféle kalásza közelről.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "H. Zell",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lolium_temulentum_002.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "fekete-mustar": {
+            "file": "fekete-mustar.jpg",
+            "title": "Fekete mustár",
+            "alt": "Sárga virágú növény, fűszerű szárakkal és levelekkel.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Rudolphous",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brassica_nigra_(Zwarte_mosterd)_-_Noordwijk,_South_Holland,_NL.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "rembrandt-elrejtett-kincs": {
+            "file": "rembrandt-elrejtett-kincs.jpg",
+            "title": "Példabeszéd az elrejtett kincsről",
+            "creator": "Rembrandt vagy Gerard Dou",
+            "date": "1630 körül",
+            "holder": "Szépművészeti Múzeum, Budapest",
+            "alt": "Festmény: ásóját tartó férfi térdel arany- és ezüsttárgyak mellett.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Yelkrokoyade",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Parable_of_the_hidden_treasure_Rembrandt_-_Gerard_Dou.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "raffaello-halfogas": {
+            "file": "raffaello-halfogas.jpg",
+            "title": "A csodálatos halfogás",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: két csónakban halászok hálót húznak, Péter a bal szélen ülő Jézus előtt térdel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Miraculous_Draft_of_Fishes_-_Google_Art_Project.jpg",
+            "focus": [
+                8,
+                60
+            ]
+        },
+        "millais-acsmuhely": {
+            "file": "millais-acsmuhely.jpg",
+            "title": "Krisztus szülei házában (Az ácsműhely)",
+            "creator": "John Everett Millais",
+            "date": "1849–1850",
+            "holder": "Tate, London",
+            "alt": "Festmény: ácsműhelyben a gyermek Jézust anyja öleli, körülöttük József és mások a munkapadnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Christ_in_the_House_of_His_Parents_(%60The_Carpenter%27s_Shop%27)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

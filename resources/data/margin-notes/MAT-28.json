@@ -1,0 +1,256 @@
+{
+    "reference": "Mt 28",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "elment, hogy megnézze a sírt",
+            "title": "A szent asszonyok Krisztus sírjánál",
+            "caption": "Annibale Carracci, 1590-es évek",
+            "picture": "carracci-szent-asszonyok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "megnézze a sírt",
+            "title": "A Szent Sír",
+            "caption": "Szent Sír-bazilika, Jeruzsálem",
+            "body": "A sírkápolnát 2016-ban felnyitották. A sziklapadot fedő márványlap alatti habarcs 345 körülről való.",
+            "picture": "szent-sir-kapolna"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "mint a villám",
+            "title": "Dániel könyve",
+            "reference": "Dán 10,6",
+            "excerpt": "Teste ragyogott, mint a drágakő, arca, mint a villám, szeme, mint a lobogó tűz, karja és lába, mint a csiszolt érc felülete, szavának hangja meg, mint a tömeg zúgása."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Feltámadt, ahogy előre megmondta",
+            "title": "A feltámadás",
+            "caption": "Albrecht Dürer, 1510",
+            "picture": "durer-feltamadas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "Feltámadt",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 652,
+            "excerpt": "Krisztus föltámadása az Ószövetség és maga Jézus földi életében adott ígéreteinek beteljesedése."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "átkarolták a lábát",
+            "title": "Jézus megjelenik a szent asszonyoknak",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-asszonyoknak-megjelenik"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "ellopták",
+            "title": "Rendelet a sírokról",
+            "caption": "A názáreti felirat, görög nyelvű márványtábla",
+            "body": "A felirat megtiltja a sírok megbolygatását. Kapcsolata Jézus sírjával kétséges: a márvány egy 2020-as vizsgálat szerint Kósz szigetéről való.",
+            "source": "Francia Nemzeti Könyvtár, Párizs",
+            "picture": "nazareti-felirat"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "arra a hegyre",
+            "title": "Galilea",
+            "caption": "Az Arbel-hegy a Genezáreti-tó mellett",
+            "picture": "arbel"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "A tizenegy tanítvány",
+            "title": "Megjelenés a galileai hegyen",
+            "caption": "Duccio di Buoninsegna, 1308–1311",
+            "picture": "duccio-galileai-hegy"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "minden hatalmat",
+            "title": "Dániel könyve",
+            "reference": "Dán 7,14",
+            "excerpt": "Hatalmat, méltóságot és királyságot adott neki. Minden népnek, nemzetnek és nyelvnek neki kellett szolgálnia. Hatalma örök hatalom volt, amely nem enyészik el soha, és királysága nem megy veszendőbe."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "tegyétek tanítványommá",
+            "title": "Krisztus mennybemenetele",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-mennybemenetel"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "mind a népeket",
+            "title": "A teremtés könyve",
+            "reference": "Ter 12,3",
+            "excerpt": "Általad nyer áldást a föld minden nemzetsége."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "az Atya és a Fiú és a Szentlélek nevére",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 234,
+            "excerpt": "A Szentháromság misztériuma a keresztény hit és élet központi misztériuma."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "veletek vagyok mindennap",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 3,12",
+            "excerpt": "Veled leszek"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 20,
+            "phrase": "a világ végéig",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 80,
+            "excerpt": "aki megígérte, hogy övéivel marad „minden nap a világ végéig” (Mt 28,20)."
+        }
+    ],
+    "pictures": {
+        "carracci-szent-asszonyok": {
+            "file": "carracci-szent-asszonyok.jpg",
+            "title": "A szent asszonyok Krisztus sírjánál",
+            "creator": "Annibale Carracci",
+            "date": "1590-es évek",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: három asszony áll a nyitott sírnál, amelynek szélén fehér ruhás angyal ül, és a sírba mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_Holy_Women_at_Christ%27_s_Tomb_-_WGA4454.jpg",
+            "focus": [
+                65,
+                30
+            ]
+        },
+        "szent-sir-kapolna": {
+            "file": "szent-sir-kapolna.jpg",
+            "title": "A Szent Sír belseje",
+            "alt": "Márványlappal fedett sírpad, fölötte virágok, gyertyák és ikon.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "adriatikus en:commons:talk",
+            "source_url": "https://commons.wikimedia.org/wiki/File:5267-20080122-jerusalem-tomb-of-jesus.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "durer-feltamadas": {
+            "file": "durer-feltamadas.jpg",
+            "title": "A feltámadás",
+            "creator": "Albrecht Dürer",
+            "date": "1510",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: Krisztus zászlóval a sír fölött, körülötte alvó katonák.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Resurrection,_1510,_NGA_6743.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "tissot-asszonyoknak-megjelenik": {
+            "file": "tissot-asszonyoknak-megjelenik.jpg",
+            "title": "Jézus megjelenik a szent asszonyoknak",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: olajfák közt fehér ruhás Jézus, szemben vele három asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Appears_to_the_Holy_Women_(Apparition_de_J%C3%A9sus_aux_saintes_femmes)_-_James_Tissot.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "nazareti-felirat": {
+            "file": "nazareti-felirat.jpg",
+            "title": "A názáreti felirat",
+            "date": "1. század",
+            "holder": "Francia Nemzeti Könyvtár, Párizs",
+            "alt": "Márványtábla sűrű görög felirattal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nazareth_Inscription.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "arbel": {
+            "file": "arbel.jpg",
+            "title": "Az Arbel-hegy",
+            "creator": "Tijs B.",
+            "date": "2011",
+            "alt": "Fénykép: zöld völgy két meredek sziklafal között.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "TijsB",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arbel_and_Lake_Galileo_(5890444547).jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "duccio-galileai-hegy": {
+            "file": "duccio-galileai-hegy.jpg",
+            "title": "Megjelenés a galileai hegyen",
+            "creator": "Duccio di Buoninsegna",
+            "date": "1308–1311",
+            "holder": "Museo dell'Opera del Duomo, Siena",
+            "alt": "Táblakép: Jézus egy sziklán áll, vele szemben az apostolok csoportja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_016.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "tissot-mennybemenetel": {
+            "file": "tissot-mennybemenetel.jpg",
+            "title": "Krisztus mennybemenetele",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Fénysugarak közt a magasba emelkedő Jézus, alatta a hegyen fölfelé néző tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Ascension_(L%27Ascension)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                0
+            ]
+        }
+    }
+}

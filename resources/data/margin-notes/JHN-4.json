@@ -1,0 +1,307 @@
+{
+    "reference": "Jn 4",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "Szamárián",
+            "title": "Szamária",
+            "caption": "Az ókori Szamária romjai",
+            "body": "A tartomány Galilea és Júdea között feküdt. Josephus Flavius szerint a galileaiak ezen át szoktak az ünnepekre Jeruzsálembe menni.",
+            "source": "A zsidók története 20,6,1",
+            "picture": "szamaria"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "Jákob fiának, Józsefnek",
+            "title": "Józsue könyve",
+            "reference": "Józs 24,32",
+            "excerpt": "József csontjait, amelyeket Izrael fiai magukkal hoztak Egyiptomból, Szichemben temették el, azon a telken, amelyet Jákob Szichem apjának, Hámornak a fiaitól vett"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Jákob kútja",
+            "title": "Jákob kútja",
+            "caption": "Nablusz",
+            "body": "Nablusz mellett, egy ortodox templom altemplomában van. Mélységét 1935-ben 41 méternek mérték, más mérések kisebbek.",
+            "picture": "jakob-kutja"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "Egy szamáriai asszony",
+            "title": "A szamariai asszony a kútnál",
+            "caption": "Annibale Carracci, 1595 körül",
+            "picture": "carracci-szamariai"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "asszony odament vizet meríteni",
+            "title": "Krisztus és a szamariai asszony a kútnál",
+            "caption": "Angelika Kauffmann, 1796",
+            "picture": "kauffmann-szamariai"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Adj innom",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2560,
+            "excerpt": "Jézus szomjazik, kérése a ránk vágyódó Isten mélységeiből jön. Az imádság, akár tudjuk, akár nem, Isten szomjúságának és a mi Isten utáni szomjúságunknak a találkozása."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "élő vizet adott volna",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 2,13",
+            "excerpt": "elhagytak, engem, az élő vizek forrását"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "örök életre szökellő vízforrás",
+            "title": "Izajás könyve",
+            "reference": "Iz 12,3",
+            "excerpt": "Örömmel meríttek majd vizet az üdvösség forrásaiból."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "ezen a hegyen imádták",
+            "title": "Romok a Garizim-hegy tetején",
+            "caption": "Harry Fenn metszete, 1881–1884",
+            "body": "A hegyen szamaritánus templom állt. Hürkánosz János júdeai fejedelem romboltatta le a Kr. e. 2. század végén.",
+            "reference": "MTörv 11,29",
+            "excerpt": "az áldást Gerizim hegyén helyezd el",
+            "picture": "garizim"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "az üdvösség a zsidóktól ered",
+            "title": "A szamaritánusok",
+            "caption": "Szamaritánus főpap, 20. század első fele",
+            "body": "Kis közösségük ma is él, és a húsvétot a Gerizim hegyén ünnepli.",
+            "picture": "fenykep-szamaritanus-fopap"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "lélekben és igazságban imádják",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1179,
+            "excerpt": "Az Újszövetség „lélekben és igazságban” (Jn 4,24) folyó kultusza nincs egyetlen helyhez kötve."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "Az asszony otthagyta a korsóját",
+            "title": "A szamariai asszony a kútnál",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-szamariai"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "megértek az aratásra",
+            "title": "Aratók",
+            "caption": "Idősebb Pieter Bruegel, 1565",
+            "picture": "bruegel-aratok"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "együtt örüljön, aki vet",
+            "title": "Ámosz könyve",
+            "reference": "Ám 9,13",
+            "excerpt": "együtt jár a szántóvető és az arató"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "a galileai Kánába",
+            "title": "A kánai forrás",
+            "caption": "David Roberts, 1839",
+            "body": "A hagyomány a 8. századtól Kafr Kannát tartja Kánának, a régészek közül többen a Názárettől északra fekvő Khirbet Kánát.",
+            "picture": "roberts-kana-forras"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 47,
+            "phrase": "gyógyítsa meg a fiát",
+            "title": "A királyi tisztviselő fiának meggyógyítása",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-tisztviselo-fia"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 50,
+            "phrase": "él a fiad",
+            "title": "Illés és az özvegy fia",
+            "reference": "1Kir 17,23",
+            "excerpt": "Akkor Illés fogta a fiút, levitte a fenti szobából a házba, átadta anyjának, és azt mondta: „Nézd, él a fiad!”"
+        }
+    ],
+    "pictures": {
+        "jakob-kutja": {
+            "file": "jakob-kutja.jpg",
+            "title": "Jákob kútja",
+            "creator": "Jeremiah K. Garrett",
+            "date": "2013",
+            "alt": "Fénykép: kőkáva vödörrel egy boltíves altemplomban.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Jeremiah K Garrett",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob%27s_Well_in_2013.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "szamaria": {
+            "file": "szamaria.jpg",
+            "title": "Az ókori Szamária romjai",
+            "alt": "Faragott kövekből rakott kerek torony alapja.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ovedc",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2016_WLM_-_OVEDC_-_Shomron_capital_of_the_Kingdom_of_Israel_042.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "carracci-szamariai": {
+            "file": "carracci-szamariai.jpg",
+            "title": "A szamariai asszony a kútnál",
+            "creator": "Annibale Carracci",
+            "date": "1595 körül",
+            "holder": "Pinacoteca di Brera, Milánó",
+            "alt": "Festmény: a kút mellett ülő Jézus egy vödörre támaszkodó, sárga köpenyes asszonnyal beszél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_The_Samaritan_Woman_at_the_Well_-_WGA4446.jpg",
+            "focus": [
+                75,
+                35
+            ]
+        },
+        "kauffmann-szamariai": {
+            "file": "kauffmann-szamariai.jpg",
+            "title": "Krisztus és a szamariai asszony a kútnál",
+            "creator": "Angelika Kauffmann",
+            "date": "1796",
+            "holder": "Neue Pinakothek, München",
+            "alt": "Festmény: Jézus felemelt ujjal beszél a kútra támaszkodó asszonyhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Angelika_Kauffmann_-_Christus_und_die_Samariterin_am_Brunnen_-1796.jpeg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "garizim": {
+            "file": "garizim.jpg",
+            "title": "Romok a Garizim-hegy tetején",
+            "creator": "Harry Fenn",
+            "date": "1881–1884",
+            "alt": "Metszet: kupolás épület a hegytetőn, elöl juhnyáj és pásztor, a távolban havas hegycsúcs.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Harry_Fenn._Ruins_on_the_summit_of_Mount_Gerizim,_on_the_site_of_the_Samaritan_temple._1881-1884.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "fenykep-szamaritanus-fopap": {
+            "file": "fenykep-szamaritanus-fopap.jpg",
+            "title": "Szamaritánus főpap",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: idős, turbános, szakállas férfi mellképe.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Samaritan_high_priest_(bust)._LOC_matpc.05393.jpg",
+            "focus": [
+                40,
+                40
+            ]
+        },
+        "tissot-szamariai": {
+            "file": "tissot-szamariai.jpg",
+            "title": "A szamariai asszony a kútnál",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: Jézus a kútnál ül, mögötte korsóval az asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Woman_of_Samaria_at_the_Well_(La_Samaritaine_%C3%A0_la_fontaine)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "bruegel-aratok": {
+            "file": "bruegel-aratok.jpg",
+            "title": "Aratók",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1565",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: sárga búzatábla, egyesek kaszálnak, mások a körtefa alatt esznek és pihennek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "tissot-tisztviselo-fia": {
+            "file": "tissot-tisztviselo-fia.jpg",
+            "title": "A királyi tisztviselő fiának meggyógyítása",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: díszes ruhás tisztviselő áll szemben a felemelt ujjú Jézussal, piaci környezetben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Healing_of_the_Officer%27s_Son_(La_gu%C3%A9rison_du_fils_de_l%27officier)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "roberts-kana-forras": {
+            "file": "roberts-kana-forras.jpg",
+            "title": "A kánai forrás",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: emberek ülnek és állnak egy faragott kövekből épült forrásnál.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Fountain_at_Cana_-_1927.121_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        }
+    }
+}

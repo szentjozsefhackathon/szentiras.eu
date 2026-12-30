@@ -1,0 +1,246 @@
+{
+    "reference": "Lk 16",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "egy intézője",
+            "title": "A hűtlen intéző",
+            "caption": "Marinus van Reymerswaele követője, 16. század",
+            "picture": "reymerswaele-intezo"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "Adj számot",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 952,
+            "excerpt": "A keresztény az Úr javainak intézője."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "Száz korsó olajjal",
+            "title": "Olajsajtoló",
+            "caption": "Ókori olajsajtó",
+            "body": "A görög szövegben száz bat áll. Egy bat 20–40 liter közötti űrmérték volt, a pontos nagysága vitatott.",
+            "picture": "olajsajto"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "írj nyolcvanat",
+            "title": "A hűtlen intéző példabeszéde",
+            "caption": "Észak-német festő, 1560 körül",
+            "picture": "hutlen-saffar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "a mammonnak",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2424,
+            "excerpt": "A pénz rendetlen vágya szüntelenül megtermi káros gyümölcseit."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "egyetlen vessző",
+            "title": "Izajás könyve",
+            "caption": "Qumráni tekercs, Kr. e. 2. század",
+            "body": "A görög szó „szarvacskát” jelent, a betűk apró vonásaira utal.",
+            "picture": "izajas-53"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "Bíborban",
+            "title": "Bíborcsiga",
+            "caption": "A bíborfesték alapanyaga",
+            "body": "A bíbort tengeri csigák váladékából nyerték. Idősebb Plinius a türosziakét tartotta a legjobb ázsiai bíbornak.",
+            "source": "A természet históriája 9,60",
+            "picture": "biborcsiga"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "nagy lakomát rendezett",
+            "title": "Ámosz könyve",
+            "reference": "Ám 6,4",
+            "excerpt": "Elefántcsont ágyban alusznak, fekvőhelyeiken henyélnek, lakmároznak a nyáj bárányaiból és a csorda ökreiből."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "a kapuja előtt",
+            "title": "Lázár a gazdag ember kapujában",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-lazar-ajto"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "Örült volna",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2463,
+            "excerpt": "Miként lehetséges az, hogy a kenyeret és az otthont nélkülöző emberek sokaságában nem ismerjük föl a Lázárról szóló példabeszéd éhező koldusát?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "nyalogatták a sebeit",
+            "title": "A gazdag ember és a szegény Lázár",
+            "caption": "Hendrick ter Brugghen, 1625",
+            "picture": "ter-brugghen-lazar"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "Ábrahám kebelére",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 633,
+            "excerpt": "„Az igazak lelkét, akik Ábrahám kebelén vártak az Üdvözítőt , a pokolraszálló Úr Krisztus kiszabadította”."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "a pokolban",
+            "title": "A gazdag ember a pokolban",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-gazdag-pokol"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 25,
+            "phrase": "emlékezzél csak vissza",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1021,
+            "excerpt": "minden egyes ember a halála után közvetlenül megkapja cselekedeteinek és hitének jutalmát."
+        }
+    ],
+    "pictures": {
+        "reymerswaele-intezo": {
+            "file": "reymerswaele-intezo.jpg",
+            "title": "A hűtlen intéző példabeszéde",
+            "creator": "Marinus van Reymerswaele követője",
+            "date": "16. század",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Vörös köpenyes ifjú és prémes ruhájú, szakállas férfi iratokkal teli asztalnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marinus_Claeszoon_van_Reymerswaele_-_Parable_of_the_shrewd_manager_(Luke_16-1-13)_-_M.Ob.593_MNW_-_National_Museum_in_Warsaw.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "olajsajto": {
+            "file": "olajsajto.jpg",
+            "title": "Olajsajtoló Kafarnaumban",
+            "alt": "Kerek bazaltmedence malomkővel, mellette kőoszlop.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "David Shankbone",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum_roman_olive_press_by_David_Shankbone.jpg",
+            "focus": [
+                30,
+                60
+            ]
+        },
+        "hutlen-saffar": {
+            "file": "hutlen-saffar.jpg",
+            "title": "A hűtlen intéző példabeszéde",
+            "creator": "Észak-német festő",
+            "date": "1560 körül",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Három díszes ruhájú férfi egy palota lépcsője előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:16th-century_unknown_painters_-_Parable_of_the_Unfaithful_Servant_-_WGA23794.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "izajas-53": {
+            "file": "izajas-53.jpg",
+            "title": "A Nagy Izajás-tekercs részlete (Iz 52–53)",
+            "date": "Kr. e. 2. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Megbarnult pergamen sűrű héber kézírással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "biborcsiga": {
+            "file": "biborcsiga.jpg",
+            "title": "Tüskés bíborcsiga (Bolinus brandaris)",
+            "alt": "Sárgás, tüskés csigaház vörös moszatok között.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Holger Krisp",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brandhorn_Bolinus_brandaris.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-lazar-ajto": {
+            "file": "tissot-lazar-ajto.jpg",
+            "title": "Lázár a gazdag ember kapujában",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Kőlépcső tövében ülő rongyos koldus, körülötte kutyák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Poor_Lazarus_at_the_Rich_Man%27s_Door_(Le_pauvre_Lazare_%C3%A0_la_porte_du_riche)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "ter-brugghen-lazar": {
+            "file": "ter-brugghen-lazar.jpg",
+            "title": "A gazdag és a szegény Lázár",
+            "creator": "Hendrick ter Brugghen",
+            "date": "1625",
+            "holder": "Centraal Museum, Utrecht",
+            "alt": "Festmény: félmeztelen koldus ül a földön, sebeit kutyák nyalják, mögötte lakomázó asztaltársaság.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hendrick_ter_Brugghen_-_The_Rich_Man_and_the_Poor_Lazarus_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "tissot-gazdag-pokol": {
+            "file": "tissot-gazdag-pokol.jpg",
+            "title": "A gazdag ember a pokolban",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "A mélyből fölfelé nyújtózó alak, fölötte Ábrahám hatalmas képe Lázárral.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Bad_Rich_Man_in_Hell_(Le_mauvais_riche_dans_l%27Enfer)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                20
+            ]
+        }
+    }
+}

@@ -1,0 +1,210 @@
+{
+    "reference": "Mt 20",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "munkásokat fogadjon szőlejébe",
+            "title": "Példabeszéd a szőlőmunkásokról",
+            "caption": "Rembrandt, 1637",
+            "picture": "rembrandt-szolomunkasok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "kora reggel",
+            "title": "Szőlőszedés",
+            "caption": "A Szentföldön, 1934–1939",
+            "picture": "fenykep-szuret"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "napi egy dénárban",
+            "title": "Dénár",
+            "caption": "Tiberius császár ezüstpénze",
+            "body": "Tóbit könyvében a kísérő napi egy drachma bért kap (Tób 5,15). A drachma értéke a dénáréhoz állt közel.",
+            "picture": "denar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "ácsorognak ott tétlenül a piacon",
+            "title": "A szőlőmunkások példabeszéde (részlet)",
+            "caption": "Ifjabb David Teniers, 1650-es évek",
+            "picture": "teniers-szolomunkasok-reszlet"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "add ki bérüket",
+            "title": "A leviták könyve",
+            "reference": "Lev 19,13",
+            "excerpt": "a munkás bére ne maradjon nálad másnap reggelig"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "Jeruzsálembe készült fölmenni",
+            "title": "Jeruzsálem az Olajfák hegyéről",
+            "caption": "Frederic Edwin Church, 1870",
+            "body": "Church 1868-ban járt Jeruzsálemben. A kép a várost az Olajfák hegye felől mutatja.",
+            "picture": "church-jeruzsalem"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "harmadnap feltámad",
+            "title": "Ozeás könyve",
+            "reference": "Oz 6,2",
+            "excerpt": "Két nap múlva életet ad, harmadnapra feltámaszt, hogy színe előtt éljünk."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "azt a kelyhet",
+            "title": "Izajás könyve",
+            "reference": "Iz 51,17",
+            "excerpt": "Te, aki megittad az Úr kezéből haragja poharát, a mámorító kelyhet fenékig ürítetted."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "Kelyhemet ugyan kiisszátok",
+            "title": "Az apostolok cselekedetei",
+            "reference": "ApCsel 12,1-2",
+            "excerpt": "Ebben az időben Heródes király elfogatta az egyház néhány tagját, hogy ártson nekik. János testvérét, Jakabot karddal kivégeztette."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "váltságul sokakért",
+            "title": "Izajás könyve",
+            "reference": "Iz 53,10-11",
+            "excerpt": "Ha odaadja életét engesztelő áldozatul: látni fogja utódait, hosszúra nyúlik élete, és teljesül általa az Úr akarata."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "ő szolgáljon másoknak",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 605,
+            "excerpt": "Krisztus kivétel nélkül minden emberért halt meg"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "elhagyták Jerikót",
+            "title": "Jerikó a levegőből, a régi jeruzsálemi út közelében",
+            "caption": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem, 20. század első fele",
+            "body": "A tengerszint alatt mintegy 250 méterrel fekszik.",
+            "picture": "jeriko-ut-legifoto"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "két vak ült",
+            "title": "A két jerikói vak",
+            "caption": "James Tissot, 1886–1894",
+            "body": "Márk és Lukács egy vakról ír, Márk a nevét is közli: Bartimeus (Mk 10,46; Lk 18,35).",
+            "picture": "tissot-jerikoi-vakok"
+        }
+    ],
+    "pictures": {
+        "rembrandt-szolomunkasok": {
+            "file": "rembrandt-szolomunkasok.jpg",
+            "title": "Példabeszéd a szőlőmunkásokról",
+            "creator": "Rembrandt",
+            "date": "1637",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: sötét, magas teremben az ablak fényénél a gazda az asztalnál ül, előtte a bérüket kérő munkások.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Parable_of_the_Laborers_in_the_Vineyard.jpg",
+            "focus": [
+                28,
+                50
+            ]
+        },
+        "fenykep-szuret": {
+            "file": "fenykep-szuret.jpg",
+            "title": "Szőlőszedés",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1934–1939",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: fehér ruhás férfi áll a szőlőtőkék közt, mögötte őrtorony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gathering_grapes_in_a_vineyard_LOC_matpc.04200.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "teniers-szolomunkasok-reszlet": {
+            "file": "teniers-szolomunkasok-reszlet.jpg",
+            "title": "A szőlőmunkások példabeszéde (részlet)",
+            "creator": "Ifjabb David Teniers",
+            "date": "1650-es évek",
+            "alt": "Festmény: ásójára támaszkodó munkás áll az ülő gazda és kísérői előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Teniers_-_Parable_of_the_Laborers_in_the_Vineyard_2018_NYR_15654_0042_055937.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "church-jeruzsalem": {
+            "file": "church-jeruzsalem.jpg",
+            "title": "Jeruzsálem az Olajfák hegyéről",
+            "creator": "Frederic Edwin Church",
+            "date": "1870",
+            "holder": "Nelson-Atkins Museum of Art, Kansas City",
+            "alt": "Festmény: olajfák alatt pihenő tevés vándorok, a völgyön túl a fallal kerített Jeruzsálem.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Jerusalem_from_the_Mount_of_Olives_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-jerikoi-vakok": {
+            "file": "tissot-jerikoi-vakok.jpg",
+            "title": "A két jerikói vak",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: két férfi egy sziklán állva karját emelve kiált a kapun át érkező tömeg felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Two_Blind_Men_at_Jericho_(Les_deux_aveugles_%C3%A0_Jericho)_-_James_Tissot.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        }
+    }
+}

@@ -1,0 +1,308 @@
+{
+    "reference": "Jn 21",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Tibériás tavánál",
+            "title": "A Péter elsősége-templom",
+            "caption": "Tabga, Genezáreti-tó",
+            "body": "A tabgai partra teszi a hagyomány a jelenetet. A mai ferences templom 1933-ban épült, benne a szikla neve Mensa Christi, Krisztus asztala.",
+            "picture": "primatus-templom"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "bárkába szálltak",
+            "title": "Halászbárka",
+            "caption": "A Galileai-tóból, 1. század",
+            "body": "1986-ban, amikor a tó vízszintje alacsony volt, két halász találta meg az iszapban Ginoszárnál. A Kr. e. 1. és a Kr. u. 1. század közé keltezik.",
+            "source": "Izraeli Régiségügyi Hatóság",
+            "picture": "ginoszari-barka"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "Jézus ott állt a parton",
+            "title": "Megjelenés a Tibériás-tavon",
+            "caption": "Duccio di Buoninsegna, 1308–1311",
+            "picture": "duccio-tiberias"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Kivetették a hálót",
+            "title": "A csodálatos halfogás",
+            "caption": "Konrad Witz, 1444",
+            "body": "A háttérben a Genfi-tó partja látható: a táj azonosítható, valós helyszín.",
+            "picture": "witz-halfogas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "beugrott a vízbe",
+            "title": "Péter a vízbe ugrik",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-peter-vizbe-ugrik"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Az Úr az",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 448,
+            "excerpt": "Majd a szeretettel és a ragaszkodással gazdagodik, mely a keresztény hagyománynak lesz sajátja: „Az Úr az!” (Jn 21,7)."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "rajta halat, mellette meg kenyeret",
+            "title": "A tabgai mozaik",
+            "caption": "5. század, Galileai-tó",
+            "body": "A kenyérszaporítás temploma Tabgában, a tó partján áll. Az oltár előtti mozaik két hal között kosarat ábrázol, benne négy kenyérrel.",
+            "picture": "tabgha-mozaik"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "izzó parazsat",
+            "title": "Krisztus megjelenik a Tibériás-tó partján",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-parton"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "nem szakadt el a háló",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 47,10",
+            "excerpt": "Olyan tömérdek és sokfajta hala lesz, mint a Nagy Tengernek."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Legeltesd bárányaimat",
+            "title": "Krisztus megbízza Pétert",
+            "caption": "Raffaello, 1515–1516",
+            "picture": "raffaello-megbizas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "Legeltesd juhaimat",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 881,
+            "excerpt": "Neki adta az Egyház kulcsait; őt az egész nyáj pásztorává tette."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "Péter elszomorodott",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 34,15",
+            "excerpt": "Magam terelgetem majd juhaimat"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "kiterjeszted karod",
+            "title": "Szent Péter keresztre feszítése",
+            "caption": "Caravaggio, 1600",
+            "picture": "caravaggio-peter-keresztrefeszitese"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "az a tanítvány, akit Jézus kedvelt",
+            "title": "János evangélista",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-janos-evangelista"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "megírta ezeket",
+            "title": "Szent János evangélista Patmosz szigetén",
+            "caption": "Tiziano és műhelye, 1553–1555 körül",
+            "picture": "tiziano-janos-patmosz"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "annyi könyvet",
+            "title": "Az evangélium vége",
+            "caption": "Papirusz 66, 200 körül",
+            "body": "Ez a kézirat a 21. fejezetet is tartalmazza, így az a legrégebbi tanúk szerint is az evangélium része.",
+            "picture": "papirusz-66"
+        }
+    ],
+    "pictures": {
+        "primatus-templom": {
+            "file": "primatus-templom.jpg",
+            "title": "A Péter elsősége-templom",
+            "creator": "Berthold Werner",
+            "date": "2008",
+            "alt": "Fénykép: kis templom belseje, az oltár előtt nagy szikla.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Primatskapelle_BW_2.JPG",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "ginoszari-barka": {
+            "file": "ginoszari-barka.jpg",
+            "title": "A ginoszári bárka",
+            "holder": "Jigal Alon Központ, Ginoszár",
+            "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+            "license": "CC0",
+            "attribution": "Yong Woo Park",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "witz-halfogas": {
+            "file": "witz-halfogas.jpg",
+            "title": "A csodálatos halfogás",
+            "creator": "Konrad Witz",
+            "date": "1444",
+            "holder": "Musée d’Art et d’Histoire, Genf",
+            "alt": "Piros köpenyes Krisztus a tó partján, a bárkában apostolok hálót húznak, háttérben hegyek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Konrad_Witz_-_Fischzug_Petri.jpeg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "duccio-tiberias": {
+            "file": "duccio-tiberias.jpg",
+            "title": "Megjelenés a Tibériás-tavon",
+            "creator": "Duccio di Buoninsegna",
+            "date": "1308–1311",
+            "holder": "Museo dell'Opera del Duomo, Siena",
+            "alt": "Táblakép: Jézus a parton, Péter a vízen lépked felé, a többiek hálót húznak a bárkába.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_015.jpg",
+            "focus": [
+                35,
+                45
+            ]
+        },
+        "tissot-peter-vizbe-ugrik": {
+            "file": "tissot-peter-vizbe-ugrik.jpg",
+            "title": "Péter a vízbe ugrik",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: félmeztelen férfi áll a bárka orrán, mellette két halász.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Saint_Peter_Alerted_by_Saint_John_to_the_Presence_of_the_Lord_Casts_Himself_into_the_Water_-_James_Tissot.jpg",
+            "focus": [
+                65,
+                45
+            ]
+        },
+        "tabgha-mozaik": {
+            "file": "tabgha-mozaik.jpg",
+            "title": "Mozaik a kenyérszaporítás templomában, Tabga",
+            "date": "5. század",
+            "alt": "Padlómozaik: kosár kenyerekkel, két oldalán egy-egy hal.",
+            "license": "Közkincs",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brotvermehrungskirche_BW_3-2.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-parton": {
+            "file": "tissot-parton.jpg",
+            "title": "Krisztus megjelenik a Tibériás-tó partján",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: fehér ruhás Jézus a parton, füstölő tűz mellett int a tavon lévő bárka felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Christ_Appears_on_the_Shore_of_Lake_Tiberias_(Apparition_du_Christ_sur_les_bords_du_lac_de_Tib%C3%A9riade)_-_James_Tissot.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "raffaello-megbizas": {
+            "file": "raffaello-megbizas.jpg",
+            "title": "Krisztus megbízza Pétert",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: a feltámadt Jézus a juhnyájra mutat, a kulcsot tartó Péter előtte térdel, mögötte az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:V%26A_-_Raphael,_Christ%27s_Charge_to_Peter_(1515).jpg",
+            "focus": [
+                18,
+                45
+            ]
+        },
+        "caravaggio-peter-keresztrefeszitese": {
+            "file": "caravaggio-peter-keresztrefeszitese.jpg",
+            "title": "Szent Péter keresztre feszítése",
+            "creator": "Caravaggio",
+            "date": "1600",
+            "holder": "Santa Maria del Popolo, Róma",
+            "alt": "Festmény: három férfi emeli a keresztet, amelyre az idős Pétert fejjel lefelé szegezték.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Crucifixion_of_Saint_Peter-Caravaggio_(c.1600).jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "tissot-janos-evangelista": {
+            "file": "tissot-janos-evangelista.jpg",
+            "title": "János evangélista",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: felfelé tekintő, karját széttáró fiatal férfi fehér ruhában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Saint_John_the_Evangelist_(Saint_Jean_l%27%C3%89vangeliste)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                14
+            ]
+        },
+        "tiziano-janos-patmosz": {
+            "file": "tiziano-janos-patmosz.jpg",
+            "title": "Szent János evangélista Patmosz szigetén",
+            "creator": "Tiziano és műhelye",
+            "date": "1553–1555 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: égi fény felé kitárt karral hátradőlő szakállas férfi, mellette sas.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_and_Workshop,_Saint_John_the_Evangelist_on_Patmos,_c._1553-1555,_NGA_43725.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        }
+    }
+}

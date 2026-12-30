@@ -1,0 +1,242 @@
+{
+    "reference": "Mt 6",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "alamizsnát adsz",
+            "title": "Villanovai Szent Tamás alamizsnát oszt",
+            "caption": "Bartolomé Esteban Murillo, 1670 körül",
+            "picture": "murillo-villanueva"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "alamizsnád titokban marad",
+            "title": "Tóbit könyve",
+            "reference": "Tób 12,8",
+            "excerpt": "Többet ér a böjt imádsággal meg az alamizsna igazságossággal párosulva, mint a nagy vagyon, ha jogtalansággal jár együtt. Jobb alamizsnát adni, mint aranyat gyűjteni."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "zárd be az ajtót",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2655,
+            "excerpt": "Még akkor is, ha az imádság a „rejtekben” történik (Mt 6,6), az Egyház imádsága és közösség a legszentebb Szentháromsággal."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "Ti így imádkozzatok",
+            "title": "A Miatyánk (Le Pater Noster)",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-miatyank"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "aki a mennyekben vagy",
+            "title": "A Miatyánk-templom",
+            "caption": "Olajfák hegye, Jeruzsálem",
+            "body": "Falain több mint száz nyelven olvasható a Miatyánk. Mellette egy 4. századi bazilika romjai vannak, amelyet Nagy Konstantin építtetett.",
+            "picture": "miatyank-templom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "jöjjön el az országod",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2818,
+            "excerpt": "Az Úr imájában elsősorban Isten országának végső, Krisztus visszatérésével történő eljöveteléről van szó."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "Mindennapi kenyerünket",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 16,4",
+            "excerpt": "Nézd, én kenyeret hullatok nektek az égből. A nép menjen ki, és gyűjtsön magának egy napra valót belőle."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "add meg nekünk ma",
+            "title": "Kenyér az 1. századból",
+            "caption": "Elszenesedett kenyér, Kr. u. 79",
+            "body": "A Vezúv kitörésekor elszenesedett kerek kenyér, nyolc cikkre osztva.",
+            "picture": "pompeji-kenyer"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "bocsásd meg a vétkeinket",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2845,
+            "excerpt": "E lényegileg isteni megbocsátásnak nincs sem határa, sem mértéke."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "szabadíts meg a gonosztól",
+            "title": "Imádkozó kezek",
+            "caption": "Albrecht Dürer, 1508",
+            "body": "A kék papírra készült ecsetrajz a frankfurti Heller-oltár egyik apostolalakjához készült tanulmány.",
+            "picture": "durer-kezek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "komorrá változtatják arcukat",
+            "title": "Izajás könyve",
+            "reference": "Iz 58,5",
+            "excerpt": "Lehajtjátok fejeteket, mint a káka, és zsákot meg hamut teríttek magatok alá: ezt nevezitek ti böjtnek, olyan napnak, amely tetszik az Úrnak?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "Ahol a kincsed",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 368,
+            "excerpt": "a szívet is hangsúlyozza, biblikus értelemben a „benső mélységét” (Jer 31,33-ban „in visceribus”), ahol a személy elkötelezi magát Isten mellett, vagy ellene dönt."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "A test világa a szem",
+            "title": "Mécsesek",
+            "caption": "Hellenisztikus és római kori mécsesek",
+            "body": "Az ókorban az otthonokat olajjal töltött agyagmécsesek világították meg.",
+            "picture": "antik-mecsesek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "az ég madarait",
+            "title": "Az ég madarai",
+            "caption": "Holló (Corvus corax)",
+            "body": "Lukácsnál ugyanez a mondás a hollókról szól (Lk 12,24).",
+            "picture": "hollo"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "mennyei Atyátok táplálja őket",
+            "title": "A 147. zsoltár",
+            "reference": "Zsolt 147,9",
+            "excerpt": "Ellátja táplálékkal az állatokat, a rikácsoló hollófiakat."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "a mezők liliomait",
+            "title": "Koronás szellőrózsa",
+            "caption": "Tavasszal virágzik Galileában",
+            "body": "A görög szó nem biztos, hogy a mai liliomot jelöli. Sokan a szellőrózsára gondolnak.",
+            "picture": "szellorozsa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "még Salamon sem",
+            "title": "Sába királynőjének látogatása Salamon királynál",
+            "caption": "Edward Poynter, 1890",
+            "picture": "poynter-saba"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "az Isten országát",
+            "title": "Salamon kérése",
+            "reference": "1Kir 3,11-13",
+            "excerpt": "lásd, megadom neked, amit kértél. Bölcs és értő szívet adok neked"
+        }
+    ],
+    "pictures": {
+        "murillo-villanueva": {
+            "file": "murillo-villanueva.jpg",
+            "title": "Villanovai Szent Tamás alamizsnát oszt",
+            "creator": "Bartolomé Esteban Murillo",
+            "date": "1670 körül",
+            "holder": "Wallace Collection, London",
+            "alt": "Festmény: fekete ruhás szerzetes pénzt ad rongyos koldusoknak és egy kisgyermekes anyának.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Murillo_(1617-1682)_-_The_Charity_of_Saint_Thomas_of_Villanueva_-_P97_-_The_Wallace_Collection.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "miatyank-templom": {
+            "file": "miatyank-templom.jpg",
+            "title": "A Miatyánk-templom kerengője",
+            "alt": "Oszlopos kerengő pálmafával, balra harangtorony.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Magrietha Knight",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Pater_Noster_by_Madelien_Knight.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "pompeji-kenyer": {
+            "file": "pompeji-kenyer.jpg",
+            "title": "Kenyér Pompejiből",
+            "creator": "Beatrice",
+            "date": "Kr. u. 79",
+            "alt": "Fénykép: kerek, elszenesedett kenyér nyolc cikkre osztva.",
+            "license": "CC BY-SA 2.0 it",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/it/",
+            "attribution": "User:Beatrice",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pompei_pane.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "hollo": {
+            "file": "hollo.jpg",
+            "title": "Holló",
+            "alt": "Fekete holló egy fatörzsön.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Corvus_corax_(FWS).jpg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "poynter-saba": {
+            "file": "poynter-saba.jpg",
+            "title": "Sába királynőjének látogatása Salamon királynál",
+            "creator": "Edward Poynter",
+            "date": "1890",
+            "holder": "Art Gallery of New South Wales, Sydney",
+            "alt": "Festmény: vörös oszlopos trónteremben Sába királynője felmegy az oroszlánokkal díszített lépcsőn Salamonhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Edward_John_Poynter_-_The_visit_of_the_Queen_of_Sheba_to_King_Solomon_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        }
+    }
+}

@@ -1,0 +1,470 @@
+{
+    "reference": "Jn 19",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "megostoroztatta",
+            "title": "Krisztus ostorozása",
+            "caption": "Caravaggio, 1607",
+            "picture": "caravaggio-ostorozas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "töviskoszorút fontak",
+            "title": "A töviskoszorúzás",
+            "caption": "Anthony van Dyck, 1618–1620",
+            "picture": "van-dyck-toviskoszoru"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Íme, az ember",
+            "title": "Ecce homo",
+            "caption": "Antonio Ciseri, 19. század második fele",
+            "picture": "ciseri-ecce-homo"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "a köves udvaron",
+            "title": "Köves udvar",
+            "caption": "Kövezet az Ecce Homo-zárda alatt, 2. század",
+            "body": "A görög szöveg szava lithosztrótosz, kővel kirakott tér. Az Ecce Homo-zárda alatti kövezetet sokáig ennek tartották, de a 2. századból, Hadrianus korából való. A legtöbben ma Heródes palotájához teszik a helyét.",
+            "picture": "lithosztrotosz"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "a bírói széket",
+            "title": "Krisztus Pilátus előtt",
+            "caption": "Munkácsy Mihály, 1881",
+            "picture": "munkacsy-pilatus"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Maga vitte keresztjét",
+            "title": "Krisztus elesik a Kálvária útján",
+            "caption": "Raffaello, 1516 körül",
+            "picture": "raffaello-keresztut"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Koponyák helyére",
+            "title": "A Szent Sír-templom",
+            "caption": "Szent Sír-bazilika, Jeruzsálem",
+            "body": "Nagy Konstantin 4. századi temploma óta itt tisztelik a Golgotát és a sírt.",
+            "picture": "szent-sir-kapolna"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "keresztre feszítették",
+            "title": "Egy keresztre feszített ember sarokcsontja",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1968-ban egy Jehohanan nevű férfi csontládájában találták meg, a vasszög benne maradt.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "sarokcsont"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "A názáreti Jézus",
+            "title": "A kereszt felirata",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-felirat"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "sorsot vetettek",
+            "title": "Sorsot vetnek a ruhákra",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-kopeny-sorshuzas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "Ruhámon megosztoztak",
+            "title": "A 22. zsoltár",
+            "reference": "Zsolt 22,19",
+            "excerpt": "elosztják maguk közt ruhámat, köntösömre pedig sorsot vetnek."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "Asszony, nézd, a fiad",
+            "title": "Asszony, nézd, a fiad",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-ime-a-fiad"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "Nézd, az anyád",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 964,
+            "excerpt": "Mária Egyházzal kapcsolatos feladata nem választható el Krisztussal való egységétől, közvetlenül belőle fakad."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 28,
+            "phrase": "Szomjazom",
+            "title": "A 69. zsoltár",
+            "reference": "Zsolt 69,22",
+            "excerpt": "Ételembe epét kevertek, szomjúságomban ecettel itattak."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "izsópra tűzték",
+            "title": "Izsóp",
+            "caption": "Szíriai majoránna, Észak-Izrael",
+            "body": "A bibliai izsópot sokan ezzel a növénnyel azonosítják. A kivonulás éjszakáján ezzel kenték a bárány vérét az ajtófélfára.",
+            "reference": "Kiv 12,22",
+            "excerpt": "Fogjatok egy izsópköteget",
+            "picture": "izsop"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Beteljesedett",
+            "title": "A megfeszített Krisztus",
+            "caption": "Diego Velázquez, 1632 körül",
+            "picture": "velazquez-megfeszitett"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "lándzsáját",
+            "title": "A lándzsadöfés",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-landzsa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "vér és víz folyt belőle",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1225,
+            "excerpt": "A vér és a víz, ami a megfeszített Jézus megnyitott oldalából folyt ki, a keresztség és az Eucharisztia, az új élet szentségeinek előképei"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "Csontját ne törjétek",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 12,46",
+            "excerpt": "Csontot nem törhettek össze benne."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "akit keresztülszúrtak",
+            "title": "Zakariás könyve",
+            "reference": "Zak 12,10",
+            "excerpt": "Arra emelik majd tekintetüket, akit átszúrtak"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "levette a testet",
+            "title": "Levétel a keresztről",
+            "caption": "Rogier van der Weyden, 1435–1438",
+            "picture": "weyden-keresztlevetel-prado"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "mirha- és aloékeveréket",
+            "title": "Mirha",
+            "caption": "Gyantaszemcsék",
+            "body": "A mirha a Commiphora-fák gyantája, holttestek bebalzsamozásához is használták.",
+            "picture": "mirha"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 40,
+            "phrase": "gyolcsba göngyölték",
+            "title": "Sírbatétel",
+            "caption": "Caravaggio, 1603–1604",
+            "picture": "caravaggio-sirbatetel"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "egy új sírbolt",
+            "title": "Sziklasír",
+            "caption": "„Heródes családi sírja”, Jeruzsálem, Kr. e. 1. század",
+            "body": "Kerek zárókő kevés sírnál maradt meg, a legtöbbet szögletes kővel zárták.",
+            "picture": "herodes-csaladi-sir"
+        }
+    ],
+    "pictures": {
+        "caravaggio-ostorozas": {
+            "file": "caravaggio-ostorozas.jpg",
+            "title": "Krisztus ostorozása",
+            "creator": "Caravaggio",
+            "date": "1607",
+            "holder": "Museo di Capodimonte, Nápoly",
+            "alt": "Festmény: oszlophoz kötött Jézus, körülötte három férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Flagellation_of_Christ-Caravaggio_(1607).jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "van-dyck-toviskoszoru": {
+            "file": "van-dyck-toviskoszoru.jpg",
+            "title": "A töviskoszorúzás",
+            "creator": "Anthony van Dyck",
+            "date": "1618–1620",
+            "holder": "Prado, Madrid",
+            "alt": "A megkötözött Krisztus fejére páncélos katona töviskoszorút tesz, körülötte gúnyolódók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Crowning_with_Thorns_-_WGA07433.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "ciseri-ecce-homo": {
+            "file": "ciseri-ecce-homo.jpg",
+            "title": "Ecce homo",
+            "creator": "Antonio Ciseri",
+            "date": "19. század második fele",
+            "holder": "Palazzo Pitti, Firenze",
+            "alt": "Festmény: erkélyen Pilátus háttal állva a megkötözött, félmeztelen Jézusra mutat, lent a téren tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Ciseri_-_Ecce_Homo.jpg",
+            "focus": [
+                42,
+                55
+            ]
+        },
+        "lithosztrotosz": {
+            "file": "lithosztrotosz.jpg",
+            "title": "Kövezet az Ecce Homo-zárda alatt",
+            "creator": "BMNorris",
+            "date": "2018",
+            "alt": "Fénykép: nagy, kopott kőlapokból rakott római kövezet.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "BMNorris",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ecce_Homo_Pavement.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "munkacsy-pilatus": {
+            "file": "munkacsy-pilatus.jpg",
+            "title": "Krisztus Pilátus előtt",
+            "creator": "Munkácsy Mihály",
+            "date": "1881",
+            "holder": "Déri Múzeum, Debrecen",
+            "alt": "Festmény: fehér ruhás Jézus megkötött kézzel áll a magas székben ülő Pilátus előtt, körülöttük kiáltozó tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Munkacsy_-_Christ_in_front_of_Pilate.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "raffaello-keresztut": {
+            "file": "raffaello-keresztut.jpg",
+            "title": "Krisztus elesik a Kálvária útján",
+            "creator": "Raffaello",
+            "date": "1516 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: Jézus térdre esett a kereszt alatt, vele szemben anyja kinyújtott karral, körülöttük katonák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Falling_on_the_Way_to_Calvary_-_Raphael.jpg",
+            "focus": [
+                50,
+                62
+            ]
+        },
+        "szent-sir-kapolna": {
+            "file": "szent-sir-kapolna.jpg",
+            "title": "A Szent Sír belseje",
+            "alt": "Márványlappal fedett sírpad, fölötte virágok, gyertyák és ikon.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "adriatikus en:commons:talk",
+            "source_url": "https://commons.wikimedia.org/wiki/File:5267-20080122-jerusalem-tomb-of-jesus.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "sarokcsont": {
+            "file": "sarokcsont.jpg",
+            "title": "Sarokcsont vasszöggel",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Emberi sarokcsont, rajta keresztben hosszú rozsdás szög.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nail_%26_Heel_Bone_Only_Known_Evidence_of_Crucifixion,_Jerusalem,_1st_C._AD_(29347803498).jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tissot-felirat": {
+            "file": "tissot-felirat.jpg",
+            "title": "A kereszt felirata",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: háromnyelvű vörös felirat fehér táblán, jobbról balra írva, körülötte tövis és lomb.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Title_on_the_Cross_(Titre_de_la_Croix)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-kopeny-sorshuzas": {
+            "file": "tissot-kopeny-sorshuzas.jpg",
+            "title": "Sorsot vetnek a ruhákra",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: földön ülő katonák sorsot vetnek, mögöttük lovasok és keresztek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Garments_Divided_by_Cast_Lots_(Les_v%C3%AAtements_tir%C3%A9s_au_sort)_-_James_Tissot.jpg",
+            "focus": [
+                45,
+                65
+            ]
+        },
+        "tissot-ime-a-fiad": {
+            "file": "tissot-ime-a-fiad.jpg",
+            "title": "Asszony, nézd, a fiad",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: a kereszt lábánál térdelő asszony, két oldalán fehér ruhás alakok állnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Woman_Behold_Thy_Son_(Stabat_Mater)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "velazquez-megfeszitett": {
+            "file": "velazquez-megfeszitett.jpg",
+            "title": "A megfeszített Krisztus",
+            "creator": "Diego Velázquez",
+            "date": "1632 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: a megfeszített Jézus sötét háttér előtt, lehajtott fejjel, fölötte a háromnyelvű felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg",
+            "focus": [
+                50,
+                6
+            ]
+        },
+        "tissot-landzsa": {
+            "file": "tissot-landzsa.jpg",
+            "title": "A lándzsadöfés",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: vörös köpenyes lovas lándzsával szúrja át a megfeszített Jézus oldalát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Strike_of_the_Lance_(Le_coup_de_lance)_-_James_Tissot.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "weyden-keresztlevetel-prado": {
+            "file": "weyden-keresztlevetel-prado.jpg",
+            "title": "Levétel a keresztről",
+            "creator": "Rogier van der Weyden",
+            "date": "1435–1438",
+            "holder": "Prado, Madrid",
+            "alt": "Festmény: gyászolók tartják Jézus testét a kereszt alatt, elöl kék ruhában ájult Mária.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "mirha": {
+            "file": "mirha.jpg",
+            "title": "Mirha",
+            "creator": "GeoTrinity",
+            "date": "2014",
+            "alt": "Fénykép: sárgásbarna gyantaszemcsék fehér háttér előtt.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "GeoTrinity",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Myrrhe.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "caravaggio-sirbatetel": {
+            "file": "caravaggio-sirbatetel.jpg",
+            "title": "Sírbatétel",
+            "creator": "Caravaggio",
+            "date": "1603–1604",
+            "holder": "Vatikáni Képtár",
+            "alt": "Két férfi kőlap fölött tartja Krisztus testét, mögöttük gyászoló asszonyok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Entombment_of_Christ-Caravaggio_(c.1602-3).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "herodes-csaladi-sir": {
+            "file": "herodes-csaladi-sir.jpg",
+            "title": "Heródes családi sírja",
+            "date": "Kr. e. 1. század",
+            "alt": "Sziklasír nyílása, mellette a falhoz támaszkodó kerek zárókő.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Alistair from Montreal, Canada",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Old_tomb_entrance_(4160525370).jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

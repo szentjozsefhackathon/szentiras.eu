@@ -1,0 +1,264 @@
+{
+    "reference": "Mt 7",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "Amilyen mértékkel mértek",
+            "title": "Gabonamérő",
+            "caption": "Római bronzedény Herculaneumból, 50–79",
+            "body": "A gabonát nem súlyra, hanem űrmértékkel mérték.",
+            "picture": "gabonamero"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "a szálkát embertársad szemében",
+            "title": "Példabeszéd a szálkáról és a gerendáról",
+            "caption": "Domenico Fetti, 1619 körül",
+            "picture": "fetti-szalka-gerenda"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "zörgessetek és ajtót nyitnak nektek",
+            "title": "A kitartó barát (The Importunate Neighbour)",
+            "caption": "William Holman Hunt, 1895",
+            "body": "A kitartó barát történetét Lukács közli (Lk 11,5–8).",
+            "picture": "hunt-kitarto-barat"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Kérjetek és kaptok",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 29,13",
+            "excerpt": "Ha kerestek, megtaláltok, föltéve, hogy szívetek mélyéből kerestek."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "amikor az kenyeret kér tőle",
+            "title": "Kenyérárus",
+            "caption": "Fénykép, 1934–1939",
+            "picture": "fenykep-kenyerarus"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "Amit akartok",
+            "title": "Tóbit könyve",
+            "reference": "Tób 4,15",
+            "excerpt": "Amit magadnak nem szeretnél, azt másnak se tedd."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "A szűk kapun",
+            "title": "A világ világossága",
+            "caption": "William Holman Hunt, 1853–1854",
+            "picture": "hunt-vilag"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "széles az út",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 21,8",
+            "excerpt": "Nézzétek, elétek tárom az élet útját és a halál útját!"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "keskeny az út",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1970,
+            "excerpt": "Az Evangéliumi törvény magában foglalja a határozott választást „a két út” között és az Úr szavainak megvalósítását."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Báránybőrben",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 22,27",
+            "excerpt": "A főemberek olyanok benne, mint a farkas, amely széttépi zsákmányát"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "bogáncsról fügét",
+            "title": "Máriatövis",
+            "caption": "A máriatövis levelei",
+            "body": "A Galilea szántóföldjein ma is gyakori tövises növény.",
+            "picture": "mariatovis"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "jó gyümölcsöt terem",
+            "title": "Fügefa",
+            "caption": "Fügefa ága márciusban",
+            "body": "A fügefa télen lehullatja a levelét, tavasszal hajt ki újra.",
+            "picture": "fugefa-hajtas"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "Uram, Uram",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2611,
+            "excerpt": "A hit imádsága nem csupán abban áll, hogy mondogatjuk: „Uram, Uram”, hanem a szív készségében az Atya akaratának teljesítésére."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "ömlött az ár",
+            "title": "Özönvíz",
+            "caption": "Ivan Ajvazovszkij, 1864",
+            "picture": "ajvazovszkij-ozonviz"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "romhalmazzá vált",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 13,13",
+            "excerpt": "Heves szélvihart támasztok haragomban, pusztító záport küldök bosszúmban és jégesőt indulatomban, hogy teljesen megsemmisítse."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "mint akinek hatalma van",
+            "title": "Hegyi beszéd",
+            "caption": "Ferenczy Károly, 1896",
+            "body": "Ferenczy Károly az első nagybányai nyár után festette. A hallgatók egy része 19. századi ruhát visel.",
+            "picture": "ferenczy-hegyi-beszed"
+        }
+    ],
+    "pictures": {
+        "fetti-szalka-gerenda": {
+            "file": "fetti-szalka-gerenda.jpg",
+            "title": "Példabeszéd a szálkáról és a gerendáról",
+            "creator": "Domenico Fetti",
+            "date": "1619 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: két férfi beszélget egy romos falnál, egyikük a másikra mutat, a fejük fölött vaskos gerenda.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_The_Parable_of_the_Mote_and_the_Beam.jpg",
+            "focus": [
+                50,
+                95
+            ]
+        },
+        "gabonamero": {
+            "file": "gabonamero.jpg",
+            "title": "Bronz gabonamérő Herculaneumból",
+            "date": "50–79",
+            "holder": "Museo Archeologico Nazionale, Nápoly",
+            "alt": "Hengeres bronzedény, a szájánál kereszt alakú merevítővel.",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "Tyler Bell",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Modius_(grain_measure)_with_inscriptions_(51357279746).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "hunt-kitarto-barat": {
+            "file": "hunt-kitarto-barat.jpg",
+            "title": "A kitartó barát (The Importunate Neighbour)",
+            "creator": "William Holman Hunt",
+            "date": "1895",
+            "holder": "National Gallery of Victoria, Melbourne",
+            "alt": "Festmény: éjszaka egy férfi meggörnyedve kopogtat egy ház ajtaján, mellette kutya iszik egy tálból.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Importunate_neighbour.jpg",
+            "focus": [
+                82,
+                40
+            ]
+        },
+        "fenykep-kenyerarus": {
+            "file": "fenykep-kenyerarus.jpg",
+            "title": "Kenyérárus",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1934–1939",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: férfi kerek kenyereket vesz egy fiútól egy szabadtéri pultnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bread_vendor_LOC_matpc.19008.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "hunt-vilag": {
+            "file": "hunt-vilag.jpg",
+            "title": "A világ világossága",
+            "creator": "William Holman Hunt",
+            "date": "1853–1854",
+            "holder": "Keble College, Oxford",
+            "alt": "Festmény: töviskoronás, lámpást tartó Krisztus benőtt ajtón kopogtat éjszaka.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hunt,_William_Homan_-_The_Light_of_the_World_-_1853-54.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "mariatovis": {
+            "file": "mariatovis.jpg",
+            "title": "Máriatövis",
+            "alt": "Tüskés szélű, fehéren erezett zöld levelek fű között.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20190525Silybum_marianum1.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fugefa-hajtas": {
+            "file": "fugefa-hajtas.jpg",
+            "title": "Fügefa ága",
+            "alt": "Karéjos zöld levelek, köztük éretlen füge.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ryan Hodnett",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Common_Fig_(Fico)_(Ficus_carica)_-_Cagliari,_Italy_2024-03-26.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "ajvazovszkij-ozonviz": {
+            "file": "ajvazovszkij-ozonviz.jpg",
+            "title": "Az özönvíz",
+            "creator": "Ivan Ajvazovszkij",
+            "date": "1864",
+            "alt": "Viharos, hullámzó víz fölött sziklára kapaszkodó emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aivazovsky_-_Deluge.jpg",
+            "focus": [
+                40,
+                65
+            ]
+        }
+    }
+}

@@ -1,0 +1,389 @@
+{
+    "reference": "Mt 9",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "hordágyon fekvő bénát",
+            "title": "Krisztus meggyógyítja a bénát",
+            "caption": "Anthony van Dyck, 1619 körül",
+            "picture": "van-dyck-bena"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "fogd ágyadat",
+            "title": "A meggyógyult viszi az ágyát",
+            "caption": "Dura Europosz, 232 körül",
+            "body": "A keresztelőkápolna falképe a legkorábbi ismert Krisztus-ábrázolások közé tartozik. A kutatók egy része a Bethesda-fürdőnél meggyógyított beteget látja benne (Jn 5).",
+            "source": "Yale University Art Gallery",
+            "picture": "dura-beteg-agya"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "a bűnök megbocsátására",
+            "title": "A 103. zsoltár",
+            "reference": "Zsolt 103,3",
+            "excerpt": "Megbocsátja minden bűnödet, és meggyógyítja minden gyöngeséged."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "Máté nevű embert",
+            "title": "Szent Máté elhívása",
+            "caption": "Caravaggio, 1599–1600",
+            "body": "Márk és Lukács Lévinek nevezi a vámost (Mk 2,14; Lk 5,27).",
+            "picture": "caravaggio-mate-elhivasa"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "a vámnál",
+            "title": "Máté meghívása",
+            "caption": "Jan Sanders van Hemessen, 1539–1540 körül",
+            "picture": "hemessen-mate"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 9,
+            "phrase": "Kövess engem",
+            "title": "Szent Máté meghívása",
+            "caption": "Hendrick ter Brugghen, 1621",
+            "picture": "ter-brugghen-mate-utrecht"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "asztalhoz telepedett",
+            "title": "Lakoma Lévi házában, részlet",
+            "caption": "Paolo Veronese, 1573",
+            "body": "A kép az utolsó vacsorának készült. Az inkvizíció kifogásolta a részleteit, ezért Veronese új címet adott neki.",
+            "source": "Gallerie dell’Accademia, Velence",
+            "picture": "veronese-levi-lakomaja"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Irgalmasságot akarok",
+            "title": "Ozeás könyve",
+            "reference": "Oz 6,6",
+            "excerpt": "Mert nem az áldozat kell nekem, hanem a szeretet, nem az égőáldozat, hanem az Isten ismerete."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "tömlőkbe",
+            "title": "Hordár borostömlővel",
+            "caption": "Niko Piroszmani",
+            "body": "A tömlő egészben lenyúzott, összevarrt állatbőr. Piroszmani (1862–1918) grúz festő volt.",
+            "picture": "piroszmani-tomlo"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "egy elöljáró lépett hozzá",
+            "title": "Jairus lányának feltámasztása",
+            "caption": "Gyárfás Jenő, 1880 körül",
+            "body": "Márk és Lukács megnevezi az elöljárót: Jairus (Mk 5,22; Lk 8,41).",
+            "picture": "gyarfas-jairus-lanya"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "ruhája szegélyét",
+            "title": "Bojt a ruha szegélyén",
+            "caption": "Mai cicit",
+            "body": "Mózes törvénye bojtot írt elő a ruha csücskeire.",
+            "reference": "Szám 15,38",
+            "excerpt": "Köntösük csücskeire csináljanak bojtokat",
+            "picture": "ruhabojt"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "vérfolyásban szenvedett",
+            "title": "A vérfolyásos asszony meggyógyítása",
+            "caption": "Reichenaui festő, 980–993",
+            "picture": "egbert-kodex-verfolyasos"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "megfogta a kezét",
+            "title": "Jairus lányának feltámasztása",
+            "caption": "Gabriel von Max, 1881",
+            "picture": "max-jairus"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "két vak",
+            "title": "A kafarnaumi vakok",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-kafarnaumi-vakok"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "könyörülj rajtunk",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2616,
+            "excerpt": "fölelevenedik a Jézus-imádság hagyományában: „Úr Jézus Krisztus, Isten Fia, könyörülj rajtam, bűnösön!”"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "megszállt némát",
+            "title": "Jézus meggyógyít egy néma megszállottat",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-nema-megszallott"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 33,
+            "phrase": "a néma megszólalt",
+            "title": "Izajás könyve",
+            "reference": "Iz 35,5-6",
+            "excerpt": "Akkor megnyílik a vakok szeme, s a süketek füle hallani fog. Ugrándozik majd a sánta, mint a szarvas, és a némák nyelve ujjongva ujjong."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "pásztor nélkül a juhok",
+            "title": "A számok könyve",
+            "reference": "Szám 27,17",
+            "excerpt": "Ne hasonlítson az Úr közössége pásztor nélküli nyájhoz."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "elcsigázott és kimerült",
+            "title": "Nyáj a szurdokban",
+            "caption": "A Szentföldön, 20. század első fele",
+            "picture": "pasztor-szurdokban"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "az aratás urát",
+            "title": "Kettesével küldte szét őket",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-kettesevel"
+        }
+    ],
+    "pictures": {
+        "van-dyck-bena": {
+            "file": "van-dyck-bena.jpg",
+            "title": "Krisztus meggyógyítja a bénát",
+            "creator": "Anthony van Dyck",
+            "date": "1619 körül",
+            "holder": "Royal Collection",
+            "alt": "Festmény: vörös ruhás Jézus kinyújtott kézzel áll, egy fehér inges, sovány férfi meghajol előtte.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Christ_healing_the_paralytic.jpg",
+            "focus": [
+                45,
+                25
+            ]
+        },
+        "dura-beteg-agya": {
+            "file": "dura-beteg-agya.jpg",
+            "title": "A béna meggyógyítása",
+            "date": "232 körül",
+            "holder": "Yale University Art Gallery",
+            "alt": "Kopott falkép: jobbra ágyon fekszik egy ember, balra ágyát a hátán viszi, fölöttük Krisztus áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Baptistery_wall_painting,_Christ_Healing_the_Paralytic_-_1932.1202_-_Yale_University_Art_Gallery.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "caravaggio-mate-elhivasa": {
+            "file": "caravaggio-mate-elhivasa.jpg",
+            "title": "Szent Máté elhívása",
+            "creator": "Caravaggio",
+            "date": "1599–1600",
+            "holder": "San Luigi dei Francesi, Róma",
+            "alt": "Festmény: félhomályos szobában öt férfi ül az asztalnál, jobbról Jézus rájuk mutat, fölötte fénysáv esik a falra.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+            "focus": [
+                55,
+                85
+            ]
+        },
+        "hemessen-mate": {
+            "file": "hemessen-mate.jpg",
+            "title": "Máté meghívása",
+            "creator": "Jan Sanders van Hemessen",
+            "date": "1539–1540 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: pénzzel teli asztal körül ülő emberek, jobbra Jézus felemelt kézzel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Sanders_van_Hemessen_-_The_Calling_of_Saint_Matthew_(1539-1540).jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "ter-brugghen-mate-utrecht": {
+            "file": "ter-brugghen-mate-utrecht.jpg",
+            "title": "Szent Máté meghívása",
+            "creator": "Hendrick ter Brugghen",
+            "date": "1621",
+            "holder": "Centraal Museum, Utrecht",
+            "alt": "Festmény: asztal körül ülő férfiak pénzzel, balról Jézus mutat Mátéra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brugghen,_Hendrick_ter_-_The_Calling_of_St._Matthew_-_1621.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "veronese-levi-lakomaja": {
+            "file": "veronese-levi-lakomaja.jpg",
+            "title": "Lakoma Lévi házában, részlet",
+            "creator": "Paolo Veronese",
+            "date": "1573",
+            "holder": "Gallerie dell’Accademia, Velence",
+            "alt": "Oszlopos csarnokban megterített asztal, középen Krisztus, körülötte vendégek és szolgák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Feast_in_the_House_of_Levi_by_Paolo_Veronese_(edited_2).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "piroszmani-tomlo": {
+            "file": "piroszmani-tomlo.jpg",
+            "title": "Hordár borostömlővel",
+            "creator": "Niko Piroszmani",
+            "holder": "Szépművészeti Múzeum, Tbiliszi",
+            "alt": "Bajszos férfi nagy bőrtömlőt cipel a hátán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Niko_Pirosmani._Porter_with_a_Wineskin._Diptych._Oil_on_oil-cloth,_51x34_cm._The_State_Museum_of_Fine_Arts_of_Georgia,_Tbilisi.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "gyarfas-jairus-lanya": {
+            "file": "gyarfas-jairus-lanya.jpg",
+            "title": "Jairus lányának feltámasztása",
+            "creator": "Gyárfás Jenő",
+            "date": "1880 körül",
+            "holder": "Magyar Nemzeti Galéria, Budapest",
+            "alt": "Rajz: Krisztus az ágyban fekvő lány felé nyújtja kezét, körülöttük a szülők és a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gyárfás,_Jenő_-_The_Ressurrection_of_the_Daughter_of_Jairus_(ca_1880).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "ruhabojt": {
+            "file": "ruhabojt.jpg",
+            "title": "Mai cicit",
+            "alt": "Fehér, csomózott zsinór egy ruha sarkán.",
+            "license": "Közkincs",
+            "attribution": "DRosenbach",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tzitzis_Shot.JPG",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "egbert-kodex-verfolyasos": {
+            "file": "egbert-kodex-verfolyasos.jpg",
+            "title": "A vérfolyásos asszony meggyógyítása",
+            "creator": "Reichenaui festő",
+            "date": "980–993",
+            "holder": "Stadtbibliothek, Trier",
+            "alt": "Krisztus hátrafordul a lábánál kuporgó asszonyhoz, aki a ruhája szegélyét fogja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:CodexEgberti-Fol024v-HealingOfABleedingWomen.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "max-jairus": {
+            "file": "max-jairus.jpg",
+            "title": "Jairus lányának feltámasztása",
+            "creator": "Gabriel von Max",
+            "date": "1881",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: félhomályos szobában Jézus az ágyon felülő, fehér ruhás lány kezét fogja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gabriel_Max_-_The_Raising_of_the_Daughter_of_Jairus_-_Walters_37170.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "tissot-kafarnaumi-vakok": {
+            "file": "tissot-kafarnaumi-vakok.jpg",
+            "title": "A kafarnaumi vakok",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: sikátorban térdelő férfiak nyújtják karjukat a hozzájuk lépő Jézus felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Blind_of_Capernaum_(Les_aveugles_de_Capharnum)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "tissot-nema-megszallott": {
+            "file": "tissot-nema-megszallott.jpg",
+            "title": "Jézus meggyógyít egy néma megszállottat",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: Jézus a szájára teszi az ujját, előtte térdre rogyó férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Heals_a_Mute_Possessed_Man_(J%C3%A9sus_gu%C3%A9rit_un_poss%C3%A9d%C3%A9_muet)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tissot-kettesevel": {
+            "file": "tissot-kettesevel.jpg",
+            "title": "Kettesével küldte szét őket",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: dombos tájon Jézus a tanítványaival, két pár már útnak indult.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_He_Sent_them_out_Two_by_Two_(Il_les_envoya_deux_%C3%A0_deux)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        }
+    }
+}

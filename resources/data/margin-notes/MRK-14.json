@@ -1,0 +1,432 @@
+{
+    "reference": "Mk 14",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 1,
+            "phrase": "a kovásztalan kenyér ünnepe",
+            "title": "A kovásztalan kenyér",
+            "reference": "Kiv 12,15",
+            "excerpt": "Hét napig egyetek kovásztalan kenyeret."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "Alabástrom edényben",
+            "title": "Alabástrom illatszeres edény",
+            "caption": "Alabasztron, ókori",
+            "body": "Idősebb Plinius szerint a kenet alabástromban tartja meg legjobban a minőségét.",
+            "source": "A természet históriája 13,3",
+            "picture": "alabastrom-edeny"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "nárdusolajat",
+            "title": "Nárdus",
+            "reference": "Én 1,12",
+            "excerpt": "nárduszom jó illatot áraszt magából",
+            "body": "A Himalájában növő Nardostachys jatamansi gyökeréből készült. Idősebb Plinius a nárdus fontját száz dénárra teszi.",
+            "source": "A természet históriája 12,26"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "a kenetet",
+            "title": "A betániai megkenés",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-nardus"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Szegények mindig vannak veletek",
+            "title": "Mózes törvénye",
+            "reference": "MTörv 15,11",
+            "excerpt": "Mindig lesznek szegények a földön. Ezért most megparancsolom: Nyisd meg a kezed testvéred, a földeden élő szűkölködő és szegény előtt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "Iskarióti Júdás",
+            "title": "Iskarióti Júdás",
+            "caption": "Eilif Peterssen, 1878",
+            "source": "Nasjonalmuseet, Oslo",
+            "picture": "peterssen-judas"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 11,
+            "phrase": "pénzt ígértek neki",
+            "title": "Zakariás próféta",
+            "reference": "Zak 11,12",
+            "excerpt": "Erre kimérték béremet: harminc sékel ezüstöt."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "a húsvéti bárányt fel szokták áldozni",
+            "title": "A húsvéti bárány",
+            "reference": "Kiv 12,21",
+            "excerpt": "szerezzetek bárányt családjaitok számára, és vágjátok le, mint húsvéti áldozatot"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "tágas emeleti helyiséget",
+            "title": "Az utolsó vacsora terme",
+            "caption": "Jeruzsálem, Sion-hegy",
+            "body": "A ma látható gótikus terem a 12–14. században épült. A hagyomány ezen a helyen tartja számon az utolsó vacsorát.",
+            "picture": "utolso-vacsora-terme"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "aki eszik velem",
+            "title": "A 41. zsoltár",
+            "reference": "Zsolt 41,10",
+            "excerpt": "Még a barátom is, akiben megbíztam, aki együtt ette kenyeremet velem, az is ellenem emelte a sarkát."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "megtörte",
+            "title": "Az utolsó vacsora",
+            "caption": "Juan de Flandes műhelye, 1490–1500 körül",
+            "source": "Apsley House, London",
+            "picture": "juan-de-flandes-utolso-vacsora"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "ez az én testem",
+            "title": "Pál apostol az utolsó vacsoráról",
+            "reference": "1Kor 11,24",
+            "excerpt": "Vegyétek és egyétek, ez az én testem értetek. Ezt tegyétek az én emlékezetemre."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "Ez az én vérem, a szövetségé",
+            "title": "A sínai szövetség",
+            "reference": "Kiv 24,8",
+            "excerpt": "Ez annak a szövetségnek a vére, amelyet az Úr ezen feltételek mellett kötött veletek."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 25,
+            "phrase": "amíg majd az újat nem iszom",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1403,
+            "excerpt": "Az utolsó vacsorán maga az Úr irányította tanítványai figyelmét a húsvétnak az Isten országában történő beteljesedésére"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "a hálaadó zsoltárt",
+            "title": "A húsvéti vacsora zsoltárai",
+            "reference": "Zsolt 118,1",
+            "excerpt": "Adjatok hálát az Úrnak, mert jó: irgalma örökké tart.",
+            "body": "A húsvéti vacsorán a 113–118. zsoltárt, a Hallélt énekelték.",
+            "source": "Misna, Peszáhim 10"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "Megverem a pásztort",
+            "title": "Zakariás próféta",
+            "reference": "Zak 13,7",
+            "excerpt": "Lesújtok a pásztorra, és szétszélednek a juhok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "a Getszemáni nevű majorba",
+            "title": "A Getszemáni-kert olajfái",
+            "caption": "Jeruzsálem",
+            "body": "A nyolc öreg fa közül hármat vizsgáltak meg: a törzsük a 12. századból való. A Getszemáni név olajsajtót jelent.",
+            "picture": "getszemani-olajfa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "leborult a földre",
+            "title": "Krisztus az Olajfák hegyén",
+            "caption": "El Greco, 1590 körül",
+            "source": "Toledo Museum of Art, Ohio",
+            "picture": "el-greco-getszemani"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "Abba, Atyám",
+            "title": "Pál apostol levele",
+            "reference": "Róm 8,15",
+            "excerpt": "a fogadott fiúság lelkét nyertétek el, általa kiáltjuk: Abba, Atya!"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 38,
+            "phrase": "Virrasszatok és imádkozzatok",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2849,
+            "excerpt": "A virrasztás a „szív őrsége”"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 45,
+            "phrase": "megcsókolta",
+            "title": "Júdás csókja",
+            "caption": "Retascóni mester, 15. század eleje",
+            "source": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "picture": "retascon-judas-csokja"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 51,
+            "phrase": "Egy ifjú mégis követte",
+            "title": "Az elmenekülő ifjú",
+            "reference": "Ám 2,16",
+            "excerpt": "A hősök között a legbátrabb is ruhátlanul menekül azon a napon",
+            "body": "Csak Márk írja le. Az ifjú neve nem ismert; van, aki magát Márkot látja benne."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 53,
+            "phrase": "Jézust a főpaphoz kísérték",
+            "title": "Kajafás csontládája",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1990-ben találták meg. A „József, Kajafás fia” feliratot a legtöbben a főpappal azonosítják, de az olvasata vitatott.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "kaifas-csontlada"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 60,
+            "phrase": "középre állt a főpap",
+            "title": "Krisztus a főpap előtt",
+            "caption": "Matthias Stom, 1633 körül",
+            "source": "Milwaukee Art Museum",
+            "picture": "stom-kaifas-elott"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 61,
+            "phrase": "nem felelt semmit",
+            "title": "Az Úr szenvedő szolgája",
+            "reference": "Iz 53,7",
+            "excerpt": "Megkínozták, s ő alázattal elviselte, nem nyitotta ki a száját."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 62,
+            "phrase": "eljön az ég felhőin",
+            "title": "Dániel látomása",
+            "reference": "Dán 7,13",
+            "excerpt": "íme, az ég felhőin valaki közeledik. Olyan volt, mint az Emberfia."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 64,
+            "phrase": "káromkodott",
+            "title": "Mózes törvénye",
+            "reference": "Lev 24,16",
+            "excerpt": "Aki az Úr nevét káromolja, haljon meg, kövezze meg az egész közösség."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 67,
+            "phrase": "Meglátta Pétert",
+            "title": "Péter tagadása",
+            "caption": "Gerard Seghers, 1620–1625",
+            "source": "North Carolina Museum of Art",
+            "picture": "seghers-peter-tagadasa"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 70,
+            "phrase": "hiszen galileai vagy",
+            "title": "A galileai beszéd",
+            "reference": "Mt 26,73",
+            "excerpt": "De bizony, közéjük tartozol te is, hiszen beszéded is elárul."
+        }
+    ],
+    "pictures": {
+        "alabastrom-edeny": {
+            "file": "alabastrom-edeny.jpg",
+            "title": "Alabástrom kenetes edény",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Hosszúkás, széles peremű alabástromedény.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Alabastron_MET_LC-x_248_5.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "tissot-nardus": {
+            "file": "tissot-nardus.jpg",
+            "title": "A betániai megkenés",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Asztaltársaság közepén Krisztus fekszik, lábánál a nő, virágfüzérrel díszített oszlopok között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Ointment_of_the_Magdalene_(Le_parfum_de_Madeleine)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "peterssen-judas": {
+            "file": "peterssen-judas.jpg",
+            "title": "Iskarióti Júdás",
+            "creator": "Eilif Peterssen",
+            "date": "1878",
+            "holder": "Nasjonalmuseet, Oslo",
+            "alt": "Sötétben Krisztus megvilágított arca, előtte Júdás sötét alakja háttal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eilif_Peterssen_-_Judas_Iskariot_-_NG.M.02219_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+            "focus": [
+                40,
+                35
+            ]
+        },
+        "utolso-vacsora-terme": {
+            "file": "utolso-vacsora-terme.jpg",
+            "title": "Az utolsó vacsora termének épülete",
+            "alt": "Csipkés kőívű kapu, mögötte boltozott átjáró.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Chris06",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abendmahlssahl_Cenacle_(Jerusalem)_(01).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "juan-de-flandes-utolso-vacsora": {
+            "file": "juan-de-flandes-utolso-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Juan de Flandes műhelye",
+            "date": "1490–1500 körül",
+            "holder": "Apsley House, London",
+            "alt": "Boltíves teremben asztal körül ülő apostolok, középen Krisztus kenyérrel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Juan_de_Flandes_-_Last_Supper_(Apsley_House).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "getszemani-olajfa": {
+            "file": "getszemani-olajfa.jpg",
+            "title": "Olajfák a Getszemáni-kertben",
+            "alt": "Öreg, vastag törzsű olajfák, köztük kavicsos ösvény.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:East_Jerusalem_Batch_1_(809).jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "el-greco-getszemani": {
+            "file": "el-greco-getszemani.jpg",
+            "title": "Krisztus az Olajfák hegyén",
+            "creator": "El Greco",
+            "date": "1590-es évek",
+            "holder": "Toledo Museum of Art, Ohio",
+            "alt": "Krisztus vörös ruhában térdel, balra kelyhet tartó angyal, alatta az alvó tanítványok, jobbra közeledő fegyveresek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Agony_in_the_Garden_-_WGA10484.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "retascon-judas-csokja": {
+            "file": "retascon-judas-csokja.jpg",
+            "title": "Júdás csókja",
+            "creator": "Retascóni mester",
+            "date": "15. század eleje",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Fegyveresek gyűrűjében Júdás átöleli Krisztust, jobbra lent Péter kardot emel egy szolgára.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Master_of_Retascón_-_The_Kiss_of_Judas_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "kaifas-csontlada": {
+            "file": "kaifas-csontlada.jpg",
+            "title": "Kajafás csontládája",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott mészkő láda, elején két nagy kör rozettákkal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kayafa's_Ossuary_1.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "stom-kaifas-elott": {
+            "file": "stom-kaifas-elott.jpg",
+            "title": "Krisztus Kajafás előtt",
+            "creator": "Matthias Stom",
+            "date": "1633 körül",
+            "holder": "Milwaukee Art Museum",
+            "alt": "Gyertyafénynél a turbános főpap felemelt ujjal beszél a megkötözött kezű Krisztushoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mattias_Stom,_Christ_before_Caiaphas.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "seghers-peter-tagadasa": {
+            "file": "seghers-peter-tagadasa.jpg",
+            "title": "Péter megtagadja Krisztust",
+            "creator": "Gerard Seghers",
+            "date": "1620–1625 körül",
+            "holder": "North Carolina Museum of Art, Raleigh",
+            "alt": "Gyertyafényes asztalnál katonák ülnek, balra egy szolgáló Péterre mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_Seghers_The_Denial_of_St._Peter_NCMA_Raleigh.jpg",
+            "focus": [
+                30,
+                45
+            ]
+        }
+    }
+}

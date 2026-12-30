@@ -1,0 +1,355 @@
+{
+    "reference": "Mt 8",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "egy leprás",
+            "title": "A hegyi beszéd (részlet: a leprás meggyógyítása)",
+            "caption": "Cosimo Rosselli, 1481–1482",
+            "body": "Részlet a Sixtus-kápolna falképéről, amelynek fő jelenete a hegyi beszéd.",
+            "picture": "rosselli-lepras-reszlet"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "mutasd meg magad a papnak",
+            "title": "A leprások törvénye",
+            "reference": "Lev 14,2-4",
+            "excerpt": "Vezessék a paphoz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "egy százados járult eléje",
+            "title": "Krisztus és a százados",
+            "caption": "Claes Moeyaert, 1632",
+            "picture": "moeyaert-szazados"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Kafarnaumba",
+            "title": "A kafarnaumi zsinagóga",
+            "caption": "4–5. századi romok",
+            "body": "Kafarnaum a tó északnyugati partján feküdt. A fehér mészkő romokat a legtöbben a 4–5. századra teszik.",
+            "picture": "kafarnaumi-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "nem vagyok méltó",
+            "title": "Uram, nem vagyok méltó",
+            "caption": "James Tissot, 1886–1894",
+            "body": "A mondat latin kezdete: Domine, non sum dignus. A mise résztvevői áldozás előtt ennek a mondatnak egy változatát mondják.",
+            "picture": "tissot-domine-non-sum"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "Csak szólj egy szót",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1386,
+            "excerpt": "A hívő e nagy szentség előtt nem tehet mást, mint hogy lángoló hittel és alázattal megismételje a százados szavait: „Uram, nem vagyok méltó, hogy hajlékomba jöjj, hanem csak egy szóval mondd, és meggyógyul az én lelkem!”"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "katonák szolgálnak alattam",
+            "title": "Római százados",
+            "caption": "Marcus Caelius síremléke, Xanten, Kr. u. 9 után",
+            "body": "A Teutoburgi-erdőben elesett százados kezében szőlővesszőből való pálca, a rangja jelvénye.",
+            "source": "LVR-LandesMuseum, Bonn",
+            "picture": "caelius"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "napkeletről és napnyugatról",
+            "title": "A 107. zsoltár",
+            "reference": "Zsolt 107,3",
+            "excerpt": "Akiket összegyűjtött az országokból, napkeletről és napnyugatról, északról és délről."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "anyósát lázas betegen",
+            "title": "Krisztus meggyógyítja Simon Péter anyósát",
+            "caption": "John Bridges, 1839",
+            "picture": "bridges-anyos"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Péter házába",
+            "title": "Péter háza",
+            "caption": "Romok a mai templom alatt",
+            "body": "A hagyomány szerint ez Péter háza Kafarnaumban. Az 5. század második felében nyolcszögű templomot építettek fölé. Ma modern templom áll a romok felett.",
+            "picture": "peter-haza"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Magára vállalta bajainkat",
+            "title": "Izajás könyve",
+            "reference": "Iz 53,4",
+            "excerpt": "a mi betegségeinket viselte, és a mi fájdalmaink nehezedtek rá"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "nagy vihar támadt",
+            "title": "Vihar a Galileai-tengeren",
+            "caption": "Rembrandt, 1633",
+            "body": "Rembrandt egyetlen ismert tengeri képe. 1990-ben ellopták a bostoni Gardner Múzeumból, azóta sem került elő.",
+            "picture": "rembrandt-vihar"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "Ő azonban aludt",
+            "title": "Jónás a hajón",
+            "reference": "Jón 1,5-6",
+            "excerpt": "Miért alszol? Kelj fel, és imádkozz Istenhez!"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "parancsolt a szélvésznek",
+            "title": "Krisztus a Galileai-tengeren",
+            "caption": "Eugène Delacroix, 1841",
+            "picture": "delacroix-vihar"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 26,
+            "phrase": "nagy nyugalom támadt",
+            "title": "A 107. zsoltár",
+            "reference": "Zsolt 107,29",
+            "excerpt": "A vihart szellővé szelídítette, s a tenger hullámai elcsitultak."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "Gadara környékére",
+            "title": "Gadara",
+            "caption": "Gadara romjai, Umm Kaisz, Jordánia",
+            "body": "A város kb. 10 kilométerre volt a tótól. Más kéziratokban a gergezaiak vagy a gerázaiak neve áll, ezért a helyszín vitatott.",
+            "picture": "gadara"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "két ördögtől megszállt emberrel",
+            "title": "A két megszállott",
+            "caption": "James Tissot, 1886–1894",
+            "body": "Márknál és Lukácsnál egy megszállott szerepel (Mk 5,2; Lk 8,27).",
+            "picture": "tissot-ket-megszallott"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 30,
+            "phrase": "sertéskonda",
+            "title": "A leviták könyve",
+            "reference": "Lev 11,7",
+            "excerpt": "Tartsátok tisztátalannak a sertést"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "lerohant a meredekről",
+            "title": "A tóba rohanó sertések",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-sertesek-a-toban"
+        }
+    ],
+    "pictures": {
+        "rosselli-lepras-reszlet": {
+            "file": "rosselli-lepras-reszlet.jpg",
+            "title": "A hegyi beszéd (részlet: a leprás meggyógyítása)",
+            "creator": "Cosimo Rosselli",
+            "date": "1481–1482",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falképrészlet: Jézus a tanítványaival, előtte térdelő leprás férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cosimo_Rosselli_Sermone_della_Montagna.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "moeyaert-szazados": {
+            "file": "moeyaert-szazados.jpg",
+            "title": "Krisztus és a százados",
+            "creator": "Claes Moeyaert",
+            "date": "1632",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Balra Krisztus a tanítványokkal, előtte térdelő katona, jobbra díszes lovas.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolaes_Cornelisz_Moyaert_-_Christ_with_the_Centurion_-_2012.84.5_-_Minneapolis_Institute_of_Arts.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "kafarnaumi-zsinagoga": {
+            "file": "kafarnaumi-zsinagoga.jpg",
+            "title": "A kafarnaumi zsinagóga romjai",
+            "alt": "Fehér kőből épült romos csarnok oszlopokkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "David Shankbone",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "caelius": {
+            "file": "caelius.jpg",
+            "title": "Marcus Caelius síremléke",
+            "date": "Kr. u. 9 után",
+            "holder": "LVR-LandesMuseum, Bonn",
+            "alt": "Dombormű: páncélos, kitüntetéseket viselő százados pálcával, két oldalán egy-egy mellszobor.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato from FRANKFURT, Germany",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cenotaph_of_Marcus_Caelius,_1st_centurion_of_Legio_XVIII,_who_fell_in_the_war_of_Varus_(Battle_in_the_Teutoburg_Forest_(9_AD),_LVR-LandesMuseum_Bonn_(9510859222).jpg",
+            "focus": [
+                50,
+                22
+            ]
+        },
+        "tissot-domine-non-sum": {
+            "file": "tissot-domine-non-sum.jpg",
+            "title": "Uram, nem vagyok méltó",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: vörös köpenyes százados áll a lépcső alján, fent a kapuban Jézus a tanítványaival.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Lord,_I_Am_Not_Worthy_(Domine_Non_Sum_Dignus)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "bridges-anyos": {
+            "file": "bridges-anyos.jpg",
+            "title": "Krisztus meggyógyítja Simon Péter anyósát",
+            "creator": "John Bridges",
+            "date": "1839",
+            "holder": "Birmingham Museum of Art, Alabama",
+            "alt": "Festmény: vörös ruhás Jézus az ágyban fekvő asszony felé nyúl, körülöttük a család és a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Healing_the_Mother_of_Simon_Peter’s_Wife_by_John_Bridges.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "peter-haza": {
+            "file": "peter-haza.jpg",
+            "title": "Péter háza és a fölé épült mai templom Kafarnaumban",
+            "alt": "Modern, lábakon álló templom, alatta ókori kőfalak.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Hoshvilim",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum,_Israel_10.jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "rembrandt-vihar": {
+            "file": "rembrandt-vihar.jpg",
+            "title": "Vihar a Galileai-tengeren",
+            "creator": "Rembrandt",
+            "date": "1633",
+            "holder": "Isabella Stewart Gardner Museum, Boston (1990-ben ellopták)",
+            "alt": "Festmény: hullámok dobálják a megdőlő vitorlás bárkát, a tanítványok a vitorlával küzdenek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+            "focus": [
+                50,
+                85
+            ]
+        },
+        "delacroix-vihar": {
+            "file": "delacroix-vihar.jpg",
+            "title": "Krisztus a Galileai-tengeren",
+            "creator": "Eugène Delacroix",
+            "date": "1841",
+            "holder": "Nelson-Atkins Museum of Art, Kansas City",
+            "alt": "Festmény: sötét hullámokon evezős csónak dülöngél, a tanítványok kiáltoznak, Jézus a csónak elején alszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Christ_on_the_Sea_of_Galilee_-_Google_Art_Project.jpg",
+            "focus": [
+                40,
+                40
+            ]
+        },
+        "gadara": {
+            "file": "gadara.jpg",
+            "title": "Gadara nyugati színháza",
+            "creator": "Dosseman",
+            "date": "2013",
+            "alt": "Fénykép: fekete bazaltból épült félkör alakú ókori színház.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Dosseman",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gadara_Western_theatre_1211.jpg",
+            "focus": [
+                40,
+                55
+            ]
+        },
+        "tissot-ket-megszallott": {
+            "file": "tissot-ket-megszallott.jpg",
+            "title": "A két megszállott",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: két félmeztelen férfi egy barlangsír előtt, velük szemben fehér ruhás Jézus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Two_Men_Possessed_with_Devils_(Les_deux_d%C3%A9moniaques)_-_James_Tissot.jpg",
+            "focus": [
+                62,
+                50
+            ]
+        },
+        "tissot-sertesek-a-toban": {
+            "file": "tissot-sertesek-a-toban.jpg",
+            "title": "A tóba rohanó sertések",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Meredek hegyoldalon sertések rohannak a tó felé, elöl Krisztus előtt egy férfi térdel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Swine_Driven_into_the_Sea_(Les_porcs_précipités_dans_la_mer)_-_James_Tissot.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

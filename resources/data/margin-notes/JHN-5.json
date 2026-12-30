@@ -1,0 +1,258 @@
+{
+    "reference": "Jn 5",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Öt oszlopcsarnoka volt",
+            "title": "A Beteszda-medence romjai",
+            "caption": "Jeruzsálem, a Szent Anna-templom mellett",
+            "body": "A Szent Anna-templom mellett, a 19. században találták meg. Két medencét fal választott el, ezért lehetett öt csarnoka. Később Aszklépiosz-szentély működött itt.",
+            "picture": "beteszda-romok"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "a Juh-kapunál",
+            "title": "Nehemiás könyve",
+            "reference": "Neh 3,1",
+            "excerpt": "Eljasib, a főpap és testvérei, a papok nekiláttak, és fölépítették a Juh-kaput."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "Az Úr angyala",
+            "title": "A Beteszda-tó",
+            "caption": "Robert Bateman, 1877",
+            "picture": "bateman-bethesda"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "harmincnyolc esztendeje szenvedett",
+            "title": "A harmincnyolc éve beteg ember",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-harmincnyolc-ev"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "fogd az ágyadat",
+            "title": "A Beteszda-medence",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-beteszda"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "nem szabad vinned az ágyadat",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 17,21",
+            "excerpt": "ne hordjatok terhet szombati napon"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 17,
+            "phrase": "Atyám mindmáig munkálkodik",
+            "title": "A teremtés könyve",
+            "reference": "Ter 2,2",
+            "excerpt": "Isten a hetedik napon befejezte művét, amit alkotott. A hetedik napon megpihent munkája után, amit végzett."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "az Atya föltámasztja a halottakat",
+            "title": "Ezekiel látomása a csontokról",
+            "caption": "Francisco Collantes, 1630",
+            "picture": "collantes-ezekiel"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "egészen a Fiúra bízta az ítéletet",
+            "title": "Az utolsó ítélet",
+            "caption": "Hans Memling, 1467–1473 körül",
+            "picture": "memling-itelet"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 25,
+            "phrase": "a halottak meghallják",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 635,
+            "excerpt": "Krisztus tehát alászállt a halál mélységébe, hogy „a megholtak” hallják „Isten Fiának szavát, és akik meghallották”, éljenek (Jn 5,25)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "ítéletet tartson",
+            "title": "Dániel könyve",
+            "reference": "Dán 7,14",
+            "excerpt": "Hatalmat, méltóságot és királyságot adott neki."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "feltámadjanak az életre",
+            "title": "Dániel könyve",
+            "reference": "Dán 12,2",
+            "excerpt": "Akik a föld porában alszanak, azok közül sokan feltámadnak, némelyek örök életre, mások gyalázatra, örök kárhozatra."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "égő és világító lámpa",
+            "title": "Olajlámpa",
+            "caption": "Ókori agyaglámpa",
+            "body": "Az agyaglámpa testébe felül öntötték az olajat, a kanóc a csőrén égett.",
+            "picture": "olajlampa"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "Fürkészitek az Írásokat",
+            "title": "Az Írások",
+            "caption": "Qumráni Izajás-tekercs, Kr. e. 2. század",
+            "body": "1947-ben találták a Holt-tenger mellett. Izajás könyvének mind a 66 fejezete megvan rajta.",
+            "picture": "izajas-tekercs"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "rólam írt",
+            "title": "Mózes a Tízparancsolattal",
+            "caption": "Rembrandt, 1659",
+            "reference": "MTörv 18,18",
+            "excerpt": "Prófétát támasztok nekik testvéreik köréből",
+            "picture": "rembrandt-tizparancsolat"
+        }
+    ],
+    "pictures": {
+        "beteszda-romok": {
+            "file": "beteszda-romok.jpg",
+            "title": "A Beteszda-medence romjai",
+            "creator": "Berthold Werner",
+            "date": "2008",
+            "alt": "Fénykép: mély ásatási gödör ókori falakkal és boltívekkel, mögötte mai házak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_Bethesda_BW_1.JPG",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "bateman-bethesda": {
+            "file": "bateman-bethesda.jpg",
+            "title": "A Beteszda-tó",
+            "creator": "Robert Bateman",
+            "date": "1877",
+            "holder": "Yale Center for British Art, New Haven",
+            "alt": "Festmény: fallal körülvett medence, lépcsőjén szárnyas angyal jön a vízhez, túlnan betegek várakoznak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Bateman_-_The_Pool_of_Bethesda_-_Google_Art_Project.jpg",
+            "focus": [
+                80,
+                40
+            ]
+        },
+        "tissot-harmincnyolc-ev": {
+            "file": "tissot-harmincnyolc-ev.jpg",
+            "title": "A harmincnyolc éve beteg ember",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: boltív alatt fekvő beteg feltámaszkodik, mellette fehér ruhás Jézus áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Man_with_an_Infirmity_of_Thirty-Eight_Years_(Le_malade_de_trente-huit_ans)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tissot-beteszda": {
+            "file": "tissot-beteszda.jpg",
+            "title": "A Beteszda-medence",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: boltívek alatt betegek ülnek a medence szélén, a vízben két kar tükröződik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Piscina_Probatica_or_Pool_of_Bethesda_(La_piscine_probatique_ou_de_Bethesda)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "collantes-ezekiel": {
+            "file": "collantes-ezekiel.jpg",
+            "title": "Ezekiel látomása a csontokról",
+            "creator": "Francisco Collantes",
+            "date": "1630",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: romok között a próféta felemeli a karját, a sírokból emberek kelnek életre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Collantes,_Francisco_-_The_Vision_of_Ezekiel_-_1630.jpg",
+            "focus": [
+                42,
+                60
+            ]
+        },
+        "memling-itelet": {
+            "file": "memling-itelet.jpg",
+            "title": "Az utolsó ítélet",
+            "creator": "Hans Memling",
+            "date": "1467–1473 körül",
+            "holder": "Nemzeti Múzeum, Gdańsk",
+            "alt": "Festmény: szárnyas oltár: szivárványon ülő Krisztus, alatta a feltámadókat mérlegelő Mihály arkangyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Das_J%C3%BCngste_Gericht_(Memling).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "izajas-tekercs": {
+            "file": "izajas-tekercs.jpg",
+            "title": "A nagy Izajás-tekercs Kumránból",
+            "creator": "Ismeretlen másoló",
+            "date": "Kr. e. 2. század vége",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Kézirat: kiterített bőrtekercs egymás melletti szöveghasábokkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "rembrandt-tizparancsolat": {
+            "file": "rembrandt-tizparancsolat.jpg",
+            "title": "Mózes a Tízparancsolattal",
+            "creator": "Rembrandt",
+            "date": "1659",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: szakállas Mózes feje fölé emeli a két héber feliratú, fekete kőtáblát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        }
+    }
+}

@@ -1,0 +1,389 @@
+{
+    "reference": "Lk 1",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "Teofil",
+            "title": "Apostolok cselekedetei",
+            "reference": "ApCsel 1,1",
+            "excerpt": "Első könyvemben, kedves Teofil, elbeszéltem, mi mindent tett és tanított Jézus"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Heródesnek",
+            "title": "Nagy Heródes",
+            "caption": "Heródes bronzpénze, Kr. e. 40–37 körül",
+            "body": "Kr. e. 37 és 4 között uralkodott Júdeában. A „király” címet a római szenátustól kapta.",
+            "source": "Josephus Flavius: A zsidók története 14,14",
+            "picture": "herodes-penz"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Abija osztályából",
+            "title": "A papi osztályok",
+            "caption": "A jeruzsálemi templom makettje",
+            "body": "A papság 24 osztályra oszlott, Abija osztálya a nyolcadik volt (1Krón 24,10). Az osztályok hetenként váltották egymást a templomban.",
+            "source": "Josephus Flavius: A zsidók története 7,14,7",
+            "picture": "masodik-templom"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "rá esett a sor",
+            "title": "Az illatáldozat",
+            "caption": "Tömjén",
+            "body": "A misna szerint sorshúzással döntöttek róla, és csak olyan pap vehetett részt benne, aki korábban még nem mutatta be.",
+            "source": "Misna, Tamid 5,2",
+            "picture": "tomjen"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "megjelent neki az Úr angyala",
+            "title": "Zakariás látomása",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-zakarias-latomasa"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "bort és mámorító italt nem fog inni",
+            "title": "Sámson születése",
+            "reference": "Bír 13,4",
+            "excerpt": "Most azonban vigyázz magadra, ne igyál se bort, se szeszes italt"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "az apák szívét fiaik felé fordítsa",
+            "title": "Malakiás könyve",
+            "reference": "Mal 3,23-24",
+            "excerpt": "Nézzétek, elküldöm nektek Illés prófétát, mielőtt elérkeznék az én nagy és félelmetes napom. Ő újra fiaik felé fordítja az apák szívét, és apáik felé a fiaik szívét"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "Gábor",
+            "title": "Dániel könyve",
+            "reference": "Dán 9,21",
+            "excerpt": "Még mondtam az imádságot, amikor Gábriel, az a férfiú, akit már láttam az előbbi látomásomban, hirtelenül leszállt hozzám az esti áldozat idején."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "Názáret",
+            "title": "Názáret",
+            "caption": "Mária kútja, 1890 körül",
+            "body": "Az Ószövetség nem említi. Egy Caesareában talált, késő ókori zsinagógai felirat az egyik papi osztály lakóhelyeként sorolja fel.",
+            "picture": "maria-kutja"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "kegyelemmel teljes",
+            "title": "Angyali üdvözlet",
+            "caption": "Henry Ossawa Tanner, 1898",
+            "picture": "tanner-angyali-udvozlet"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "Üdvözlégy",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 490,
+            "excerpt": "Máriát, hogy az Üdvözítő Anyja legyen, „Isten e nagy feladathoz méltó ajándékokkal látta el”."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "Gyermeket fogansz",
+            "title": "Izajás könyve",
+            "reference": "Iz 7,14",
+            "excerpt": "Íme, a szűz fogan, fiút szül, és Immánuelnek nevezi el."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 31,
+            "phrase": "Jézusnak",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 430,
+            "excerpt": "Jézus héberül azt jelenti, hogy 'Isten megszabadít'."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "Dávidnak trónját",
+            "title": "Nátán jövendölése",
+            "reference": "2Sám 7,16",
+            "excerpt": "házad és királyságod örökre fennmarad színem előtt, trónod örökre szilárd marad."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "A Szentlélek száll rád",
+            "title": "Angyali üdvözlet",
+            "caption": "Leonardo da Vinci, 1472 körül",
+            "picture": "leonardo-angyali-udvozlet"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "semmi sem lehetetlen",
+            "title": "Izsák születésének hírüladása",
+            "reference": "Ter 18,14",
+            "excerpt": "Van, ami az Úrnak lehetetlen? A jövő évben ez idő tájt újra eljövök hozzád, és Sárának már fia lesz."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "Júda városába",
+            "title": "Ein Kerem",
+            "caption": "Falu Jeruzsálemtől nyugatra",
+            "body": "A város nevét az evangélium nem mondja meg. Erzsébet lakóhelyét a bizánci kor óta itt tartják számon.",
+            "picture": "ein-kerem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "Mária köszöntését",
+            "title": "Mária és Erzsébet",
+            "caption": "Domenico Ghirlandaio, 1491",
+            "picture": "ghirlandaio-vizitacio"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 43,
+            "phrase": "Uramnak anyja",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 495,
+            "excerpt": "Az Egyház vallja, hogy Mária valóban Istenszülő (Theotokosz)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 46,
+            "phrase": "Lelkem magasztalja",
+            "title": "A Magnificat Madonnája",
+            "caption": "Sandro Botticelli, 1483 körül",
+            "body": "A könyv lapján, amelybe Mária ír, a Magnificat kezdete olvasható latinul.",
+            "picture": "botticelli-magnificat"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 47,
+            "phrase": "ujjong",
+            "title": "Hanna éneke",
+            "reference": "1Sám 2,1",
+            "excerpt": "Szívem ujjong az Úrban, erővel tölt el Istenem."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 48,
+            "phrase": "boldognak hirdet",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 971,
+            "excerpt": "„Az Egyház Mária-tisztelete a keresztény kultusz természetéhez tartozik.”"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 52,
+            "phrase": "letaszította trónjukról",
+            "title": "Hanna éneke",
+            "reference": "1Sám 2,7-8",
+            "excerpt": "Az Úr tesz szegénnyé és gazdaggá, megaláz és fölemel. Fölsegíti a porból a gyöngét"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 59,
+            "phrase": "A nyolcadik napon",
+            "title": "Ábrahám és a körülmetélés",
+            "reference": "Ter 17,12",
+            "excerpt": "A nyolcadik napon kell közületek minden férfinemhez tartozót körülmetélni minden nemzedéken át."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 63,
+            "phrase": "írótáblát",
+            "title": "Írótábla",
+            "caption": "Londinium (London), 1–2. század",
+            "body": "A fatábla mélyedésébe viaszt öntöttek, ebbe írtak hegyes íróvesszővel. A viaszt el lehetett simítani, így a tábla újra használható volt.",
+            "picture": "viasztabla"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 63,
+            "phrase": "János az ő neve",
+            "title": "Zakariás leírja fia nevét",
+            "caption": "Domenico Ghirlandaio, 1486–1490",
+            "picture": "ghirlandaio-janos-a-neve"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 76,
+            "phrase": "előkészítsd útját",
+            "title": "Malakiás könyve",
+            "reference": "Mal 3,1",
+            "excerpt": "Nézzétek, elküldöm hírnökömet, hogy elkészítse előttem az utat."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 76,
+            "phrase": "prófétájának",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 523,
+            "excerpt": "Keresztelő Szent János az Úr közvetlen előfutára; Tőle küldetett, hogy utat készítsen."
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 80,
+            "phrase": "a pusztában élt",
+            "title": "A puszta",
+            "caption": "A Júdeai-sivatag",
+            "body": "A Júdeai-sivatag Jeruzsálem és a Holt-tenger között húzódik.",
+            "picture": "judeai-sivatag"
+        }
+    ],
+    "pictures": {
+        "tissot-zakarias-latomasa": {
+            "file": "tissot-zakarias-latomasa.jpg",
+            "title": "Zakariás látomása",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Fehér ruhás pap füstölőt tart, előtte a füstben szárnyas angyal alakja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Vision_of_Zacharias_(Vision_de_Zacharie)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "tanner-angyali-udvozlet": {
+            "file": "tanner-angyali-udvozlet.jpg",
+            "title": "Angyali üdvözlet",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1898",
+            "holder": "Philadelphia Museum of Art",
+            "alt": "Fiatal lány ül az ágya szélén, vele szemben függőleges fénysugár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Annunciation,_Philadelphia_Museum_of_Art,_W1899-1-1-pma,_by_Henry_Ossawa_Tanner.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "leonardo-angyali-udvozlet": {
+            "file": "leonardo-angyali-udvozlet.jpg",
+            "title": "Angyali üdvözlet",
+            "creator": "Leonardo da Vinci",
+            "date": "1472 körül",
+            "holder": "Uffizi Képtár, Firenze",
+            "alt": "Festmény: kertben térdelő szárnyas angyal felemelt kézzel köszönti az olvasóállványnál ülő Máriát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annunciation_(Leonardo)_(cropped).jpg",
+            "focus": [
+                18,
+                50
+            ]
+        },
+        "ein-kerem": {
+            "file": "ein-kerem.jpg",
+            "title": "Ein Kerem látképe",
+            "alt": "Fás domboldalon épült falu, középen vörös tetős kolostor.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ein_Kerem_Panoramic_View.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "ghirlandaio-vizitacio": {
+            "file": "ghirlandaio-vizitacio.jpg",
+            "title": "Mária látogatása Erzsébetnél",
+            "creator": "Domenico Ghirlandaio",
+            "date": "1491",
+            "holder": "Louvre, Párizs",
+            "alt": "Kék köpenyes Mária fölé hajol a sárga ruhában térdelő Erzsébetnek, kétoldalt egy-egy nőalak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:La_Visitation_avec_Marie-Jacobie_et_Marie-Salom%C3%A9_-_Domenico_Ghirlandaio_-_Mus%C3%A9e_du_Louvre_Peintures_INV_297_;_MR_240.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "botticelli-magnificat": {
+            "file": "botticelli-magnificat.jpg",
+            "title": "A Magnificat Madonnája",
+            "creator": "Sandro Botticelli",
+            "date": "1483 körül",
+            "holder": "Uffizi, Firenze",
+            "alt": "Kerek kép: Mária könyvbe ír, ölében a gyermek Jézus, angyalok koronát tartanak a feje fölé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Madonna_del_Magnificat_C.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "viasztabla": {
+            "file": "viasztabla.jpg",
+            "title": "Fából készült írótáblák Londiniumból",
+            "date": "1–2. század",
+            "holder": "British Museum, London",
+            "alt": "Két fatábla, közepükön bemélyített írófelülettel.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato from FRANKFURT, Germany",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Wooden_writing-tablet,_1st-2nd_century_AD,_from_Londinium,_British_Museum,_London_(15700894476).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "ghirlandaio-janos-a-neve": {
+            "file": "ghirlandaio-janos-a-neve.jpg",
+            "title": "Zakariás leírja fia nevét",
+            "creator": "Domenico Ghirlandaio",
+            "date": "1486–1490",
+            "holder": "Tornabuoni-kápolna, Santa Maria Novella, Firenze",
+            "alt": "Árkádos csarnokban az ülő Zakariás ír, körülötte asszonyok az újszülöttel és férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Ghirlandaio_-_Zacharias_Writes_Down_the_Name_of_his_Son_-_WGA8861.jpg",
+            "focus": [
+                45,
+                70
+            ]
+        }
+    }
+}

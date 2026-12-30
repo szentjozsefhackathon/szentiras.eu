@@ -1,0 +1,241 @@
+{
+    "reference": "Mt 16",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "az idők jeleit",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1788,
+            "excerpt": "az ember az okosság erényével, okos személyek tanácsaival s a Szentléleknek és az ő ajándékainak segítségével próbálja értelmezni a tapasztalt tényeket és az idők jeleit."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "Jónás jelét",
+            "title": "Jónás és a cethal",
+            "caption": "Pieter Lastman, 1621",
+            "picture": "lastman-jonas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "óvakodjatok",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 12,15",
+            "excerpt": "Az első napon tüntessétek el házatokból a kovászt"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Fülöp Cezáreájának",
+            "title": "Fülöp Cezáreája",
+            "caption": "Pán barlangszentélye, Baniász",
+            "body": "A várost Heródes fia, Fülöp építette ki, és a császárról nevezte el. A Jordán egyik forrásánál fekszik, a sziklafal barlangjában Pán istent tisztelték.",
+            "picture": "banias-pan-barlang"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "az élő Isten Fia",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 424,
+            "excerpt": "Ennek a Szent Péter által megvallott hitnek a sziklájára építette Krisztus az ő Egyházát."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "Jónás fia",
+            "title": "Jézus átadja a kulcsokat Szent Péternek",
+            "caption": "Jean-Auguste-Dominique Ingres, 1820",
+            "picture": "ingres-kulcsok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "Péter vagy",
+            "title": "Szent Péter elsősége",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-peter-primatusa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "a mennyek országa kulcsait",
+            "title": "A kulcsok átadása (részlet)",
+            "caption": "Pietro Perugino, 1481–1482",
+            "picture": "perugino-kulcsok-reszlet"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "Amit megkötsz a földön",
+            "title": "Izajás könyve",
+            "reference": "Iz 22,22",
+            "excerpt": "Az ő vállára teszem le Dávid házának kulcsát, amit kinyit, azt senki be nem zárja, s amit bezár, azt senki ki nem nyitja."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "harmadnap feltámad",
+            "title": "Ozeás könyve",
+            "reference": "Oz 6,2",
+            "excerpt": "Két nap múlva életet ad, harmadnapra feltámaszt, hogy színe előtt éljünk."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "Távozz tőlem, sátán",
+            "title": "Távozz tőlem, sátán!",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-tavozz-satan"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "vegye fel keresztjét",
+            "title": "Egy keresztre feszített ember sarokcsontja",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1968-ban egy Jehohanan nevű férfi csontládájában találták meg, a vasszög benne maradt.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "sarokcsont"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "tagadja meg magát",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2015,
+            "excerpt": "A tökéletesség útja a kereszten át vezet. Nincs életszentség lemondás és lelki harc nélkül."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "ha az egész világot megszerzi is",
+            "title": "A 49. zsoltár",
+            "reference": "Zsolt 49,8-9",
+            "excerpt": "Hiszen önmagát senki meg nem válthatja, senki sem fizethet az Úrnak váltságdíjat. Az élet ára túl magas volna, meg nem fizetheti senki soha"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "a tettei szerint",
+            "title": "A példabeszédek könyve",
+            "reference": "Péld 24,12",
+            "excerpt": "a tette szerint fizet az embernek"
+        }
+    ],
+    "pictures": {
+        "lastman-jonas": {
+            "file": "lastman-jonas.jpg",
+            "title": "Jónás és a cethal",
+            "creator": "Pieter Lastman",
+            "date": "1621",
+            "holder": "Museum Kunstpalast, Düsseldorf",
+            "alt": "Festmény: hatalmas hal mellett vörös leples férfi kitárt karral a sziklás partra zuhan.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Lastman_-_Jonah_and_the_Whale_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "banias-pan-barlang": {
+            "file": "banias-pan-barlang.jpg",
+            "title": "Pán barlangja Baniászban",
+            "alt": "Sziklafal nagy barlangnyílással, előtte folyó és zöld növényzet.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "gugganij",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Banias_Spring_Cliff_Pan's_Cave.JPG",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "tissot-peter-primatusa": {
+            "file": "tissot-peter-primatusa.jpg",
+            "title": "Szent Péter elsősége",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: olajfák alatt, sziklás hegyoldalon ülő csoport, középen egy álló férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Primacy_of_Saint_Peter_(La_primaut%C3%A9_de_Saint-Pierre)_-_James_Tissot.jpg",
+            "focus": [
+                38,
+                35
+            ]
+        },
+        "perugino-kulcsok-reszlet": {
+            "file": "perugino-kulcsok-reszlet.jpg",
+            "title": "A kulcsok átadása (részlet)",
+            "creator": "Pietro Perugino",
+            "date": "1481–1482",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Freskó: Jézus egy nagy kulcsot ad a térdelő Péternek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Entrega_de_las_llaves_a_San_Pedro_(Perugino).jpg",
+            "focus": [
+                40,
+                55
+            ]
+        },
+        "ingres-kulcsok": {
+            "file": "ingres-kulcsok.jpg",
+            "title": "Jézus átadja a kulcsokat Szent Péternek",
+            "creator": "Jean-Auguste-Dominique Ingres",
+            "date": "1820",
+            "holder": "Musée Ingres Bourdelle, Montauban",
+            "alt": "Festmény: kék köpenyes Jézus az égre mutat, a sárga köpenyes Péter előtte térdel, mögöttük a többi apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ingres,_Jean_-_Jesus_Returning_the_Keys_to_St._Peter_-_1820.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "tissot-tavozz-satan": {
+            "file": "tissot-tavozz-satan.jpg",
+            "title": "Távozz tőlem, sátán!",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Sziklás úton Krisztus fehér ruhában Péterhez fordul, a tanítványok távolabbról figyelnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Get_Thee_Behind_Me_Satan_(Rétire-toi_Satan)_-_James_Tissot.jpg",
+            "focus": [
+                70,
+                45
+            ]
+        },
+        "sarokcsont": {
+            "file": "sarokcsont.jpg",
+            "title": "Sarokcsont vasszöggel",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Emberi sarokcsont, rajta keresztben hosszú rozsdás szög.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nail_%26_Heel_Bone_Only_Known_Evidence_of_Crucifixion,_Jerusalem,_1st_C._AD_(29347803498).jpg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

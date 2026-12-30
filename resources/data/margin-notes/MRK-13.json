@@ -1,0 +1,194 @@
+{
+    "reference": "Mk 13",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "milyen kövek",
+            "title": "A templomhegy kövei",
+            "reference": "1Kir 5,31",
+            "excerpt": "A király elrendelte, hogy hatalmas köveket fejtsenek",
+            "body": "A nyugati fal legnagyobb ismert köve 13,55 méter hosszú. Josephus Flavius huszonöt könyök hosszú kövekről ír.",
+            "source": "A zsidók története 15,11,3"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "mindent lerombolnak",
+            "title": "Leomlott kövek a templomhegy lábánál",
+            "caption": "Jeruzsálem, a nyugati fal melletti utca",
+            "body": "A kövek az 1. századi utca burkolatán fekszenek. Többnyire a templom 70-es lerombolásához kötik őket, de van, aki a 363-as földrengéshez.",
+            "picture": "templomhegy-kovek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "hatalmas épületeket",
+            "title": "A templom pusztulásának megjövendölése",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-templom-joslata"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "Nem marad itt kő kövön",
+            "title": "Mikeás próféta",
+            "reference": "Mik 3,12",
+            "excerpt": "felszántják Siont, mint a szántóföldet, Jeruzsálem romhalmazzá válik"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "a templommal szemben",
+            "title": "Az Olajfák hegye",
+            "caption": "Jeruzsálemtől keletre",
+            "picture": "olajfak-hegye"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "Halálra adja majd testvér a testvért",
+            "title": "Mikeás próféta",
+            "reference": "Mik 7,6",
+            "excerpt": "ellensége az embernek saját háza népe"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "fusson a hegyekbe",
+            "title": "Legyőzött Júdea",
+            "reference": "Lk 21,24",
+            "excerpt": "fogságba hurcolják őket, a pogány népek közé, Jeruzsálemet pogányok fogják tiporni",
+            "body": "A Iudaea Capta („elfoglalt Júdea”) feliratú pénzeket Vespasianus és fiai verették a jeruzsálemi háború után. Pálmafa alatt gyászoló nő ül."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "a pusztulás undoksága",
+            "title": "Dániel könyve",
+            "reference": "Dán 12,11",
+            "excerpt": "megszűnik a mindennapi áldozat, és felállítják a vészt hozó undokságot"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "Aki a tetőn lesz",
+            "title": "A tető mint tartózkodóhely",
+            "reference": "MTörv 22,8",
+            "excerpt": "Amikor új házat építesz, a tetőre csinálj kerítést",
+            "body": "A kafarnaumi házak lapos, döngölt agyaggal fedett tetejére külső lépcső vezetett."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 19,
+            "phrase": "amilyenek még nem voltak",
+            "title": "Dániel könyve",
+            "reference": "Dán 12,1",
+            "excerpt": "olyan szorongattatás ideje következik, amilyen még nem volt soha, amióta nemzetek vannak"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "a Nap elsötétedik",
+            "title": "Izajás könyve",
+            "reference": "Iz 13,10",
+            "excerpt": "Elsötétül a fölkelő Nap, és a Hold nem világít."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "az Emberfiát, amint eljön a felhőkön",
+            "title": "Dániel látomása",
+            "reference": "Dán 7,13",
+            "excerpt": "íme, az ég felhőin valaki közeledik. Olyan volt, mint az Emberfia."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "példát a fügefáról",
+            "title": "Fügefa",
+            "caption": "Fügefa ága márciusban",
+            "picture": "fugefa-hajtas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "azt a napot vagy órát senki sem tudja",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 673,
+            "excerpt": "A mennybemenetel óta Krisztus dicsőséges eljövetele a küszöbön áll"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "Nem tudjátok ugyanis, mikor érkezik meg",
+            "title": "Pál apostol levele",
+            "reference": "1Tessz 5,2",
+            "excerpt": "az Úr napja úgy érkezik el, mint éjjel a tolvaj"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "Legyetek éberek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 672,
+            "excerpt": "A várakozás és a virrasztás ideje."
+        }
+    ],
+    "pictures": {
+        "templomhegy-kovek": {
+            "file": "templomhegy-kovek.jpg",
+            "title": "Leomlott kövek a nyugati fal lábánál",
+            "alt": "Nagy, faragott kőtömbök egymásra dőlve egy magas kőfal tövében.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:NinthAvStonesWesternWall.JPG",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tissot-templom-joslata": {
+            "file": "tissot-templom-joslata.jpg",
+            "title": "A templom pusztulásának megjövendölése",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Fa alatt ülő fehér ruhás Krisztus a szeme elé emeli kezét, mellette tanítványok, háttérben a templom fala.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Prophecy_of_the_Destruction_of_the_Temple_(La_prédication_de_la_ruine_du_Temple)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "fugefa-hajtas": {
+            "file": "fugefa-hajtas.jpg",
+            "title": "Fügefa ága",
+            "alt": "Karéjos zöld levelek, köztük éretlen füge.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ryan Hodnett",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Common_Fig_(Fico)_(Ficus_carica)_-_Cagliari,_Italy_2024-03-26.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

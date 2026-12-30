@@ -1,0 +1,397 @@
+{
+    "reference": "Mt 4",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a pusztába vitte",
+            "title": "A Kísértés hegye",
+            "caption": "Quarantana-hegy Jerikó mellett, 20. század eleje",
+            "body": "A hagyomány erre a hegyre helyezi Jézus negyvennapos böjtjét. Oldalában görögkeleti kolostor áll.",
+            "picture": "fenykep-dok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Negyven nap",
+            "title": "Krisztus a pusztában",
+            "caption": "Ivan Kramszkoj, 1872",
+            "picture": "kramszkoj-pusztaban"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "negyven éjjel böjtölt",
+            "title": "Mózes a Sínai-hegyen",
+            "reference": "Kiv 34,28",
+            "excerpt": "Negyven nap és negyven éjjel időzött ott az Úrnál, közben semmit sem evett és semmit sem ivott."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "ezek a kövek",
+            "title": "Krisztus megkísértése",
+            "caption": "Tiziano, 1516–1525 körül",
+            "picture": "tiziano-megkisertes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "Nemcsak kenyérrel",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 8,3",
+            "excerpt": "nemcsak kenyérrel él az ember, sokkal inkább azzal él az ember, ami az Úr szájából jön."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "a templom párkányára",
+            "title": "Jézus a templom ormán",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-templom-parkanya"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "a szent városba",
+            "title": "A kürtölés helye",
+            "caption": "Kő a templomtér délnyugati sarkáról, 1. század",
+            "body": "Héber felirata: „a kürtölés helyére”. 1968-ban találták meg a templomtér fala mellett. A párkány pontos helyét nem ismerjük.",
+            "picture": "kurtoles-helye"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "a kezükön hordoznak",
+            "title": "A 91. zsoltár",
+            "reference": "Zsolt 91,11-12",
+            "excerpt": "elküldi angyalait hozzád, hogy védelmezzenek minden utadon. A kezükön hordoznak majd téged, nehogy kőbe botoljék a lábad."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 7,
+            "phrase": "Ne kísértsd",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 6,16",
+            "excerpt": "Ne kísértsétek az Urat, a ti Isteneteket, ahogy Masszában kísértettétek."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "egy igen magas hegyre",
+            "title": "Krisztus megkísértése a hegyen",
+            "caption": "Duccio, 1308–1311",
+            "picture": "duccio-megkisertes-hegy"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 10,
+            "phrase": "csak neki szolgálj",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 6,13",
+            "excerpt": "Féld az Urat, a te Istenedet, tiszteld, és az ő nevére esküdj!"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "angyalok jöttek",
+            "title": "Jézust angyalok szolgálják",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-angyalok-szolgalnak"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Kafarnaumba költözött",
+            "title": "A kafarnaumi zsinagóga",
+            "caption": "4–5. századi romok",
+            "body": "A fehér mészkő romok az ásatók szerint a 4–5. századból valók, ezt a keltezést nem minden kutató fogadja el. Alattuk egy korábbi, 1. századi zsinagóga maradványait azonosították.",
+            "picture": "kafarnaumi-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "nagy világosságot látott",
+            "title": "Izajás könyve",
+            "reference": "Iz 9,1",
+            "excerpt": "A nép, amely sötétben jár, nagy fényességet lát. Akik a halál országának árnyékában laknak, azoknak világosság támad."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "hálót vetettek",
+            "title": "Hálóvetés",
+            "caption": "Ginoszár, 1938–1940",
+            "body": "Hálót vető halász a 20. század első felében, Ginoszár kibucnál, a Galileai-tó mellett.",
+            "picture": "halovetes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "emberek halászává",
+            "title": "Szent Péter és András meghívása",
+            "caption": "Caravaggio, 1603–1606",
+            "picture": "caravaggio-meghivas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "Azon nyomban",
+            "title": "Elizeus meghívása",
+            "reference": "1Kir 19,20",
+            "excerpt": "Az otthagyta az ökröket, Illés után szaladt"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "Zebedeus fiát",
+            "title": "Jakab és János meghívása",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-jakab-janos-hivasa"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "hálójukat javítgatták",
+            "title": "A háló rendbetétele",
+            "caption": "Galileai-tó, 1937–1940",
+            "body": "Halászok a hálóval a Galileai-tó partján, Én-Gév kibucnál.",
+            "picture": "halojavitas"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "otthagyták a bárkát",
+            "title": "Halászbárka",
+            "caption": "A Galileai-tóból, 1. század",
+            "body": "1986-ban, amikor a tó vízszintje alacsony volt, két halász találta meg az iszapban Ginoszárnál. A Kr. e. 1. és a Kr. u. 1. század közé keltezik.",
+            "source": "Izraeli Régiségügyi Hatóság",
+            "picture": "ginoszari-barka"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "Dekapoliszból",
+            "title": "Hipposz",
+            "caption": "Hipposz (Szuszita) hegye a tó fölött",
+            "body": "A Dekapolisz, a „tíz város” egyike, romjai a tó keleti partja fölötti hegytetőn vannak.",
+            "picture": "hipposz-hegy"
+        }
+    ],
+    "pictures": {
+        "fenykep-dok": {
+            "file": "fenykep-dok.jpg",
+            "title": "A Quarantana-hegy Jerikó mellett",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1914",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: kopár, réteges sziklahegy.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mount_of_Temptation_LOC_matpc.07526.jpg",
+            "focus": [
+                60,
+                40
+            ]
+        },
+        "kramszkoj-pusztaban": {
+            "file": "kramszkoj-pusztaban.jpg",
+            "title": "Krisztus a pusztában",
+            "creator": "Ivan Kramszkoj",
+            "date": "1872",
+            "holder": "Tretyakov Képtár, Moszkva",
+            "alt": "Festmény: sötét köpenyes Jézus összekulcsolt kézzel ül egy sziklán a kopár, köves pusztában, mögötte hajnali ég.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Kramskoy_-_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%81_%D0%B2_%D0%BF%D1%83%D1%81%D1%82%D1%8B%D0%BD%D0%B5_-_Google_Art_Project.jpg",
+            "focus": [
+                56,
+                30
+            ]
+        },
+        "tiziano-megkisertes": {
+            "file": "tiziano-megkisertes.jpg",
+            "title": "Krisztus megkísértése",
+            "creator": "Tiziano",
+            "date": "1516–1525 körül",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Festmény: fénylő arcú Jézus kezét a mellére teszi, balról egy fiú követ nyújt felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_(Tiziano_Vecelli)_-_The_Temptation_of_Christ_-_25.30_-_Minneapolis_Institute_of_Arts.jpg",
+            "focus": [
+                50,
+                18
+            ]
+        },
+        "tissot-templom-parkanya": {
+            "file": "tissot-templom-parkanya.jpg",
+            "title": "Jézus a templom ormán",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: szárnyas sötét alak tartja Jézust a templom párkányán, lent a város udvarai.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Carried_up_to_a_Pinnacle_of_the_Temple_(J%C3%A9sus_port%C3%A9_sur_le_pinacle_du_Temple)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "kurtoles-helye": {
+            "file": "kurtoles-helye.jpg",
+            "title": "A „kürtölés helyére” felirat",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott kőtömb bevésett héber betűkkel.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Andrey Zeigarnik from Raanana, Israel",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Trumpeting_place_Zeigarnik.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "duccio-megkisertes-hegy": {
+            "file": "duccio-megkisertes-hegy.jpg",
+            "title": "Krisztus megkísértése a hegyen",
+            "creator": "Duccio",
+            "date": "1308–1311",
+            "holder": "Frick Collection, New York",
+            "alt": "Krisztus elutasító mozdulattal a fekete, szárnyas ördögre mutat; alattuk apró városok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Duccio_-_The_Temptation_on_the_Mount.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "tissot-angyalok-szolgalnak": {
+            "file": "tissot-angyalok-szolgalnak.jpg",
+            "title": "Jézust angyalok szolgálják",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: a földön fekvő, fehér ruhás Jézus felé sok kéz nyúl a sötétből, fölötte kis lángok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Ministered_to_by_Angels_(J%C3%A9sus_assist%C3%A9_par_les_anges)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "kafarnaumi-zsinagoga": {
+            "file": "kafarnaumi-zsinagoga.jpg",
+            "title": "A kafarnaumi zsinagóga romjai",
+            "alt": "Fehér kőből épült romos csarnok oszlopokkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "David Shankbone",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "halovetes": {
+            "file": "halovetes.jpg",
+            "title": "Halász hálót vet Ginoszárnál",
+            "date": "1938–1940",
+            "holder": "Ginoszár kibuc archívuma, PikiWiki Israel",
+            "alt": "Fekete-fehér fénykép: sapkás halász levegőbe dobott hálója a víz fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:92959_kibbutz_ginosar_PikiWiki_Israel.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "caravaggio-meghivas": {
+            "file": "caravaggio-meghivas.jpg",
+            "title": "Szent Péter és András meghívása",
+            "creator": "Caravaggio",
+            "date": "1603–1606",
+            "holder": "Royal Collection",
+            "alt": "Festmény: a fiatal Jézus előremutat, két idősebb férfi figyeli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Merisi_da_Caravaggio_(Milan_1571-Port'_Ercole_1610)_-_The_Calling_of_Saints_Peter_and_Andrew_-_RCIN_402824_-_Hampton_Court_Palace.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "tissot-jakab-janos-hivasa": {
+            "file": "tissot-jakab-janos-hivasa.jpg",
+            "title": "Jakab és János meghívása",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: két férfi gázol a sziklás tóparton, mögöttük bárkában ülő emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Calling_of_Saint_James_and_Saint_John_(Vocation_de_Saint_Jacques_et_de_Saint_Jean)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "halojavitas": {
+            "file": "halojavitas.jpg",
+            "title": "Halászok a hálóval Én-Gévnél",
+            "date": "1937–1940",
+            "holder": "PikiWiki Israel",
+            "alt": "Fekete-fehér fénykép: három férfi hajol a kavicsos parton fekvő halászháló fölé.",
+            "license": "Közkincs",
+            "attribution": "Naftali Oppenheim",
+            "source_url": "https://commons.wikimedia.org/wiki/File:95239_kibbutz_ein_gev_PikiWiki_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "ginoszari-barka": {
+            "file": "ginoszari-barka.jpg",
+            "title": "A ginoszári bárka",
+            "holder": "Jigal Alon Központ, Ginoszár",
+            "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+            "license": "CC0",
+            "attribution": "Yong Woo Park",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "hipposz-hegy": {
+            "file": "hipposz-hegy.jpg",
+            "title": "Hipposz hegye",
+            "alt": "Lapos tetejű hegy a romokkal, mögötte párás tó, elöl száraz domboldal.",
+            "license": "CC BY-SA 2.5",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+            "attribution": "Abraham ofm",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hippos_od_strony_Golanu.JPG",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

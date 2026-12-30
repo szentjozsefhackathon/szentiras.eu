@@ -1,0 +1,330 @@
+{
+    "reference": "Mt 10",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Összehívta tizenkét tanítványát",
+            "title": "Jézus az apostolokhoz beszél",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-apostolok-kikuldese"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "a szamáriaiak városaiba",
+            "title": "Szamária",
+            "caption": "Az ókori Szamária romjai",
+            "body": "A tartomány Galilea és Júdea között feküdt. Josephus Flavius szerint a galileaiak ezen át szoktak az ünnepekre Jeruzsálembe menni.",
+            "source": "A zsidók története 20,6,1",
+            "picture": "szamaria"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "elveszett juhaihoz",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 34,6",
+            "excerpt": "A hegyekben és a magas dombokon kóborolt nyájam, szétszóródott nyájam az egész országban, és senki nem gondolt rá, senki nem kereste."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "Ingyen kaptátok",
+            "title": "Elizeus és Naamán",
+            "reference": "2Kir 5,16",
+            "excerpt": "Úgy igaz, ahogy az Úr él, akinek a szolgálatában állok: nem fogadok el semmit."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "se ezüst-",
+            "title": "Dénár",
+            "caption": "Tiberius császár ezüstpénze",
+            "body": "Máté evangéliumában egy dénár a szőlőmunkás napi bére (Mt 20,2).",
+            "picture": "denar"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "se sarut",
+            "title": "Saru",
+            "caption": "Római kori saru",
+            "body": "Máténál Jézus a sarut is megtiltja, Márknál a tanítványok sarut viselhetnek (Mk 6,9).",
+            "picture": "romai-saru"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "köszöntsétek",
+            "title": "Belépéskor köszöntsétek a házat",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-koszontes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Szodoma és Gomorra",
+            "title": "Szodoma és Gomorra pusztulása",
+            "caption": "Henry Ossawa Tanner, 1929–1930",
+            "picture": "tanner-szodoma"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "zsinagógáikban",
+            "title": "A gamlai zsinagóga",
+            "caption": "Gamla, Kr. e. 1. – Kr. u. 1. század",
+            "body": "Az egyik legrégebbi feltárt zsinagóga. A falak mentén kőpadok futnak körbe, középen szabad tér maradt. A várost 67-ben pusztították el a rómaiak.",
+            "picture": "gamla-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "helytartók és királyok elé",
+            "title": "Pál a király előtt",
+            "caption": "Nyikolaj Bodarevszkij, 1875",
+            "body": "Pál apostol Caesareában Agrippa király és Festus helytartó előtt beszélt (ApCsel 25–26).",
+            "picture": "bodarevszkij-agrippa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "ne töprengjetek",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 1,7-8",
+            "excerpt": "menj el azokhoz, akikhez küldelek, és mondd el nekik mind, amit parancsolok. Ne félj tőlük, mert veled vagyok, és megoltalmazlak – az Úr mondja ezt neked."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "két verebet",
+            "title": "Házi veréb",
+            "caption": "Házi veréb",
+            "body": "A görög szövegben asszárion áll, a dénár tizenhatod részét érő bronzpénz neve.",
+            "picture": "verebek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "megvallanak engem",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1816,
+            "excerpt": "Krisztus tanítványának nemcsak őriznie kell a hitet és belőle kell élnie, hanem meg is kell vallania, bizonyossággal kell róla tanúságot tennie és terjesztenie kell"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "a leányt anyjával",
+            "title": "Mikeás könyve",
+            "reference": "Mik 7,6",
+            "excerpt": "a fiú szidalmazza az apját, a lány anyja ellen támad, az új asszony meg anyósa ellen, ellensége az embernek saját háza népe."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "a keresztjét",
+            "title": "Egy keresztre feszített ember sarokcsontja",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1968-ban egy Jehohanan nevű férfi csontládájában találták meg, a vasszög benne maradt.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "sarokcsont"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "nem méltó hozzám",
+            "title": "Jézus buzdítja az apostolokat",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-apostolok-buzditasa"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 40,
+            "phrase": "Aki titeket befogad",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 858,
+            "excerpt": "Szolgálatuk tehát az Ő küldetésének folytatása: „Aki titeket befogad, engem fogad be” – mondja Ő maga a Tizenkettőnek (Mt 10,40)."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "egy pohár friss vizet",
+            "title": "Az irgalmasság cselekedetei",
+            "caption": "Az alkmaari mester, 1504",
+            "picture": "alkmaar-irgalmassag"
+        }
+    ],
+    "pictures": {
+        "tissot-apostolok-kikuldese": {
+            "file": "tissot-apostolok-kikuldese.jpg",
+            "title": "Jézus az apostolokhoz beszél",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Krisztus egy nagy fa alatt ül, körülötte félkörben az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Exhortation_to_the_Apostles_(Recommandation_aux_apôtres)_-_James_Tissot.jpg",
+            "focus": [
+                35,
+                60
+            ]
+        },
+        "szamaria": {
+            "file": "szamaria.jpg",
+            "title": "Az ókori Szamária romjai",
+            "alt": "Faragott kövekből rakott kerek torony alapja.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ovedc",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2016_WLM_-_OVEDC_-_Shomron_capital_of_the_Kingdom_of_Israel_042.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-koszontes": {
+            "file": "tissot-koszontes.jpg",
+            "title": "Belépéskor köszöntsétek a házat",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: nyitott kapuban álló vándor a homlokához emeli a kezét, mögötte a társa.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_On_Entering_the_House,_Salute_It_(En_entrant_la_maison_salue-la)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "tanner-szodoma": {
+            "file": "tanner-szodoma.jpg",
+            "title": "Szodoma és Gomorra pusztulása",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1929–1930",
+            "holder": "High Museum of Art, Atlanta",
+            "alt": "Festmény: kék, füstös égbolt gomolyog a vöröses, kopár dombok fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Destruction_of_Sodom_and_Gomorrah_by_Henry_Ossawa_Tanner,_1929-30,_High_Museum_of_Art.jpg",
+            "focus": [
+                75,
+                50
+            ]
+        },
+        "gamla-zsinagoga": {
+            "file": "gamla-zsinagoga.jpg",
+            "title": "A gamlai zsinagóga",
+            "date": "Kr. e. 1. – Kr. u. 1. század",
+            "alt": "Oszlopcsonkokkal szegélyezett terem lépcsős kőpadokkal, mögötte hegy.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Davidbena",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Synagogue_at_Gamla.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "bodarevszkij-agrippa": {
+            "file": "bodarevszkij-agrippa.jpg",
+            "title": "Pál apostol tárgyalása",
+            "creator": "Nyikolaj Bodarevszkij",
+            "date": "1875",
+            "holder": "Kárpátaljai Boksay József Megyei Szépművészeti Múzeum, Ungvár",
+            "alt": "Festmény: magas csarnokban emelvényen Agrippa király és Bereniké ül, előttük a lépcsőnél Pál beszél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nikolai_Bodarevsky_001.jpg",
+            "focus": [
+                62,
+                55
+            ]
+        },
+        "verebek": {
+            "file": "verebek.jpg",
+            "title": "Házi veréb",
+            "creator": "Karthik Easvur",
+            "date": "2014",
+            "alt": "Fénykép: veréb ül egy rizzsel teli tál szélén.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Karthik Easvur",
+            "source_url": "https://commons.wikimedia.org/wiki/File:House_sparrow_feeding_grains.jpg",
+            "focus": [
+                25,
+                45
+            ]
+        },
+        "sarokcsont": {
+            "file": "sarokcsont.jpg",
+            "title": "Sarokcsont vasszöggel",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Emberi sarokcsont, rajta keresztben hosszú rozsdás szög.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nail_%26_Heel_Bone_Only_Known_Evidence_of_Crucifixion,_Jerusalem,_1st_C._AD_(29347803498).jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tissot-apostolok-buzditasa": {
+            "file": "tissot-apostolok-buzditasa.jpg",
+            "title": "Jézus buzdítja az apostolokat",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: Jézus a tizenkét apostollal kört alkotva ül egy fa alatt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Exhortation_to_the_Apostles_(Recommandation_aux_ap%C3%B4tres)_-_James_Tissot.jpg",
+            "focus": [
+                35,
+                55
+            ]
+        },
+        "alkmaar-irgalmassag": {
+            "file": "alkmaar-irgalmassag.jpg",
+            "title": "Az irgalmasság cselekedetei",
+            "creator": "Az alkmaari mester",
+            "date": "1504",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: városi utcán kenyeret, italt és ruhát osztó polgárok a rászorulóknak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:De_zeven_werken_van_barmhartigheid_Rijksmuseum_SK-A-2815.jpeg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

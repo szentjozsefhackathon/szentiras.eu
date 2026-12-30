@@ -1,0 +1,380 @@
+{
+    "reference": "Mt 5",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "fölment a hegyre",
+            "title": "A hegyi beszéd",
+            "caption": "Carl Bloch, 1877",
+            "picture": "bloch-hegyi-beszed"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Tanítványai köréje gyűltek",
+            "title": "A boldogságok hegye",
+            "caption": "A boldogságok temploma a Genezáreti-tónál",
+            "body": "A hagyomány erre a dombra teszi a hegyi beszédet, a pontos hely nem ismert. A mai templomot az 1930-as években építették.",
+            "picture": "boldogsagok-hegye-reszlet"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "a lélekben szegények",
+            "title": "A boldogságok hirdetése",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-boldogsagok"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "övék a mennyek országa",
+            "title": "Izajás könyve",
+            "reference": "Iz 61,1",
+            "excerpt": "Az Úr lelke nyugszik rajtam, mert az Úr kent föl engem. Elküldött, hogy örömhírt vigyek a szegényeknek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Boldogok a szelídek",
+            "title": "A 37. zsoltár",
+            "reference": "Zsolt 37,11",
+            "excerpt": "A szelídek ellenben uralják a földet, és élvezik a béke teljességét."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "a tiszta szívűek",
+            "title": "A 24. zsoltár",
+            "reference": "Zsolt 24,3-4",
+            "excerpt": "Ki mehet föl az Úr hegyére? Ki állhat az ő szent helyén? Akinek a keze tiszta és ártatlan a szíve"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 9,
+            "phrase": "Boldogok a békességben élők",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2305,
+            "excerpt": "A földi béke Krisztus békéjének képe és gyümölcse"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "a föld sója",
+            "title": "Só a Holt-tengernél",
+            "caption": "Sókiválás a Holt-tenger partján",
+            "body": "A sót az ókorban is a Holt-tenger vidékéről nyerték. Ízesítettek, tartósítottak vele, és az áldozatokhoz is előírták.",
+            "reference": "Lev 2,13",
+            "excerpt": "Sózz meg minden áldozatot, amelyet felajánlasz",
+            "picture": "holt-tengeri-so"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "a világ világossága",
+            "title": "A hegyi beszéd",
+            "caption": "Claude Lorrain, 1656 körül",
+            "body": "Lorrain a prédikáció helyét a Tábor-hegyre tette. Egyetlen tájba festette a Galileai-tavat és a Holt-tengert, bár sohasem járt ott.",
+            "picture": "lorrain-hegyi-beszed"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "A hegyen épült várost",
+            "title": "Város a hegyen",
+            "caption": "Hipposz (Szuszita) hegye a tó fölött",
+            "body": "Hipposz romjai a Galileai-tó keleti partja fölötti hegytetőn vannak. Az evangélium nem nevez meg várost.",
+            "picture": "hipposz-hegy"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "ha világot gyújtanának",
+            "title": "Olajlámpás",
+            "caption": "Ókori agyaglámpa",
+            "body": "Az agyaglámpa testébe felül öntötték az olajat, a kanóc a csőrén égett.",
+            "picture": "olajlampa"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "hanem teljessé tenni",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 577,
+            "excerpt": "Jézus a hegyi beszédet ünnepélyes figyelmeztetéssel kezdte, melyben Istentől a Sinai-hegyen az első Szövetség megkötésekor adott Törvényt az Újszövetség kegyelmének fényében mutatta be"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "egy i betű vagy egy vesszőcske",
+            "title": "Héber betűk",
+            "caption": "Qumráni Izajás-tekercs, Kr. e. 2. század",
+            "body": "A jód a héber ábécé legkisebb betűje. A „vesszőcske” görög szava „szarvacskát” jelent, a betűk apró vonásaira utal.",
+            "picture": "izajas-53"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "Ne ölj",
+            "title": "Mózes a Tízparancsolattal",
+            "caption": "Rembrandt, 1659",
+            "picture": "rembrandt-tizparancsolat"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "ajándékot akarsz az oltáron",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1424,
+            "excerpt": "Aki Isten irgalmas szeretetéből él, kész arra, hogy megfeleljen az Úr fölhívásának: „Menj, és előbb békülj ki felebarátoddal!” (Mt 5,24)."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "az utolsó fillért",
+            "title": "Fillér",
+            "caption": "Bronzpénz Júdeából, 26–36",
+            "body": "A görög szövegben kodrantész áll, a legkisebb római pénz, a quadrans neve. A képen Poncius Pilátus egyik bronzpénze látható.",
+            "picture": "pilatus-penz"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "adjon neki válólevelet",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 24,1",
+            "excerpt": "Válólevelet ír hát neki, kezébe adja, és elbocsátja házából."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 33,
+            "phrase": "Ne esküdjél hamisan",
+            "title": "A számok könyve",
+            "reference": "Szám 30,3",
+            "excerpt": "Ha valaki fogadalmat tesz az Úrnak, vagy esküvel megtartóztatásra kötelezi magát, ne szegje meg a szavát; pontosan úgy tegyen, amint mondta."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 35,
+            "phrase": "a nagy Király városa",
+            "title": "A 48. zsoltár",
+            "reference": "Zsolt 48,3",
+            "excerpt": "Sion hegye, „északnak határa” valóban a nagy király városa."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "Szemet szemért",
+            "title": "Hammurapi törvényei",
+            "caption": "Hammurapi sztéléje, Kr. e. 18. század",
+            "body": "A babiloni törvénykönyv 196. pontja is szemet rendel szemért. A sztélét 1901-ben találták meg Szúzában.",
+            "source": "Louvre, Párizs",
+            "picture": "hammurapi-reszlet"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "fogat fogért",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 21,24",
+            "excerpt": "szemet szemért, fogat fogért"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "egy mérföldnyire kényszerít",
+            "title": "Egy mérföld",
+            "caption": "Római mérföldkő, Izrael",
+            "body": "A római mérföld ezer kettős lépés volt, kb. másfél kilométer. A „kényszerít” görög szava a hatósági igénybevételt jelentette. Ugyanez a szó áll cirenei Simonnál is (Mt 27,32).",
+            "picture": "merfoldko"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 43,
+            "phrase": "Szeresd felebarátodat",
+            "title": "A leviták könyve",
+            "reference": "Lev 19,18",
+            "excerpt": "Szeresd embertársadat úgy, mint magadat."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "szeressétek ellenségeiteket",
+            "title": "A példabeszédek könyve",
+            "reference": "Péld 25,21",
+            "excerpt": "Ha ellenséged éhes, adj neki kenyeret, hogyha meg szomjas, adjál neki vizet!"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 48,
+            "phrase": "Legyetek hát tökéletesek",
+            "title": "A leviták könyve",
+            "reference": "Lev 19,2",
+            "excerpt": "Legyetek szentek, mert én, az Úr, a ti Istenetek szent vagyok."
+        }
+    ],
+    "pictures": {
+        "boldogsagok-hegye-reszlet": {
+            "file": "boldogsagok-hegye-reszlet.jpg",
+            "title": "A boldogságok hegye",
+            "creator": "Berthold Werner",
+            "date": "2008",
+            "alt": "Fénykép: növényekkel borított domboldal, a tetején kupolás templom.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Berg_der_Seligpreisungen_BW_5.JPG",
+            "focus": [
+                48,
+                35
+            ]
+        },
+        "tissot-boldogsagok": {
+            "file": "tissot-boldogsagok.jpg",
+            "title": "A boldogságok hirdetése",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: fehér ruhás Jézus egy sziklán állva beszél a hegyoldalon ülő tömeghez.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Sermon_of_the_Beatitudes_(La_sermon_des_b%C3%A9atitudes)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                25
+            ]
+        },
+        "holt-tengeri-so": {
+            "file": "holt-tengeri-so.jpg",
+            "title": "Sóképződmény a Holt-tenger partján",
+            "alt": "Göröngyös, gömb alakú fehér sótömb.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Anagoria",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20211122_Salt_Structure_at_the_Dead_Sea,_Ein_Bokek,_Israel_anagoria.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "lorrain-hegyi-beszed": {
+            "file": "lorrain-hegyi-beszed.jpg",
+            "title": "A hegyi beszéd",
+            "creator": "Claude Lorrain",
+            "date": "1656 körül",
+            "holder": "Frick Collection, New York",
+            "alt": "Festmény: fákkal benőtt sziklás dombon Jézus tanítványaival, lent sokaság és nyáj, a háttérben tó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lorrain,_Claude_-_The_Sermon_on_the_Mount_(Frick_Collection;_c._1656).jpg",
+            "focus": [
+                38,
+                45
+            ]
+        },
+        "hipposz-hegy": {
+            "file": "hipposz-hegy.jpg",
+            "title": "Hipposz hegye",
+            "alt": "Lapos tetejű hegy a romokkal, mögötte párás tó, elöl száraz domboldal.",
+            "license": "CC BY-SA 2.5",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+            "attribution": "Abraham ofm",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hippos_od_strony_Golanu.JPG",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "izajas-53": {
+            "file": "izajas-53.jpg",
+            "title": "A Nagy Izajás-tekercs részlete (Iz 52–53)",
+            "date": "Kr. e. 2. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Megbarnult pergamen sűrű héber kézírással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "rembrandt-tizparancsolat": {
+            "file": "rembrandt-tizparancsolat.jpg",
+            "title": "Mózes a Tízparancsolattal",
+            "creator": "Rembrandt",
+            "date": "1659",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: szakállas Mózes feje fölé emeli a két héber feliratú, fekete kőtáblát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "pilatus-penz": {
+            "file": "pilatus-penz.jpg",
+            "title": "Poncius Pilátus bronzpénze",
+            "date": "26–36",
+            "alt": "Bronzérme spirális végű pálcával (lituus), körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Pontius_Pilate_Jerusalem_mint_26_36_AD.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "hammurapi-reszlet": {
+            "file": "hammurapi-reszlet.jpg",
+            "title": "Hammurapi sztéléje (részlet)",
+            "date": "Kr. e. 18. század",
+            "holder": "Louvre, Párizs",
+            "alt": "Fekete kőoszlop teteje: álló király a trónon ülő isten előtt, alatta ékírás.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Mbzt",
+            "source_url": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "merfoldko": {
+            "file": "merfoldko.jpg",
+            "title": "Római mérföldkő",
+            "creator": "Ingsoc",
+            "date": "2008",
+            "alt": "Fénykép: szögletes kőoszlop latin felirattal, mögötte bokrok.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Ingsoc",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domitianus_Milestone.JPG",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

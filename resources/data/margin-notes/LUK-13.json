@@ -1,0 +1,260 @@
+{
+    "reference": "Lk 13",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Pilátus",
+            "title": "Poncius Pilátus pénze",
+            "caption": "Bronzérme, 26–36",
+            "body": "Pilátus pogány szertartási tárgyakat veretett a pénzeire: jósbotot és áldozati merítőkanalat. A galileaiak megöléséről csak Lukács ír.",
+            "picture": "pilatus-penz"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "Siloámban",
+            "title": "A Siloám-tó",
+            "caption": "A lépcsős medence, Jeruzsálem",
+            "body": "A medence lépcsőit 2004-ben találták meg csatornajavítás közben. A torony helyét nem ismerjük.",
+            "picture": "siloam-medence"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "egy fügefa",
+            "title": "Fügefa",
+            "caption": "Fügefa ága márciusban",
+            "picture": "fugefa-hajtas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "nem találok",
+            "title": "Izajás éneke a szőlőről",
+            "reference": "Iz 5,2",
+            "excerpt": "Aztán várta, hogy szőlőt teremjen, de csak vadszőlőt hozott."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "Asszony, megszabadultál",
+            "title": "A meggörnyedt asszony",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-gornyedt-asszony"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "szombaton gyógyított",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 582,
+            "excerpt": "a szombati nyugalmat nem zavarja meg Isten vagy a felebarát szolgálata"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "a jászoltól",
+            "title": "Jászol",
+            "caption": "Kőből faragott jászol vagy itatóvályú, Megiddó",
+            "picture": "kojaszol"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "mustármaghoz",
+            "title": "Fekete mustár",
+            "caption": "Brassica nigra",
+            "body": "A magja 1–3 milliméteres, a növény kedvező helyen két méternél is magasabbra nőhet. A legtöbben ezzel a fajjal azonosítják a példabeszéd növényét.",
+            "picture": "fekete-mustar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "az ég madarai",
+            "title": "Dániel könyve",
+            "reference": "Dán 4,9",
+            "excerpt": "Árnyékot adott a mező vadjainak, ágai közt meg az ég madarai fészkeltek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "három mérő lisztbe",
+            "title": "A teremtés könyve",
+            "reference": "Ter 18,6",
+            "excerpt": "Végy gyorsan három adag lisztet, keleszd meg, és süss lepényt."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "a kovászhoz",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2660,
+            "excerpt": "Minden imaforma lehet az a kovász, melyhez az Úr Isten országát hasonlította."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "Heródes",
+            "title": "Heródes Antipász pénze",
+            "caption": "„Heródes tetrarkha”",
+            "body": "Galilea és Perea ura Kr. e. 4-től 39-ig.",
+            "picture": "antipasz-erem-elolap"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 33,
+            "phrase": "próféta Jeruzsálemen kívül",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 557,
+            "excerpt": "Szenvedését és föltámadását háromszor jövendölte meg."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "egybe akartam gyűjteni",
+            "title": "Jézus megsiratja Jeruzsálemet",
+            "caption": "Enrique Simonet, 1892",
+            "picture": "simonet-megsiratta"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "elhagyatott lesz házatok",
+            "title": "A jeruzsálemi templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "A rómaiak 70-ben pusztították el.",
+            "picture": "masodik-templom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "Áldott, aki az Úr nevében jön",
+            "title": "A 118. zsoltár",
+            "reference": "Zsolt 118,26",
+            "excerpt": "Áldott, aki az Úr nevében jön! Az Úr házából megáldunk titeket."
+        }
+    ],
+    "pictures": {
+        "pilatus-penz": {
+            "file": "pilatus-penz.jpg",
+            "title": "Poncius Pilátus bronzpénze",
+            "date": "26–36",
+            "alt": "Bronzérme spirális végű pálcával (lituus), körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Pontius_Pilate_Jerusalem_mint_26_36_AD.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "siloam-medence": {
+            "file": "siloam-medence.jpg",
+            "title": "A Siloám-tó lépcsői",
+            "alt": "Vízzel borított ókori kőlépcsők.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Deror_avi",
+            "source_url": "https://commons.wikimedia.org/wiki/File:City_of_David_-_Pool_of_Siloam_IMG_5917.JPG",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "fugefa-hajtas": {
+            "file": "fugefa-hajtas.jpg",
+            "title": "Fügefa ága",
+            "alt": "Karéjos zöld levelek, köztük éretlen füge.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ryan Hodnett",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Common_Fig_(Fico)_(Ficus_carica)_-_Cagliari,_Italy_2024-03-26.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "tissot-gornyedt-asszony": {
+            "file": "tissot-gornyedt-asszony.jpg",
+            "title": "A tizennyolc éve beteg asszony",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: Jézus a zsinagógában egy meggörnyedt asszonyhoz hajol, körülöttük ülő férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Woman_with_an_Infirmity_of_Eighteen_Years_(La_femme_malade_depuis_dix-huit_ans)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "kojaszol": {
+            "file": "kojaszol.jpg",
+            "title": "Kővályú Megiddóban",
+            "alt": "Téglalap alakú, kivájt kőtömb a romok között.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Ian Scott",
+            "source_url": "https://commons.wikimedia.org/wiki/File:One_of_the_troughs_from_the_storehouses_at_Megiddo_(20710104922).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fekete-mustar": {
+            "file": "fekete-mustar.jpg",
+            "title": "Fekete mustár",
+            "alt": "Sárga virágú növény, fűszerű szárakkal és levelekkel.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Rudolphous",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brassica_nigra_(Zwarte_mosterd)_-_Noordwijk,_South_Holland,_NL.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "antipasz-erem-elolap": {
+            "file": "antipasz-erem-elolap.jpg",
+            "title": "Heródes Antipász bronzérméje, Tibériás",
+            "holder": "American Numismatic Society",
+            "alt": "Zöldes bronzérme pálmaággal, körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_Coin_of_Herod_Antipas,_Tiberias,_4_BCE%E2%80%9339._1944.100.62830_(Obverse_and_reverse).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "simonet-megsiratta": {
+            "file": "simonet-megsiratta.jpg",
+            "title": "Megsiratta (Flevit super illam)",
+            "creator": "Enrique Simonet",
+            "date": "1892",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: alkonyatkor Jézus az Olajfák hegyéről Jeruzsálem felé nyújtja a karját, körülötte tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Enrique_Simonet_-_Flevit_super_illam_1892.jpg",
+            "focus": [
+                42,
+                50
+            ]
+        }
+    }
+}

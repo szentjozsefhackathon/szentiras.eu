@@ -1,0 +1,225 @@
+{
+    "reference": "Jn 9",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "egy vakon született embert",
+            "title": "Krisztus meggyógyítja a vakot",
+            "caption": "El Greco, 1570 körül",
+            "picture": "el-greco-vak"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 2,
+            "phrase": "ki vétkezett",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 18,20",
+            "excerpt": "a fiú nem viseli apja vétkét, és az apa nem viseli fia vétkét"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "nyálával sarat csinált",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1504,
+            "excerpt": "Jeleket alkalmazott a gyógyításnál: nyálat és kézrátételt, sarat és lemosást."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "a Siloe tavában",
+            "title": "A Siloám-tó",
+            "caption": "A lépcsős medence, Jeruzsálem",
+            "body": "A medence lépcsőit 2004-ben, csatornajavítás közben találták meg. A Gihon-forrás vize táplálta, Hiszkija király alagútján át.",
+            "picture": "siloam-medence"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "mosakodj meg",
+            "title": "A vak megmosdik a Siloám tavában",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-vak-siloamban"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "megmosdott",
+            "title": "Elizeus és Naamán",
+            "reference": "2Kir 5,10",
+            "excerpt": "Menj, fürödj meg hétszer a Jordánban"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Menj, mosakodj meg a Siloe",
+            "title": "A Síloe alsó tava, Jozafát völgye",
+            "caption": "David Roberts, 1839",
+            "picture": "roberts-siloam"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "Elmondta nekik",
+            "title": "A meggyógyított vak elbeszéli történetét",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-vak-elbeszeli"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "szombati nap volt",
+            "title": "A szombat",
+            "caption": "Gamla, Kr. e. 1. – Kr. u. 1. század",
+            "body": "A misna 39 szombaton tiltott munkát sorol fel, köztük a dagasztást.",
+            "source": "Misna, Sabbat 7,2",
+            "picture": "gamla-zsinagoga"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "kizárják a zsinagógából",
+            "title": "A zsinagóga",
+            "caption": "Korazin, 3–5. század",
+            "body": "Arám felirata egy Judán nevű adományozót említ.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "korazini-koszek"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 31,
+            "phrase": "teljesíti akaratát",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2827,
+            "excerpt": "„Ha valaki megteszi Isten akaratát, azt meghallgatja” (Jn 9,31)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "egy vakon születettnek",
+            "title": "Izajás könyve",
+            "reference": "Iz 42,7",
+            "excerpt": "nyisd meg a vakok szemét"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "akik nem látnak, azok lássanak",
+            "title": "Izajás könyve",
+            "reference": "Iz 6,10",
+            "excerpt": "Tedd érzéketlenné e nép szívét, süketté a fülét, és kösd be a szemét, hogy ne lásson a szemével, ne halljon a fülével és ne értsen a szívével, s így ne térjen meg és ne gyógyuljon meg."
+        }
+    ],
+    "pictures": {
+        "el-greco-vak": {
+            "file": "el-greco-vak.jpg",
+            "title": "Krisztus meggyógyítja a vakot",
+            "creator": "El Greco",
+            "date": "1570 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: kék köpenyes Jézus egy térdelő vak férfi szemét érinti, körülöttük vitatkozó férfiak egy téren.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Healing_the_Blind_MET_DT407.jpg",
+            "focus": [
+                28,
+                35
+            ]
+        },
+        "siloam-medence": {
+            "file": "siloam-medence.jpg",
+            "title": "A Siloám-tó lépcsői",
+            "alt": "Vízzel borított ókori kőlépcsők.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Deror_avi",
+            "source_url": "https://commons.wikimedia.org/wiki/File:City_of_David_-_Pool_of_Siloam_IMG_5917.JPG",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "tissot-vak-siloamban": {
+            "file": "tissot-vak-siloamban.jpg",
+            "title": "A vak megmosdik a Siloám tavában",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: nagy kőmedence szélén guggoló férfi hajol a vízhez, jobbra asszonyok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Blind_Man_Washes_in_the_Pool_of_Siloam_(Le_aveugle-n%C3%A9_se_lave_%C3%A0_la_piscine_de_Silo%C3%AB)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "roberts-siloam": {
+            "file": "roberts-siloam.jpg",
+            "title": "A Síloe alsó tava, Jozafát völgye",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: meredek hegyoldalak közt kanyargó völgy lépcsős medencével.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Lower_Pool_of_Siloam,_Valley_of_Jehoshaphat_-_1927.100_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tissot-vak-elbeszeli": {
+            "file": "tissot-vak-elbeszeli.jpg",
+            "title": "A meggyógyított vak elbeszéli történetét",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: sárga ruhás férfi a karjával a távolabb álló Jézusra mutat a zsidó vezetők előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Healed_Blind_Man_Tells_His_Story_to_the_Jews_(L%27aveugle-n%C3%A9_gu%C3%A9ri_s%27explique_avec_les_Juifs)_-_James_Tissot.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "gamla-zsinagoga": {
+            "file": "gamla-zsinagoga.jpg",
+            "title": "A gamlai zsinagóga",
+            "date": "Kr. e. 1. – Kr. u. 1. század",
+            "alt": "Oszlopcsonkokkal szegélyezett terem lépcsős kőpadokkal, mögötte hegy.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Davidbena",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Synagogue_at_Gamla.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "korazini-koszek": {
+            "file": "korazini-koszek.jpg",
+            "title": "Kőszék a korazini zsinagógából",
+            "date": "3–5. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott bazaltszék felülről, két karfával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chorazin_Synagogue_-_Stone_Seat.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

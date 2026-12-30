@@ -1,0 +1,206 @@
+{
+    "reference": "Lk 14",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "egy vezető farizeus házába",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 575,
+            "excerpt": "Jézus megerősít tanításokat, melyeket Isten népének ezen vallási elitje képviselt"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "Szabad szombaton",
+            "title": "Papirusz 75",
+            "caption": "Lukács 14,3–14 görög szövege",
+            "body": "Lukács evangéliumának egyik legrégebbi kézirata. Hagyományosan 200 körülre, újabban többen a 4. századra teszik.",
+            "source": "Vatikáni Apostoli Könyvtár",
+            "picture": "papirusz-75"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "az első helyeket",
+            "title": "Étkezőhely",
+            "caption": "Triclinium Pompejiben, 1. század",
+            "body": "Az ünnepi étkezésen három oldalon, heverőkön feküdtek az asztal körül. A helyeknek rangsoruk volt.",
+            "picture": "triclinium"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "a főhelyre",
+            "title": "A példabeszédek könyve",
+            "reference": "Péld 25,6-7",
+            "excerpt": "ne akard a nagyok helyét elfoglalni! Jobban jársz, ha hívnak: „Gyere ide följebb!”, mint ha elküldenek az előkelőbb elől."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "nagy vendégséget rendezett",
+            "title": "Konyha a nagy lakoma példabeszédével",
+            "caption": "Joachim Wtewael, 1605",
+            "picture": "wtewael-nagy-vendegseg"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "Földet vettem",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 20,5",
+            "excerpt": "„Ki épített új házat, s nem avatta még fel? Lépjen elő, és menjen haza"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "Öt iga ökröt",
+            "title": "Szántás igába fogott állatokkal",
+            "caption": "A Szentföldön, 20. század első fele",
+            "picture": "faeke"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "Megnősültem",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 20,7",
+            "excerpt": "Ki jegyzett el magának feleséget, s nem vette még el? Lépjen elő, s menjen haza"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "hívd ide a szegényeket",
+            "title": "A nagy lakoma",
+            "caption": "A braunschweigi monogramista, 1525–1540 körül",
+            "picture": "braunschweigi-lakoma"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "nem lehet a tanítványom",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1618,
+            "excerpt": "A vele való kapcsolat megelőz minden más, családi vagy társadalmi kapcsolatot."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "tornyot akar építeni",
+            "title": "Őrtorony",
+            "caption": "Kőből rakott mezei őrtorony",
+            "body": "A szőlőkben és kertekben ma is állnak ilyen tornyok. Hogy a példabeszéd erre vagy nagyobb épületre gondol, nem tudjuk.",
+            "picture": "ortorony"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "nem mond le mindenéről",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2544,
+            "excerpt": "Jézus megparancsolja tanítványainak, hogy őt mindennél és mindenkinél jobban szeressék"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "A só hasznos",
+            "title": "Só a Holt-tengernél",
+            "caption": "Sókiválás a Holt-tenger partján",
+            "picture": "holt-tengeri-so"
+        }
+    ],
+    "pictures": {
+        "triclinium": {
+            "file": "triclinium.jpg",
+            "title": "Étkezőhely Julia Felix házában, Pompeji",
+            "alt": "Márványborítású fülkés terem, három oldalán lejtős fekvőhely az asztal körül.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Jamie Heath from United Kingdom",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Praedia_of_Julia_Felix_-_Pompeii_Scavi_(49347426587).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "wtewael-nagy-vendegseg": {
+            "file": "wtewael-nagy-vendegseg.jpg",
+            "title": "Konyha a nagy lakoma példabeszédével",
+            "creator": "Joachim Wtewael",
+            "date": "1605",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Ételekkel teli konyha, középen szakácsnő, hátul asztalnál ülő társaság.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Joachim_Antonisz_Wtewael_(1566_-_1638)_-_Kitchen_Piece_with_the_Parable_of_the_Great_Supper_-_2002_-_Gem%C3%A4ldegalerie.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "faeke": {
+            "file": "faeke.jpg",
+            "title": "Szántás tehénnel és szamárral, Palesztina",
+            "alt": "Fekete-fehér fénykép: férfi faekével szánt, előtte két állat igában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Man_plowing_with_a_cow_and_an_ass,_Palestine_LCCN2002709409.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "braunschweigi-lakoma": {
+            "file": "braunschweigi-lakoma.jpg",
+            "title": "A nagy lakoma",
+            "creator": "A braunschweigi monogramista",
+            "date": "1525 körül",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: palota oszlopcsarnokában megterített asztal, a téren szegények és bénák érkeznek a lakomára.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brunswick_Monogrammist_Great_Banquet.jpg",
+            "focus": [
+                85,
+                50
+            ]
+        },
+        "ortorony": {
+            "file": "ortorony.jpg",
+            "title": "Mezei őrtorony Jeruzsálem mellett",
+            "alt": "Terméskőből rakott, félig romos torony fenyők között.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Tombah",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Agricultural_watchtower_(%22Shomera%22)_near_Jerusalem,_Israel.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "holt-tengeri-so": {
+            "file": "holt-tengeri-so.jpg",
+            "title": "Sóképződmény a Holt-tenger partján",
+            "alt": "Göröngyös, gömb alakú fehér sótömb.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Anagoria",
+            "source_url": "https://commons.wikimedia.org/wiki/File:20211122_Salt_Structure_at_the_Dead_Sea,_Ein_Bokek,_Israel_anagoria.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

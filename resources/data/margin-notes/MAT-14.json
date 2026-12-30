@@ -1,0 +1,379 @@
+{
+    "reference": "Mt 14",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Heródes negyedes fejedelem",
+            "title": "Heródes Antipász pénze",
+            "caption": "„Heródes tetrarkha”",
+            "body": "Nagy Heródes fia. Bronzérmén a görög felirat nem királynak, hanem tetrarkhának nevezi.",
+            "picture": "antipasz-erem-elolap"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "fivére, Fülöp felesége",
+            "title": "A leviták könyve",
+            "reference": "Lev 18,16",
+            "excerpt": "Ne fedd föl testvéred feleségének meztelenségét, hiszen az magának testvérednek a meztelensége."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "figyelmeztette",
+            "title": "Keresztelő János megfeddi Heródest és Heródiást",
+            "caption": "Jacob Adriaensz. Backer, 1633",
+            "picture": "backer-janos-herodes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "táncolt a vendégeknek",
+            "title": "Heródes lakomája",
+            "caption": "Pedro García de Benabarre, 1473–1482",
+            "body": "A lakoma 15. századi főúri házban, korabeli ruhákban látható. Egy Keresztelő Jánosnak szentelt oltár része volt.",
+            "picture": "benabarre-herodes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "Lefejeztette hát",
+            "title": "Keresztelő János lefejezése",
+            "caption": "Caravaggio, 1608",
+            "body": "A máltai Vallettában, a Szent János-társszékesegyházban látható.",
+            "picture": "caravaggio-lefejezes"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "a börtönben",
+            "title": "Makhérusz",
+            "caption": "Heródes erődje a Holt-tengernél",
+            "body": "Josephus Flavius szerint János kivégzése ebben az erődben történt. Romjai a Holt-tengertől keletre állnak.",
+            "source": "A zsidók története 18,5,2",
+            "picture": "makherusz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "egy tálon, odaadták a lánynak",
+            "title": "Szalóme Keresztelő Szent János fejével",
+            "caption": "Tiziano, 1550 körül",
+            "body": "A lány nevét az evangélium nem közli. Josephus Flavius Szalóménak nevezi.",
+            "source": "A zsidók története 18,5,4",
+            "picture": "tiziano-szalome"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "két halunk",
+            "title": "A tabgai mozaik",
+            "caption": "5. század, Galileai-tó",
+            "body": "A kenyérszaporítás temploma Tabgában, a tó partján áll. Az oltár előtti mozaik két hal között kosarat ábrázol, benne négy kenyérrel.",
+            "picture": "tabgha-mozaik"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "fogta az öt kenyeret",
+            "title": "A kenyérszaporítás csodája",
+            "caption": "Abraham Bloemaert, 1593",
+            "picture": "bloemaert-kenyerek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "megtörte a kenyereket",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1335,
+            "excerpt": "A kenyérszaporítás csodái, amikor az Úr áldást mondott, megtörte a kenyereket és tanítványai által szétosztotta a sokaság táplálékául, előképei az Ő egy eucharisztikus kenyere túláradó bőségének"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "jól is laktak",
+            "title": "Elizeus és a húsz kenyér",
+            "reference": "2Kir 4,43",
+            "excerpt": "Szolgája ellene vetette: „Hogy adjak ennyit száz ember elé?” De ő azt felelte: „Adj csak az embereknek enni!”"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "ötezer férfi evett",
+            "title": "Az öt kenyér és két hal csodája",
+            "caption": "Idősebb Lucas Cranach, 1520-as évek",
+            "picture": "cranach-kenyerek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "a víz tükrén",
+            "title": "Jób könyve",
+            "reference": "Jób 9,8",
+            "excerpt": "Maga feszítette ki az ég sátorát, tenger magas árját lába alá gyűrte."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "a negyedik őrváltás",
+            "title": "A vízen járó Jézus",
+            "caption": "Falkép a 3. századból",
+            "body": "Dura-Európosz szíriai város volt, 256 körül elpusztították. A falkép a házi templom keresztelőkápolnájából való.",
+            "picture": "dura-vizen-jaras-reszlet"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "hogy a vízen jár",
+            "title": "A tanítványok meglátják a vízen járó Krisztust",
+            "caption": "Henry Ossawa Tanner, 1907 körül",
+            "picture": "tanner-vizen-jaro"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "elindult Jézus felé",
+            "title": "Péter a vízen jár",
+            "caption": "James Tissot, 1886–1894",
+            "body": "Péter vízen járásáról csak Máté ír.",
+            "picture": "tissot-peter-a-vizen"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "kinyújtotta a kezét",
+            "title": "A 144. zsoltár",
+            "reference": "Zsolt 144,7",
+            "excerpt": "Nyújtsd ki kezed a magasból, szabadíts ki a hatalmas vizekből"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "beszállt a bárkába",
+            "title": "Halászbárka",
+            "caption": "A Galileai-tóból, 1. század",
+            "body": "1986-ban, amikor a tó vízszintje alacsony volt, két halász találta meg az iszapban Ginoszárnál. A Kr. e. 1. és a Kr. u. 1. század közé keltezik.",
+            "source": "Izraeli Régiségügyi Hatóság",
+            "picture": "ginoszari-barka"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "ruhája szegélyét",
+            "title": "Bojt a ruha szegélyén",
+            "caption": "Mai cicit",
+            "body": "Mózes törvénye bojtot írt elő a ruha csücskeire (Szám 15,38).",
+            "picture": "ruhabojt"
+        }
+    ],
+    "pictures": {
+        "antipasz-erem-elolap": {
+            "file": "antipasz-erem-elolap.jpg",
+            "title": "Heródes Antipász bronzérméje, Tibériás",
+            "holder": "American Numismatic Society",
+            "alt": "Zöldes bronzérme pálmaággal, körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_Coin_of_Herod_Antipas,_Tiberias,_4_BCE%E2%80%9339._1944.100.62830_(Obverse_and_reverse).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "backer-janos-herodes": {
+            "file": "backer-janos-herodes.jpg",
+            "title": "Keresztelő János megfeddi Heródest és Heródiást",
+            "creator": "Jacob Adriaensz. Backer",
+            "date": "1633",
+            "holder": "Fries Museum, Leeuwarden",
+            "alt": "Szőrruhás János Heródesre és a díszes ruhájú Heródiásra mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Adriaensz._Backer_-_Johannes_de_Doper_beschuldigt_Herodes_en_Herodias_-_S1983-058_-_Fries_Museum.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "benabarre-herodes": {
+            "file": "benabarre-herodes.jpg",
+            "title": "Heródes lakomája",
+            "creator": "Pedro García de Benabarre",
+            "date": "1473–1482",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Festmény: aranymintás ruhás leány János fejét viszi tálcán a lakomaasztalhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pedro_Garc%C3%ADa_de_Benabarre_and_workshop_-_Herod%27s_Banquet_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "caravaggio-lefejezes": {
+            "file": "caravaggio-lefejezes.jpg",
+            "title": "Keresztelő János lefejezése",
+            "creator": "Caravaggio",
+            "date": "1608",
+            "holder": "Szent János-társszékesegyház, Valletta",
+            "alt": "Festmény: börtönudvaron a földön fekvő János fölé hajol a hóhér, egy leány tálat tart.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_021.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "tiziano-szalome": {
+            "file": "tiziano-szalome.jpg",
+            "title": "Szalóme Keresztelő Szent János fejével",
+            "creator": "Tiziano",
+            "date": "1550 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: szőke fiatal nő magasra emelt ezüsttálon levágott fejet visz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Salome_with_the_head_of_John_the_Baptist_(Titian).jpg",
+            "focus": [
+                50,
+                15
+            ]
+        },
+        "makherusz": {
+            "file": "makherusz.jpg",
+            "title": "Makhérusz, Jordánia",
+            "alt": "Kopár, csonkakúp alakú hegy, oldalán út kanyarog.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Machaerus,_Jordan_(34163138844).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "bloemaert-kenyerek": {
+            "file": "bloemaert-kenyerek.jpg",
+            "title": "A kenyérszaporítás csodája",
+            "creator": "Abraham Bloemaert",
+            "date": "1593",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Festmény: nagy fa körül heverő emberek, a háttérben Jézus az ötezer ember között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abraham_Bloemaert_-_The_Miracle_of_the_loaves_(Jesus_feeds_the_five_thousand)_-_NG_2824_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "tabgha-mozaik": {
+            "file": "tabgha-mozaik.jpg",
+            "title": "Mozaik a kenyérszaporítás templomában, Tabga",
+            "date": "5. század",
+            "alt": "Padlómozaik: kosár kenyerekkel, két oldalán egy-egy hal.",
+            "license": "Közkincs",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brotvermehrungskirche_BW_3-2.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "cranach-kenyerek": {
+            "file": "cranach-kenyerek.jpg",
+            "title": "Az öt kenyér és két hal csodája",
+            "creator": "Idősebb Lucas Cranach",
+            "date": "1520-as évek",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Festmény: Jézus és a tanítványok egy gyermek kenyereit nézik, jobbra nagy tömeg ül a fűben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_miracle_of_the_five_loaves_and_two_fish_(Lucas_Cranach_d.%C3%A4.)_-_Nationalmuseum_-_34936.tif",
+            "focus": [
+                22,
+                30
+            ]
+        },
+        "tanner-vizen-jaro": {
+            "file": "tanner-vizen-jaro.jpg",
+            "title": "A tanítványok meglátják a vízen járó Krisztust",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1907 körül",
+            "holder": "Des Moines Art Center",
+            "alt": "Festmény: kék, holdfényes vízen bárka áll, benne a tanítványok, balra a távolban halvány alak a vízen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Disciples_See_Christ_Walking_on_the_Water,_by_Henry_Ossawa_Tanner.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "dura-vizen-jaras-reszlet": {
+            "file": "dura-vizen-jaras-reszlet.jpg",
+            "title": "Krisztus a vízen jár, falkép részlete Dura-Európosz keresztelőkápolnájából",
+            "date": "3. század",
+            "holder": "Yale University Art Gallery",
+            "alt": "Falképtöredék: bárka négy emberrel, előtte egy alak áll a vízen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Baptistery_wall_painting,_Christ_Walking_on_Water_-_1932.1203_-_Yale_University_Art_Gallery.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "tissot-peter-a-vizen": {
+            "file": "tissot-peter-a-vizen.jpg",
+            "title": "Péter a vízen jár",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: Péter a vízbe süllyedve felemeli karját, jobbra a fehér ruhás Jézus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Saint_Peter_Walks_on_the_Sea_(Saint_Pierre_marche_sur_la_mer)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "ginoszari-barka": {
+            "file": "ginoszari-barka.jpg",
+            "title": "A ginoszári bárka",
+            "holder": "Jigal Alon Központ, Ginoszár",
+            "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+            "license": "CC0",
+            "attribution": "Yong Woo Park",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "ruhabojt": {
+            "file": "ruhabojt.jpg",
+            "title": "Mai cicit",
+            "alt": "Fehér, csomózott zsinór egy ruha sarkán.",
+            "license": "Közkincs",
+            "attribution": "DRosenbach",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tzitzis_Shot.JPG",
+            "focus": [
+                40,
+                50
+            ]
+        }
+    }
+}

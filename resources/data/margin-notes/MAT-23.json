@@ -1,0 +1,362 @@
+{
+    "reference": "Mt 23",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Mózes tanítói székében",
+            "title": "Kőszék a korazini zsinagógából",
+            "caption": "Korazin, 3–5. század",
+            "body": "A zsinagóga kőszékét régészek Mózes székeként emlegetik. Arám felirata egy Judán nevű adományozót említ.",
+            "picture": "korazini-koszek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Az írástudók és a farizeusok",
+            "title": "Krisztus és a farizeusok",
+            "caption": "Jacob Jordaens, 1660 körül",
+            "picture": "jordaens-farizeusok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "imaszíjukat",
+            "title": "Imaszíj",
+            "caption": "Imaszíjtok, Brooklyn Museum",
+            "body": "A legrégebbi ismert imaszíjtokok Qumránból kerültek elő. A kis bőrtokokban a kivonulás könyvéből és a második törvénykönyvből vett részek vannak.",
+            "reference": "MTörv 6,8",
+            "excerpt": "Igen, jelként kösd őket a kezedre, legyenek ék a homlokodon.",
+            "picture": "tefillin-brooklyn"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "a bojtokat",
+            "title": "Bojt a ruha szegélyén",
+            "caption": "Mai cicit",
+            "body": "Mózes törvénye bojtot írt elő a ruha csücskeire (Szám 15,38).",
+            "picture": "ruhabojt"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "a lakomákon a főhelyeket",
+            "title": "Étkezőhely",
+            "caption": "Triclinium Pompejiben, 1. század",
+            "body": "Az ünnepi étkezésen három oldalon, heverőkön feküdtek az asztal körül. A helyeknek rangsoruk volt.",
+            "picture": "triclinium"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "egy a ti Atyátok",
+            "title": "Malakiás könyve",
+            "reference": "Mal 2,10",
+            "excerpt": "Vajon nem egy atyánk van-e mindannyiunknak? Vajon nem ugyanaz az Isten teremtett-e minket?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Jaj nektek",
+            "title": "Jaj nektek, írástudók és farizeusok",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-jaj-nektek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "tizedet adtok",
+            "title": "A leviták könyve",
+            "reference": "Lev 27,30",
+            "excerpt": "A föld minden tizede: mind a szántóföld terméséből, mind a fák gyümölcséből az Urat illeti; az Úrnak szentelt dolog."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "az igazságosságot",
+            "title": "Mikeás könyve",
+            "reference": "Mik 6,8",
+            "excerpt": "„Megmondták neked, ó ember, mi a jó, és mit kíván tőled az Úr: Semmi mást, mint hogy váltsd tettekre az igazságot, szeresd hűségesen, és járj alázatosan a te Isteneddel.”"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "a tevét meg lenyelitek",
+            "title": "Teve",
+            "caption": "Karaván a Sínai-sivatagban, 1898–1914",
+            "body": "A szúnyog a legkisebb, a teve a legnagyobb tisztátalan állatok közé tartozott (Lev 11,4).",
+            "picture": "fenykep-karavan"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "a pohárnak és a tálnak",
+            "title": "Kőedények",
+            "caption": "Terra Sancta Museum, Jeruzsálem",
+            "body": "A kőedényt a tisztasági szabályok szerint nem érte tisztátalanság. Kafarnaumban 277 kőedény töredékét találták meg.",
+            "picture": "koedenyek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "Fehérre meszelt sírokhoz",
+            "title": "Sír Jeruzsálemben",
+            "caption": "„Heródes családi sírja”, Kr. e. 1. század",
+            "body": "A misna szerint a sírokat tavasszal mésszel jelölték meg, hogy elkerüljék őket.",
+            "source": "Misna, Sekálím 1,1",
+            "picture": "herodes-csaladi-sir"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "sírboltot építtek",
+            "title": "Zakariás sírja",
+            "caption": "Kidron-völgy, Jeruzsálem",
+            "body": "Egyetlen darabban a sziklából faragott síremlék, sírkamra nincs benne. A legtöbben az 1. századra teszik; a nevét a hagyomány adta.",
+            "picture": "zakarias-sir"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "az igaz Ábel vérétől",
+            "title": "Káin és Ábel",
+            "caption": "Tiziano, 1542–1544",
+            "reference": "Ter 4,10",
+            "excerpt": "Testvéred vére felkiált hozzám a földről.",
+            "picture": "tiziano-kain-abel"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "Zakariásnak",
+            "title": "Zakariás halála",
+            "caption": "James Tissot, 1886–1894",
+            "body": "A krónikák második könyve Jehojada főpap fiának nevezi a megkövezett Zakariást (2Krón 24,20–21).",
+            "picture": "tissot-zakarias-halala"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "Jeruzsálem, Jeruzsálem",
+            "title": "Jeruzsálem, Jeruzsálem",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-jeruzsalem-jeruzsalem"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "szárnya alá gyűjti csibéit",
+            "title": "A 91. zsoltár",
+            "reference": "Zsolt 91,4",
+            "excerpt": "Szárnyaival oltalmaz, tollai alatt menedékre lelsz, hűsége a védőpajzsod."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "elhagyatott lesz házatok",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 22,5",
+            "excerpt": "rommá lesz ez a ház"
+        }
+    ],
+    "pictures": {
+        "korazini-koszek": {
+            "file": "korazini-koszek.jpg",
+            "title": "Kőszék a korazini zsinagógából",
+            "date": "3–5. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott bazaltszék felülről, két karfával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chorazin_Synagogue_-_Stone_Seat.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "jordaens-farizeusok": {
+            "file": "jordaens-farizeusok.jpg",
+            "title": "Krisztus és a farizeusok",
+            "creator": "Jacob Jordaens",
+            "date": "1660 körül",
+            "holder": "Palais des Beaux-Arts, Lille",
+            "alt": "Festmény: vörös köpenyes Jézus felemelt kézzel beszél, körülötte tekercseket tartó, vitatkozó férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Christ_and_the_Pharisees.jpg",
+            "focus": [
+                58,
+                35
+            ]
+        },
+        "tefillin-brooklyn": {
+            "file": "tefillin-brooklyn.jpg",
+            "title": "Imaszíjtok",
+            "date": "1885",
+            "holder": "Brooklyn Museum",
+            "alt": "Tárgyfotó: feltekert bőrszíj és kinyitott, négyszögletes ezüsttok.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Brooklyn Museum",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Phylactery_(teffilin)_case_Brooklyn_Museum_open.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "ruhabojt": {
+            "file": "ruhabojt.jpg",
+            "title": "Mai cicit",
+            "alt": "Fehér, csomózott zsinór egy ruha sarkán.",
+            "license": "Közkincs",
+            "attribution": "DRosenbach",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tzitzis_Shot.JPG",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "triclinium": {
+            "file": "triclinium.jpg",
+            "title": "Étkezőhely Julia Felix házában, Pompeji",
+            "alt": "Márványborítású fülkés terem, három oldalán lejtős fekvőhely az asztal körül.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Jamie Heath from United Kingdom",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Praedia_of_Julia_Felix_-_Pompeii_Scavi_(49347426587).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-jaj-nektek": {
+            "file": "tissot-jaj-nektek.jpg",
+            "title": "Jaj nektek, írástudók és farizeusok",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: oszlopcsarnokban fehér ruhás Jézus emeli fel a karját, elöl köpenyes férfiak ülnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Woe_unto_You,_Scribes_and_Pharisees_(Malheur_%C3%A0_vous,_scribes_et_pharisiens)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                40
+            ]
+        },
+        "fenykep-karavan": {
+            "file": "fenykep-karavan.jpg",
+            "title": "Karaván a Sínai-sivatagban",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1914",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: tevék és emberek egy magányos fa alatt a sivatagban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sinai._Caravan_in_the_heart_of_the_desert_of_el-Ka%27a_(Wilderness_of_Sin)_LOC_matpc.07275.jpg",
+            "focus": [
+                45,
+                70
+            ]
+        },
+        "koedenyek": {
+            "file": "koedenyek.jpg",
+            "title": "Kőedények",
+            "date": "1. század",
+            "holder": "Terra Sancta Museum, Jeruzsálem",
+            "alt": "Mészkőből faragott bögrék, fedő és tál egy tárlóban.",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Bukvoed",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-Terra-Sancta-Museum-V1-511.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "herodes-csaladi-sir": {
+            "file": "herodes-csaladi-sir.jpg",
+            "title": "Heródes családi sírja",
+            "date": "Kr. e. 1. század",
+            "alt": "Sziklasír nyílása, mellette a falhoz támaszkodó kerek zárókő.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Alistair from Montreal, Canada",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Old_tomb_entrance_(4160525370).jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "zakarias-sir": {
+            "file": "zakarias-sir.jpg",
+            "title": "Zakariás sírja a Kidron-völgyben",
+            "alt": "Sziklából faragott, oszlopos, gúla tetejű síremlék.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Remi Jouan",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_-_Pyramide_de_Zacharie.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tiziano-kain-abel": {
+            "file": "tiziano-kain-abel.jpg",
+            "title": "Káin és Ábel",
+            "creator": "Tiziano",
+            "date": "1542–1544",
+            "holder": "Santa Maria della Salute, Velence",
+            "alt": "Festmény: füstös ég alatt Káin a lábával a földre taszítja Ábelt, és lesújt rá.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_-_Cain_and_Abel_-_WGA22778.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-zakarias-halala": {
+            "file": "tissot-zakarias-halala.jpg",
+            "title": "Zakariás halála",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "A templom lépcsőjén fehér ruhás pap fekszik holtan, balra az oltár sarka.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Zacharias_Killed_Between_the_Temple_and_the_Altar_(Zacharie_tu%C3%A9_entre_le_temple_et_l%27autel)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                85
+            ]
+        },
+        "tissot-jeruzsalem-jeruzsalem": {
+            "file": "tissot-jeruzsalem-jeruzsalem.jpg",
+            "title": "Jeruzsálem, Jeruzsálem",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: Jézus háttal, széttárt karral áll az ülő sokaság előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jerusalem_Jerusalem_(J%C3%A9rusalem_J%C3%A9rusalem)_-_James_Tissot.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        }
+    }
+}

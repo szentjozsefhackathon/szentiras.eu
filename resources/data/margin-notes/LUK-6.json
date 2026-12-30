@@ -1,0 +1,331 @@
+{
+    "reference": "Lk 6",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "kalászokat téptek",
+            "title": "Kalásztépés szombaton",
+            "caption": "Marten van Valckenborch, 1580–1590",
+            "picture": "valckenborch-kalasztepes"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "a szent kenyeret",
+            "title": "A szent kenyerek asztala",
+            "caption": "Titusz diadalívének domborműve (másolat, Tel-Aviv), 81 körül",
+            "body": "A dombormű jobb szélén a jeruzsálemi templomból elvitt asztal, amelyen a szent kenyerek álltak, balra a hétágú gyertyatartó. Az eredeti Rómában, a Forum Romanum szélén áll.",
+            "picture": "titusz-diadaliv-asztal"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "fogta a szent kenyeret",
+            "title": "Dávid Nóbban",
+            "reference": "1Sám 21,7",
+            "excerpt": "Így a pap fölszentelt kenyeret adott neki, mert nem volt más kenyér"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "a zsinagógába",
+            "title": "A gamlai zsinagóga",
+            "caption": "Gamla, Kr. e. 1. – Kr. u. 1. század",
+            "body": "Az egyik legrégebbi feltárt zsinagóga. A falak mentén kőpadok futnak körbe, középen szabad tér maradt.",
+            "picture": "gamla-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "Nyújtsd ki a kezedet",
+            "title": "A béna kezű ember",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-szaradt-kez"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "a hegyre imádkozni",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2600,
+            "excerpt": "Imádkozik apostolai küldetésének döntő lépései előtt is: mielőtt a Tizenkettőt kiválasztja és meghívja"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "kiválasztott közülük tizenkettőt",
+            "title": "Az apostolok kiküldése",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-apostolok-kikuldese"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "a tíruszi",
+            "title": "Türosz",
+            "caption": "Római kori hippodrom, 2. század",
+            "body": "Föníciai kikötőváros a mai Libanonban, a tótól északnyugatra. Romjai 1984 óta a világörökség részei.",
+            "picture": "turosz-hippodrom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "tanítványaira emelte tekintetét",
+            "title": "A hegyi beszéd",
+            "caption": "Carl Bloch, 1877",
+            "body": "Máténál Jézus hegyen beszél (Mt 5,1), Lukácsnál sík terepen.",
+            "picture": "bloch-hegyi-beszed"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "jaj nektek, gazdagok",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2547,
+            "excerpt": "Az Úr jajt kiált a gazdagokra, mert ők a javak bőségében megtalálják vigasztalásukat."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "akik hallgattok",
+            "title": "Hegyi beszéd",
+            "caption": "Ferenczy Károly, 1896",
+            "picture": "ferenczy-hegyi-beszed"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "mondjatok áldást",
+            "title": "Római levél",
+            "reference": "Róm 12,14",
+            "excerpt": "Áldjátok üldözőiteket, áldjátok, s ne átkozzátok."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "ahogy akarjátok",
+            "title": "Tóbit könyve",
+            "reference": "Tób 4,15",
+            "excerpt": "Amit magadnak nem szeretnél, azt másnak se tedd."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "Szeressétek inkább ellenségeiteket",
+            "title": "A leviták könyve",
+            "reference": "Lev 19,18",
+            "excerpt": "Ne légy bosszúálló, és ne gyűlölködj néped fiaival. Szeresd embertársadat úgy, mint magadat."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "irgalmasok",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2842,
+            "excerpt": "Egyedül a Lélek, akiből „élünk” (Gal 5,25), tud minket olyan érzületűekké tenni, mint amilyen Jézus Krisztusban volt."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "Ne mondjatok ítéletet",
+            "title": "Jakab levele",
+            "reference": "Jak 2,13",
+            "excerpt": "Mert az ítélet irgalmatlanul lesújt arra, aki nem irgalmas. Ám az irgalom győzelmet arat az ítélet fölött."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "túlcsorduló mértékkel",
+            "title": "Gabonamérő",
+            "caption": "Római bronzedény Herculaneumból, 50–79",
+            "body": "A gabonát nem súlyra, hanem űrmértékkel mérték.",
+            "picture": "gabonamero"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "vak világtalant",
+            "title": "Vak vezet világtalant",
+            "caption": "Id. Pieter Bruegel, 1568",
+            "picture": "bruegel-vakok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "a szálkát",
+            "title": "A szálka és a gerenda",
+            "caption": "Domenico Fetti, 1619 körül",
+            "picture": "fetti-szalka-gerenda"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 44,
+            "phrase": "szőlőt",
+            "title": "Borsajtó",
+            "caption": "Sziklába vájt borsajtó, Usa, Galilea",
+            "picture": "okori-borsajto"
+        }
+    ],
+    "pictures": {
+        "valckenborch-kalasztepes": {
+            "file": "valckenborch-kalasztepes.jpg",
+            "title": "Krisztus megvédi a kalászt tépő tanítványokat",
+            "creator": "Marten van Valckenborch",
+            "date": "1580–1590",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Nagy fa mellett Krisztus farizeusokkal beszél, mögöttük arató nép és falvak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marten_van_Valckenborch_-_Christ_defends_the_plucking_of_the_ears_of_grain_on_the_Sabbath_(August).jpg",
+            "focus": [
+                35,
+                60
+            ]
+        },
+        "titusz-diadaliv-asztal": {
+            "file": "titusz-diadaliv-asztal.jpg",
+            "title": "Titusz diadalívének domborműve, másolat",
+            "date": "81 körül",
+            "holder": "ANU – A zsidó nép múzeuma, Tel-Aviv",
+            "alt": "Koszorús férfiak hétágú gyertyatartót és jobbra trombitákkal keresztbe rakott asztalt visznek a vállukon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "gamla-zsinagoga": {
+            "file": "gamla-zsinagoga.jpg",
+            "title": "A gamlai zsinagóga",
+            "date": "Kr. e. 1. – Kr. u. 1. század",
+            "alt": "Oszlopcsonkokkal szegélyezett terem lépcsős kőpadokkal, mögötte hegy.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Davidbena",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Synagogue_at_Gamla.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tissot-szaradt-kez": {
+            "file": "tissot-szaradt-kez.jpg",
+            "title": "A béna kezű ember",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Zsinagógában Jézus csíkos ruhájú férfi felé fordul, körülöttük írástudók ülnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Man_with_the_Withered_Hand_(L%27homme_%C3%A0_la_main_dess%C3%A9ch%C3%A9e)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tissot-apostolok-kikuldese": {
+            "file": "tissot-apostolok-kikuldese.jpg",
+            "title": "Jézus az apostolokhoz beszél",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Krisztus egy nagy fa alatt ül, körülötte félkörben az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Exhortation_to_the_Apostles_(Recommandation_aux_apôtres)_-_James_Tissot.jpg",
+            "focus": [
+                35,
+                60
+            ]
+        },
+        "turosz-hippodrom": {
+            "file": "turosz-hippodrom.jpg",
+            "title": "Türosz romjai",
+            "date": "2. század",
+            "alt": "Füves lóversenypálya középen obeliszkkel, mögötte a mai város házai.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tyre_Roman_Circus_01.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "gabonamero": {
+            "file": "gabonamero.jpg",
+            "title": "Bronz gabonamérő Herculaneumból",
+            "date": "50–79",
+            "holder": "Museo Archeologico Nazionale, Nápoly",
+            "alt": "Hengeres bronzedény, a szájánál kereszt alakú merevítővel.",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "Tyler Bell",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Modius_(grain_measure)_with_inscriptions_(51357279746).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bruegel-vakok": {
+            "file": "bruegel-vakok.jpg",
+            "title": "Vak vezet világtalant",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1568",
+            "holder": "Museo di Capodimonte, Nápoly",
+            "alt": "Festmény: hat egymásba kapaszkodó vak férfi megy sorban, az első már az árokba esett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bruegel,_Pieter_(I)_-_Blind_leading_the_blind_Google_Art_Project.jpeg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "fetti-szalka-gerenda": {
+            "file": "fetti-szalka-gerenda.jpg",
+            "title": "Példabeszéd a szálkáról és a gerendáról",
+            "creator": "Domenico Fetti",
+            "date": "1619 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: két férfi beszélget egy romos falnál, egyikük a másikra mutat, a fejük fölött vaskos gerenda.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_The_Parable_of_the_Mote_and_the_Beam.jpg",
+            "focus": [
+                50,
+                95
+            ]
+        },
+        "okori-borsajto": {
+            "file": "okori-borsajto.jpg",
+            "title": "Borsajtó az ókori Usában",
+            "alt": "Sziklába vájt taposótér csatornával és gyűjtőmedencével.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "שועל",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Usha_-_wine_press.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

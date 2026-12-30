@@ -1,0 +1,295 @@
+{
+    "reference": "Mk 12",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "sajtót ásott",
+            "title": "Borsajtó",
+            "caption": "Sziklába vájt borsajtó, Usa, Galilea",
+            "picture": "okori-borsajto"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "szőlőt ültetett",
+            "title": "Izajás éneke a szőlőről",
+            "reference": "Iz 5,2",
+            "excerpt": "A közepére tornyot épített, és sajtót is vágott benne. Aztán várta, hogy szőlőt teremjen, de csak vadszőlőt hozott."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "Ez az örökös",
+            "title": "A gonosz szőlőművesek",
+            "caption": "Domenico Fetti, 1620 körül",
+            "source": "Currier Museum of Art, Manchester",
+            "picture": "fetti-gonosz-szolomuvesek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "kidobták a szőlőből",
+            "title": "A példabeszéd októberi tájban",
+            "caption": "Marten van Valckenborch, 1580–1590",
+            "picture": "valckenborch-gonosz-szolomuvesek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "szegletkővé lett",
+            "title": "A 118. zsoltár",
+            "reference": "Zsolt 118,22",
+            "excerpt": "A kő, amit az építők elvetettek, szegletkővé lett."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "Kinek a képe ez",
+            "title": "Tiberius dénárja",
+            "caption": "Ezüstpénz, 14–37",
+            "picture": "denar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "ami a császáré",
+            "title": "Az adógaras",
+            "caption": "Tiziano, 1516 körül",
+            "source": "Gemäldegalerie Alte Meister, Drezda",
+            "picture": "tiziano-az-adogaras"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "Istennek, ami az Istené",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 450,
+            "excerpt": "a császár nem az „Úr”"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "a testvér vegye el az özvegyet",
+            "title": "A sógorházasság",
+            "reference": "MTörv 25,5",
+            "excerpt": "Menjen be hozzá a sógora, s vegye el; sógori kötelezettségének eleget téve."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "Ábrahám Istene",
+            "title": "Isten az égő csipkebokorból",
+            "reference": "Kiv 3,6",
+            "excerpt": "Én vagyok az Isten, atyáid Istene: Ábrahám Istene, Izsák Istene, Jákob Istene."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 27,
+            "phrase": "az élőké",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 993,
+            "excerpt": "A farizeusok és az Úr sok kortársa várta a föltámadást."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "Halld, Izrael",
+            "title": "A Nash-papirusz",
+            "caption": "Egyiptom, Kr. e. 2. század",
+            "body": "A tízparancsolatot és a „Halld, Izrael” kezdetét tartalmazza héberül. A holt-tengeri tekercsek felfedezéséig ez volt a legrégebbi ismert héber bibliai szöveg.",
+            "source": "Cambridge University Library, MS Or. 233",
+            "picture": "nash-papirusz-lap"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "Szeresd felebarátodat",
+            "title": "Mózes törvénye",
+            "reference": "Lev 19,18",
+            "excerpt": "Szeresd embertársadat úgy, mint magadat. Én vagyok az Úr."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 33,
+            "phrase": "többet ér minden égő vagy bármi más áldozatnál",
+            "title": "Ozeás próféta",
+            "reference": "Oz 6,6",
+            "excerpt": "Mert nem az áldozat kell nekem, hanem a szeretet, nem az égőáldozat, hanem az Isten ismerete."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "Ülj a jobbomra",
+            "title": "A 110. zsoltár",
+            "reference": "Zsolt 110,1",
+            "excerpt": "Ülj jobbomra, és minden ellenségedet lábad elé teszem zsámolyul!"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "a főhelyeket",
+            "title": "Kőszék a korazini zsinagógából",
+            "caption": "Korazin, 3–5. század",
+            "body": "Arám felirata egy Judán nevű adományozót említ.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "korazini-koszek"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 40,
+            "phrase": "Felélik az özvegyek házát",
+            "title": "Mózes törvénye",
+            "reference": "Kiv 22,21",
+            "excerpt": "Az özvegyet és árvát ne sanyargassátok."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "a perselybe",
+            "title": "A templom perselyei",
+            "reference": "2Kir 12,10",
+            "excerpt": "fogott egy ládát, a tetejére fúrt egy lyukat",
+            "body": "A Misna szerint a templomban tizenhárom, kürt alakú persely állt.",
+            "source": "Misna, Sekalim 6,5"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 43,
+            "phrase": "ez a szegény özvegy",
+            "title": "Az özvegy két fillére",
+            "caption": "João Zeferino da Costa, 1876",
+            "body": "A görög szöveg a „lepton” szót használja, a legkisebb bronzpénz nevét. Hogy pontosan melyik érmét dobta be az özvegy, nem tudjuk.",
+            "picture": "costa-ozvegy-fillerei"
+        }
+    ],
+    "pictures": {
+        "okori-borsajto": {
+            "file": "okori-borsajto.jpg",
+            "title": "Borsajtó az ókori Usában",
+            "alt": "Sziklába vájt taposótér csatornával és gyűjtőmedencével.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "שועל",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Usha_-_wine_press.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "fetti-gonosz-szolomuvesek": {
+            "file": "fetti-gonosz-szolomuvesek.jpg",
+            "title": "A gonosz szőlőművesek",
+            "creator": "Domenico Fetti",
+            "date": "1620 körül",
+            "holder": "Currier Museum of Art, Manchester",
+            "alt": "Udvarház előtt két férfi egy földön fekvő, rózsaszín ruhás ember fölött áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Parabola_dei_vignaioli_omicidi_-_Fetti.png",
+            "focus": [
+                60,
+                70
+            ]
+        },
+        "valckenborch-gonosz-szolomuvesek": {
+            "file": "valckenborch-gonosz-szolomuvesek.jpg",
+            "title": "A gonosz szőlőművesek (október)",
+            "creator": "Marten van Valckenborch",
+            "date": "1580–1590",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Szüretelők egy domboldali szőlőben, jobbra földre taszított ember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marten_van_Valckenborch_-_Parable_of_the_wicked_husbandmen_(October).jpg",
+            "focus": [
+                60,
+                65
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tiziano-az-adogaras": {
+            "file": "tiziano-az-adogaras.jpg",
+            "title": "Az adógaras",
+            "creator": "Tiziano",
+            "date": "1516 körül",
+            "holder": "Gemäldegalerie Alte Meister, Drezda",
+            "alt": "Krisztus egy férfira néz, aki pénzdarabot nyújt felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_-_The_Tribute_Money_-_Google_Art_Project_(715452).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "nash-papirusz-lap": {
+            "file": "nash-papirusz-lap.jpg",
+            "title": "A Nash-papirusz",
+            "date": "Kr. e. 2. század",
+            "holder": "Cambridge University Library",
+            "alt": "Fekete-fehér felvétel: keskeny papiruszlap sűrű héber írással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2nd_century_Hebrew_decalogue.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "korazini-koszek": {
+            "file": "korazini-koszek.jpg",
+            "title": "Kőszék a korazini zsinagógából",
+            "date": "3–5. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott bazaltszék felülről, két karfával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chorazin_Synagogue_-_Stone_Seat.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "costa-ozvegy-fillerei": {
+            "file": "costa-ozvegy-fillerei.jpg",
+            "title": "Az özvegy fillére",
+            "creator": "João Zeferino da Costa",
+            "date": "1876",
+            "holder": "Museu Nacional de Belas Artes, Rio de Janeiro",
+            "alt": "Oszlopos templomban gyermekes özvegy adományt nyújt át, hátul a tanító Krisztus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:João_Zeferino_da_Costa_-_O_óbolo_da_viúva,_1876.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

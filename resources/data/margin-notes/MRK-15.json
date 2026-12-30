@@ -1,0 +1,321 @@
+{
+    "reference": "Mk 15",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "átadták Pilátusnak",
+            "title": "Pilátus felirata",
+            "caption": "Caesarea, 26–36",
+            "body": "1961-ben került elő a színház romjai közül. Latin felirata Poncius Pilátust Júdea prefektusának nevezi.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "pilatus-ko"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Te vagy-e a zsidók királya",
+            "title": "Krisztus Pilátus előtt",
+            "caption": "Munkácsy Mihály, 1881",
+            "source": "Déri Múzeum, Debrecen",
+            "picture": "munkacsy-krisztus-pilatus-elott"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "nem válaszolt semmit",
+            "title": "Az Úr szenvedő szolgája",
+            "reference": "Iz 53,7",
+            "excerpt": "Mint a juh, amelyet leölni visznek, vagy amint a bárány elnémul nyírója előtt, ő sem nyitotta ki a száját."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "tövisből font koszorút",
+            "title": "A töviskoszorúzás",
+            "caption": "Anthony van Dyck, 1618–1620",
+            "source": "Prado, Madrid",
+            "picture": "van-dyck-toviskoszoru"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "hogy vigye a keresztjét",
+            "title": "Krisztus és a cirenei Simon",
+            "caption": "Tiziano, 1565 körül",
+            "body": "A Kidron-völgy egyik sírjában 1941-ben találtak egy csontládát „Alexandrosz, Simon fia” felirattal. Lehet, hogy a cirenei Simon fiáé, de ez nem bizonyítható.",
+            "picture": "tiziano-keresztut-cirenei"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "Alexander és Rufusz apját",
+            "title": "Rufusz a római levélben",
+            "reference": "Róm 16,13",
+            "excerpt": "Köszöntsétek az Úr választottját, Rufuszt és anyját, aki nekem is anyám.",
+            "body": "Simon fiainak nevét csak Márk közli. Hogy a Pál által köszöntött Rufusz ugyanaz-e, nem tudjuk."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "Mirhával kevert bort",
+            "title": "Bor az elítéltnek",
+            "reference": "Péld 31,6",
+            "excerpt": "A kétségbeeső kapjon erős italt, és a bort az elkeseredettnek adjátok.",
+            "body": "A Talmud szerint az elítéltnek tömjénnel kevert bort adtak, hogy elkábuljon.",
+            "source": "Babiloni Talmud, Szanhedrin 43a"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "Keresztre feszítették",
+            "title": "Gúnyrajz a keresztre feszítettről",
+            "caption": "Róma, Palatinus, 200 körül",
+            "body": "A falba karcolt rajzon szamárfejű alak függ a kereszten. A görög felirat: „Alexamenosz tiszteli istenét.”",
+            "source": "Museo Palatino, Róma",
+            "picture": "alexamenosz-rajz"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "sorsot vetve",
+            "title": "A 22. zsoltár",
+            "reference": "Zsolt 22,19",
+            "excerpt": "elosztják maguk közt ruhámat, köntösömre pedig sorsot vetnek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "amikor keresztre feszítették",
+            "title": "Egy megfeszített ember csontja",
+            "reference": "Jn 20,25",
+            "excerpt": "Hacsak nem látom kezén a szegek nyomát",
+            "body": "1968-ban Jeruzsálem határában egy csontládában olyan sarokcsontot találtak, amelyben benne maradt a vasszög. Az 1. században élt férfi neve Johanan volt."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 28,
+            "phrase": "A gonoszok közé sorolták",
+            "title": "Izajás könyve",
+            "reference": "Iz 53,12",
+            "excerpt": "életét halálra adta, és a gonosztevők közé sorolták"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 29,
+            "phrase": "csóválták a fejüket",
+            "title": "A 22. zsoltár",
+            "reference": "Zsolt 22,8",
+            "excerpt": "Mind, aki lát, gúnyt űz belőlem, elhúzza száját és csóválja fejét."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 33,
+            "phrase": "az egész földre sötétség borult",
+            "title": "Ámosz próféta",
+            "reference": "Ám 8,9",
+            "excerpt": "délben kell majd a napnak lenyugodnia; nappal is sötétséget borítok a földre"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "miért hagytál el",
+            "title": "A 22. zsoltár kezdete",
+            "reference": "Zsolt 22,2",
+            "excerpt": "Istenem, Istenem, miért hagytál el, miért maradsz távol megmentésemtől, panaszos énekemtől?"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 36,
+            "phrase": "ecetbe mártott szivacsot",
+            "title": "A 69. zsoltár",
+            "reference": "Zsolt 69,22",
+            "excerpt": "szomjúságomban ecettel itattak"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "A templom függönye",
+            "title": "A szentély függönye",
+            "reference": "Kiv 26,33",
+            "excerpt": "A függöny szolgáljon válaszfalul a szentély és a legszentebb között."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "kettéhasadt",
+            "title": "A zsidóknak írt levél",
+            "reference": "Zsid 10,20",
+            "excerpt": "Ezt az élethez vezető új utat a függönyön, vagyis saját testén keresztül nyitotta meg nekünk."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "Ez az ember valóban az Isten Fia volt",
+            "title": "A százados a kereszt alatt",
+            "caption": "Lucas Cranach, 1539",
+            "body": "A német felirat a százados szavait idézi. Vitatott, hogy az idősebb vagy az ifjabb Cranach festette.",
+            "source": "Staatsgalerie, Aschaffenburg",
+            "picture": "cranach-szazados"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 42,
+            "phrase": "Amikor esteledett",
+            "title": "Mózes törvénye",
+            "reference": "MTörv 21,23",
+            "excerpt": "éjszakára ne maradjon holtteste a fán, még aznap temesd el"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "begöngyölte a gyolcsba",
+            "title": "Sírbatétel",
+            "caption": "Caravaggio, 1603–1604",
+            "source": "Vatikáni Képtár",
+            "picture": "caravaggio-sirbatetel"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 46,
+            "phrase": "követ hengerített",
+            "title": "Sír gördíthető kővel",
+            "caption": "„Heródes családi sírja”, Jeruzsálem, Kr. e. 1. század",
+            "body": "Kerek zárókő kevés sírnál maradt meg, a legtöbbet szögletes kővel zárták.",
+            "picture": "herodes-csaladi-sir"
+        }
+    ],
+    "pictures": {
+        "pilatus-ko": {
+            "file": "pilatus-ko.jpg",
+            "title": "Pilátus felirata",
+            "date": "26–36",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Törött mészkőtömb három sor latin felirattal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pontius_Pilate_Inscription.JPG",
+            "focus": [
+                48,
+                45
+            ]
+        },
+        "munkacsy-krisztus-pilatus-elott": {
+            "file": "munkacsy-krisztus-pilatus-elott.jpg",
+            "title": "Krisztus Pilátus előtt",
+            "creator": "Munkácsy Mihály",
+            "date": "1881",
+            "holder": "Déri Múzeum, Debrecen",
+            "alt": "Fehér ruhás Krisztus Pilátus emelvénye előtt áll, körülötte kiáltozó tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Munkacsy_-_Christ_in_front_of_Pilate.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "van-dyck-toviskoszoru": {
+            "file": "van-dyck-toviskoszoru.jpg",
+            "title": "A töviskoszorúzás",
+            "creator": "Anthony van Dyck",
+            "date": "1618–1620",
+            "holder": "Prado, Madrid",
+            "alt": "A megkötözött Krisztus fejére páncélos katona töviskoszorút tesz, körülötte gúnyolódók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Crowning_with_Thorns_-_WGA07433.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tiziano-keresztut-cirenei": {
+            "file": "tiziano-keresztut-cirenei.jpg",
+            "title": "Krisztus és a cirenei Simon",
+            "creator": "Tiziano",
+            "date": "1565 körül",
+            "holder": "Prado, Madrid",
+            "alt": "Töviskoszorús Krisztus a kereszt gerendájával a vállán, mögötte ősz szakállas Simon segít.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian,_Christ_Carrying_the_Cross._Oil_on_canvas,_67_x_77_cm,_c._1565._Madrid,_Museo_Nacional_del_Prado.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "alexamenosz-rajz": {
+            "file": "alexamenosz-rajz.jpg",
+            "title": "Az Alexamenosz-graffito",
+            "date": "200 körül",
+            "holder": "Museo Palatino, Róma",
+            "alt": "Falba karcolt rajz: keresztre feszített szamárfejű alak, mellette egy férfi, alatta görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jesus_graffito.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "cranach-szazados": {
+            "file": "cranach-szazados.jpg",
+            "title": "A százados a kereszt alatt",
+            "creator": "Lucas Cranach",
+            "date": "1539",
+            "holder": "Staatsgalerie, Aschaffenburg",
+            "alt": "Három kereszt, a középsőn Krisztus; alatta fehér lovon páncélos százados néz fel rá.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.Ä._-_Der_Hauptmann_Longinus_unter_den_Kreuzen_Christi_und_der_beiden_Schächer_(Aschaffenburg).jpg",
+            "focus": [
+                45,
+                72
+            ]
+        },
+        "caravaggio-sirbatetel": {
+            "file": "caravaggio-sirbatetel.jpg",
+            "title": "Sírbatétel",
+            "creator": "Caravaggio",
+            "date": "1603–1604",
+            "holder": "Vatikáni Képtár",
+            "alt": "Két férfi kőlap fölött tartja Krisztus testét, mögöttük gyászoló asszonyok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Entombment_of_Christ-Caravaggio_(c.1602-3).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "herodes-csaladi-sir": {
+            "file": "herodes-csaladi-sir.jpg",
+            "title": "Heródes családi sírja",
+            "date": "Kr. e. 1. század",
+            "alt": "Sziklasír nyílása, mellette a falhoz támaszkodó kerek zárókő.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Alistair from Montreal, Canada",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Old_tomb_entrance_(4160525370).jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

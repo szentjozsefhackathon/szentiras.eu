@@ -1,0 +1,224 @@
+{
+    "reference": "Jn 3",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Nikodémus nevű ember",
+            "title": "Jézus és Nikodémus beszélgetése",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-nikodemus-beszelgetes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "éjnek idején fölkereste",
+            "title": "Nikodémus Jézusnál",
+            "caption": "Henry Ossawa Tanner, 1924–1927",
+            "body": "Henry Ossawa Tanner Jeruzsálemben festette.",
+            "picture": "tanner-nikodemus"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 5,
+            "phrase": "nem vízből",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 36,25-26",
+            "excerpt": "Akkor majd tiszta vizet hintek rátok, hogy megtisztuljatok minden tisztátalanságtól, s minden bálványtól megtisztítalak benneteket. Új szívet adok nektek és új lelket oltok belétek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "nem megy be az Isten országába",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1215,
+            "excerpt": "Ezt a szentséget „a Szentlélekben való újjászületés és megújulás fürdőjé”-nek (Tit 3,5) is nevezik, mert jelzi és megvalósítja azt a vízből és Szentlélekből történő születést"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "A szél ott fúj",
+            "title": "A prédikátor könyve",
+            "reference": "Préd 11,5",
+            "excerpt": "Ahogy nem ismered a szél járását, sem a terhes asszony méhének titkait, ugyanúgy nem ismered Isten tevékenységét sem, aki mindent irányít."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "fölemelte a kígyót",
+            "title": "A rézkígyó",
+            "caption": "Anthony van Dyck, 1618–1620",
+            "reference": "Szám 21,9",
+            "excerpt": "Akit megmartak a kígyók, de föltekintett a rézkígyóra, az életben maradt.",
+            "picture": "van-dyck-rezkigyo"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "egyszülött Fiát adta oda",
+            "title": "Izsák feláldozása",
+            "caption": "Caravaggio, 1603 körül",
+            "reference": "Ter 22,12",
+            "excerpt": "egyetlen fiadat sem tagadtad meg tőlem.",
+            "picture": "caravaggio-izsak"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "úgy szerette Isten a világot",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 458,
+            "excerpt": "Az Ige testté lett, hogy így mi megismerjük Isten szeretetét"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "ott maradt velük és keresztelt",
+            "title": "Jézus tanítványai keresztelnek",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-tanitvanyok-keresztelnek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "Ainonban, Szalim közelében",
+            "title": "Ainon",
+            "caption": "A folyó kanyarulatai, 1938",
+            "body": "Az ainon szó forrásokat jelent. A helye vitatott, Euszebiosz Szkítopolisztól (Bét-Seán) délre, a Jordán közelébe tette.",
+            "source": "Onomasztikon",
+            "picture": "jordan-1938"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 29,
+            "phrase": "A menyasszony a vőlegényé",
+            "title": "Izajás könyve",
+            "reference": "Iz 62,5",
+            "excerpt": "Mert amint a vőlegény feleségül veszi a leányt, úgy fog frigyre lépni veled fölépítőd; és amint a vőlegény örül a menyasszonynak, úgy leli örömét benned Istened."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Neki növekednie kell",
+            "title": "A keresztre feszítés",
+            "caption": "Matthias Grünewald, 1512–1516",
+            "picture": "grunewald-keresztrefeszites-janos"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 30,
+            "phrase": "nekem kisebbednem",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 524,
+            "excerpt": "Az előfutár születésének és vértanúságának ünnepén az Egyház egyesül az ő vágyával: „Neki növekednie kell, nekem pedig kisebbednem” (Jn 3,30)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 35,
+            "phrase": "Az Atya szereti a Fiút",
+            "title": "A Szentháromság imádása",
+            "caption": "Albrecht Dürer, 1511",
+            "picture": "durer-szentharomsag"
+        }
+    ],
+    "pictures": {
+        "tissot-nikodemus-beszelgetes": {
+            "file": "tissot-nikodemus-beszelgetes.jpg",
+            "title": "Jézus és Nikodémus beszélgetése",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: gyékényen ülő két férfi egymáshoz hajol, mellettük mécses ég.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Interview_between_Jesus_and_Nicodemus_(Entretien_de_J%C3%A9sus_et_de_Nicod%C3%A8me)_-_James_Tissot.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "van-dyck-rezkigyo": {
+            "file": "van-dyck-rezkigyo.jpg",
+            "title": "A rézkígyó",
+            "creator": "Anthony van Dyck",
+            "date": "1618–1620",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: Mózes a póznára tekeredő rézkígyóra mutat, a kígyóktól gyötört emberek felé nyújtják a kezüket.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_The_Brazen_Serpent.jpg",
+            "focus": [
+                40,
+                35
+            ]
+        },
+        "caravaggio-izsak": {
+            "file": "caravaggio-izsak.jpg",
+            "title": "Izsák feláldozása",
+            "creator": "Caravaggio",
+            "date": "1603 körül",
+            "holder": "Uffizi Képtár, Firenze",
+            "alt": "Festmény: Ábrahám kést tart a földre szorított fiú fölött, egy angyal megfogja a karját, és a kosra mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sacrifice_of_Isaac-Caravaggio_(Uffizi).jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "tissot-tanitvanyok-keresztelnek": {
+            "file": "tissot-tanitvanyok-keresztelnek.jpg",
+            "title": "Jézus tanítványai keresztelnek",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: sziklába vágott lépcsők alján, a víznél keresztelő tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Disciples_of_Jesus_Baptize_(Les_disciples_de_J%C3%A9sus_baptisent)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "grunewald-keresztrefeszites-janos": {
+            "file": "grunewald-keresztrefeszites-janos.jpg",
+            "title": "A keresztre feszítés",
+            "creator": "Matthias Grünewald",
+            "date": "1512–1516",
+            "holder": "Unterlinden Múzeum, Colmar",
+            "alt": "Oltárkép: a megfeszített Jézus, jobbra Keresztelő János mutat rá, lábánál bárány.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Matthias_Gr%C3%BCnewald_-_The_Crucifixion_-_WGA10723.jpg",
+            "focus": [
+                65,
+                55
+            ]
+        },
+        "durer-szentharomsag": {
+            "file": "durer-szentharomsag.jpg",
+            "title": "A Szentháromság imádása",
+            "creator": "Albrecht Dürer",
+            "date": "1511",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: az Atya a keresztre feszített Fiút tartja, fölöttük a galamb, körülöttük szentek sokasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_003.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        }
+    }
+}

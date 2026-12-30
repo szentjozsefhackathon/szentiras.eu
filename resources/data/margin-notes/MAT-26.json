@@ -1,0 +1,539 @@
+{
+    "reference": "Mt 26",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "Kaifás főpap palotájában",
+            "title": "Kajafás csontládája",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1990-ben találták meg. A „József, Kajafás fia” feliratot a legtöbben a főpappal azonosítják, de az olvasata vitatott.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "kaifas-csontlada"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "Alabástrom edényben",
+            "title": "Alabástrom illatszeres edény",
+            "caption": "Alabasztron, ókori",
+            "body": "Idősebb Plinius szerint a kenet alabástromban tartja meg legjobban a minőségét.",
+            "source": "A természet históriája 13,3",
+            "picture": "alabastrom-edeny"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "a fejére öntötte",
+            "title": "A betániai megkenés",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-nardus"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 11,
+            "phrase": "Szegények mindig lesznek",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 15,11",
+            "excerpt": "Mindig lesznek szegények a földön."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "a karióti Júdás",
+            "title": "Júdás a zsidó vezetőknél",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-judas-alkuja"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "harminc ezüstöt",
+            "title": "Türoszi sékel",
+            "caption": "Melkart feje egy türoszi sékelen, Kr. e. 2–1. század",
+            "body": "Az összeget csak Máté mondja meg. A templomban a türoszi ezüst volt az elfogadott pénz.",
+            "picture": "turoszi-sekel"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "fizettek neki",
+            "title": "Zakariás könyve",
+            "reference": "Zak 11,12",
+            "excerpt": "Erre kimérték béremet: harminc sékel ezüstöt."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "Menjetek be a városba",
+            "title": "Az utolsó vacsora terme",
+            "caption": "Jeruzsálem, Sion-hegy",
+            "body": "A ma látható gótikus terem a 12–14. században épült. A hagyomány ezen a helyen tartja számon az utolsó vacsorát.",
+            "picture": "utolso-vacsora-terme"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "a húsvéti bárányt",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 12,8",
+            "excerpt": "A húsát – tűzön megsütve – még akkor éjszaka egyék meg. Kovásztalan kenyérrel és keserű salátával fogyasszák el."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "egyiketek elárul",
+            "title": "Az utolsó vacsora",
+            "caption": "Leonardo da Vinci, 1495–1498",
+            "body": "Falkép a milánói Santa Maria delle Grazie kolostorának ebédlőjében.",
+            "picture": "leonardo-utolso-vacsora"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "egyszerre nyúl a tálba",
+            "title": "A 41. zsoltár",
+            "reference": "Zsolt 41,10",
+            "excerpt": "Még a barátom is, akiben megbíztam, aki együtt ette kenyeremet velem, az is ellenem emelte a sarkát."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "megtörte s odanyújtotta",
+            "title": "Az utolsó vacsora",
+            "caption": "Pascal Dagnan-Bouveret, 1896",
+            "picture": "dagnan-bouveret-vacsora"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "ez az én testem",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1365,
+            "excerpt": "Az Eucharisztiában Krisztus ugyanazt a testet adja, melyet értünk a kereszten odaadott, és ugyanazt a vért, melyet kiontott „sokakért (...) a bűnök bocsánatára” (Mt 26,28)."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "a szövetségé",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 24,8",
+            "excerpt": "Ez annak a szövetségnek a vére, amelyet az Úr ezen feltételek mellett kötött veletek."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 28,
+            "phrase": "a bűnök bocsánatára",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 31,31",
+            "excerpt": "Igen, jönnek napok – mondja az Úr –, amikor új szövetséget kötök Izrael házával és Júda házával."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "Megverem a pásztort",
+            "title": "Zakariás könyve",
+            "reference": "Zak 13,7",
+            "excerpt": "Lesújtok a pásztorra, és szétszélednek a juhok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "a Getszemáni nevű majorba",
+            "title": "A Getszemáni-kert olajfái",
+            "caption": "Jeruzsálem",
+            "body": "A nyolc öreg fa közül hármat vizsgáltak meg: a törzsük a 12. századból való. A Getszemáni név olajsajtót jelent.",
+            "picture": "getszemani-olajfa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "arcra borulva",
+            "title": "Krisztus az Olajfák hegyén",
+            "caption": "El Greco, 1590-es évek",
+            "picture": "el-greco-getszemani"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "a test azonban erőtlen",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2849,
+            "excerpt": "E küzdelem és győzelem csak imádsággal lehetséges."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 42,
+            "phrase": "legyen akaratod szerint",
+            "title": "Getszemáni",
+            "caption": "Carl Bloch, 1873",
+            "picture": "bloch-getszemani"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 49,
+            "phrase": "megcsókolta",
+            "title": "Júdás csókja",
+            "caption": "Giotto, 1304–1306",
+            "body": "Falkép a padovai Scrovegni-kápolnában.",
+            "picture": "giotto-judas-csokja"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 50,
+            "phrase": "foglyul ejtették",
+            "title": "Krisztus elfogatása",
+            "caption": "Caravaggio, 1602",
+            "picture": "caravaggio-elfogatas"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 53,
+            "phrase": "tizenkét légió angyalnál",
+            "title": "A tizedik légió bélyege",
+            "caption": "LEG X F bélyegző egy téglán, 1–2. század",
+            "body": "Egy légióban mintegy ötezer katona szolgált. A bélyegen a tizedik légió neve olvasható: LEG X F.",
+            "picture": "fretensis-belyeg"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 57,
+            "phrase": "Kaifás főpap elé hurcolták",
+            "title": "Krisztus Kajafás előtt",
+            "caption": "Matthias Stom, 1633 körül",
+            "picture": "stom-kaifas-elott"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 60,
+            "phrase": "sok hamis tanú",
+            "title": "A hamis tanúk",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-hamis-tanuk"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 63,
+            "phrase": "Jézus hallgatott",
+            "title": "Izajás könyve",
+            "reference": "Iz 53,7",
+            "excerpt": "nem nyitotta ki a száját. Mint a juh, amelyet leölni visznek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 64,
+            "phrase": "az ég felhőin",
+            "title": "Dániel könyve",
+            "reference": "Dán 7,13",
+            "excerpt": "az ég felhőin valaki közeledik. Olyan volt, mint az Emberfia."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 65,
+            "phrase": "Káromkodott",
+            "title": "A leviták könyve",
+            "reference": "Lev 24,16",
+            "excerpt": "Aki az Úr nevét káromolja, haljon meg"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 67,
+            "phrase": "szembeköpdösték",
+            "title": "Izajás könyve",
+            "reference": "Iz 50,6",
+            "excerpt": "Nem rejtettem el arcomat azok elől, akik gyaláztak és leköpdöstek."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 69,
+            "phrase": "egy szolgáló",
+            "title": "Szent Péter tagadása",
+            "caption": "Caravaggio, 1610 körül",
+            "picture": "caravaggio-peter-tagadasa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 75,
+            "phrase": "keserves sírásra fakadt",
+            "title": "Péter harmadik tagadása. Jézus tekintete",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-harmadik-tagadas"
+        }
+    ],
+    "pictures": {
+        "kaifas-csontlada": {
+            "file": "kaifas-csontlada.jpg",
+            "title": "Kajafás csontládája",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott mészkő láda, elején két nagy kör rozettákkal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kayafa's_Ossuary_1.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "alabastrom-edeny": {
+            "file": "alabastrom-edeny.jpg",
+            "title": "Alabástrom kenetes edény",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Hosszúkás, széles peremű alabástromedény.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Alabastron_MET_LC-x_248_5.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "tissot-nardus": {
+            "file": "tissot-nardus.jpg",
+            "title": "A betániai megkenés",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Asztaltársaság közepén Krisztus fekszik, lábánál a nő, virágfüzérrel díszített oszlopok között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Ointment_of_the_Magdalene_(Le_parfum_de_Madeleine)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-judas-alkuja": {
+            "file": "tissot-judas-alkuja.jpg",
+            "title": "Júdás a zsidó vezetőknél",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: Júdás a rács mögött ülő férfiakkal alkudozik, jobbra egy köpenyes alak távozik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Judas_Goes_to_Find_the_Jews_(Judas_va_trouver_les_Juifs)_-_James_Tissot.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "turoszi-sekel": {
+            "file": "turoszi-sekel.jpg",
+            "title": "Türoszi sékel",
+            "date": "Kr. e. 2–1. század",
+            "alt": "Ezüstérme babérkoszorús férfifejjel, pontsor szegéllyel.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Francesco Bini",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Monete_fenicie,_tyros,_Shekel_in_argento,_con_testa_laureata_del_dio_melquart,_II-I_secolo_ac.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "utolso-vacsora-terme": {
+            "file": "utolso-vacsora-terme.jpg",
+            "title": "Az utolsó vacsora termének épülete",
+            "alt": "Csipkés kőívű kapu, mögötte boltozott átjáró.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Chris06",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abendmahlssahl_Cenacle_(Jerusalem)_(01).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "leonardo-utolso-vacsora": {
+            "file": "leonardo-utolso-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Leonardo da Vinci",
+            "date": "1495–1498",
+            "holder": "Santa Maria delle Grazie, Milánó",
+            "alt": "Falfestmény: hosszú asztal közepén Jézus ül széttárt karral, két oldalán hármas csoportokban a tizenkét apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dagnan-bouveret-vacsora": {
+            "file": "dagnan-bouveret-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Pascal Dagnan-Bouveret",
+            "date": "1896",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: hosszú, fehér terítős asztalnál fényben álló Jézus felemeli a poharat, két oldalán a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bouveret_Last_Supper.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "getszemani-olajfa": {
+            "file": "getszemani-olajfa.jpg",
+            "title": "Olajfák a Getszemáni-kertben",
+            "alt": "Öreg, vastag törzsű olajfák, köztük kavicsos ösvény.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:East_Jerusalem_Batch_1_(809).jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "el-greco-getszemani": {
+            "file": "el-greco-getszemani.jpg",
+            "title": "Krisztus az Olajfák hegyén",
+            "creator": "El Greco",
+            "date": "1590-es évek",
+            "holder": "Toledo Museum of Art, Ohio",
+            "alt": "Krisztus vörös ruhában térdel, balra kelyhet tartó angyal, alatta az alvó tanítványok, jobbra közeledő fegyveresek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Agony_in_the_Garden_-_WGA10484.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bloch-getszemani": {
+            "file": "bloch-getszemani.jpg",
+            "title": "Getszemáni",
+            "creator": "Carl Bloch",
+            "date": "1873",
+            "holder": "Frederiksborg kastély",
+            "alt": "Festmény: angyal öleli át a vörös ruhás, térdelő Jézust az éjszakában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Heinrich_Bloch_-_Gethsemane.jpg",
+            "focus": [
+                52,
+                52
+            ]
+        },
+        "giotto-judas-csokja": {
+            "file": "giotto-judas-csokja.jpg",
+            "title": "Júdás csókja",
+            "creator": "Giotto",
+            "date": "1304–1306",
+            "holder": "Scrovegni-kápolna, Padova",
+            "alt": "Freskó: Júdás sárga köpenyével átöleli Jézust, körülöttük fegyveres tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._31_Scenes_from_the_Life_of_Christ_-_15._The_Arrest_of_Christ_(Kiss_of_Judas)_-_WGA09216.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "caravaggio-elfogatas": {
+            "file": "caravaggio-elfogatas.jpg",
+            "title": "Krisztus elfogatása",
+            "creator": "Caravaggio",
+            "date": "1602",
+            "holder": "National Gallery of Ireland, Dublin",
+            "alt": "Festmény: éjszaka páncélos katonák ragadják meg Jézust, akit Júdás átölel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_The_Taking_of_Christ_restored.jpg",
+            "focus": [
+                35,
+                30
+            ]
+        },
+        "fretensis-belyeg": {
+            "file": "fretensis-belyeg.jpg",
+            "title": "A tizedik légió téglabélyege",
+            "date": "1–2. század",
+            "alt": "Négyzetes tégla, közepén keretbe foglalt latin betűk: LEG X F.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brick_Stamp-Impressions_of_the_Legio_X_Fretensis-g6.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "stom-kaifas-elott": {
+            "file": "stom-kaifas-elott.jpg",
+            "title": "Krisztus Kajafás előtt",
+            "creator": "Matthias Stom",
+            "date": "1633 körül",
+            "holder": "Milwaukee Art Museum",
+            "alt": "Gyertyafénynél a turbános főpap felemelt ujjal beszél a megkötözött kezű Krisztushoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mattias_Stom,_Christ_before_Caiaphas.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-hamis-tanuk": {
+            "file": "tissot-hamis-tanuk.jpg",
+            "title": "A hamis tanúk",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: kinyújtott karral kiáltozó tömeg egy csarnok korlátja mögött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_False_Witnesses_(Les_faux_t%C3%A9moins)_-_James_Tissot.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "caravaggio-peter-tagadasa": {
+            "file": "caravaggio-peter-tagadasa.jpg",
+            "title": "Szent Péter tagadása",
+            "creator": "Caravaggio",
+            "date": "1610 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: félhomályban sisakos katona és egy nő mutat az idős Péterre, aki magára mutatva tiltakozik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Denial_of_Saint_Peter-Caravaggio_(1610).jpg",
+            "focus": [
+                75,
+                25
+            ]
+        },
+        "tissot-harmadik-tagadas": {
+            "file": "tissot-harmadik-tagadas.jpg",
+            "title": "Péter harmadik tagadása. Jézus tekintete",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Az udvaron egy szolgáló Péterre mutat, a lépcsőn a megkötözött Jézus feléje néz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Third_Denial_of_Peter._Jesus%27_Look_of_Reproach_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

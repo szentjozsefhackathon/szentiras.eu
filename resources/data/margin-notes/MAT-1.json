@@ -1,0 +1,222 @@
+{
+    "reference": "Mt 1",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "nemzetségtáblája",
+            "title": "Máté első fejezete",
+            "caption": "Papirusz 1, 3. század",
+            "body": "Máté evangéliumának egyik legrégebbi kézirata. 1897-ben találták az egyiptomi Oxürhünkhoszban, éppen a nemzetségtábla olvasható rajta.",
+            "source": "Penn Museum, Philadelphia",
+            "picture": "papirusz-1"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Ábrahám fiának",
+            "title": "A teremtés könyve",
+            "reference": "Ter 22,18",
+            "excerpt": "Utódaid által nyer áldást a föld minden népe"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Júdát és testvéreit",
+            "title": "Jessze fája",
+            "caption": "Geertgen tot Sint Jans köre, 1500 körül",
+            "body": "Az Izájtól induló családfa ágain Júda királyai láthatók.",
+            "picture": "geertgen-jessze-faja"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "Támártól",
+            "title": "Támár és Júda találkozása",
+            "caption": "Jacopo Tintoretto, 1555 körül",
+            "body": "Máté nemzetségtáblája Márián kívül négy nőt említ: Támárt, Ráchábot, Rutot és Urija feleségét.",
+            "picture": "tintoretto-tamar-juda"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Ruttól",
+            "title": "Pihenő aratók (Rút és Boáz)",
+            "caption": "Jean-François Millet, 1850–1853",
+            "picture": "millet-rut"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "Dávid királyt",
+            "title": "Sámuel második könyve",
+            "reference": "2Sám 7,12",
+            "excerpt": "megtartom utánad magvadból származó utódodat, és megszilárdítom királyságát"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "a Babilonba való elhurcoláskor",
+            "title": "Elhurcolt júdeaiak",
+            "caption": "Asszír dombormű Ninivéből, Kr. e. 700–692",
+            "body": "A dombormű egy korábbi, asszír elhurcolást ábrázol. Jeruzsálem lakóit a Kr. e. 6. század elején hurcolták Babilonba.",
+            "picture": "lakis-foglyok"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 12,
+            "phrase": "Zerubbábelt",
+            "title": "Zerubbábel, Abiud és Eljakim",
+            "caption": "Michelangelo, 1511–1512",
+            "picture": "michelangelo-zerubbabel"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "titokban bocsátja el",
+            "title": "Szent József aggodalma",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-jozsef-aggodalma"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "megjelent neki álmában",
+            "title": "Szent József álma",
+            "caption": "Anton Raphael Mengs, 1773–1774 körül",
+            "picture": "mengs-jozsef-alma"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "akit Jézusnak nevezel el",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 430,
+            "excerpt": "Jézus héberül azt jelenti, hogy 'Isten megszabadít'."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 21,
+            "phrase": "népét bűneitől",
+            "title": "A 130. zsoltár",
+            "reference": "Zsolt 130,8",
+            "excerpt": "Ő váltja meg Izraelt minden bűnétől."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "a szűz fogan",
+            "title": "Izajás könyve",
+            "reference": "Iz 7,14",
+            "excerpt": "a szűz fogan, fiút szül, és Immánuelnek nevezi el"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "Velünk az Isten",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 744,
+            "excerpt": "A Szentlélek Máriában történt működése által adja az Atya a világnak az Emmánuelt, ami azt jelenti: „velünk az Isten” (Mt 1,23)."
+        }
+    ],
+    "pictures": {
+        "geertgen-jessze-faja": {
+            "file": "geertgen-jessze-faja.jpg",
+            "title": "Jessze fája",
+            "creator": "Geertgen tot Sint Jans köre",
+            "date": "1500 körül",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "A fekvő Izájból fa nő ki, ágain színes ruhás királyok, mellette fehér ruhás apáca térdel.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:De_boom_van_Jesse,_SK-A-3901.jpg",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "tintoretto-tamar-juda": {
+            "file": "tintoretto-tamar-juda.jpg",
+            "title": "Támár és Júda találkozása",
+            "creator": "Jacopo Tintoretto",
+            "date": "1555 körül",
+            "holder": "Museo Nacional Thyssen-Bornemisza, Madrid",
+            "alt": "Festmény: fa alatt heverő vörös ruhás asszonyhoz egy férfi hajol, mögöttük hegyes táj.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacopo_Tintoretto_-_The_Meeting_of_Tamar_and_Judah_-_WGA22659.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "millet-rut": {
+            "file": "millet-rut.jpg",
+            "title": "Pihenő aratók (Rút és Boáz)",
+            "creator": "Jean-François Millet",
+            "date": "1850–1853",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: hatalmas szalmakazlak tövében falatozó aratók, balra Boáz kézen fogva vezeti hozzájuk Rútot.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Harvesters_Resting_(Ruth_and_Boaz),_Jean-Fran%C3%A7ois_Millet.jpg",
+            "focus": [
+                25,
+                60
+            ]
+        },
+        "michelangelo-zerubbabel": {
+            "file": "michelangelo-zerubbabel.jpg",
+            "title": "Zerubbábel, Abiud és Eljakim",
+            "creator": "Michelangelo",
+            "date": "1511–1512",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: névtábla két oldalán gyermekét ölelő anya és ülő férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_lunetta,_Zerubbabel_-_Abiud_-_Eliakim_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "mengs-jozsef-alma": {
+            "file": "mengs-jozsef-alma.jpg",
+            "title": "Szent József álma",
+            "creator": "Anton Raphael Mengs",
+            "date": "1773–1774 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: vörös köpenyes, szakállas férfi a kezére támasztott fejjel alszik, mögötte szőke angyal előremutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anton_Raphael_Mengs_-_The_Dream_of_St._Joseph_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                8
+            ]
+        },
+        "tissot-jozsef-aggodalma": {
+            "file": "tissot-jozsef-aggodalma.jpg",
+            "title": "Szent József aggodalma",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: gyalupadra könyöklő ács a műhelyében, a nyitott ajtón túl utcai járókelők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Anxiety_of_Saint_Joseph_(L%27anxi%C3%A9t%C3%A9_de_Saint_Joseph)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        }
+    }
+}

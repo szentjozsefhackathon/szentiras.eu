@@ -1,0 +1,218 @@
+{
+    "reference": "Jn 14",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Azért megyek el",
+            "title": "Az utolsó vacsora terme",
+            "caption": "Jeruzsálem, Sion-hegy",
+            "body": "János evangéliumában Jézus búcsúbeszéde a vacsorán kezdődik. A Sion-hegyi termet a hagyomány az utolsó vacsora helyének tartja.",
+            "picture": "utolso-vacsora-terme"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Atyám házában sok hely van",
+            "title": "Az Úr utolsó beszéde",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-utolso-beszed"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 4,
+            "phrase": "ismeritek oda az utat",
+            "title": "A 119. zsoltár",
+            "reference": "Zsolt 119,105",
+            "excerpt": "Szavad fáklya a lábam elé, világosság az utamon."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Én vagyok az út",
+            "title": "Krisztus, a Megváltó",
+            "caption": "El Greco, 1610–1614",
+            "picture": "el-greco-megvalto"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "az igazság és az élet",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2614,
+            "excerpt": "A Jézusban való hit bevezeti a tanítványokat az Atya megismerésébe, mivel Ő „az Út, az Igazság és az Élet” (Jn 14,6)."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "Fülöp kérte",
+            "title": "Fülöphöz szól",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-fulop"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "mutasd meg nekünk az Atyát",
+            "title": "Mózes kérése",
+            "reference": "Kiv 33,18",
+            "excerpt": "Azután ezt kérte: „Hadd lássam meg dicsőségedet.”"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "az Atyát is látta",
+            "title": "A Szentháromság imádása",
+            "caption": "Albrecht Dürer, 1511",
+            "picture": "durer-szentharomsag"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "más vigasztalót ad nektek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 692,
+            "excerpt": "A Paraklétoszt rendszerint „Vigasztalónak” fordítják, mivel Jézus az első vigasztaló. Maga az Úr a Szentlelket az „Igazság Lelkének” nevezi."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "az Igazság Lelkét",
+            "title": "Paraklétosz",
+            "caption": "Papirusz 66, 200 körül",
+            "body": "A „vigasztaló” görög szava paraklétosz. A bíróságon a szószólót, a védőt is így hívták.",
+            "picture": "papirusz-66"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "benne fogunk lakni",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 37,27",
+            "excerpt": "Köztük lesz hajlékom"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 23,
+            "phrase": "Hozzá megyünk",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 260,
+            "excerpt": "De már most arra vagyunk hivatva, hogy a Szentháromság lakóhelye legyünk."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "a Szentlélek, akit majd",
+            "title": "Pünkösd",
+            "caption": "Jean Restout, 1732",
+            "picture": "restout-punkosd"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "Békességet hagyok rátok",
+            "title": "A számok könyve",
+            "reference": "Szám 6,26",
+            "excerpt": "Fordítsa feléd arcát az Úr, és szerezzen neked üdvösséget!"
+        }
+    ],
+    "pictures": {
+        "utolso-vacsora-terme": {
+            "file": "utolso-vacsora-terme.jpg",
+            "title": "Az utolsó vacsora termének épülete",
+            "alt": "Csipkés kőívű kapu, mögötte boltozott átjáró.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Chris06",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abendmahlssahl_Cenacle_(Jerusalem)_(01).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-utolso-beszed": {
+            "file": "tissot-utolso-beszed.jpg",
+            "title": "Az Úr utolsó beszéde",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: fehér ruhás Jézus a teremben két sorban álló tanítványai között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Last_Sermon_of_Our_Lord_(Dernier_Sermon_de_Notre-Seigneur)_-_James_Tissot.jpg",
+            "focus": [
+                52,
+                45
+            ]
+        },
+        "el-greco-megvalto": {
+            "file": "el-greco-megvalto.jpg",
+            "title": "Krisztus, a Megváltó",
+            "creator": "El Greco",
+            "date": "1610–1614",
+            "holder": "Museo del Greco, Toledo",
+            "alt": "Festmény: vörös ruhás, kék köpenyes Jézus szemből, jobb kezét áldásra emeli, a bal a földgömbön.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_Christ_as_Saviour_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                18
+            ]
+        },
+        "tissot-fulop": {
+            "file": "tissot-fulop.jpg",
+            "title": "Fülöphöz szól",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: Jézus a tanítványok között egyikük fejére és vállára teszi a kezét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Address_to_Saint_Philip_(Allocution_%C3%A0_Saint_Philippe)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "durer-szentharomsag": {
+            "file": "durer-szentharomsag.jpg",
+            "title": "A Szentháromság imádása",
+            "creator": "Albrecht Dürer",
+            "date": "1511",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: az Atya a keresztre feszített Fiút tartja, fölöttük a galamb, körülöttük szentek sokasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_003.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "restout-punkosd": {
+            "file": "restout-punkosd.jpg",
+            "title": "Pünkösd",
+            "creator": "Jean Restout",
+            "date": "1732",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: oszlopos csarnok emelvényén Mária és az apostolok, fölöttük fénylő felhők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Restout_-_La_Pentec%C3%B4te_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

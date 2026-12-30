@@ -1,0 +1,272 @@
+{
+    "reference": "Jn 13",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "mindvégig szerette",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1337,
+            "excerpt": "Az Úr, mivel szerette övéit, mindvégig szerette őket. Tudván, hogy eljött az óra, amikor ebből a világból átmegy az Ő Atyjához, a vacsora közben megmosta lábukat, és átadta nekik a szeretet parancsát."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "megmossa, s a derekára kötött",
+            "title": "A lábmosás",
+            "caption": "Jacopo Tintoretto, 1548–1549",
+            "picture": "tintoretto-labmosas"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "vizet öntött egy mosdótálba",
+            "title": "A lábmosás",
+            "caption": "Római kori saru",
+            "body": "Poros úton, saruban jártak, ezért a vendégnek vizet adtak a lábmosáshoz.",
+            "reference": "Ter 18,4",
+            "excerpt": "Hoznak vizet, mossátok meg lábatokat",
+            "picture": "romai-saru"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "te akarod megmosni",
+            "title": "Jézus megmossa Péter lábát",
+            "caption": "Ford Madox Brown, 1852–1856",
+            "picture": "brown-labmosas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "egymás lábát",
+            "title": "Abigail",
+            "reference": "1Sám 25,41",
+            "excerpt": "Szolgálód készen van rá, hogy mint egy rabszolganő, megmossa uram szolgáinak a lábát."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 15,
+            "phrase": "Példát adtam",
+            "title": "A lábmosás",
+            "caption": "Idősebb Lucas Cranach, 1537",
+            "picture": "cranach-labmosas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "sarkát emelte ellenem",
+            "title": "A 41. zsoltár",
+            "reference": "Zsolt 41,10",
+            "excerpt": "Még a barátom is, akiben megbíztam, aki együtt ette kenyeremet velem, az is ellenem emelte a sarkát."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "Egyikőtök elárul",
+            "title": "Az utolsó vacsora",
+            "caption": "Leonardo da Vinci, 1495–1498",
+            "body": "Falkép a milánói Santa Maria delle Grazie kolostorának ebédlőjében.",
+            "picture": "leonardo-utolso-vacsora"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "az asztalnál Jézus mellett ült",
+            "title": "Étkezőhely",
+            "caption": "Triclinium Pompejiben, 1. század",
+            "body": "A görög szöveg szerint a tanítvány Jézus keblénél feküdt: az ünnepi étkezésen féloldalt fekve ettek.",
+            "picture": "triclinium"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "Jézus keblére hajolt",
+            "title": "Az utolsó vacsora",
+            "caption": "Ugolino di Nerio, 1325–1330 körül",
+            "picture": "ugolino-utolso-vacsora"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Júdás nyomban elment",
+            "title": "Júdás elhagyja a cenákulumot",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-judas-tavozik"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Éjszaka volt",
+            "title": "Az utolsó vacsora terme",
+            "caption": "Jeruzsálem, Sion-hegy",
+            "body": "A ma látható gótikus terem a 12–14. században épült. A hagyomány ezen a helyen tartja számon az utolsó vacsorát.",
+            "picture": "utolso-vacsora-terme"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "Új parancsot adok nektek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1823,
+            "excerpt": "Jézus a szeretetből új parancsot alkotott. Övéit „mindvégig” szeretve (Jn 13,1), kinyilvánítja az Atya szeretetét, amelyet Ő maga kap. A tanítványok egymást szeretve Jézus szeretetét utánozzák, amelyet ők is kapnak."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 34,
+            "phrase": "úgy szeressétek ti is egymást",
+            "title": "A leviták könyve",
+            "reference": "Lev 19,18",
+            "excerpt": "Szeresd embertársadat úgy, mint magadat."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "háromszor megtagadsz",
+            "title": "Péter megtagadja Krisztust",
+            "caption": "Gerard Seghers, 1620–1625 körül",
+            "picture": "seghers-peter-tagadasa"
+        }
+    ],
+    "pictures": {
+        "tintoretto-labmosas": {
+            "file": "tintoretto-labmosas.jpg",
+            "title": "A lábmosás",
+            "creator": "Jacopo Tintoretto",
+            "date": "1548–1549",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: tágas teremben hosszú asztal, jobbra Jézus térdelve Péter lábát mossa.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Lavatorio_(Tintoretto).jpg",
+            "focus": [
+                83,
+                60
+            ]
+        },
+        "brown-labmosas": {
+            "file": "brown-labmosas.jpg",
+            "title": "Jézus megmossa Péter lábát",
+            "creator": "Ford Madox Brown",
+            "date": "1852–1856",
+            "holder": "Tate, London",
+            "alt": "Festmény: Jézus zöld ruhában térdelve törli az összekulcsolt kézzel ülő Péter lábát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jesus_washing_Peter%27s_feet.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "cranach-labmosas": {
+            "file": "cranach-labmosas.jpg",
+            "title": "A lábmosás",
+            "creator": "Idősebb Lucas Cranach",
+            "date": "1537",
+            "holder": "Jagdschloss Grunewald, Berlin",
+            "alt": "Festmény: Jézus térdelve mossa Péter lábát, hátul egy férfi az ajtón távozik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1537_Cranach_d.%C3%84._Die_Fu%C3%9Fwaschung_Jagdschloss_Grunewald_anagoria.jpg",
+            "focus": [
+                45,
+                65
+            ]
+        },
+        "leonardo-utolso-vacsora": {
+            "file": "leonardo-utolso-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Leonardo da Vinci",
+            "date": "1495–1498",
+            "holder": "Santa Maria delle Grazie, Milánó",
+            "alt": "Falfestmény: hosszú asztal közepén Jézus ül széttárt karral, két oldalán hármas csoportokban a tizenkét apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "ugolino-utolso-vacsora": {
+            "file": "ugolino-utolso-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Ugolino di Nerio",
+            "date": "1325–1330 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Asztal körül ülő, arany dicsfényű apostolok, bal szélen Jézus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1%D0%B3_Ugolino_di_Nerio._The_Last_Supper_Metropolitan_mus._N-Y.jpg",
+            "focus": [
+                25,
+                50
+            ]
+        },
+        "triclinium": {
+            "file": "triclinium.jpg",
+            "title": "Étkezőhely Julia Felix házában, Pompeji",
+            "alt": "Márványborítású fülkés terem, három oldalán lejtős fekvőhely az asztal körül.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Jamie Heath from United Kingdom",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Praedia_of_Julia_Felix_-_Pompeii_Scavi_(49347426587).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-judas-tavozik": {
+            "file": "tissot-judas-tavozik.jpg",
+            "title": "Júdás elhagyja a cenákulumot",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: köpenyes férfi lép ki a sötét szobából egy félig nyitott ajtón.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Judas_Leaves_the_Cenacle_(Judas_quitte_le_C%C3%A9nacle)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "utolso-vacsora-terme": {
+            "file": "utolso-vacsora-terme.jpg",
+            "title": "Az utolsó vacsora termének épülete",
+            "alt": "Csipkés kőívű kapu, mögötte boltozott átjáró.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Chris06",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abendmahlssahl_Cenacle_(Jerusalem)_(01).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "seghers-peter-tagadasa": {
+            "file": "seghers-peter-tagadasa.jpg",
+            "title": "Péter megtagadja Krisztust",
+            "creator": "Gerard Seghers",
+            "date": "1620–1625 körül",
+            "holder": "North Carolina Museum of Art, Raleigh",
+            "alt": "Gyertyafényes asztalnál katonák ülnek, balra egy szolgáló Péterre mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_Seghers_The_Denial_of_St._Peter_NCMA_Raleigh.jpg",
+            "focus": [
+                30,
+                45
+            ]
+        }
+    }
+}

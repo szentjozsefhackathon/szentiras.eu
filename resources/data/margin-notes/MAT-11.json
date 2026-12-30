@@ -1,0 +1,325 @@
+{
+    "reference": "Mt 11",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "János a börtönben",
+            "title": "Két tanítvány Keresztelő Jánosnál a börtönben",
+            "caption": "Giovanni di Paolo, 1455–1460",
+            "picture": "paolo-janos-borton"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "a börtönben hallott",
+            "title": "Makhérusz",
+            "caption": "Heródes erődje a Holt-tengernél",
+            "body": "Josephus Flavius szerint Heródes Antipász ebben az erődben tartotta fogva Jánost. Romjai Jordániában, a Holt-tengertől keletre állnak.",
+            "source": "A zsidók története 18,5,2",
+            "picture": "makherusz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Vakok látnak",
+            "title": "Izajás könyve",
+            "reference": "Iz 35,5-6",
+            "excerpt": "Akkor megnyílik a vakok szeme, s a süketek füle hallani fog. Ugrándozik majd a sánta, mint a szarvas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "hirdetik az evangéliumot",
+            "title": "Izajás könyve",
+            "reference": "Iz 61,1",
+            "excerpt": "Elküldött, hogy örömhírt vigyek a szegényeknek"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "királyi palotában",
+            "title": "Heródes Antipász pénze",
+            "caption": "„Heródes tetrarkha”",
+            "body": "Jánost Heródes Antipász vettette börtönbe. Galileát és Pereát kormányozta, a fővárosa a tó partján épült Tibériás volt.",
+            "picture": "antipasz-erem-elolap"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "prófétánál is nagyobbat",
+            "title": "Keresztelő Szent János a börtönben",
+            "caption": "Juan Fernández de Navarrete, 1565–1570",
+            "picture": "navarrete-janos-bortonben"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "elküldöm követemet előtted",
+            "title": "Malakiás könyve",
+            "reference": "Mal 3,1",
+            "excerpt": "Nézzétek, elküldöm hírnökömet, hogy elkészítse előttem az utat."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "ő Illés",
+            "title": "Malakiás könyve",
+            "reference": "Mal 3,23",
+            "excerpt": "Nézzétek, elküldöm nektek Illés prófétát, mielőtt elérkeznék az én nagy és félelmetes napom."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "a tereken tanyázó gyerekekhez",
+            "title": "Gyermekjátékok",
+            "caption": "Idősebb Pieter Bruegel, 1560",
+            "picture": "bruegel-gyermekjatekok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "Korozain",
+            "title": "Kőszék a korazini zsinagógából",
+            "caption": "Korazin, 3–5. század",
+            "body": "Korozain romjai Kafarnaumtól néhány kilométerre, a tó fölötti dombon vannak. A kőszék arám felirata egy adományozót említ.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "korazini-koszek"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "Betszaida",
+            "title": "Betszaida",
+            "caption": "Romok a Galileai-tó északi partja közelében",
+            "body": "A város helye vitatott: et-Tellt és a tóhoz közelebb fekvő el-Aradzsot is Betszaidának tartják.",
+            "picture": "betszaida"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 21,
+            "phrase": "Tíruszban",
+            "title": "Türosz",
+            "caption": "Római kori hippodrom, 2. század",
+            "body": "Föníciai kikötőváros a mai Libanonban, a tótól északnyugatra. Romjai 1984 óta a világörökség részei.",
+            "picture": "turosz-hippodrom"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "Kafarnaum",
+            "title": "A kafarnaumi zsinagóga",
+            "caption": "4–5. századi romok",
+            "body": "A várost a középkorra elhagyták. Romjait a 19. század óta tárják fel.",
+            "picture": "kafarnaumi-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "A pokolba süllyedsz",
+            "title": "Izajás könyve",
+            "reference": "Iz 14,13-15",
+            "excerpt": "Felszállok a felhők magasába, hasonló leszek a Fölségeshez! És lám! Az alvilágba zuhantál alá, a mélységes szakadékba."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "senki sem ismeri a Fiút",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 240,
+            "excerpt": "Jézus kinyilatkoztatta, hogy Isten korábban soha nem hallott értelemben „Atya”: nemcsak mint Teremtő, hanem örök Atya az Ő egyszülött Fiával való kapcsolatban, aki csak Atyjával való kapcsolatában örök Fiú"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "terhet hordoztok",
+            "title": "Krisztus, a vigasztaló",
+            "caption": "Ary Scheffer, 1851",
+            "picture": "scheffer-vigasztalo"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "igámat",
+            "title": "Iga",
+            "caption": "Szántás igás marhákkal, 20. század első fele",
+            "picture": "fenykep-jarom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "megtaláljátok lelketek nyugalmát",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 6,16",
+            "excerpt": "Melyik volt a jó út? És azon járjatok! Akkor majd megtaláljátok lelketek nyugalmát."
+        }
+    ],
+    "pictures": {
+        "paolo-janos-borton": {
+            "file": "paolo-janos-borton.jpg",
+            "title": "Két tanítvány Keresztelő Jánosnál a börtönben",
+            "creator": "Giovanni di Paolo",
+            "date": "1455–1460",
+            "holder": "Art Institute of Chicago",
+            "alt": "János rácsos ablak mögött, előtte két tanítvány áll, jobbra kutya fekszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_di_Paolo_-_Saint_John_the_Baptist_in_Prison_Visited_by_Two_Disciples_-_Google_Art_Project.jpg",
+            "focus": [
+                30,
+                65
+            ]
+        },
+        "makherusz": {
+            "file": "makherusz.jpg",
+            "title": "Makhérusz, Jordánia",
+            "alt": "Kopár, csonkakúp alakú hegy, oldalán út kanyarog.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Machaerus,_Jordan_(34163138844).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "antipasz-erem-elolap": {
+            "file": "antipasz-erem-elolap.jpg",
+            "title": "Heródes Antipász bronzérméje, Tibériás",
+            "holder": "American Numismatic Society",
+            "alt": "Zöldes bronzérme pálmaággal, körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_Coin_of_Herod_Antipas,_Tiberias,_4_BCE%E2%80%9339._1944.100.62830_(Obverse_and_reverse).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "navarrete-janos-bortonben": {
+            "file": "navarrete-janos-bortonben.jpg",
+            "title": "Keresztelő Szent János a börtönben",
+            "creator": "Juan Fernández de Navarrete",
+            "date": "1565–1570",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: félmeztelen, megkötött kezű férfi lehajtott fejjel ül a sötét cellában, balról rácsos ablakon jön a fény.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Juan_Fern%C3%A1ndez_de_Navarrete_-_St_John_the_Baptist_in_the_Prison_-_WGA16467.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "bruegel-gyermekjatekok": {
+            "file": "bruegel-gyermekjatekok.jpg",
+            "title": "Gyermekjátékok",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1560",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: városi teret és utcát megtöltő, százféle játékot játszó gyerekek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "korazini-koszek": {
+            "file": "korazini-koszek.jpg",
+            "title": "Kőszék a korazini zsinagógából",
+            "date": "3–5. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott bazaltszék felülről, két karfával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chorazin_Synagogue_-_Stone_Seat.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "betszaida": {
+            "file": "betszaida.jpg",
+            "title": "Az et-Tell-i városkapu romjai",
+            "alt": "Bazaltfalak, előttük álló kőtábla szarvas alakkal.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Chmee2",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Bethsaida_village_in_summer_2011_(7).JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "turosz-hippodrom": {
+            "file": "turosz-hippodrom.jpg",
+            "title": "Türosz romjai",
+            "date": "2. század",
+            "alt": "Füves lóversenypálya középen obeliszkkel, mögötte a mai város házai.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tyre_Roman_Circus_01.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "kafarnaumi-zsinagoga": {
+            "file": "kafarnaumi-zsinagoga.jpg",
+            "title": "A kafarnaumi zsinagóga romjai",
+            "alt": "Fehér kőből épült romos csarnok oszlopokkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "David Shankbone",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "scheffer-vigasztalo": {
+            "file": "scheffer-vigasztalo.jpg",
+            "title": "Krisztus, a vigasztaló",
+            "creator": "Ary Scheffer",
+            "date": "1851",
+            "holder": null,
+            "alt": "Festmény: trónon ülő Krisztus, körülötte szenvedők, rabok és gyászolók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ary_Scheffer_-_Christus_Consolator_-_Google_Art_Project.jpg",
+            "focus": [
+                48,
+                35
+            ]
+        },
+        "fenykep-jarom": {
+            "file": "fenykep-jarom.jpg",
+            "title": "Szántás igás marhákkal",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: járomba fogott ökrök húzzák az ekét, mögöttük földműves.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peasant_types._Plowing._(With_yoke_of_cattle._Cows_and_oxen_are_both_used)_LOC_matpc.05921.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        }
+    }
+}

@@ -1,0 +1,287 @@
+{
+    "reference": "Lk 17",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "botrányok",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2287,
+            "excerpt": "Aki a kezében lévő hatalmat arra használja föl, hogy rosszra ösztökéljen, vétkes a botrány bűnében"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "malomkövet",
+            "title": "Malomkő",
+            "caption": "Szamárhajtású malom, Ostia",
+            "body": "Lukács szövege egyszerűen malomkövet mond, Máté és Márk szamárral hajtott malomról beszél (Mt 18,6; Mk 9,42).",
+            "picture": "ostiai-malom"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "hétszer vétkezik",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2845,
+            "excerpt": "E lényegileg isteni megbocsátásnak nincs sem határa, sem mértéke."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "Növeld bennünk a hitet",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 162,
+            "excerpt": "A hit ingyenes ajándék, amit Isten ad az embernek."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "szederfának",
+            "title": "Fekete eperfa",
+            "caption": "Morus nigra",
+            "body": "A görög „szükaminosz” szót a legtöbben a fekete eperfával azonosítják. Az Újszövetségben csak itt fordul elő.",
+            "picture": "szederfa"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "Szamária és Galilea határa",
+            "title": "Szamária",
+            "caption": "Az ókori Szamária romjai",
+            "body": "A zsidók nem érintkeztek a szamáriaiakkal (Jn 4,9).",
+            "picture": "szamaria"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "Még messze voltak",
+            "title": "A leviták könyve",
+            "reference": "Lev 13,46",
+            "excerpt": "mivel tisztátalan, lakjék elkülönülve, tartózkodjék a táboron kívül."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Útközben megtisztultak",
+            "title": "A tíz leprás",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-tiz-lepras"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "meggyógyult",
+            "title": "A szír Naamán",
+            "reference": "2Kir 5,15",
+            "excerpt": "„Valóban, most már tudom, hogy nincs Isten az egész világon, csak Izraelben."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "bárkába",
+            "title": "Noé bárkája",
+            "caption": "Katalán oltártábla, 13. század vége",
+            "picture": "katalan-noe-barkaja"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "a vízözön",
+            "title": "Az özönvíz",
+            "caption": "Ivan Ajvazovszkij, 1864",
+            "reference": "Ter 7,10",
+            "excerpt": "a vízözön rátört a földre.",
+            "picture": "ajvazovszkij-ozonviz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "Lót elhagyta Szodomát",
+            "title": "Lót és családja elhagyja Szodomát",
+            "caption": "Jacob Jordaens, 1618–1620 körül",
+            "body": "Rubens festménye nyomán készült.",
+            "picture": "jordaens-lot-menekulese"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "Lót feleségére",
+            "title": "„Lót felesége”",
+            "caption": "Sóoszlop a Szodoma-hegyen, a Holt-tengernél",
+            "body": "A hegy nagyrészt kősóból áll. Josephus Flavius azt írja, hogy maga is látta azt a sóoszlopot, amelyet Lót feleségének tartottak.",
+            "source": "A zsidók története 1,11,4",
+            "picture": "lot-felesege"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "Gondoljatok",
+            "title": "A teremtés könyve",
+            "reference": "Ter 19,26",
+            "excerpt": "Felesége visszanézett és sóoszloppá változott."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 33,
+            "phrase": "aki ellenben elveszíti",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1889,
+            "excerpt": "A szeretet a legfontosabb társadalmi parancsolat."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "együtt őrölni",
+            "title": "Asszonyok a kézi malomnál",
+            "caption": "A Szentföldön, 20. század első fele",
+            "picture": "kezimalom"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "saskeselyűk",
+            "title": "Fakó keselyű",
+            "caption": "Golán-fennsík, Gamla",
+            "body": "A görög szó sast jelent, de a dögre gyűlő madár inkább a keselyű.",
+            "picture": "fako-keselyu"
+        }
+    ],
+    "pictures": {
+        "ostiai-malom": {
+            "file": "ostiai-malom.jpg",
+            "title": "Szamárhajtású malom",
+            "holder": "Ostia Antica",
+            "alt": "Tölcsér alakú malomkő kúp alakú alsó kövön, téglafal előtt.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Chris 73",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Flower_mill_at_ostia_antica_01.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "szederfa": {
+            "file": "szederfa.jpg",
+            "title": "A fekete eperfa termése",
+            "alt": "Érő fekete és piros eper az ágon, zöld levelek között.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Miloslav Bahna",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ripe_fruit_of_morus_nigra.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "szamaria": {
+            "file": "szamaria.jpg",
+            "title": "Az ókori Szamária romjai",
+            "alt": "Faragott kövekből rakott kerek torony alapja.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ovedc",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2016_WLM_-_OVEDC_-_Shomron_capital_of_the_Kingdom_of_Israel_042.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tissot-tiz-lepras": {
+            "file": "tissot-tiz-lepras.jpg",
+            "title": "A tíz leprás meggyógyítása",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: földön ülő és térdelő leprások kiáltanak a dombon álló Jézus felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Healing_of_Ten_Lepers_(Gu%C3%A9rison_de_dix_l%C3%A9preux)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                20,
+                50
+            ]
+        },
+        "katalan-noe-barkaja": {
+            "file": "katalan-noe-barkaja.jpg",
+            "title": "Noé bárkája",
+            "date": "13. század vége",
+            "holder": "Szépművészeti Múzeum, Bilbao",
+            "alt": "Hullámokon úszó zöld bárka, tetején ágat tartó galamb.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous,_Catalan_-_Noah%E2%80%99s_Ark_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                15
+            ]
+        },
+        "ajvazovszkij-ozonviz": {
+            "file": "ajvazovszkij-ozonviz.jpg",
+            "title": "Az özönvíz",
+            "creator": "Ivan Ajvazovszkij",
+            "date": "1864",
+            "alt": "Viharos, hullámzó víz fölött sziklára kapaszkodó emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aivazovsky_-_Deluge.jpg",
+            "focus": [
+                40,
+                65
+            ]
+        },
+        "jordaens-lot-menekulese": {
+            "file": "jordaens-lot-menekulese.jpg",
+            "title": "Lót és családja elhagyja Szodomát",
+            "creator": "Jacob Jordaens",
+            "date": "1618–1620 körül",
+            "holder": "National Museum of Western Art, Tokió",
+            "alt": "Vörös ruhás angyal vezeti az idős Lótot, mögöttük a felesége és leányai batyukkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_The_Flight_of_Lot_and_His_Family_from_Sodom_(after_Rubens)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "lot-felesege": {
+            "file": "lot-felesege.jpg",
+            "title": "„Lót felesége” a Szodoma-hegyen",
+            "alt": "Magányos sziklaoszlop a meredek hegyoldalon.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Zoharsegal",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A9%D7%AA_%D7%9C%D7%95%D7%98.JPG",
+            "focus": [
+                65,
+                45
+            ]
+        },
+        "kezimalom": {
+            "file": "kezimalom.jpg",
+            "title": "Két asszony a kézi malomnál, Caesarea (részlet)",
+            "alt": "Fekete-fehér fénykép: kövezett udvaron két asszony ül szemben a malomkővel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caesarea._(Kaisarieh)._Grinding_wheat_(two_women_at_the_mill)_LOC_matpc.18520.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

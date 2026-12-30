@@ -1,0 +1,361 @@
+{
+    "reference": "Jn 12",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "megkente vele Jézus lábát",
+            "title": "Lakoma Simon farizeus házában",
+            "caption": "Peter Paul Rubens, 1618–1620",
+            "body": "A festmény a hasonló lukácsi jelenetet ábrázolja (Lk 7,36–50).",
+            "picture": "rubens-simon-farizeus"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "nárduszból készült",
+            "title": "Nárdusz",
+            "caption": "Alabasztron, ókori",
+            "body": "A nárduszt a Himalájában élő növény gyökeréből nyerték. Plinius szerint a legjobb fajta fontja száz dénárba került.",
+            "source": "A természet históriája 12",
+            "picture": "alabastrom-edeny"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "a ház betelt az olaj illatával",
+            "title": "Énekek éneke",
+            "reference": "Én 1,12",
+            "excerpt": "Amíg asztalánál mulat a király, nárduszom jó illatot áraszt magából."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "300 dénárért",
+            "title": "Dénár",
+            "caption": "Tiberius császár ezüstpénze",
+            "body": "Egy dénár egy napi munkabér volt (Mt 20,2).",
+            "picture": "denar"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "kivonultak eléje",
+            "title": "Bevonulás Jeruzsálembe",
+            "caption": "Giotto, 1305 körül",
+            "body": "A pálmaágat csak János evangéliuma említi.",
+            "picture": "giotto-bevonulas"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "Áldott, aki az Úr nevében jön",
+            "title": "A 118. zsoltár",
+            "reference": "Zsolt 118,26",
+            "excerpt": "Áldott, aki az Úr nevében jön!"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Pálmaágakat szedtek",
+            "title": "Pálmafa a pénzen",
+            "caption": "Vespasianus pénze, 71 után",
+            "body": "A pálma Júdea jelképe volt. A zsidó háború után a rómaiak pálmafa alatt gyászoló asszonyt vertek az érmeikre.",
+            "picture": "judaea-capta"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "nőstényszamár csikóján",
+            "title": "Zakariás könyve",
+            "reference": "Zak 9,9",
+            "excerpt": "Nézd, közeleg királyod: igaz és győzedelmes, alázatos, szamáron jő, szamár hátán, szamárnak csikaján."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "néhány görög is",
+            "title": "Idegenek a templomban",
+            "caption": "A jeruzsálemi templom tiltó felirata, 1. század",
+            "body": "Görög felirat figyelmeztette az idegeneket, hogy a belső udvarokba ne lépjenek be: aki megteszi, a halálát maga okozza.",
+            "source": "Régészeti Múzeum, Isztambul",
+            "picture": "korlat-felirat"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "látni szeretnénk Jézust",
+            "title": "A pogányok látni kívánják Jézust",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-poganyok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "a búzaszem nem hull a földbe",
+            "title": "A magvető",
+            "caption": "Vincent van Gogh, 1888",
+            "picture": "van-gogh-magveto"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "sok termést hoz",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2731,
+            "excerpt": "Ez a tiszta hit ideje, mely hűségesen Jézussal marad a halálfélelemben és a sírban. Ha a búzaszem „meghal, bő termést hoz” (Jn 12,24)."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 27,
+            "phrase": "Megrendült a lelkem",
+            "title": "A 6. zsoltár",
+            "reference": "Zsolt 6,4",
+            "excerpt": "A lelkem mélyen megrendült. Uram, meddig késlekedel?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "szózat hallatszott az égből",
+            "title": "A hang a magasból",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-egi-szozat"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "mindenkit magamhoz vonzok",
+            "title": "A megfeszített Krisztus",
+            "caption": "Diego Velázquez, 1632 körül",
+            "picture": "velazquez-megfeszitett"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 32,
+            "phrase": "fölmagasztaltatom a földről",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 662,
+            "excerpt": "A kereszten való fölmagasztalás a mennybemenetel fölmagasztalását jelzi és jövendöli."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "ki hitt a szavunknak",
+            "title": "Izajás könyve",
+            "reference": "Iz 53,1",
+            "excerpt": "Ki hitt abban, amit hallottunk, és az Úr karja ki előtt nyilvánult meg?"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "Izajás próféta",
+            "title": "Izajás 53",
+            "caption": "Qumráni Izajás-tekercs, Kr. e. 2. század",
+            "body": "Az idézett mondat az 53. fejezet első verse.",
+            "picture": "izajas-53"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 40,
+            "phrase": "Szemüket elvakította",
+            "title": "Izajás könyve",
+            "reference": "Iz 6,10",
+            "excerpt": "Tedd érzéketlenné e nép szívét, süketté a fülét, és kösd be a szemét, hogy ne lásson a szemével, ne halljon a fülével és ne értsen a szívével, s így ne térjen meg és ne gyógyuljon meg."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 46,
+            "phrase": "Világosságul jöttem a világba",
+            "title": "A világ világossága",
+            "caption": "William Holman Hunt, 1853–1854",
+            "picture": "hunt-vilag"
+        }
+    ],
+    "pictures": {
+        "rubens-simon-farizeus": {
+            "file": "rubens-simon-farizeus.jpg",
+            "title": "Lakoma Simon farizeus házában",
+            "creator": "Peter Paul Rubens",
+            "date": "1618–1620",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: megrakott asztalnál vendégek, jobbra vörös ruhás Jézus ül, egy nő a lábát a hajával törli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rubens-Feast_of_Simon_the_Pharisee.jpg",
+            "focus": [
+                85,
+                60
+            ]
+        },
+        "alabastrom-edeny": {
+            "file": "alabastrom-edeny.jpg",
+            "title": "Alabástrom kenetes edény",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Hosszúkás, széles peremű alabástromedény.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Alabastron_MET_LC-x_248_5.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "giotto-bevonulas": {
+            "file": "giotto-bevonulas.jpg",
+            "title": "Bevonulás Jeruzsálembe",
+            "creator": "Giotto",
+            "date": "1305 körül",
+            "holder": "Scrovegni-kápolna, Padova",
+            "alt": "Krisztus szamárháton a városkapu felé, az emberek köpenyüket terítik elé, ketten fára másztak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._26_Scenes_from_the_Life_of_Christ_-_10._Entry_into_Jerusalem_-_WGA09206.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "judaea-capta": {
+            "file": "judaea-capta.jpg",
+            "title": "Vespasianus sestertiusa",
+            "date": "71",
+            "alt": "Érme két oldala: Vespasianus feje; pálmafa alatt fogoly és ülő asszony, IVDEA CAPTA felirat.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "CNG",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sestertius_-_Vespasiano_-_Iudaea_Capta-RIC_0424.jpg",
+            "focus": [
+                100,
+                50
+            ]
+        },
+        "tissot-poganyok": {
+            "file": "tissot-poganyok.jpg",
+            "title": "A pogányok látni kívánják Jézust",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: oszlopos teraszon jobbra Jézus áll, bal felől csoport közeledik, háttérben a város.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Gentiles_Ask_to_See_Jesus_(Les_gentils_demandent_%C3%A0_voir_J%C3%A9sus)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "korlat-felirat": {
+            "file": "korlat-felirat.jpg",
+            "title": "A jeruzsálemi templom tiltó felirata",
+            "date": "1. század",
+            "holder": "Régészeti Múzeum, Isztambul",
+            "alt": "Kőtábla görög nagybetűs felirattal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "oncenawhile",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Warning_Inscription.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "van-gogh-magveto": {
+            "file": "van-gogh-magveto.jpg",
+            "title": "A magvető",
+            "creator": "Vincent van Gogh",
+            "date": "1888",
+            "holder": "Kröller-Müller Museum, Otterlo",
+            "alt": "Festmény: nagy sárga nap előtt szántóföldön lépkedő, magot szóró férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Sower_-_painting_by_Van_Gogh.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "tissot-egi-szozat": {
+            "file": "tissot-egi-szozat.jpg",
+            "title": "A hang a magasból",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: Jézus az ég felé fordulva áll a sokaság fölött, háttérben a város.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Voice_from_on_High_(La_voix_d%27en_haut)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "velazquez-megfeszitett": {
+            "file": "velazquez-megfeszitett.jpg",
+            "title": "A megfeszített Krisztus",
+            "creator": "Diego Velázquez",
+            "date": "1632 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: a megfeszített Jézus sötét háttér előtt, lehajtott fejjel, fölötte a háromnyelvű felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg",
+            "focus": [
+                50,
+                6
+            ]
+        },
+        "izajas-53": {
+            "file": "izajas-53.jpg",
+            "title": "A Nagy Izajás-tekercs részlete (Iz 52–53)",
+            "date": "Kr. e. 2. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Megbarnult pergamen sűrű héber kézírással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "hunt-vilag": {
+            "file": "hunt-vilag.jpg",
+            "title": "A világ világossága",
+            "creator": "William Holman Hunt",
+            "date": "1853–1854",
+            "holder": "Keble College, Oxford",
+            "alt": "Festmény: töviskoronás, lámpást tartó Krisztus benőtt ajtón kopogtat éjszaka.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hunt,_William_Homan_-_The_Light_of_the_World_-_1853-54.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        }
+    }
+}

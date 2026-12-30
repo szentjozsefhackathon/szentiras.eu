@@ -1,0 +1,414 @@
+{
+    "reference": "Lk 4",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "a pusztába vonult",
+            "title": "A puszta",
+            "caption": "A Júdeai-sivatag",
+            "body": "A Júdeai-sivatag Jeruzsálem és a Holt-tenger között húzódik.",
+            "picture": "judeai-sivatag"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "mondd ennek a kőnek",
+            "title": "Krisztus megkísértése",
+            "caption": "Tiziano, 1516–1525 körül",
+            "picture": "tiziano-megkisertes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "nem csak kenyérrel él az ember",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 8,3",
+            "excerpt": "nemcsak kenyérrel él az ember, sokkal inkább azzal él az ember, ami az Úr szájából jön."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "egy magas hegyre",
+            "title": "Krisztus megkísértése a hegyen",
+            "caption": "Duccio, 1308–1311",
+            "picture": "duccio-megkisertes-hegy"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "Uradat, Istenedet imádd",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 6,13",
+            "excerpt": "Féld az Urat, a te Istenedet, tiszteld, és az ő nevére esküdj!"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "a templom párkányára",
+            "title": "A kürtölés helye",
+            "caption": "Kő a templomtér délnyugati sarkáról, 1. század",
+            "body": "Héber felirata: „a kürtölés helyére”. 1968-ban találták meg a templomtér fala mellett. A párkány pontos helyét nem ismerjük.",
+            "source": "Izrael Múzeum, Jeruzsálem",
+            "picture": "kurtoles-helye"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 9,
+            "phrase": "vesd le magad innét",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2119,
+            "excerpt": "Az istenkísértés szóval vagy tettel próbára teszi Isten jóságát és mindenható erejét."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "Kezükön hordoznak majd",
+            "title": "A 91. zsoltár",
+            "reference": "Zsolt 91,12",
+            "excerpt": "A kezükön hordoznak majd téged, nehogy kőbe botoljék a lábad."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "Ne kísértsd Uradat",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 6,16",
+            "excerpt": "Ne kísértsétek az Urat, a ti Isteneteket, ahogy Masszában kísértettétek."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "minden kísértést",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 538,
+            "excerpt": "Jézus visszaveri e támadásokat, melyek összefoglalják az Ádámot a Paradicsomban és Izraelt a pusztában ért kísértéseket"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "a zsinagógákban",
+            "title": "A gamlai zsinagóga",
+            "caption": "Gamla, Kr. e. 1. – Kr. u. 1. század",
+            "body": "Az egyik legrégebbi feltárt zsinagóga. A falak mentén kőpadok futnak körbe, középen szabad tér maradt. A várost 67-ben pusztították el a rómaiak.",
+            "picture": "gamla-zsinagoga"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Szétbontotta a tekercset",
+            "title": "Izajás könyve",
+            "caption": "Qumráni tekercs",
+            "body": "Az 1940-es évek végén Qumránban találtak egy tekercset, amely Izajás szinte teljes könyvét tartalmazza. Jézus születésénél több mint száz évvel régebbi.",
+            "picture": "izajas-53"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Izajás próféta könyvét",
+            "title": "Jézus a názáreti zsinagógában",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-tekercs-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "Az Úr Lelke van rajtam",
+            "title": "Izajás könyve",
+            "reference": "Iz 61,1",
+            "excerpt": "Az Úr lelke nyugszik rajtam, mert az Úr kent föl engem. Elküldött, hogy örömhírt vigyek a szegényeknek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "elnyomottakat",
+            "title": "Izajás könyve",
+            "reference": "Iz 58,6",
+            "excerpt": "Bocsásd szabadon az elnyomottakat, törj össze minden igát!"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 19,
+            "phrase": "az Úr kegyelmének esztendejét",
+            "title": "A leviták könyve",
+            "reference": "Lev 25,10",
+            "excerpt": "Legyen ez jubileum számotokra: mindenki kapja vissza birtokát, mindenki térjen vissza családjához."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 25,
+            "phrase": "három évre és hat hónapra",
+            "title": "Jakab levele",
+            "reference": "Jak 5,17",
+            "excerpt": "Illés hozzánk hasonlóan esendő ember volt, de esedezve imádkozott, hogy ne essék az eső"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "Careftában élő özvegyasszonyhoz",
+            "title": "Illés és a careftai özvegy",
+            "caption": "Bernardo Strozzi, 1640 körül",
+            "reference": "1Kir 17,14",
+            "excerpt": "A szakajtó ne ürüljön ki, a korsó ne apadjon el addig, amíg az Úr esőt nem hullat a földre.",
+            "picture": "strozzi-illes-ozvegy"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "Naamán",
+            "title": "Elizeus és Naamán",
+            "caption": "Lambert Jacobsz, 1630 körül",
+            "reference": "2Kir 5,14",
+            "excerpt": "hétszer alámerült a Jordánban. A teste újra olyan tiszta lett, akár egy kisgyerek teste.",
+            "picture": "jacobsz-elizeus-naaman"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "a szakadék szélére",
+            "title": "Hegy Názáret mellett",
+            "caption": "A várostól délre",
+            "body": "A hagyomány ide helyezi a jelenetet. A hegyet az evangélium nem nevezi meg.",
+            "picture": "nazareti-szakadek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 29,
+            "phrase": "letaszítsák",
+            "title": "A názáreti szakadéknál",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-nazareti-szakadek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "Kafarnaumba",
+            "title": "A kafarnaumi zsinagóga",
+            "caption": "4–5. századi romok",
+            "body": "A fehér mészkő romok az ásatók szerint a 4–5. századból valók, ezt a keltezést nem minden kutató fogadja el. Alattuk egy korábbi, 1. századi zsinagóga maradványait azonosították.",
+            "picture": "kafarnaumi-zsinagoga"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "Simon házába",
+            "title": "Péter háza",
+            "caption": "Romok a mai templom alatt",
+            "body": "A hagyomány szerint ez Péter háza Kafarnaumban. Az 5. század második felében nyolcszögű templomot építettek fölé. Ma modern templom áll a romok felett.",
+            "picture": "peter-haza"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "parancsolt a láznak",
+            "title": "Péter anyósának gyógyulása",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-peter-anyosa"
+        }
+    ],
+    "pictures": {
+        "tiziano-megkisertes": {
+            "file": "tiziano-megkisertes.jpg",
+            "title": "Krisztus megkísértése",
+            "creator": "Tiziano",
+            "date": "1516–1525 körül",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Festmény: fénylő arcú Jézus kezét a mellére teszi, balról egy fiú követ nyújt felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_(Tiziano_Vecelli)_-_The_Temptation_of_Christ_-_25.30_-_Minneapolis_Institute_of_Arts.jpg",
+            "focus": [
+                50,
+                18
+            ]
+        },
+        "duccio-megkisertes-hegy": {
+            "file": "duccio-megkisertes-hegy.jpg",
+            "title": "Krisztus megkísértése a hegyen",
+            "creator": "Duccio",
+            "date": "1308–1311",
+            "holder": "Frick Collection, New York",
+            "alt": "Krisztus elutasító mozdulattal a fekete, szárnyas ördögre mutat; alattuk apró városok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Duccio_-_The_Temptation_on_the_Mount.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "kurtoles-helye": {
+            "file": "kurtoles-helye.jpg",
+            "title": "A „kürtölés helyére” felirat",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott kőtömb bevésett héber betűkkel.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Andrey Zeigarnik from Raanana, Israel",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Trumpeting_place_Zeigarnik.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "gamla-zsinagoga": {
+            "file": "gamla-zsinagoga.jpg",
+            "title": "A gamlai zsinagóga",
+            "date": "Kr. e. 1. – Kr. u. 1. század",
+            "alt": "Oszlopcsonkokkal szegélyezett terem lépcsős kőpadokkal, mögötte hegy.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Davidbena",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Synagogue_at_Gamla.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "izajas-53": {
+            "file": "izajas-53.jpg",
+            "title": "A Nagy Izajás-tekercs részlete (Iz 52–53)",
+            "date": "Kr. e. 2. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Megbarnult pergamen sűrű héber kézírással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "tissot-tekercs-zsinagoga": {
+            "file": "tissot-tekercs-zsinagoga.jpg",
+            "title": "Jézus a názáreti zsinagógában",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Zsúfolt zsinagógában Jézus a felolvasóállványnál, körülötte fehér kendős férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Unrolls_the_Book_in_the_Synagogue_(J%C3%A9sus_dans_la_synagogue_d%C3%A9roule_le_livre)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "strozzi-illes-ozvegy": {
+            "file": "strozzi-illes-ozvegy.jpg",
+            "title": "Illés és a careftai özvegy",
+            "creator": "Bernardo Strozzi",
+            "date": "1640 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Az ősz szakállú Illés az asszonnyal beszél, köztük kisfiú, az asszony keze a korsón.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Bernardo Strozzi",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bernardo_Strozzi_-_The_prophet_Elias_and_the_widow_of_Serepta.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "jacobsz-elizeus-naaman": {
+            "file": "jacobsz-elizeus-naaman.jpg",
+            "title": "Elizeus és Naamán",
+            "creator": "Lambert Jacobsz",
+            "date": "1630 körül",
+            "holder": "Leiden Collection, New York",
+            "alt": "Turbános, aranyos ruhájú Naamán kíséretével a vörös köpenyes, idős Elizeus előtt áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lambert_Jacobsz_-_Elisha_Refusing_Naaman%E2%80%99s_Gifts_-_LJ-100_-_Leiden_Collection.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "nazareti-szakadek": {
+            "file": "nazareti-szakadek.jpg",
+            "title": "A Kfica-hegy Názáretnél",
+            "alt": "Bokros, köves hegy meredek oldallal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mounthakfiza.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tissot-nazareti-szakadek": {
+            "file": "tissot-nazareti-szakadek.jpg",
+            "title": "A názáreti szakadéknál",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Meredek sziklafal; tömeg nyomul felfelé a hegy peremére.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Brow_of_the_Hill_near_Nazareth_(L%27escarpement_de_Nazareth)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "kafarnaumi-zsinagoga": {
+            "file": "kafarnaumi-zsinagoga.jpg",
+            "title": "A kafarnaumi zsinagóga romjai",
+            "alt": "Fehér kőből épült romos csarnok oszlopokkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "David Shankbone",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "peter-haza": {
+            "file": "peter-haza.jpg",
+            "title": "Péter háza és a fölé épült mai templom Kafarnaumban",
+            "alt": "Modern, lábakon álló templom, alatta ókori kőfalak.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Hoshvilim",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum,_Israel_10.jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "tissot-peter-anyosa": {
+            "file": "tissot-peter-anyosa.jpg",
+            "title": "Péter anyósának gyógyulása",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Kőházban a fehér ruhás Jézus fölsegíti a földön ülő asszonyt, előtérben csíkos köpenyes férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Healing_of_Peter%27s_Mother-in-law_(La_gu%C3%A9rison_de_la_belle-m%C3%A8re_de_Pierre)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        }
+    }
+}

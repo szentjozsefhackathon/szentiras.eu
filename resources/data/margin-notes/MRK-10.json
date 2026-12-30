@@ -1,0 +1,209 @@
+{
+    "reference": "Mk 10",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "válólevelet",
+            "title": "Válólevél 72-ből",
+            "reference": "MTörv 24,1",
+            "excerpt": "Válólevelet ír hát neki, kezébe adja, és elbocsátja házából.",
+            "body": "A Júdeai-sivatagban, a Murabbaát-völgy barlangjában megmaradt egy arám nyelvű válólevél. József, Nakszan fia írta Mirjamnak Maszada várában; keltezését általában 72-re teszik.",
+            "source": "Mur 19"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "ketten egy test lesznek",
+            "title": "A teremtés könyve",
+            "reference": "Ter 2,24",
+            "excerpt": "Ezért a férfi elhagyja apját és anyját, és feleségéhez ragaszkodik, s a kettő egy test lesz."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 9,
+            "phrase": "Isten összekötött",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1639,
+            "excerpt": "A beleegyezést, mely által a házastársak ajándékozzák és elfogadják egymást, maga Isten pecsételi meg."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "hadd jöjjenek hozzám",
+            "title": "Krisztus megáldja a gyermekeket",
+            "caption": "Idősebb Lucas Cranach, 1537 után",
+            "source": "Statens Museum for Kunst, Koppenhága",
+            "picture": "cranach-gyermekek-aldasa"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "leverten távozott",
+            "title": "A gazdag ifjú",
+            "caption": "James Tissot, 1886–1894",
+            "picture": "tissot-gazdag-ifju-tavozik"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "a tű fokán",
+            "title": "Tű",
+            "caption": "Római kori csonttű, 2–5. század",
+            "body": "Gyakran olvasni egy „Tű foka” nevű jeruzsálemi kapuról. Ilyen kapunak nincs ókori nyoma, a magyarázat a középkorban jelent meg.",
+            "picture": "romai-csonttuk"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 27,
+            "phrase": "az Istennek minden lehetséges",
+            "title": "Isten szava Ábrahámhoz",
+            "reference": "Ter 18,14",
+            "excerpt": "Van, ami az Úrnak lehetetlen?"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 34,
+            "phrase": "leköpdösik, megostorozzák",
+            "title": "Az Úr szolgája",
+            "reference": "Iz 50,6",
+            "excerpt": "Nem rejtettem el arcomat azok elől, akik gyaláztak és leköpdöstek."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "A kehelyből, amelyből én iszom, ti is isztok",
+            "title": "Jakab apostol halála",
+            "reference": "ApCsel 12,2",
+            "excerpt": "János testvérét, Jakabot karddal kivégeztette."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 45,
+            "phrase": "hogy ő szolgáljon",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 608,
+            "excerpt": "Krisztus egész élete a küldetését fejezi ki: szolgálni és életét adni váltságul sokakért."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 46,
+            "phrase": "Közben Jerikóba értek",
+            "title": "Az út Jerikó felé",
+            "caption": "A római út nyomvonala a Júdeai-sivatagban",
+            "picture": "jeriko-ut-legifoto"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 47,
+            "phrase": "könyörülj rajtam",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2667,
+            "excerpt": "„Jézus Krisztus, Isten Fia, Úr, irgalmazz nekünk, bűnösöknek!”",
+            "body": "A keleti keresztények Jézus-imájának egyik változata."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 50,
+            "phrase": "eldobta köntösét",
+            "title": "Bartimeus meggyógyítása",
+            "caption": "Fernando Gallego műhelye, 1480–1488",
+            "body": "A nevét csak Márk közli. A „bar” arámul fiút jelent, a név tehát ugyanazt mondja, mint a „Timeus fia”.",
+            "picture": "gallego-bartimeus"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 51,
+            "phrase": "hogy lássak",
+            "title": "A jerikói vak",
+            "caption": "Lucas van Leyden, 1531",
+            "source": "Ermitázs, Szentpétervár",
+            "picture": "lucas-van-leyden-jeriko-vak"
+        }
+    ],
+    "pictures": {
+        "cranach-gyermekek-aldasa": {
+            "file": "cranach-gyermekek-aldasa.jpg",
+            "title": "Krisztus megáldja a gyermekeket",
+            "creator": "Idősebb Lucas Cranach",
+            "date": "1537 után",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Krisztus karján csecsemő, körülötte anyák kisgyermekekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.Ä._-_Christ_Blessing_the_Children_-_KMS2087_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "tissot-gazdag-ifju-tavozik": {
+            "file": "tissot-gazdag-ifju-tavozik.jpg",
+            "title": "A gazdag ifjú szomorúan távozik",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Díszes ruhás férfi egyedül jön egy hegyi úton, mögötte a távolban Krisztus és tanítványai.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Rich_Young_Man_Went_Away_Sorrowful_(Le_jeune_homme_riche_s'en_alla_triste)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                75,
+                55
+            ]
+        },
+        "romai-csonttuk": {
+            "file": "romai-csonttuk.jpg",
+            "title": "Római csonttű",
+            "date": "2–5. század",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Hosszú csonttű három lyukkal a fokán.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bone_needle_MET_DP121106.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "lucas-van-leyden-jeriko-vak": {
+            "file": "lucas-van-leyden-jeriko-vak.jpg",
+            "title": "A jerikói vak meggyógyítása",
+            "creator": "Lucas van Leyden",
+            "date": "1531",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Fák előtt színes ruhás tömeg, középen Krisztus előtt egy vak, akit gyermek vezet.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leyden,_Lucas_van_—_Healing_of_Blind_Man_of_Jericho_(triptych)_—_Hermitage_Museum,_ГЭ-407.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "gallego-bartimeus": {
+            "file": "gallego-bartimeus.jpg",
+            "title": "Bartimeus meggyógyítása",
+            "creator": "Fernando Gallego műhelye",
+            "date": "1480–1488",
+            "holder": "University of Arizona Museum of Art, Tucson",
+            "alt": "Krisztus a térdelő vak szemét érinti, kétoldalt aranyozott háttér előtt a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Healing_of_Blind_Bartimaeus_by_Fernando_Gallego_workshop,_1480-1488,_oil_on_panel_-_University_of_Arizona_Museum_of_Art_-_University_of_Arizona_-_Tucson,_AZ_-_DSC08346.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}
