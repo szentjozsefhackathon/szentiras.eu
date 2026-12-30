@@ -1,0 +1,656 @@
+{
+    "chapters": {
+        "1": "raffaello-ezekiel",
+        "2": "dore-ezekiel",
+        "3": "michelangelo-ezekiel",
+        "4": "tissot-ezekiel",
+        "5": "vernet-jeremias",
+        "6": "verescsagin-haboru",
+        "7": "martin-harag",
+        "8": "blunck-ezekiel",
+        "9": "lilien-irnok",
+        "10": "blake-ezekiel",
+        "11": "olajfak-hegye",
+        "12": "lakis-foglyok",
+        "13": "millet-vihar",
+        "14": "bocklin-pestis",
+        "15": "millet-szolo",
+        "16": "smokowski-eskuvo",
+        "17": "ruisdael-tolgy",
+        "18": "bruegel-irgalom",
+        "19": "gerome-oroszlan",
+        "20": "roberts-kivonulas",
+        "21": "fenykep-kardkovacs",
+        "22": "le-nain-kovacs",
+        "23": "layard-ninive",
+        "24": "corte-jeruzsalem",
+        "25": "lear-beduinok",
+        "26": "martin-tirusz",
+        "27": "church-hajoroncs",
+        "28": "roberts-tirusz",
+        "29": "fromentin-nilus",
+        "30": "roberts-philae",
+        "31": "csontvary-cedrusok",
+        "32": "roberts-szfinx",
+        "33": "martin-varos",
+        "34": "pasztor-szurdokban",
+        "35": "church-petra",
+        "36": "paal-birkanyaj",
+        "37": "collantes-ezekiel",
+        "38": "delacroix-lovasok",
+        "39": "fako-keselyu",
+        "40": "ezekiel-uj-templom",
+        "41": "villalpando-templom",
+        "42": "templom-udvarai",
+        "43": "templomtekercs",
+        "44": "fenykep-aranykapu",
+        "45": "vermeer-merleg",
+        "46": "beer-seva-oltar",
+        "47": "homer-halasz",
+        "48": "madabai-terkep"
+    },
+    "pictures": {
+        "raffaello-ezekiel": {
+            "file": "raffaello-ezekiel.jpg",
+            "title": "Ezekiel látomása",
+            "creator": "Raffaello",
+            "date": "1518 körül",
+            "holder": "Palazzo Pitti, Firenze",
+            "alt": "Festmény: aranyló felhők között az Úr kitárt karral, a négy szárnyas élőlény hordozza.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raffaello_-_Visione_di_Ezechiele.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "collantes-ezekiel": {
+            "file": "collantes-ezekiel.jpg",
+            "title": "Ezekiel látomása a csontokról",
+            "creator": "Francisco Collantes",
+            "date": "1630",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: romok között a próféta felemeli a karját, a sírokból emberek kelnek életre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Collantes,_Francisco_-_The_Vision_of_Ezekiel_-_1630.jpg",
+            "focus": [
+                42,
+                60
+            ]
+        },
+        "dore-ezekiel": {
+            "file": "dore-ezekiel.jpg",
+            "title": "Ezekiel próféta",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: felemelt karral beszélő próféta, lábánál ülő, gondterhelt hallgatók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:126.The_Prophet_Ezekiel.jpg",
+            "focus": [
+                45,
+                35
+            ]
+        },
+        "blake-ezekiel": {
+            "file": "blake-ezekiel.jpg",
+            "title": "Ezekiel kerekei",
+            "creator": "William Blake",
+            "date": "1803–1805 körül",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Akvarell: szárnyas, négyarcú alak kerekek között, fölötte trónoló alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Blake_Ezekiel%27s_Vision_ca_1803-5_Boston_Museum.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "church-hajoroncs": {
+            "file": "church-hajoroncs.jpg",
+            "title": "A hajóroncs",
+            "creator": "Frederic Edwin Church",
+            "date": "1852",
+            "holder": null,
+            "alt": "Festmény: vöröslő ég alatt sziklás parton félig elsüllyedt hajó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Wreck_Frederic_Edwin_Church.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "michelangelo-ezekiel": {
+            "file": "michelangelo-ezekiel.jpg",
+            "title": "Ezekiel próféta",
+            "creator": "Michelangelo",
+            "date": "1510",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: oldalra forduló, turbános próféta irattekerccsel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_profeti,_Ezekiel_01.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "martin-tirusz": {
+            "file": "martin-tirusz.jpg",
+            "title": "Tírusz pusztulása",
+            "creator": "John Martin",
+            "date": "1840",
+            "holder": "Toledo Museum of Art",
+            "alt": "Festmény: villámló, sötét ég alatt óriási hullámok borítják el a várost és a hajókat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Destruction_of_Tyre_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                55
+            ]
+        },
+        "homer-halasz": {
+            "file": "homer-halasz.jpg",
+            "title": "Ködriadó",
+            "creator": "Winslow Homer",
+            "date": "1885",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: nagy halakkal megrakott csónakjában evező halász a hullámzó tengeren.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Fog_Warning_-_Google_Art_Project.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "verescsagin-haboru": {
+            "file": "verescsagin-haboru.jpg",
+            "title": "A háború apoteózisa",
+            "creator": "Vaszilij Verescsagin",
+            "date": "1871",
+            "holder": "Tretyjakov Képtár, Moszkva",
+            "alt": "Festmény: kiszáradt pusztában koponyákból rakott halom, körülötte varjak, mögötte lerombolt város.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1871_Vereshchagin_Apotheose_des_Krieges_anagoria.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "bocklin-pestis": {
+            "file": "bocklin-pestis.jpg",
+            "title": "A pestis",
+            "creator": "Arnold Böcklin",
+            "date": "1898",
+            "holder": "Kunstmuseum, Bázel",
+            "alt": "Festmény: szárnyas szörnyön ülő, kaszát lengető halál száguld végig egy városi utcán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Pest.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "church-petra": {
+            "file": "church-petra.jpg",
+            "title": "El-Kazne, Petra",
+            "creator": "Frederic Edwin Church",
+            "date": "1874",
+            "holder": "Olana, New York állam",
+            "alt": "Festmény: sötét sziklahasadékon át napfényben ragyogó, sziklába vájt oszlopos homlokzat az egykori Edom földjén.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Khasne,_Petra_Frederic_Edwin_Church.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "corte-jeruzsalem": {
+            "file": "corte-jeruzsalem.jpg",
+            "title": "Nebukadnezár serege felgyújtja Jeruzsálemet",
+            "creator": "Juan de la Corte köre",
+            "date": "1630–1660",
+            "holder": "Fundación Banco Santander, Madrid",
+            "alt": "Festmény: lángoló város falai előtt harci szekerek és lovasok serege vonul.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Circle_of_Juan_de_la_Corte_-_The_Burning_of_Jerusalem_by_Nebuchadnezzar%E2%80%99s_Army_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "blunck-ezekiel": {
+            "file": "blunck-ezekiel.jpg",
+            "title": "Ezekiel próféta látomása",
+            "creator": "Ditlev Blunck",
+            "date": "1830",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény: felhők közt megjelenő fény felé tárja karját a fehér ruhás próféta, körülötte alvó emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ditlev_Blunck_-_The_Vision_of_the_Prophet_Ezekiel_-_KMS200_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                75,
+                35
+            ]
+        },
+        "templomtekercs": {
+            "file": "templomtekercs.jpg",
+            "title": "A templomtekercs Kumránból",
+            "creator": "Ismeretlen másoló",
+            "date": "Kr. e. 1. – Kr. u. 1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Kézirat: világos bőrtekercs szöveghasábjai, alul kiszakadt széllel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Temple_Scroll_(11Q20)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "fromentin-nilus": {
+            "file": "fromentin-nilus.jpg",
+            "title": "A Níluson, Philae közelében",
+            "creator": "Eugène Fromentin",
+            "date": "1871",
+            "holder": "Art Institute of Chicago",
+            "alt": "Festmény: kikötött vitorlás hajók a homokos folyóparton, előttük emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Fromentin_-_On_the_Nile,_Near_Philae_-_1900.580_-_Art_Institute_of_Chicago.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "lear-beduinok": {
+            "file": "lear-beduinok.jpg",
+            "title": "Szuez közelében, este",
+            "creator": "Edward Lear",
+            "date": "1849",
+            "holder": null,
+            "alt": "Színezett rajz: sátor előtt körben ülő, csíkos köpenyes beduinok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Near_Suez,_evening,_15_January_1849_(43)_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "csontvary-cedrusok": {
+            "file": "csontvary-cedrusok.jpg",
+            "title": "Zarándoklás a cédrusokhoz Libanonban",
+            "creator": "Csontváry Kosztka Tivadar",
+            "date": "1907",
+            "holder": "Magyar Nemzeti Galéria, Budapest",
+            "alt": "Festmény: kék ég előtt hatalmas, több törzsű cédrus, alatta körtáncot járó és lovagló zarándokok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Csontv%C3%A1ry_Kosztka,_Tivadar_-_Pilgrimage_to_the_Cedars_of_Lebanon_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "roberts-philae": {
+            "file": "roberts-philae.jpg",
+            "title": "Philae szigete",
+            "creator": "David Roberts",
+            "date": "1838",
+            "holder": null,
+            "alt": "Litográfia: templomépületek a folyó közepén fekvő szigeten, az előtérben pálmák és romok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_Temple_Island_Philae.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "bruegel-irgalom": {
+            "file": "bruegel-irgalom.jpg",
+            "title": "A szeretet",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1559",
+            "holder": "Museum Boijmans Van Beuningen, Rotterdam",
+            "alt": "Tollrajz: emberek kenyeret, ruhát és italt osztanak a szegényeknek egy utcán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Caritas_(Charity)_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "ruisdael-tolgy": {
+            "file": "ruisdael-tolgy.jpg",
+            "title": "Hegyes táj villámsújtott tölgyfával",
+            "creator": "Jacob van Ruisdael",
+            "date": "1660-as évek",
+            "holder": null,
+            "alt": "Festmény: félig kiszáradt, letört csúcsú tölgy a dombon, sötét felhők alatt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_van_Ruisdael_-_Mountainous_Landscape_with_a_Blasted_Oak_Tree_-_NMK.2013.0346_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+            "focus": [
+                42,
+                45
+            ]
+        },
+        "roberts-szfinx": {
+            "file": "roberts-szfinx.jpg",
+            "title": "A gízai szfinx",
+            "creator": "David Roberts",
+            "date": "1838",
+            "holder": null,
+            "alt": "Litográfia: homokba temetett szfinx a piramisok között, tövében pihenő karaván.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_Sphinx_Head.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "martin-varos": {
+            "file": "martin-varos.jpg",
+            "title": "Egy város eleste",
+            "creator": "John Martin",
+            "date": "19. század első fele",
+            "holder": "Yale Center for British Art",
+            "alt": "Színezett rajz: füstbe és lángba borult ókori város, kapuin menekülő és harcoló tömeg.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Fall_of_a_City_-_B1977.14.4248_-_Yale_Center_for_British_Art.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "paal-birkanyaj": {
+            "file": "paal-birkanyaj.jpg",
+            "title": "Birkanyáj",
+            "creator": "Paál László",
+            "date": "1869",
+            "holder": null,
+            "alt": "Festmény: kis birkanyáj és pásztor az őszi erdő szélén.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pa%C3%A1l_L%C3%A1szl%C3%B3_-_1869_-_Birkany%C3%A1j.jpg",
+            "focus": [
+                50,
+                80
+            ]
+        },
+        "vernet-jeremias": {
+            "file": "vernet-jeremias.jpg",
+            "title": "Jeremiás Jeruzsálem romjain",
+            "creator": "Horace Vernet",
+            "date": "1844",
+            "holder": "Amsterdam Museum",
+            "alt": "Festmény: leomlott oszlopokon ülő, irattekercset tartó próféta, mögötte romváros.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:SA_160-Jeremia_op_de_puinhopen_van_Jeruzalem.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "martin-harag": {
+            "file": "martin-harag.jpg",
+            "title": "Az ő haragjának nagy napja",
+            "creator": "John Martin",
+            "date": "1851 körül",
+            "holder": "Tate, London",
+            "alt": "Festmény: vörösen izzó ég alatt leomló hegyek, alattuk a mélybe hulló emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "lilien-irnok": {
+            "file": "lilien-irnok.jpg",
+            "title": "Tóramásoló",
+            "creator": "Ephraim Moses Lilien",
+            "date": "1914",
+            "holder": null,
+            "alt": "Rézkarc: turbános, szemüveges öreg írnok tollal ír a térdén tartott pergamenre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Der_Torahschreiber.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "millet-vihar": {
+            "file": "millet-vihar.jpg",
+            "title": "A vihar",
+            "creator": "Jean-François Millet",
+            "date": "1847 körül",
+            "holder": null,
+            "alt": "Festmény: rőzsét cipelő asszony és gyermeke a viharos szélben siet.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_L%E2%80%99Orage,_c._1847.JPG",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "millet-szolo": {
+            "file": "millet-szolo.jpg",
+            "title": "A szőlőben",
+            "creator": "Jean-François Millet",
+            "date": "1852–1853",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: kalapos férfi karóhoz kötözi a szőlőt a zöld tőkék között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_In_the_Vineyard_-_17.1487_-_Museum_of_Fine_Arts.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "smokowski-eskuvo": {
+            "file": "smokowski-eskuvo.jpg",
+            "title": "Zsidó esküvő",
+            "creator": "Wincenty Smokowski",
+            "date": "1858",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: falusi utcán zenészek vezetik a színes ruhás esküvői menetet.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Wincenty_Smokowski_-_Jewish_wedding_-_MP_129_-_National_Museum_in_Warsaw.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "gerome-oroszlan": {
+            "file": "gerome-oroszlan.jpg",
+            "title": "Magány",
+            "creator": "Jean-Léon Gérôme",
+            "date": "1890",
+            "holder": null,
+            "alt": "Festmény: tengerparton fekvő oroszlán néz a víz felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Solitude.jpg",
+            "focus": [
+                65,
+                60
+            ]
+        },
+        "roberts-kivonulas": {
+            "file": "roberts-kivonulas.jpg",
+            "title": "Az izraeliták kivonulása Egyiptomból",
+            "creator": "David Roberts",
+            "date": "1829–1830",
+            "holder": "Birmingham Museum and Art Gallery",
+            "alt": "Festmény: óriási egyiptomi oszlopcsarnokok közt kivonuló nép beláthatatlan sokasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_001.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "le-nain-kovacs": {
+            "file": "le-nain-kovacs.jpg",
+            "title": "A kovácsműhely",
+            "creator": "Louis Le Nain",
+            "date": "1640–1642 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: izzó kohó előtt álló kovács, körülötte felesége és gyermekei.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%22La_forge%22,_Louis_Le_Nain,_vers_1640-1642._Mus%C3%A9e_du_Louvre._(35366251024).jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "delacroix-lovasok": {
+            "file": "delacroix-lovasok.jpg",
+            "title": "Mór lovasok összecsapása",
+            "creator": "Eugène Delacroix",
+            "date": "1843–1844",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: két lovas ágaskodó lova egymásnak ütközik, mögöttük csata.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Collision_of_Moorish_Horsemen_-_Walters_376.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "vermeer-merleg": {
+            "file": "vermeer-merleg.jpg",
+            "title": "Mérleget tartó nő",
+            "creator": "Johannes Vermeer",
+            "date": "1664 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: ablak mellett álló asszony üres kézimérleget egyensúlyoz az ékszeres asztal fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "ezekiel-uj-templom": {
+            "file": "ezekiel-uj-templom.jpg",
+            "title": "Ezekiel látomása az új templomról",
+            "creator": "",
+            "date": "1697",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézmetszet: két férfi áll a templom előtt, egyikük mérőrudat tart.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ezechi%C3%ABls_visioen_van_de_nieuw_te_bouwen_tempel_in_Jeruzalem,_RP-P-OB-53.925.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "madabai-terkep": {
+            "file": "madabai-terkep.jpg",
+            "title": "Jeruzsálem a madabai mozaiktérképen",
+            "creator": "",
+            "date": "6. század",
+            "holder": "Szent György-templom, Madaba",
+            "alt": "Mozaik: ovális, fallal körülvett város oszlopos utcával, görög feliratokkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Madaba_map.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "layard-ninive": {
+            "file": "layard-ninive.jpg",
+            "title": "Feltárt asszír palota Ninivében",
+            "creator": "Austen Henry Layard",
+            "date": "1853",
+            "holder": null,
+            "alt": "Metszet: emberek egy föld alatti folyosónál, amelynek falán domborművek vannak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Layard-subterranean-excavations.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "fenykep-aranykapu": {
+            "file": "fenykep-aranykapu.jpg",
+            "title": "Az Aranykapu Jeruzsálem keleti falán",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1914",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: befalazott kettős kapu a városfal tornyában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_(El-Kouds)._Golden_Gate_from_the_east_LOC_matpc.06679.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fenykep-kardkovacs": {
+            "file": "fenykep-kardkovacs.jpg",
+            "title": "Kardkészítő Damaszkuszban",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: két férfi pengéken dolgozik egy nyitott műhelyben, mellettük görbe kard.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Costumes,_characters,_etc._Damascene_sword_maker_LOC_matpc.01250.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-ezekiel": {
+            "file": "tissot-ezekiel.jpg",
+            "title": "Ezekiel",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: a szemét kezével árnyékoló, távolba néző férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_396_Ezekiel_Ezekiel_1_4_for_Brunoff_383_%C3%89z%C3%A9chiel.jpg",
+            "focus": [
+                50,
+                5
+            ]
+        },
+        "roberts-tirusz": {
+            "file": "roberts-tirusz.jpg",
+            "title": "Szúr, az ókori Tírusz a földszoros felől",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: tengerbe nyúló város, előtte romok és egy lovas csoport.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Sur_or_Tsor,_Ancient_Tyre_from_the_Isthmus_-_1927.135_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "villalpando-templom": {
+            "file": "villalpando-templom.jpg",
+            "title": "Az Ezekiel látomása szerinti templom rekonstrukciója",
+            "creator": "Juan Bautista Villalpando",
+            "date": "1604",
+            "holder": null,
+            "alt": "Rézmetszet: emeletes, oszlopsoros palotaszerű templom homlokzata magas középső toronnyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Villalpando_09.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "templom-udvarai": {
+            "file": "templom-udvarai.jpg",
+            "title": "A templom és udvarai egy régi Jeruzsálem-térképen",
+            "creator": "",
+            "date": "",
+            "holder": null,
+            "alt": "Színezett metszet: felülnézetből ábrázolt, négyzetes templomépület kilenc udvarral, magas falon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Villalpando_04.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

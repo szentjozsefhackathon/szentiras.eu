@@ -1,0 +1,51 @@
+{
+    "chapters": {
+        "1": "bruegel-halak",
+        "2": "habakuk-kommentar",
+        "3": "van-gogh-olajfak"
+    },
+    "pictures": {
+        "habakuk-kommentar": {
+            "file": "habakuk-kommentar.jpg",
+            "title": "A Habakuk-kommentár Kumránból",
+            "creator": "Ismeretlen másoló",
+            "date": "Kr. e. 1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Kézirat: barnás bőrtekercs két hasábja lyukakkal, héber írással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Habakkuk_Pesher.png",
+            "focus": [
+                35,
+                40
+            ]
+        },
+        "bruegel-halak": {
+            "file": "bruegel-halak.jpg",
+            "title": "A nagy hal megeszi a kicsit",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1556",
+            "holder": "Albertina, Bécs",
+            "alt": "Tollrajz: partra vetett óriáshal szájából és felhasított hasából kisebb halak ömlenek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Big_Fish_Eat_Little_Fish,_1556_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "van-gogh-olajfak": {
+            "file": "van-gogh-olajfak.jpg",
+            "title": "Olajfák",
+            "creator": "Vincent van Gogh",
+            "date": "1889",
+            "holder": "Museum of Modern Art, New York",
+            "alt": "Festmény: kanyargó törzsű olajfák ligete, mögötte kék hegyek és fehér felhő.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_The_Olive_Trees..jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}

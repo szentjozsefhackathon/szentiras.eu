@@ -1,16 +1,29 @@
+@paper-color: #f5efe3;
+@paper-text-color: #2e2924;
+@paper-muted-color: #665c51;
+@paper-link-color: #2f6288;
+@paper-link-hover-color: #3f78a3;
+@paper-button-color: #3d6d97;
+@paper-button-hover-color: #4d80ac;
+@paper-border-color: #d9cfbf;
+
 :root {
     /* Relative on purpose: 1rem follows the browser's own default font size, so readers
        who enlarge text in their browser settings get larger text here as well. */
     --book-font-size: 1rem;
-    --background-color: #fafafa;
-    --text-color: #2e2e2e;
-    --muted-text-color: #6c757d;
-    --link-color: #4a7ba7;
-    --link-hover-color: #5a8fc0;
-    --button-color: #4a7ba7;
-    --button-hover-color: #5a8fc0;
-    --footnote-link-color: #4a7ba7;
-    --footnote-hover-color: #5a8fc0;
+    --background-color: @paper-color;
+    --text-color: @paper-text-color;
+    --muted-text-color: @paper-muted-color;
+    --link-color: @paper-link-color;
+    --link-hover-color: @paper-link-hover-color;
+    --button-color: @paper-button-color;
+    --button-hover-color: @paper-button-hover-color;
+    --button-text-color: #fff;
+    --footnote-link-color: @paper-link-color;
+    --footnote-hover-color: @paper-link-hover-color;
+    --bs-body-bg: #fcf9f2;
+    --bs-secondary-color: @paper-muted-color;
+    --bs-border-color: @paper-border-color;
     --text-font: 'Noto Sans', sans-serif;
     --book-font: 'Noto Serif', serif;
     --bs-btn-active-bg: #5a8fc0;
@@ -403,7 +416,9 @@
 }
 
 @import url(autocomplete.less);
+@import url(sidebar.less);
 @import url(reading.less);
+@import url(ground.less);
 
 /* 100% keeps the browser's configured default font size instead of overriding it with a
    fixed pixel value. The text size stepper in the navbar sets an inline font-size here. */
@@ -975,7 +990,7 @@ blockquote.searchResult {
 
 .searchResultSource {
     font-size: calc(var(--book-font-size) * 0.875);
-    background-color: white;
+    background-color: transparent;
     padding: 2px;
 }
 
@@ -1028,6 +1043,368 @@ p.footnote {
     text-align: center;
     background-color: #f9f9f9;
     border-top: 1px solid #e5e5e5;
+}
+
+.book-navigation {
+    display: grid;
+    gap: 0.6rem;
+    margin: 0.75rem 0;
+
+    > div {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem;
+    }
+
+    ul {
+        display: contents;
+        list-style: none;
+    }
+
+    a {
+        display: block;
+        padding: 0.1rem 0.4rem;
+        border-radius: 0.25rem;
+        background-color: ~"color-mix(in srgb, var(--group-color) 12%, transparent)";
+        color: var(--group-color);
+        font-size: 0.8rem;
+        text-decoration: none;
+
+        &:hover,
+        &:focus-visible,
+        &[aria-current] {
+            background-color: var(--group-color);
+            color: var(--background-color);
+        }
+    }
+}
+
+.book-navigation {
+    .book-group-other { --group-color: #555555; }
+    .book-group-gospels { --group-color: #9b2c2c; }
+    .book-group-pauline { --group-color: #1f5f8b; }
+    .book-group-general { --group-color: #6b3f94; }
+    .book-group-pentateuch { --group-color: #85510a; }
+    .book-group-historical { --group-color: #3a6b2a; }
+    .book-group-wisdom { --group-color: #8a2f66; }
+    .book-group-prophets { --group-color: #17686a; }
+}
+
+:root[data-theme="dark"] .book-navigation,
+.site-content:has(.home, .book-directory, .chapter-directory) .book-navigation,
+.book-directory {
+    .book-group-other { --group-color: #b8b8b8; }
+    .book-group-gospels { --group-color: #f0a09a; }
+    .book-group-pauline { --group-color: #8fc3ea; }
+    .book-group-general { --group-color: #c9a8ea; }
+    .book-group-pentateuch { --group-color: #e5b870; }
+    .book-group-historical { --group-color: #a3cf8f; }
+    .book-group-wisdom { --group-color: #eba3cd; }
+    .book-group-prophets { --group-color: #85cfd0; }
+}
+
+.translation-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+
+    h1 {
+        flex: 1 1 18rem;
+        margin: 0;
+    }
+}
+
+/* The parts of the Bible are the painted cards of the home page (home.css), with the books listed on them. */
+.book-directory {
+    section + section {
+        margin-top: 1.5rem;
+    }
+
+    h2 {
+        margin: 1.25rem 0 0.6rem;
+        font-family: var(--book-font);
+        font-size: 1.35rem;
+    }
+
+    .book-groups {
+        display: grid;
+        gap: 0.9rem;
+    }
+
+    .home-card {
+        --art-space: 8.5rem;
+        --ground: 20 16 13;
+        min-width: 0;
+    }
+
+    .book-group-general { --ground: 19 22 18; }
+    .book-group-historical { --ground: 28 15 12; }
+    .book-group-pentateuch { --ground: 31 20 13; }
+    .book-group-prophets { --ground: 18 15 10; }
+
+    .home-card-picture img {
+        height: 15rem;
+        object-fit: cover;
+        object-position: 50% var(--art-focus, 30%);
+    }
+
+    .book-group-gospels { --art-focus: 19%; }
+    .book-group-pauline { --art-focus: 25%; }
+    .book-group-general { --art-focus: 60%; }
+    .book-group-pentateuch { --art-focus: 6%; }
+    .book-group-historical { --art-focus: 40%; }
+    .book-group-wisdom { --art-focus: 18%; }
+    .book-group-prophets { --art-focus: 47.5%; }
+
+    .home-card-body {
+        padding: calc(var(--art-space) - 2.5rem) 0.8rem 0.6rem;
+    }
+
+    .home-card h3 {
+        margin: 0 0 0.4rem;
+        padding: 0 0.4rem;
+        color: var(--ivory);
+        font-family: var(--book-font);
+        font-size: 1.3rem;
+        font-weight: 500;
+        line-height: 1.2;
+        text-shadow: 0 1px 2px rgb(0 0 0 / 0.9), 0 2px 14px rgb(0 0 0 / 0.8);
+    }
+
+    .home-card-credit {
+        padding: 0.6rem 0.4rem 0;
+    }
+
+    .book-list {
+        columns: 2 15rem;
+        column-gap: 0.5rem;
+
+        > li {
+            break-inside: avoid;
+        }
+    }
+
+    a {
+        color: var(--ivory);
+        text-decoration: none;
+    }
+
+    .book-link {
+        display: grid;
+        grid-template-columns: 3.6rem minmax(0, 1fr);
+        align-items: baseline;
+        gap: 0.4rem;
+        padding: 0.28rem 0.4rem;
+        border-radius: 0.375rem;
+        font-size: 0.9rem;
+        line-height: 1.35;
+
+        &:hover,
+        &:focus-visible {
+            background-color: rgb(255 255 255 / 0.13);
+        }
+    }
+
+    .book-abbrev,
+    .chapter-number {
+        color: var(--group-color);
+        font-weight: 600;
+    }
+
+    .chapter-list {
+        display: grid;
+        gap: 0.35rem;
+        margin: 0.25rem 0 1.25rem;
+        padding-left: 0.4rem;
+        font-size: 0.9rem;
+
+        li {
+            display: grid;
+            grid-template-columns: 3.6rem minmax(0, 1fr);
+            gap: 0.4rem;
+        }
+
+        a:hover,
+        a:focus-visible {
+            color: var(--group-color);
+            text-decoration: underline;
+        }
+    }
+
+    .chapter-headings a:not(:last-child)::after {
+        content: "·";
+        display: inline-block;
+        margin: 0 0.4rem;
+        color: var(--ivory-soft);
+    }
+
+    &.book-directory-toc {
+        .book-list {
+            columns: auto;
+
+            > li {
+                break-inside: auto;
+            }
+        }
+
+        .book-link {
+            font-weight: 600;
+        }
+    }
+}
+
+/* Four columns: the long lists take two of them, the prophets the whole row. */
+@media screen and (min-width: 1100px) {
+    .book-directory:not(.book-directory-toc) {
+        .book-groups {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .book-group-pauline,
+        .book-group-historical {
+            grid-column: span 2;
+        }
+
+        .book-group-prophets,
+        .book-group-other {
+            grid-column: 1 / -1;
+
+            .book-list {
+                columns: 4;
+            }
+        }
+    }
+}
+
+/* The chapters of a book: painted cards like those of the home page (home.css). */
+.chapter-directory {
+    &.chapter-directory-other { --group-color: #b8b8b8; }
+    &.chapter-directory-gospels { --group-color: #f0a09a; }
+    &.chapter-directory-pauline { --group-color: #8fc3ea; }
+    &.chapter-directory-general { --group-color: #c9a8ea; }
+    &.chapter-directory-pentateuch { --group-color: #e5b870; }
+    &.chapter-directory-historical { --group-color: #a3cf8f; }
+    &.chapter-directory-wisdom { --group-color: #eba3cd; }
+    &.chapter-directory-prophets { --group-color: #85cfd0; }
+
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr));
+    gap: 0.9rem;
+    margin: 1rem 0 1.5rem;
+
+    .home-card {
+        --art-space: 11.5rem;
+        --ground: 20 16 13;
+        min-width: 0;
+    }
+
+    .home-card-picture img {
+        height: 15rem;
+        object-fit: cover;
+    }
+
+    .home-card-body {
+        padding: calc(var(--art-space) - 2.75rem) 0.9rem 0.7rem;
+        background: linear-gradient(
+            to bottom,
+            transparent calc(var(--art-space) - 5rem),
+            rgb(var(--ground) / 0.6) var(--art-space),
+            rgb(var(--ground) / 0.92) calc(var(--art-space) + 3.5rem)
+        );
+    }
+
+    a {
+        color: var(--ivory);
+        text-decoration: none;
+    }
+
+    h2 {
+        margin: 0 0 0.3rem;
+        font-size: 2.1rem;
+        line-height: 1.1;
+
+        /* The whole card opens the chapter, its headings stay links of their own. */
+        a::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            border-radius: 0.9rem;
+        }
+    }
+
+    li {
+        font-size: 0.9rem;
+        line-height: 1.35;
+
+        a {
+            position: relative;
+            z-index: 2;
+            display: inline-block;
+            padding: 0.12rem 0;
+
+            &:hover,
+            &:focus-visible {
+                color: var(--gold);
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .chapter-opening {
+        display: -webkit-box;
+        margin-top: 0.4rem;
+        overflow: hidden;
+        color: var(--ivory-soft);
+        font-family: var(--book-font);
+        font-size: 0.8rem;
+        line-height: 1.45;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+    }
+
+    .home-card-credit a {
+        position: relative;
+        z-index: 2;
+        color: inherit;
+        text-decoration: underline;
+    }
+
+    .chapter-plain {
+        background: linear-gradient(160deg, ~"color-mix(in srgb, var(--group-color) 22%, rgb(var(--ground)))", rgb(var(--ground)) 70%);
+
+        .home-card-body {
+            padding-top: 0.7rem;
+            background: none;
+        }
+    }
+
+    .home-card {
+        transition: box-shadow 0.15s ease;
+
+        &:hover {
+            box-shadow: 0 0 0 2px var(--group-color), 0 14px 30px -14px rgb(0 0 0 / 0.55);
+        }
+    }
+}
+
+@media print {
+    .book-navigation,
+    .translation-title .quick-chapter-selector,
+    .translation-title .btn {
+        display: none;
+    }
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+    margin: 0 0 1rem;
+    padding: 0;
+    list-style: none;
 }
 
 .share {
@@ -1097,6 +1474,8 @@ h1 .sitesubtitle {
 }
 
 .btn-primary {
+    --bs-btn-color: var(--button-text-color);
+    --bs-btn-hover-color: var(--button-text-color);
     background-color: var(--button-color);
     border-color: var(--button-color);
 
@@ -1109,7 +1488,7 @@ h1 .sitesubtitle {
     &.active {
         background-color: var(--button-hover-color);
         border-color: var(--button-hover-color);
-        color: white;
+        color: var(--button-text-color);
     }
 
     &:focus {
@@ -1239,7 +1618,8 @@ div.searchResult {
 }
 
 .form-control::placeholder {
-    color: lightgrey;
+    color: #7d7265;
+    opacity: 1;
 }
 
 :root[data-theme="dark"] .form-control::placeholder {
@@ -1251,23 +1631,6 @@ div.searchResult {
 :root[data-theme="dark"] input::placeholder {
     color: #888 !important;
     opacity: 1 !important;
-}
-
-div.tocItem {
-    margin-left: 1rem;
-    display: flex;
-    align-items: flex-start;
-
-    .chapterNumber {
-        font-weight: bold;
-        margin-right: 10px;
-        min-width: 15px;
-        text-align: right;
-    }
-
-    .chapterHeadings {
-        flex: 1;
-    }
 }
 
 div.illustration {
@@ -1424,6 +1787,72 @@ div.illustration {
         line-height: 3.2;
         min-width: 1.5rem;
         text-align: center;
+    }
+}
+
+/* The Hebrew reading lesson */
+.hebrewReadingSigns,
+.hebrewReadingWords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.hebrewReadingSign,
+.hebrewReadingWord {
+    min-width: 6.5rem;
+    padding: 0.25rem 0.75rem 0.5rem;
+    border: 1px solid var(--bs-border-color);
+    border-radius: 0.5rem;
+    text-align: center;
+
+    .hebrewText {
+        display: block;
+        font-size: 2.2rem;
+        line-height: 1.7;
+    }
+}
+
+.hebrewReadingVowel {
+    background: color-mix(in srgb, var(--link-color) 15%, transparent);
+}
+
+.hebrewReadingFinal {
+    opacity: 0.6;
+}
+
+.hebrewReadingWord {
+    max-width: 11rem;
+
+    summary {
+        cursor: pointer;
+        list-style: none;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+    }
+}
+
+.hebrewReadingQuestion {
+    font-size: 3.5rem;
+    line-height: 1.6;
+}
+
+.hebrewReadingSimilar {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.25rem 1rem;
+    align-items: center;
+
+    dt {
+        font-size: 1.8rem;
+        font-weight: normal;
+    }
+
+    dd {
+        margin: 0;
     }
 }
 

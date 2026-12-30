@@ -1,0 +1,640 @@
+{
+    "chapters": {
+        "1": "piola-job",
+        "2": "repin-job",
+        "3": "blake-job-panasza",
+        "4": "crayer-job",
+        "5": "carrasco-job",
+        "6": "friedrich-jegtenger",
+        "7": "van-gogh-takacs",
+        "8": "tissot-job-harom-barat",
+        "9": "van-gogh-gonco",
+        "10": "alma-tadema-fazekas",
+        "11": "tissot-job-szemetdomb",
+        "12": "blake-job-baratai",
+        "13": "solomon-job",
+        "14": "friedrich-fa",
+        "15": "van-gogh-olajfak",
+        "16": "jordaens-job",
+        "17": "saftleven-job",
+        "18": "lama-job",
+        "19": "traversi-job",
+        "20": "bosch-fukar",
+        "21": "friedrich-temeto",
+        "22": "job-baratai",
+        "23": "bonnat-job",
+        "24": "repin-hajovontatok",
+        "25": "friedrich-ket-ferfi",
+        "26": "church-sarki-feny",
+        "27": "fromentin-szelvihar",
+        "28": "ryckaert-banyaszok",
+        "29": "blake-job-csaladja",
+        "30": "mandijn-job",
+        "31": "maes-alamizsna",
+        "32": "blake-elihu",
+        "33": "blake-job-almai",
+        "34": "job-csufolasa",
+        "35": "constable-felhotanulmany",
+        "36": "church-esos-evszak",
+        "37": "bruegel-vadaszok",
+        "38": "blake-forgoszel",
+        "39": "delacroix-lovak",
+        "40": "blake-behemot",
+        "41": "dore-leviatan",
+        "42": "la-hyre-job"
+    },
+    "pictures": {
+        "piola-job": {
+            "file": "piola-job.jpg",
+            "title": "Jób és gyermekei",
+            "creator": "Domenico Piola",
+            "date": "1650 körül",
+            "holder": "Museo de Bellas Artes, Bilbao",
+            "alt": "Festmény: vörös leplet viselő Jób az égre néz, mellette a romok között halott gyermekei.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Piola_-_Job_and_His_Children_-_Google_Art_Project.jpg",
+            "focus": [
+                25,
+                25
+            ]
+        },
+        "repin-job": {
+            "file": "repin-job.jpg",
+            "title": "Jób és barátai",
+            "creator": "Ilja Repin",
+            "date": "1869",
+            "holder": "Orosz Múzeum, Szentpétervár",
+            "alt": "Festmény: párás hegyek előtt a földön ülő Jób, vele szemben keleti ruhás barátai állnak és ülnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Job_and_his_friends.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "bonnat-job": {
+            "file": "bonnat-job.jpg",
+            "title": "Jób",
+            "creator": "Léon Bonnat",
+            "date": "1880",
+            "holder": "Musée Bonnat-Helleu, Bayonne",
+            "alt": "Festmény: sovány, ősz szakállas férfi ül a földön kitárt kézzel, arcát az égre emelve.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Job,_par_L%C3%A9on_Bonnat.jpg",
+            "focus": [
+                50,
+                28
+            ]
+        },
+        "la-hyre-job": {
+            "file": "la-hyre-job.jpg",
+            "title": "Jób visszanyeri jólétét",
+            "creator": "Laurent de La Hyre",
+            "date": "1648",
+            "holder": "Chrysler Museum of Art, Norfolk",
+            "alt": "Festmény: romos oszlopok között vörös ruhás Jóbnak ajándékokat hoznak, elöl juhok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Laurent_de_La_Hyre_-_Job_Restored_to_Prosperity_-_WGA12320.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "van-gogh-takacs": {
+            "file": "van-gogh-takacs.jpg",
+            "title": "Takács a szövőszéknél",
+            "creator": "Vincent van Gogh",
+            "date": "1884",
+            "holder": null,
+            "alt": "Festmény: takács dolgozik a szobát betöltő nagy fa szövőszéknél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Weaver_Facing_Right_(1884_Feb.).jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "bruegel-vadaszok": {
+            "file": "bruegel-vadaszok.jpg",
+            "title": "Vadászok a hóban",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1565",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: havas dombról kutyáikkal leereszkedő vadászok, a völgyben befagyott tavak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "blake-forgoszel": {
+            "file": "blake-forgoszel.jpg",
+            "title": "Az Úr a forgószélből válaszol Jóbnak",
+            "creator": "William Blake",
+            "date": "1825",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Rézmetszet: forgószélben megjelenő alak előtt térdelő öregember és felesége.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Blake,_The_Lord_Answering_Job_out_of_the_Whirlwind,_1825,_NGA_4973.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "blake-behemot": {
+            "file": "blake-behemot.jpg",
+            "title": "A behemót és a leviatán",
+            "creator": "William Blake",
+            "date": "1825",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Rézmetszet: körben a szarvas behemót, alatta a tekergő leviatán.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Blake,_Behemoth_and_Leviathan,_1825,_NGA_4975.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "crayer-job": {
+            "file": "crayer-job.jpg",
+            "title": "Jób a szemétdombon",
+            "creator": "Gaspar de Crayer",
+            "date": "17. század",
+            "holder": "Musée des Augustins, Toulouse",
+            "alt": "Festmény: félmeztelen, ősz szakállú férfi, mellette pörlő felesége és ülő barátai.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Augustins_-_Job_sur_le_tas_de_fumier_-_Gaspar_de_Crayer_2004_1_18.jpg",
+            "focus": [
+                45,
+                35
+            ]
+        },
+        "lama-job": {
+            "file": "lama-job.jpg",
+            "title": "Elifáz, Bildád és Cófár vigasztalja Jóbot",
+            "creator": "Giulia Lama",
+            "date": "1730-as évek",
+            "holder": "magángyűjtemény",
+            "alt": "Festmény: arcát kezébe temető, félmeztelen férfi mellett ülő barátok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giulia_Lama_-_Eliphaz,_Bildad_and_Zophar_consoling_Job_191N10007_B2D4F.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "solomon-job": {
+            "file": "solomon-job.jpg",
+            "title": "Jób",
+            "creator": "Solomon Joseph Solomon",
+            "date": "1881",
+            "holder": "Walker Art Gallery, Liverpool",
+            "alt": "Festmény: összekulcsolt kezű, ősz szakállú férfi áll, körülötte gyászoló emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Solomon_Joseph_Solomon_(1860-1927)_-_Job_-_WAG_2642_-_Walker_Art_Gallery.jpg",
+            "focus": [
+                45,
+                35
+            ]
+        },
+        "jordaens-job": {
+            "file": "jordaens-job.jpg",
+            "title": "Jób",
+            "creator": "Jacob Jordaens",
+            "date": "1620 körül",
+            "holder": "Detroit Institute of Arts",
+            "alt": "Festmény: fájdalmas arcát az ég felé emelő, ősz férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Job_-_43.418_-_Detroit_Institute_of_Arts.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "traversi-job": {
+            "file": "traversi-job.jpg",
+            "title": "Jóbot kigúnyolja a felesége",
+            "creator": "Gaspare Traversi",
+            "date": "18. század első fele",
+            "holder": "Muzeum Narodowe, Varsó",
+            "alt": "Festmény: földön ülő, mellére mutató öregember, mögötte pörlő asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gaspare_Traversi_-_Job_mocked_by_his_wife.jpg",
+            "focus": [
+                60,
+                30
+            ]
+        },
+        "job-baratai": {
+            "file": "job-baratai.jpg",
+            "title": "Jóbot megfeddik a barátai",
+            "creator": "Rembrandt utánzója",
+            "date": "18. század",
+            "holder": "Calke Abbey, Derbyshire",
+            "alt": "Festmény: házajtó előtt álló turbános öreg férfi, vele szemben két barátja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_(1606-1669)_(imitator_of)_-_Job_Chidden_by_His_Friends_-_290240_-_National_Trust.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "mandijn-job": {
+            "file": "mandijn-job.jpg",
+            "title": "Jób kigúnyolása",
+            "creator": "Jan Mandijn vagy Pieter Huys",
+            "date": "1550 körül",
+            "holder": "magángyűjtemény",
+            "alt": "Festmény: szalmatetős kunyhó előtt ülő Jóbot különös zenészek veszik körül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Mocking_of_Job_(Jan_Mandijn).jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "friedrich-jegtenger": {
+            "file": "friedrich-jegtenger.jpg",
+            "title": "A jégtenger",
+            "creator": "Caspar David Friedrich",
+            "date": "1823–1824",
+            "holder": "Kunsthalle, Hamburg",
+            "alt": "Festmény: egymásra torlódott hatalmas jégtáblák, köztük összeroppant hajó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Das_Eismeer_-_Hamburger_Kunsthalle_-_02.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "friedrich-fa": {
+            "file": "friedrich-fa.jpg",
+            "title": "A magányos fa",
+            "creator": "Caspar David Friedrich",
+            "date": "1822",
+            "holder": "Alte Nationalgalerie, Berlin",
+            "alt": "Festmény: öreg, letört csúcsú tölgyfa széles síkságon, alatta pásztor a nyájával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_einsame_Baum_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "church-sarki-feny": {
+            "file": "church-sarki-feny.jpg",
+            "title": "Sarki fény",
+            "creator": "Frederic Edwin Church",
+            "date": "1865",
+            "holder": "Smithsonian American Art Museum, Washington",
+            "alt": "Festmény: jeges öböl és sötét hegy fölött zölden és vörösen villózó égbolt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "church-esos-evszak": {
+            "file": "church-esos-evszak.jpg",
+            "title": "Esős évszak a trópusokon",
+            "creator": "Frederic Edwin Church",
+            "date": "1866",
+            "holder": "Fine Arts Museums of San Francisco",
+            "alt": "Festmény: ködös hegyek és pálmák fölött ívelő kettős szivárvány.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Rainy_Season_in_the_Tropics_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "fromentin-szelvihar": {
+            "file": "fromentin-szelvihar.jpg",
+            "title": "Szélvihar az eszpartófüves síkságon",
+            "creator": "Eugène Fromentin",
+            "date": "1864",
+            "holder": null,
+            "alt": "Festmény: összebújó lovasok a viharos szélben, elhajló fűszálak között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Fromentin_-_Windstorm_on_the_Esparto_Plains_of_the_Sahara.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "friedrich-temeto": {
+            "file": "friedrich-temeto.jpg",
+            "title": "Temető holdfényben",
+            "creator": "Caspar David Friedrich",
+            "date": "1830-as évek",
+            "holder": null,
+            "alt": "Rajz: frissen hantolt sírba szúrt ásón ülő bagoly, mögötte sírjelek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Friedhof_im_Mondschein.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "blake-job-baratai": {
+            "file": "blake-job-baratai.jpg",
+            "title": "Jóbot kigúnyolják a barátai",
+            "creator": "William Blake",
+            "date": "1825",
+            "holder": "Yale Center for British Art",
+            "alt": "Rézmetszet: térdelő Jóbra három barátja kinyújtott karral, ujjal mutat.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_10,_Job_Rebuked_by_His_Friends_-_B1978.43.1512_-_Yale_Center_for_British_Art.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "blake-job-almai": {
+            "file": "blake-job-almai.jpg",
+            "title": "Jób rossz álmai",
+            "creator": "William Blake",
+            "date": "1825",
+            "holder": "Yale Center for British Art",
+            "alt": "Rézmetszet: fekvő Jób fölött kígyótól övezett alak lebeg, alulról karok nyúlnak felé.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_11,_Job%27s_Evil_Dreams_-_B1978.43.1513_-_Yale_Center_for_British_Art.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "blake-job-csaladja": {
+            "file": "blake-job-csaladja.jpg",
+            "title": "Jób és családja",
+            "creator": "William Blake",
+            "date": "1825",
+            "holder": "Yale Center for British Art",
+            "alt": "Rézmetszet: fa alatt imádkozó család, az ágakon hangszerek, előttük juhok fekszenek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_1,_Job_and_His_Family_-_B1978.43.1503_-_Yale_Center_for_British_Art.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "van-gogh-gonco": {
+            "file": "van-gogh-gonco.jpg",
+            "title": "Csillagos éj a Rhône felett",
+            "creator": "Vincent van Gogh",
+            "date": "1888",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: a Göncölszekér csillagai ragyognak a folyó fölött, a parton sétáló pár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "delacroix-lovak": {
+            "file": "delacroix-lovak.jpg",
+            "title": "Arab lovak harca az istállóban",
+            "creator": "Eugène Delacroix",
+            "date": "1860",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: két ágaskodó, egymásba harapó ló, mellettük megriadt férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Arab_Horses_Fighting_in_a_Stable_-_WGA6227.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "blake-elihu": {
+            "file": "blake-elihu.jpg",
+            "title": "Elihu haragja",
+            "creator": "William Blake",
+            "date": "1825",
+            "holder": "Yale Center for British Art",
+            "alt": "Rézmetszet: csillagos ég alatt fiatal férfi emelt karral szól az ülő Jóbhoz és barátaihoz.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Blake_-_Book_of_Job,_Plate_12,_The_Wrath_of_Elihu_-_B1978.43.1514_-_Yale_Center_for_British_Art.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "repin-hajovontatok": {
+            "file": "repin-hajovontatok.jpg",
+            "title": "Hajóvontatók a Volgán",
+            "creator": "Ilja Repin",
+            "date": "1870–1873",
+            "holder": "Orosz Múzeum, Szentpétervár",
+            "alt": "Festmény: hevederbe fogott, rongyos férfiak vontatnak egy hajót a homokos parton.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_(1844-1930)_-_Volga_Boatmen_(1870-1873).jpg",
+            "focus": [
+                35,
+                55
+            ]
+        },
+        "alma-tadema-fazekas": {
+            "file": "alma-tadema-fazekas.jpg",
+            "title": "Római fazekas",
+            "creator": "Lawrence Alma-Tadema",
+            "date": "1884",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: háttal álló fazekas lépcsőn viszi az edényekkel megrakott tálcát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Roman_Potter_by_Lawrence_Alma-Tadema_(1).jpg",
+            "focus": [
+                50,
+                2
+            ]
+        },
+        "ryckaert-banyaszok": {
+            "file": "ryckaert-banyaszok.jpg",
+            "title": "Bányászok egy folyó partján",
+            "creator": "Marten Ryckaert",
+            "date": "1620–1629",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: hegyes folyóparti táj, előtérben ércet gyűjtő munkások.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Martin_Rykaert_-_Mining_Operations_along_a_River_-_Walters_371730.jpg",
+            "focus": [
+                45,
+                70
+            ]
+        },
+        "tissot-job-harom-barat": {
+            "file": "tissot-job-harom-barat.jpg",
+            "title": "Jób és három barátja",
+            "creator": "James Tissot",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: előrehajló, sovány Jób a földön térdel, mellette három ülő férfi.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Job_et_ses_trois_amis_(Job_2_13)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_James_Tissot_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                60,
+                40
+            ]
+        },
+        "tissot-job-szemetdomb": {
+            "file": "tissot-job-szemetdomb.jpg",
+            "title": "Jób a szemétdombon",
+            "creator": "Michel Simonidy, James Tissot vázlata után",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: földön elterülő Jób, mellette három ülő férfi, egyikük karját emeli.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Job_sur_son_fumier_(Job_11_1-2)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_Michel_Simonidy_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                60,
+                40
+            ]
+        },
+        "van-gogh-olajfak": {
+            "file": "van-gogh-olajfak.jpg",
+            "title": "Olajfák",
+            "creator": "Vincent van Gogh",
+            "date": "1889",
+            "holder": "Museum of Modern Art, New York",
+            "alt": "Festmény: kanyargó törzsű olajfák ligete, mögötte kék hegyek és fehér felhő.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_The_Olive_Trees..jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "bosch-fukar": {
+            "file": "bosch-fukar.jpg",
+            "title": "A halál és a fukar",
+            "creator": "Hieronymus Bosch",
+            "date": "1485–1490 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: boltíves szobában ágyában ülő ember, az ajtón belép a halál, az ágy előtt pénzesláda.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_050.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "friedrich-ket-ferfi": {
+            "file": "friedrich-ket-ferfi.jpg",
+            "title": "Két férfi a tengernél",
+            "creator": "Caspar David Friedrich",
+            "date": "1830–1835",
+            "holder": "Puskin Múzeum, Moszkva",
+            "alt": "Rajz: egymás mellett, háttal álló két férfi nézi a holdkeltét a tenger fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Zwei_M%C3%A4nner_am_Meer_(1830-35,_Puschkin_Museum).jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "maes-alamizsna": {
+            "file": "maes-alamizsna.jpg",
+            "title": "Fiú alamizsnát kap egy öregembertől",
+            "creator": "Nicolaes Maes",
+            "date": "1656",
+            "holder": null,
+            "alt": "Festmény: rongyos fiú tartja a kezét a félajtón kihajló, vörös sapkás öregnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolaes_Maes_-_A_young_boy_receiving_alms_from_an_elderly_man.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-leviatan": {
+            "file": "dore-leviatan.jpg",
+            "title": "A leviatán elpusztítása",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: háborgó tenger hullámai közt tekergő szörny, fölötte fénysugárban kardot emelő alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:122.The_Destruction_of_Leviathan.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "blake-job-panasza": {
+            "file": "blake-job-panasza.jpg",
+            "title": "Jób panasza",
+            "creator": "William Blake",
+            "date": "1805–1806",
+            "holder": "Morgan Library & Museum, New York",
+            "alt": "Akvarell: égre emelt karral ülő, fehér szakállú Jób, mellette leborulva barátai és felesége.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Job%27s_Despair_Butts_set.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "carrasco-job": {
+            "file": "carrasco-job.jpg",
+            "title": "Jób a szemétdombon",
+            "creator": "Gonzalo Carrasco",
+            "date": "1881",
+            "holder": "Museo Nacional de Arte, Mexikóváros",
+            "alt": "Festmény: kőfal tövében térdelő, ősz szakállú férfi az ég felé néz, széttárt kézzel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gonzalo_Carrasco_-_Job_on_the_Dunghill_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "job-csufolasa": {
+            "file": "job-csufolasa.jpg",
+            "title": "A kigúnyolt Jób",
+            "creator": "",
+            "date": "1550 körül",
+            "holder": null,
+            "alt": "Festmény: fa alatt ülő szakállas férfi, körülötte hangszerekkel gúnyolódó, furcsa alakok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Job_hu%C3%A9_par_la_foule.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "constable-felhotanulmany": {
+            "file": "constable-felhotanulmany.jpg",
+            "title": "Felhőtanulmány",
+            "creator": "John Constable",
+            "date": "1822",
+            "holder": null,
+            "alt": "Festmény: kék ég fehér és szürke felhőkkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Cloud_Study_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "saftleven-job": {
+            "file": "saftleven-job.jpg",
+            "title": "Jób és a gonosz szellemek",
+            "creator": "Cornelis Saftleven",
+            "date": "1631",
+            "holder": "Staatliche Kunsthalle, Karlsruhe",
+            "alt": "Festmény: sötét tájban ülő, ősz szakállú férfi, körülötte ágaskodó, denevérszárnyú alakok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cornelis_Saftleven_-_Hiob,_von_b%C3%B6sen_Geistern_geplagt_-_251_-_Staatliche_Kunsthalle_Karlsruhe.jpg",
+            "focus": [
+                28,
+                45
+            ]
+        }
+    }
+}

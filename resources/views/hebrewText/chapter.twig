@@ -39,14 +39,7 @@
         </div>
     </div>
 
-    <div class="card mb-2">
-        <div class="card-body text-center">
-            {% for otherBook in books %}
-                {%- if otherBook.usx_code == book.usx_code %}<b>{{ otherBook.abbrev }}</b>{% else %}<a href="{{ route('hebrewText.show', otherBook.abbrev) }}" class="minilink">{{ otherBook.abbrev }}</a>{% endif %}
-                {%- if not loop.last %} ◦ {% endif %}
-            {% endfor %}
-        </div>
-    </div>
+    {% include 'bookNavigation' with { books: books, translationAbbrev: 'WLC', currentBook: book } only %}
 
     <div class="card mb-2">
         <div class="card-body">

@@ -1,0 +1,21 @@
+{
+    "chapters": {
+        "1": "la-tour-judas-tade"
+    },
+    "pictures": {
+        "la-tour-judas-tade": {
+            "file": "la-tour-judas-tade.jpg",
+            "title": "Szent Júdás Tádé",
+            "creator": "Georges de La Tour",
+            "date": "1620 körül",
+            "holder": "Musée Toulouse-Lautrec, Albi",
+            "alt": "Festmény: kopasz, szakállas apostol alabárddal a vállán, elgondolkodva tekint oldalra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:(Albi)_Saint_Jude_Thadd%C3%A9e_1620_-_Georges_de_La_Tour_Inv.166.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        }
+    }
+}

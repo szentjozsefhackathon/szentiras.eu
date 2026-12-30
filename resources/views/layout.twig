@@ -86,58 +86,63 @@
         {% block extraHead %}{% endblock %}
 
     </head>
-    <body>
+    <body class="{% block bodyClass %}has-sidebar{% endblock %}">
         <div id="interstitial"><span class="spinner-border"></span><span class="interstitial-text d-none d-md-inline"> Kis türelmet</span></div>
         {% block page %}
         {% set showRufAd = request().path() == 'RUF' or request().path() starts with 'RUF/' %}
-        <div class="container">
-            {% include 'navbar' %}
-            <div class="row">
-                {% if hideLeftColumn is not defined or not hideLeftColumn %}
-                <div class="col-lg-3 col-md-4">
-                     {% include 'menu' %}
-                     {% block extramenu %}{% endblock %}
-                     {% if showRufAd %}
+        {% set hasLeftColumn = hideLeftColumn is not defined or not hideLeftColumn %}
+        <div class="container site-layout{{ hasLeftColumn ? ' site-layout-columns' : '' }}">
+            {# On wide screens this is one fixed menu at the left edge, below that a top bar and a left column. #}
+            <div class="site-sidebar">
+                {% include 'navbar' %}
+                {% if hasLeftColumn %}
+                <div class="site-left-column">
+                    {% include 'menu' %}
+                    <div class="site-extra-menu">
+                        {% block extramenu %}{% endblock %}
+                        {% if showRufAd %}
                         <div class="d-none d-md-block">{# Only show on medium and up #}
                             {% include 'RUFAd.twig' %}
                         </div>
-                     {% endif %}
-                </div>
-                {% endif %}
-                <div class="{% if hideLeftColumn is defined and hideLeftColumn %}col-lg-12 col-md-12{% else %}col-lg-9 col-md-8{% endif %}">
-                   
-                    {% block pageHeader %}{% endblock %}
-                    <div class="mt-1">
-                        <main>
-                        {% block content %}{% endblock %}
-                        </main>
-                        <br />
-                        {% block abbrevlist %}{% endblock %}
-                    </div>
-                    <div>
-                        {% block comments %}{% endblock %}
-                        {% if showRufAd %}
-                            <div class="d-block d-md-none">{# Only show on small screens #}
-                                {% include 'RUFAd.twig' %}
-                            </div>
                         {% endif %}
                     </div>
+                </div>
+                {% endif %}
+            </div>
+            <div class="site-content">
+                {% block pageHeader %}{% endblock %}
+                <div class="mt-1">
+                    <main>
+                    {% block content %}{% endblock %}
+                    </main>
+                    <br />
+                    {% block abbrevlist %}{% endblock %}
+                </div>
+                <div>
+                    {% block comments %}{% endblock %}
+                    {% if showRufAd %}
+                        <div class="d-block d-md-none">{# Only show on small screens #}
+                            {% include 'RUFAd.twig' %}
+                        </div>
+                    {% endif %}
                 </div>
             </div>
         </div>
         {% endblock %}
         <footer>
         <div class="footer">
-            <p><br>Kérdéseket, ötleteket, problémákat <a href='mailto:eleklaszlosj@gmail.com'>Elek László SJ</a> (<a
-                         href="http://jezsuita.hu">JTMR</a>) email-címén,<br>a <a href="{{ route('contact.form') }}">Kapcsolatfelvétel</a> űrlapon<br>és a Szentírás.eu fejlesztőinek hivatalos
-                        <a href="https://www.facebook.com/szentiras.eu">Facebook</a> oldalán fogadjuk (bejegyzésben vagy Messengeren)!<br>
-            {% if config_get('settings.discordInviteUrl') %}A fejesztőket közvetlenül elérheted a <strong>Szent József Hackathon</strong>
-            <a href="{{ config_get('settings.discordInviteUrl') }}">Discordon</a>!<br>{% endif %}
-            Fejlesztés: <a href="https://github.com/szentjozsefhackathon/szentiras.eu">GitHub</a>
-                {% if config_get('version.hash') %}- <small>verzió:
-                    <a href="https://github.com/szentjozsefhackathon/szentiras.eu/commit/{{ config_get('version.hash') }}">
-                    {{ config_get('version.hash')[0:7] }}</a></small>{% endif %}<br>            
-            </p>
+            <p>Kérdésed, ötleted van? <a href="{{ route('contact.form') }}">Írj nekünk!</a> · <a href="mailto:eleklaszlosj@gmail.com">Elek László SJ</a></p>
+            <ul class="footer-links">
+                <li><a href="{{ config_get('settings.youtubeUrl') }}"><i class="bi bi-youtube" aria-hidden="true"></i> YouTube</a></li>
+                <li><a href="https://www.facebook.com/szentiras.eu"><i class="bi bi-facebook" aria-hidden="true"></i> Facebook</a></li>
+                {% if config_get('settings.discordInviteUrl') %}
+                <li><a href="{{ config_get('settings.discordInviteUrl') }}"><i class="bi bi-discord" aria-hidden="true"></i> Discord</a></li>
+                {% endif %}
+                <li><a href="https://github.com/szentjozsefhackathon/szentiras.eu"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a></li>
+            </ul>
+            {% if config_get('version.hash') %}
+            <small>verzió: <a href="https://github.com/szentjozsefhackathon/szentiras.eu/commit/{{ config_get('version.hash') }}">{{ config_get('version.hash')[0:7] }}</a></small>
+            {% endif %}
         </div>
         </footer>
                 

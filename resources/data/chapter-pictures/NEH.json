@@ -1,0 +1,201 @@
+{
+    "chapters": {
+        "1": "szuzai-testor",
+        "2": "dore-nehemias",
+        "3": "roberts-siloam",
+        "4": "luyken-falepites",
+        "5": "bosch-fukar",
+        "6": "jeruzsalem-falanak-epitese",
+        "7": "tissot-kapuorok",
+        "8": "koboshvili-satoros",
+        "9": "dore-ezdras",
+        "10": "muller-piac",
+        "11": "church-jeruzsalem",
+        "12": "gierymski-trombitak",
+        "13": "bauernfeind-jaffa"
+    },
+    "pictures": {
+        "koboshvili-satoros": {
+            "file": "koboshvili-satoros.jpg",
+            "title": "Imádság a sátoros ünnepen",
+            "creator": "Shalom Koboshvili",
+            "date": "1938",
+            "holder": null,
+            "alt": "Gouache: gyümölcsökkel díszített lombsátorban férfiak állnak és imádkoznak a terített asztal körül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Shalom_Koboshvili._Feast_of_Sukkot_prayers._gouache_on_paper._30.5%C3%9741_cm._1938.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-nehemias": {
+            "file": "dore-nehemias.jpg",
+            "title": "Nehemiás megszemléli Jeruzsálem romba dőlt falait",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: lovon ülő férfi és kísérői leomlott városfal kövei között, éjszaka.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:108.Nehemiah_Views_the_Ruins_of_Jerusalem%27s_Walls.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "dore-ezdras": {
+            "file": "dore-ezdras.jpg",
+            "title": "Ezdrás felolvassa a törvényt a népnek",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: lépcsőn álló, táblákat felemelő szakállas férfi, körülötte hallgatóság.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:109.Ezra_Reads_the_Law_to_the_People.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "bauernfeind-jaffa": {
+            "file": "bauernfeind-jaffa.jpg",
+            "title": "Piac Jaffában",
+            "creator": "Gustav Bauernfeind",
+            "date": "1887",
+            "holder": null,
+            "alt": "Festmény: árusok és vásárlók tömege napernyők alatt egy keleti város kapuja előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gustav_Bauernfeind_-_Market_in_Jaffa,_1887.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "muller-piac": {
+            "file": "muller-piac.jpg",
+            "title": "Piac Alsó-Egyiptomban",
+            "creator": "Leopold Carl Müller",
+            "date": "19. század második fele",
+            "holder": null,
+            "alt": "Festmény: földre rakott zöldségek, cukornád és alkudozó árusok sokasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leopold_Carl_M%C3%BCller_-_Market_in_Lower_Egypt.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "roberts-siloam": {
+            "file": "roberts-siloam.jpg",
+            "title": "A Síloe alsó tava, Jozafát völgye",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: meredek hegyoldalak közt kanyargó völgy lépcsős medencével.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Lower_Pool_of_Siloam,_Valley_of_Jehoshaphat_-_1927.100_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "church-jeruzsalem": {
+            "file": "church-jeruzsalem.jpg",
+            "title": "Jeruzsálem az Olajfák hegyéről",
+            "creator": "Frederic Edwin Church",
+            "date": "1870",
+            "holder": "Nelson-Atkins Museum of Art, Kansas City",
+            "alt": "Festmény: olajfák alatt pihenő tevés vándorok, a völgyön túl a fallal kerített Jeruzsálem.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Jerusalem_from_the_Mount_of_Olives_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "gierymski-trombitak": {
+            "file": "gierymski-trombitak.jpg",
+            "title": "A trombiták ünnepe",
+            "creator": "Aleksander Gierymski",
+            "date": "1884",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: alkonyi folyóparton fekete ruhás férfiak imádkoznak a víznél, mögöttük kikötött hajók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aleksander_Gierymski,_%C5%9Awi%C4%99to_Tr%C4%85bek_I.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "szuzai-testor": {
+            "file": "szuzai-testor.jpg",
+            "title": "Perzsa testőr a szúzai palotából",
+            "creator": "",
+            "date": "Kr. e. 510 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Mázas tégladombormű: lándzsát tartó, tegezes katona színes mázas téglákból.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lancer_Darius_palace_Louvre_Sb3320.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "luyken-falepites": {
+            "file": "luyken-falepites.jpg",
+            "title": "Jeruzsálem falainak újjáépítése",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: munkások építik a falat, előtérben lándzsás őrök állnak.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Herbouw_van_de_muren_van_Jeruzalem,_RP-P-OB-45.938.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "jeruzsalem-falanak-epitese": {
+            "file": "jeruzsalem-falanak-epitese.jpg",
+            "title": "Jeruzsálem falának építése",
+            "creator": "",
+            "date": "1908",
+            "holder": null,
+            "alt": "Színes nyomat: állványokkal körülvett torony, előtte lovas, köveket szállító szekér.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Building_the_Wall_of_Jerusalem.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "bosch-fukar": {
+            "file": "bosch-fukar.jpg",
+            "title": "A halál és a fukar",
+            "creator": "Hieronymus Bosch",
+            "date": "1485–1490 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: boltíves szobában ágyában ülő ember, az ajtón belép a halál, az ágy előtt pénzesláda.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_050.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tissot-kapuorok": {
+            "file": "tissot-kapuorok.jpg",
+            "title": "A négy kapu őrei",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: négy őr áll a lépcsőn, mögöttük a kapuőrök sora.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_323_The_Keepers_of_the_Four_Gates_for_Brunoff_339_Les_portiers_des_quatres_portes.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

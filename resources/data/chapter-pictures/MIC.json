@@ -1,0 +1,97 @@
+{
+    "chapters": {
+        "1": "dore-mikeas",
+        "2": "millet-juhaszlany",
+        "3": "roberts-jeruzsalem",
+        "4": "bonheur-szantas",
+        "5": "betlehem-1898",
+        "6": "rembrandt-balaam",
+        "7": "lhermitte-kalaszszedok"
+    },
+    "pictures": {
+        "dore-mikeas": {
+            "file": "dore-mikeas.jpg",
+            "title": "Mikeás bűnbánatra szólítja az izraelitákat",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: magasba emelt karú próféta falusi udvaron összegyűlt emberek előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:139.Micah_Exhorts_the_Israelites_to_Repent.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "bonheur-szantas": {
+            "file": "bonheur-szantas.jpg",
+            "title": "Szántás a Nivernais-ban",
+            "creator": "Rosa Bonheur",
+            "date": "1849",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: két ökörfogat húzza az ekét a frissen feltört földön.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Ploughing_in_Nevers_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "lhermitte-kalaszszedok": {
+            "file": "lhermitte-kalaszszedok.jpg",
+            "title": "Kalászszedő nők",
+            "creator": "Léon Augustin Lhermitte",
+            "date": "1920",
+            "holder": null,
+            "alt": "Festmény: szénaboglya mellett hajladozó asszonyok gyűjtik a tarlón maradt kalászokat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Augustin_Lhermitte_-_Gleaning_Women_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "roberts-jeruzsalem": {
+            "file": "roberts-jeruzsalem.jpg",
+            "title": "Jeruzsálem ostroma és pusztulása",
+            "creator": "David Roberts",
+            "date": "1850",
+            "holder": null,
+            "alt": "Festmény: lángoló város füstje a dombok fölött, az előtérben a római sereg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_The_Siege_and_Destruction_of_Jerusalem_by_the_Romans_Under_the_Command_of_Titus,_A.D._70.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "rembrandt-balaam": {
+            "file": "rembrandt-balaam.jpg",
+            "title": "Bálám szamara és az angyal",
+            "creator": "Rembrandt",
+            "date": "1626",
+            "holder": "Musée Cognacq-Jay, Párizs",
+            "alt": "Festmény: a szamár térdre rogy a turbános Bálám alatt, aki bottal veri, mögöttük kardot emelő angyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:P1150002_Cognacq-Jay_Rembrandt_anesse_de_Balaam_rwk.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "millet-juhaszlany": {
+            "file": "millet-juhaszlany.jpg",
+            "title": "Juhászlány",
+            "creator": "Jean-François Millet",
+            "date": "1852–1862",
+            "holder": null,
+            "alt": "Rajz: erdőszélen álló pásztorlány, előtte legelésző nyáj és kutya.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Shepherdess_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        }
+    }
+}

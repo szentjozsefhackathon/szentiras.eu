@@ -23,5 +23,6 @@ return [
     'brand' => [
         'domain' => env("APP_BRAND_DOMAIN", 'szentiras.eu')
     ],
+    'youtubeUrl' => 'https://www.youtube.com/@szentiraseu',
     'discordInviteUrl' => env('DISCORD_INVITE_URL', ''),
 ];

@@ -1,0 +1,186 @@
+{
+    "chapters": {
+        "1": "friedrich-holdnezok",
+        "2": "champaigne-vanitas",
+        "3": "poussin-tanc",
+        "4": "courbet-kotorok",
+        "5": "millet-munkaba",
+        "6": "daumier-teher",
+        "7": "courbet-temetes",
+        "8": "millet-halal",
+        "9": "burne-jones-kerek",
+        "10": "bruegel-restseg",
+        "11": "constable-felhok",
+        "12": "strozzi-vanitas"
+    },
+    "pictures": {
+        "friedrich-holdnezok": {
+            "file": "friedrich-holdnezok.jpg",
+            "title": "Két férfi a holdat nézi",
+            "creator": "Caspar David Friedrich",
+            "date": "1819–1820",
+            "holder": "Galerie Neue Meister, Drezda",
+            "alt": "Festmény: sziklás erdei úton két köpenyes férfi a sarló alakú holdat nézi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Two_Men_Contemplating_the_Moon_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "poussin-tanc": {
+            "file": "poussin-tanc.jpg",
+            "title": "Tánc az idő zenéjére",
+            "creator": "Nicolas Poussin",
+            "date": "1634–1636 körül",
+            "holder": "Wallace Collection, London",
+            "alt": "Festmény: négy alak körtáncot jár, jobbra a szárnyas Idő lanton játszik, elöl gyermek homokórával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_dance_to_the_music_of_time_c._1640.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "burne-jones-kerek": {
+            "file": "burne-jones-kerek.jpg",
+            "title": "A szerencse kereke",
+            "creator": "Edward Burne-Jones",
+            "date": "1883",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: nagy nőalak hatalmas kereket forgat, rajta egymás fölött férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Edward_Burne-Jones_-_The_Wheel_of_Fortune_-_Google_Art_Project.jpg",
+            "focus": [
+                35,
+                20
+            ]
+        },
+        "strozzi-vanitas": {
+            "file": "strozzi-vanitas.jpg",
+            "title": "Vanitas (Az idős kacér nő)",
+            "creator": "Bernardo Strozzi",
+            "date": "1637 körül",
+            "holder": "Puskin Múzeum, Moszkva",
+            "alt": "Festmény: tükör előtt ülő ráncos, idős nő, haját két szolgáló díszíti.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bernardo_Strozzi_-_Vanitas_(Old_Coquette)_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "courbet-temetes": {
+            "file": "courbet-temetes.jpg",
+            "title": "Temetés Ornans-ban",
+            "creator": "Gustave Courbet",
+            "date": "1849–1850",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: szürke ég alatt nyitott sír körül álló, gyászruhás falusiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "constable-felhok": {
+            "file": "constable-felhok.jpg",
+            "title": "Felhőtanulmány",
+            "creator": "John Constable",
+            "date": "1822",
+            "holder": "Tate, London",
+            "alt": "Festmény: szürke és fehér gomolyfelhők.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%27Cloud_Study%27,_by_John_Constable,_1822,_Tate_Britain.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "champaigne-vanitas": {
+            "file": "champaigne-vanitas.jpg",
+            "title": "Vanitas-csendélet",
+            "creator": "Philippe de Champaigne",
+            "date": "1646 körül",
+            "holder": "Musée de Tessé, Le Mans",
+            "alt": "Festmény: kőlapon tulipán, koponya és homokóra egymás mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_Still-Life_with_a_Skull.JPG",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "courbet-kotorok": {
+            "file": "courbet-kotorok.jpg",
+            "title": "A kőtörők",
+            "creator": "Gustave Courbet",
+            "date": "1849",
+            "holder": null,
+            "alt": "Festmény: út szélén követ törő öregember és kosarat emelő, rongyos ifjú.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "bruegel-restseg": {
+            "file": "bruegel-restseg.jpg",
+            "title": "A restség",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1557",
+            "holder": "Albertina, Bécs",
+            "alt": "Tollrajz: alvó emberek, csigák és omladozó épületek zsúfolt tájon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Desidia_(Sloth),_1557_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "millet-halal": {
+            "file": "millet-halal.jpg",
+            "title": "A halál és a favágó",
+            "creator": "Jean-François Millet",
+            "date": "1858–1859",
+            "holder": "Ny Carlsberg Glyptotek, Koppenhága",
+            "alt": "Festmény: kaszás, lepelbe burkolt halál megragadja az úton ülő favágót.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Death_and_the_Woodcutter.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "millet-munkaba": {
+            "file": "millet-munkaba.jpg",
+            "title": "Munkába menet",
+            "creator": "Jean-François Millet",
+            "date": "1863",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Rézkarc: fiatal pár vasvillával és kosárral indul a mezőre.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Going_to_work_-_1918.115_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "daumier-teher": {
+            "file": "daumier-teher.jpg",
+            "title": "A teher",
+            "creator": "Honoré Daumier",
+            "date": "1850–1853",
+            "holder": null,
+            "alt": "Festmény: nehéz kosarat cipelő mosónő görnyed előre, mellette kisgyermek fut.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Honor%C3%A9_Daumier_-_Burden_-_WGA5953.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

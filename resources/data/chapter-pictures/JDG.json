@@ -1,0 +1,309 @@
+{
+    "chapters": {
+        "1": "hoet-adoni-bezek",
+        "2": "baal-sztele",
+        "3": "hoet-eglon",
+        "4": "giordano-sisera",
+        "5": "de-bray-jael",
+        "6": "eeckhout-gedeon",
+        "7": "giordano-gedeon",
+        "8": "tissot-gedeon-szukkot",
+        "9": "dore-gedeon-fiai",
+        "10": "luyken-balvanyaldozat",
+        "11": "van-lint-jefte",
+        "12": "jordan-1938",
+        "13": "lastman-manoah",
+        "14": "giordano-samson",
+        "15": "jordaens-samson",
+        "16": "van-dyck-samson",
+        "17": "fenykep-otves",
+        "18": "fenykep-dan",
+        "19": "eeckhout-levita",
+        "20": "fenykep-micpa",
+        "21": "dore-silo-lanyai"
+    },
+    "pictures": {
+        "giordano-sisera": {
+            "file": "giordano-sisera.jpg",
+            "title": "Sisera veresége",
+            "creator": "Luca Giordano",
+            "date": "1692 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: sárgán derengő ég alatt lovasok és harci szekerek kavarodása, fent angyalok serege.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giordano,_Luca_-_The_Defeat_of_Sisera_-_c._1692.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "de-bray-jael": {
+            "file": "de-bray-jael.jpg",
+            "title": "Jáel, Debóra és Bárák",
+            "creator": "Salomon de Bray",
+            "date": "1635",
+            "holder": "Museum Catharijneconvent, Utrecht",
+            "alt": "Festmény: turbános fiatal nő kalapácsot és szöget tart, mögötte idős asszony imára tett kézzel és páncélos férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Salomon_de_Bray_-_Jael,_Deborah_and_Barak_-_WGA03141.jpg",
+            "focus": [
+                45,
+                22
+            ]
+        },
+        "eeckhout-gedeon": {
+            "file": "eeckhout-gedeon.jpg",
+            "title": "Az angyal és Gedeon",
+            "creator": "Gerbrand van den Eeckhout",
+            "date": "1640",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Festmény: fehér ruhás, szárnyas angyal szólítja meg a pajta előtt térdelő, búzát rostáló Gedeont.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Angel_and_Gideon_(Gerbrandt_van_den_Eeckhout)_-_Nationalmuseum_-_17422.tif",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "giordano-gedeon": {
+            "file": "giordano-gedeon.jpg",
+            "title": "Gedeon győzelme a midiániták felett",
+            "creator": "Luca Giordano",
+            "date": "17. század második fele",
+            "holder": "Gemäldegalerie Alte Meister, Drezda",
+            "alt": "Festmény: éjszakai sötétben fáklyafényben menekülő és küzdő emberek tömege.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Luca_Giordano_-_Gideons_Sieg_%C3%BCber_die_Midianiter,_(Gal.-Nr._493).jpg",
+            "focus": [
+                40,
+                75
+            ]
+        },
+        "van-lint-jefte": {
+            "file": "van-lint-jefte.jpg",
+            "title": "Jefte lánya",
+            "creator": "Pieter van Lint",
+            "date": "1640-es évek",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: dobot tartó fiatal lány siet a fehér lovon hazatérő Jefte elé, aki megretten.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_van_Lint_-_Jephthae%27s_Daughter_-_WGA13059.jpg",
+            "focus": [
+                65,
+                35
+            ]
+        },
+        "lastman-manoah": {
+            "file": "lastman-manoah.jpg",
+            "title": "Az angyal Mánoáhval és feleségével",
+            "creator": "Pieter Lastman",
+            "date": "1617",
+            "holder": "Agnes Etherington Art Centre, Kingston",
+            "alt": "Festmény: fa alatt ülő angyal beszél a turbános Mánoáhhoz és fehér kendős feleségéhez.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Lastman_-_The_Angel_with_Manoah_and_His_Wife,_1617.jpg",
+            "focus": [
+                60,
+                25
+            ]
+        },
+        "giordano-samson": {
+            "file": "giordano-samson.jpg",
+            "title": "Sámson és az oroszlán",
+            "creator": "Luca Giordano",
+            "date": "1694–1696",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: Sámson a földre szorított oroszlán állkapcsát puszta kézzel feszíti szét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Samson_and_the_Lion_-_Luca_Giordano.jpg",
+            "focus": [
+                65,
+                40
+            ]
+        },
+        "jordaens-samson": {
+            "file": "jordaens-samson.jpg",
+            "title": "Sámson legyőzi a filiszteusokat",
+            "creator": "Jacob Jordaens",
+            "date": "1661",
+            "holder": "Királyi Palota, Amszterdam",
+            "alt": "Boltíves falfestmény: Sámson a szamárállkapocsot magasra emelve csap le az ellenségeire.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_the_elder_-_Samson_defeats_the_Philistines_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "van-dyck-samson": {
+            "file": "van-dyck-samson.jpg",
+            "title": "Sámson és Delila",
+            "creator": "Anthony van Dyck",
+            "date": "1628–1630",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: páncélos katonák rángatják el Sámsont, aki Delila felé nyújtja a kezét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anton_van_Dyck_-_Samson_and_Delilah_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "dore-gedeon-fiai": {
+            "file": "dore-gedeon-fiai.jpg",
+            "title": "Gedeon fiainak halála",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: borús ég alatt mozdulatlan testek a kőnél, a távolban elvonuló sereg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:056.The_Death_of_Gideon%27s_Sons.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "dore-silo-lanyai": {
+            "file": "dore-silo-lanyai.jpg",
+            "title": "A benjaminiták elviszik a jábesi lányokat",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: tevén és gyalog fiatal nőket magukkal hurcoló férfiak a mezőn.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:067.The_Benjaminites_Take_the_Virgins_of_Jabesh-gilead.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "eeckhout-levita": {
+            "file": "eeckhout-levita.jpg",
+            "title": "A levitát és asszonyát szállásra hívják Gibeában",
+            "creator": "Gerbrand van den Eeckhout",
+            "date": "1658",
+            "holder": "Puskin Múzeum, Moszkva",
+            "alt": "Festmény: ásóját tartó öreg munkás szólítja meg a romok közt ülő házaspárt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Levite_and_his_Concubine_Invited_to_Lodge_at_Gibeah%27_by_Gerbrand_van_den_Eeckhout.JPG",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "hoet-adoni-bezek": {
+            "file": "hoet-adoni-bezek.jpg",
+            "title": "Adoni-Bezek foglyul ejtése",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: katonák körülfogják a farönkön ülő királyt, mögöttük sátor és tábor.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753331).jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "hoet-eglon": {
+            "file": "hoet-eglon.jpg",
+            "title": "Eglon halála",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: a szolgák rémülten találnak rá a padlón fekvő moábi királyra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753339).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "fenykep-micpa": {
+            "file": "fenykep-micpa.jpg",
+            "title": "Micpa (Nebi Szamvil)",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: falu mecsettel egy sziklás domb tetején.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mizpah_(where_Samuel_judged)_LOC_matpc.08772.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fenykep-dan": {
+            "file": "fenykep-dan.jpg",
+            "title": "A Jordán forrása Dánnál",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: széles, növényekkel szegélyezett víz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dan,_main_source_of_the_Jordan_LOC_matpc.06256.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "luyken-balvanyaldozat": {
+            "file": "luyken-balvanyaldozat.jpg",
+            "title": "Áldozat bálványszobrok előtt",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: füstölő oltár egy szobor előtt, mellette leboruló emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Isra%C3%ABlieten_brengen_offers_aan_de_afgodsbeelden,_RP-P-OB-45.907.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "baal-sztele": {
+            "file": "baal-sztele.jpg",
+            "title": "Baál a villámmal",
+            "creator": "",
+            "date": "Kr. e. 15–13. század",
+            "holder": "Louvre, Párizs",
+            "alt": "Mészkő sztélé: a szarvas sisakú isten buzogányt emel, kezében lándzsa, Ugaritból.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Baal_thunderbolt_Louvre_AO15775.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "fenykep-otves": {
+            "file": "fenykep-otves.jpg",
+            "title": "Ötvösbolt",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: ékszereken dolgozó férfi a nyitott boltjában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Costumes,_characters,_etc._Native_jewellery_(i.e.,_jewelry)_shop_LOC_matpc.05615.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "tissot-gedeon-szukkot": {
+            "file": "tissot-gedeon-szukkot.jpg",
+            "title": "Gedeon kenyeret kér Szukkot lakóitól",
+            "creator": "James Tissot",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: elöl vértes, szakállas harcos lándzsával, mögötte pihenő katonái.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%A9d%C3%A9on_demande_des_vivres_%C3%A0_ceux_de_Soccoth_(Judges_8_5)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_James_Tissot_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        }
+    }
+}

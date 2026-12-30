@@ -54,6 +54,15 @@ class HebrewReadingTest extends FastDatabaseTestCase
         $this->get('/WLC')->assertOk()->assertSee(route('hebrewReading.index'));
     }
 
+    public function test_the_signs_and_words_of_the_lesson_are_styled(): void
+    {
+        $styles = (string) file_get_contents(resource_path('assets/less/app.less'));
+
+        foreach (['Signs', 'Words', 'Sign', 'Word', 'Vowel', 'Final', 'Question', 'Similar'] as $part) {
+            $this->assertMatchesRegularExpression("/^\\.hebrewReading{$part}\b/m", $styles);
+        }
+    }
+
     public function test_the_words_use_only_letters_and_vowels_already_taught(): void
     {
         $taught = '';

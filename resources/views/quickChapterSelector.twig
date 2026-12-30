@@ -1,20 +1,16 @@
 {# On the pages where you use this, you must call the script quickChapterSelector.js #}
-<div class="card mb-2 mt-2">
-    <div class="card-body">
-        <div class="quick-chapter-selector" id="quickChapterSelector">
-            {% for step, label in { corpus: 'Gyors fejezetválasztás', book: 'Könyv', chapter: 'Fejezet' } %}
-                <div class="dropdown{{ loop.first ? '' : ' hidden' }}" data-step="{{ step }}">
-                    <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">{{ label }}</button>
-                    <div class="dropdown-menu">
-                        {% if loop.first %}
-                            <button type="button" class="dropdown-item" data-value="0">Újszövetség</button>
-                            <button type="button" class="dropdown-item" data-value="1">Ószövetség</button>
-                        {% endif %}
-                    </div>
-                </div>
-            {% endfor %}
-            <button type="button" class="btn btn-outline-secondary quick-chapter-back invisible" title="Vissza" aria-label="Vissza"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
-            <span class="quick-chapter-spinner hidden"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span></span>
+<div class="quick-chapter-selector" id="quickChapterSelector">
+    {% for step, label in { corpus: 'Gyors fejezetválasztás', book: 'Könyv', chapter: 'Fejezet' } %}
+        <div class="dropdown{{ loop.first ? '' : ' hidden' }}" data-step="{{ step }}">
+            <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">{{ label }}</button>
+            <div class="dropdown-menu">
+                {% if loop.first %}
+                    <button type="button" class="dropdown-item" data-value="0">Újszövetség</button>
+                    <button type="button" class="dropdown-item" data-value="1">Ószövetség</button>
+                {% endif %}
+            </div>
         </div>
-    </div>
+    {% endfor %}
+    <button type="button" class="btn btn-outline-secondary quick-chapter-back invisible" title="Vissza" aria-label="Vissza"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+    <span class="quick-chapter-spinner hidden"><span class="spinner-border spinner-border-sm" aria-hidden="true"></span></span>
 </div>

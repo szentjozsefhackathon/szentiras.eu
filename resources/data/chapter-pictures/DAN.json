@@ -1,0 +1,202 @@
+{
+    "chapters": {
+        "1": "dore-daniel",
+        "2": "koninck-daniel",
+        "3": "priscilla-tuzes-kemence",
+        "4": "blake-nabukodonozor",
+        "5": "martin-belsazar",
+        "6": "rubens-daniel",
+        "7": "dore-negy-vadallat",
+        "8": "drost-daniel",
+        "9": "luyken-daniel-imaja",
+        "10": "fenykep-tigris",
+        "11": "dore-antiokhosz",
+        "12": "angelico-itelet",
+        "13": "gentileschi-zsuzsanna",
+        "14": "rembrandt-bel"
+    },
+    "pictures": {
+        "martin-belsazar": {
+            "file": "martin-belsazar.jpg",
+            "title": "Belsazár lakomája",
+            "creator": "John Martin",
+            "date": "1820",
+            "holder": "Yale Center for British Art, New Haven",
+            "alt": "Festmény: óriási oszlopcsarnokban lakomázó tömeg, balra a falon fénylő írás, fent viharos ég.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Belshazzar%27s_Feast_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                70
+            ]
+        },
+        "rubens-daniel": {
+            "file": "rubens-daniel.jpg",
+            "title": "Dániel az oroszlánok vermében",
+            "creator": "Peter Paul Rubens",
+            "date": "1614–1616 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: sziklabarlangban a felfelé tekintő Dániel imádkozik, körülötte tíz oroszlán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Daniel_in_the_Lion%27s_Den_c1615_Peter_Paul_Rubens.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "gentileschi-zsuzsanna": {
+            "file": "gentileschi-zsuzsanna.jpg",
+            "title": "Zsuzsanna és a vének",
+            "creator": "Artemisia Gentileschi",
+            "date": "1610",
+            "holder": "Schloss Weißenstein, Pommersfelden",
+            "alt": "Festmény: a kőpadon ülő fiatal nő kezével elhárítja a fölé hajoló két suttogó férfit.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Susanna_and_the_Elders_(1610),_Artemisia_GentileschiFXD.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "rembrandt-bel": {
+            "file": "rembrandt-bel.jpg",
+            "title": "Dániel és Kürosz Bél bálványa előtt",
+            "creator": "Rembrandt",
+            "date": "1633",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: arany palástos király a terített oltárra mutat, mögötte a meghajló Dániel, fent a bálvány.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_(Dutch_-_Daniel_and_Cyrus_before_the_Idol_Bel_-_Google_Art_Project.jpg",
+            "focus": [
+                48,
+                45
+            ]
+        },
+        "koninck-daniel": {
+            "file": "koninck-daniel.jpg",
+            "title": "Dániel Nebukadnezár előtt",
+            "creator": "Salomon Koninck",
+            "date": "17. század közepe",
+            "holder": "Kedleston Hall, Derbyshire",
+            "alt": "Festmény: magas trónon ülő turbános király előtt fényben térdel a sárga ruhás Dániel, elöl tudós nyitott könyvvel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Salomon_Koninck_(1609-1656)_-_Daniel_before_Nebuchadnezzar_-_108892_-_National_Trust.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "dore-daniel": {
+            "file": "dore-daniel.jpg",
+            "title": "Dániel a száműzöttek között",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: falnak támaszkodó, lehajtott fejű fiatal férfi, mögötte beszélgető csoport.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:128.Daniel_among_the_Exiles.jpg",
+            "focus": [
+                40,
+                40
+            ]
+        },
+        "dore-negy-vadallat": {
+            "file": "dore-negy-vadallat.jpg",
+            "title": "Dániel látomása a négy vadállatról",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: viharos tengerből kiemelkedő szörnyek, a sziklaparton álló kis alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:132.Daniel%27s_Vision_of_the_Four_Beasts.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "blake-nabukodonozor": {
+            "file": "blake-nabukodonozor.jpg",
+            "title": "Nabukodonozor",
+            "creator": "William Blake",
+            "date": "1795 – 1805 körül",
+            "holder": "Tate, London",
+            "alt": "Színes nyomat: hosszú szakállú, meztelen ember négykézláb mászik, tekintete rémült.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Blake_-_Nebuchadnezzar_(Tate_Britain).jpg",
+            "focus": [
+                65,
+                35
+            ]
+        },
+        "drost-daniel": {
+            "file": "drost-daniel.jpg",
+            "title": "Dániel látomása",
+            "creator": "Willem Drost",
+            "date": "1650 körül",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: fényes ruhájú angyal áll a térdre hulló ifjú mögött, a túlsó parton szarvas kos.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Willem_Drost_The_Vision_of_Daniel_1650.jpg",
+            "focus": [
+                35,
+                55
+            ]
+        },
+        "angelico-itelet": {
+            "file": "angelico-itelet.jpg",
+            "title": "Az utolsó ítélet",
+            "creator": "Fra Angelico",
+            "date": "1431 körül",
+            "holder": "San Marco Múzeum, Firenze",
+            "alt": "Festmény: felhőn ülő bíró Krisztus, alatta nyitott sírok, balra kertben körtáncoló üdvözültek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_%E2%80%94_The_Last_Judgment.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "luyken-daniel-imaja": {
+            "file": "luyken-daniel-imaja.jpg",
+            "title": "Dániel imádkozik",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: Dániel az ablak előtt térdel, az ajtóból figyelik.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dani%C3%ABl_in_gebed_geknield_voor_een_venster_wordt_bespied,_RP-P-OB-45.920.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "dore-antiokhosz": {
+            "file": "dore-antiokhosz.jpg",
+            "title": "Antiokhosz bűnhődése",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: megvadult lovak között harci szekeréről lezuhanó király.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:151.The_Punishment_of_Antiochus.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fenykep-tigris": {
+            "file": "fenykep-tigris.jpg",
+            "title": "A Tigris folyó Bagdadnál",
+            "creator": "Matson-gyűjtemény",
+            "date": "1932",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: széles folyó, a túlparton pálmák mögött lenyugvó nap.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Iraq._(Mesopotamia)._Baghdad._River_scenes_on_the_Tigris._The_Tigris._Evening_glow_on_the_river_LOC_matpc.16036.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

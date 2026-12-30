@@ -1,0 +1,471 @@
+{
+    "chapters": {
+        "1": "fragonard-olvaso",
+        "2": "caravaggio-jeromos",
+        "3": "hollosy-aratas-utan",
+        "4": "dou-iskolamester",
+        "5": "velazquez-vizarus",
+        "6": "bruegel-eldorado",
+        "7": "massys-szerelmesek",
+        "8": "blake-napok-orege",
+        "9": "tarsia-bolcsesseg",
+        "10": "bruegel-aratok",
+        "11": "vermeer-merleg",
+        "12": "millet-burgonya",
+        "13": "bruegel-okossag",
+        "14": "murillo-koldusfiu",
+        "15": "van-gogh-krumplievok",
+        "16": "bruegel-ikarosz",
+        "17": "david-kambuszesz",
+        "18": "daumier-ugyvedek",
+        "19": "zurbaran-alamizsna",
+        "20": "rembrandt-posztosok",
+        "21": "steen-boseg",
+        "22": "massys-penzvalto",
+        "23": "steen-jolet",
+        "24": "millet-kapas",
+        "25": "cezanne-almak",
+        "26": "giotto-balgasag",
+        "27": "goya-koszorus",
+        "28": "bruegel-alkimista",
+        "29": "steen-iskola",
+        "30": "fenykep-saskajaras",
+        "31": "kaufmann-pentek"
+    },
+    "pictures": {
+        "kaufmann-pentek": {
+            "file": "kaufmann-pentek.jpg",
+            "title": "Péntek este",
+            "creator": "Isidor Kaufmann",
+            "date": "1920 körül",
+            "holder": "The Jewish Museum, New York",
+            "alt": "Festmény: fehér kendős, piros ruhás asszony ül a terített asztalnál, amelyen gyertyák égnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Isidor_Kaufmann_-_Friday_Evening_-_Google_Art_Project.jpg",
+            "focus": [
+                35,
+                45
+            ]
+        },
+        "velazquez-vizarus": {
+            "file": "velazquez-vizarus.jpg",
+            "title": "A sevillai vízárus",
+            "creator": "Diego Velázquez",
+            "date": "1620 körül",
+            "holder": "Apsley House, London",
+            "alt": "Festmény: öreg vízárus poharat nyújt egy fiúnak, előttük nagy, nedves agyagkorsó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_aguador_de_Sevilla,_por_Diego_Vel%C3%A1zquez.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "bruegel-eldorado": {
+            "file": "bruegel-eldorado.jpg",
+            "title": "Eldorádó (Schlaraffenland)",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1567",
+            "holder": "Alte Pinakothek, München",
+            "alt": "Festmény: fa alatt lustán heverő, jóllakott emberek, körülöttük ételek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84._037.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "vermeer-merleg": {
+            "file": "vermeer-merleg.jpg",
+            "title": "Mérleget tartó nő",
+            "creator": "Johannes Vermeer",
+            "date": "1664 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: ablak mellett álló asszony üres kézimérleget egyensúlyoz az ékszeres asztal fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Woman_Holding_a_Balance_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "van-gogh-krumplievok": {
+            "file": "van-gogh-krumplievok.jpg",
+            "title": "Krumplievők",
+            "creator": "Vincent van Gogh",
+            "date": "1885",
+            "holder": "Van Gogh Museum, Amszterdam",
+            "alt": "Festmény: függőlámpa alatt ülő parasztcsalád krumplit eszik és kávét tölt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Van-willem-vincent-gogh-die-kartoffelesser-03850.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "zurbaran-alamizsna": {
+            "file": "zurbaran-alamizsna.jpg",
+            "title": "Fray Martín de Vizcaya alamizsnát oszt",
+            "creator": "Francisco de Zurbarán",
+            "date": "1639",
+            "holder": "Guadalupe monostora",
+            "alt": "Festmény: fehér ruhás szerzetes kenyeret oszt a kapuban összegyűlt szegényeknek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_-_Friar_Mart%C3%ADn_de_Vizcaya_Giving_Alms.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "massys-penzvalto": {
+            "file": "massys-penzvalto.jpg",
+            "title": "A pénzkölcsönző és felesége",
+            "creator": "Quinten Massys",
+            "date": "1514",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: asztalnál ülő férfi pénzérméket mér, felesége képes könyv lapjai fölül figyeli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Le_pr%C3%AAteur_et_sa_femme_-_Quentin_Metsys_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1444_;_MR_821.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "goya-koszorus": {
+            "file": "goya-koszorus.jpg",
+            "title": "A köszörűs",
+            "creator": "Francisco Goya",
+            "date": "1808–1812 körül",
+            "holder": "Szépművészeti Múzeum, Budapest",
+            "alt": "Festmény: feltűrt ingujjú férfi kést élesít a köszörűkövön.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_y_Lucientes_-_Knife_Grinder_-_WGA10060.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "giotto-balgasag": {
+            "file": "giotto-balgasag.jpg",
+            "title": "A balgaság",
+            "creator": "Giotto",
+            "date": "1306 körül",
+            "holder": "Scrovegni-kápolna, Padova",
+            "alt": "Falfestmény: tollas fejdíszű, buzogányt lóbáló alak, az ostobaság megszemélyesítője.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giotto-_The_Seven_Vices_-_Foolishness.JPG",
+            "focus": [
+                50,
+                20
+            ]
+        },
+        "bruegel-aratok": {
+            "file": "bruegel-aratok.jpg",
+            "title": "Aratók",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1565",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: sárga búzatábla, egyesek kaszálnak, mások a körtefa alatt esznek és pihennek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "david-kambuszesz": {
+            "file": "david-kambuszesz.jpg",
+            "title": "Kambüszész ítélete: a megvesztegetett bíró letartóztatása",
+            "creator": "Gerard David",
+            "date": "1498",
+            "holder": "Groeningemuseum, Brugge",
+            "alt": "Festmény: bírói székben ülő, vörös ruhás férfit megragadnak a köré gyűlt emberek között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_David_-_The_Judgment_of_Cambyses,_panel_1_-_The_capture_of_the_corrupt_judge_Sisamnes.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "fragonard-olvaso": {
+            "file": "fragonard-olvaso.jpg",
+            "title": "Olvasó fiatal lány",
+            "creator": "Jean-Honoré Fragonard",
+            "date": "1770 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: sárga ruhás lány párnának dőlve kis könyvet olvas.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fragonard,_The_Reader.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "cezanne-almak": {
+            "file": "cezanne-almak.jpg",
+            "title": "Csendélet almákkal",
+            "creator": "Paul Cézanne",
+            "date": "1893–1894",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: fehér kendőn piros és sárga almák, mellettük zöld korsó és kék mintás terítő.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Still_Life_with_Apples_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "dou-iskolamester": {
+            "file": "dou-iskolamester.jpg",
+            "title": "Az öreg iskolamester",
+            "creator": "Gerrit Dou",
+            "date": "1671",
+            "holder": "Gemäldegalerie Alte Meister, Drezda",
+            "alt": "Festmény: ablakmélyedésben tollat hegyező öreg tanító, előtte homokóra és papír.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_Dou_002.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "bruegel-ikarosz": {
+            "file": "bruegel-ikarosz.jpg",
+            "title": "Táj Ikarosz bukásával",
+            "creator": "Idősebb Pieter Bruegel után",
+            "date": "1560 körül",
+            "holder": "Royal Museums of Fine Arts, Brüsszel",
+            "alt": "Festmény: szántóvető és pásztor a tengerparton, a hajó mellett a vízbe zuhant Ikarosz lába.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_de_Oude_-_De_val_van_Icarus.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "millet-burgonya": {
+            "file": "millet-burgonya.jpg",
+            "title": "Burgonyaszedés",
+            "creator": "Jean-François Millet",
+            "date": "1855",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: borús ég alatt zsákba burgonyát öntő férfi és nő, mögöttük hajladozó munkások.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Potato_Harvest_-_Walters_37115.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "rembrandt-posztosok": {
+            "file": "rembrandt-posztosok.jpg",
+            "title": "A posztóscéh elöljárói",
+            "creator": "Rembrandt",
+            "date": "1662",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: fekete kalapos férfiak, a posztó minőségének ellenőrei, asztalnál könyv fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_(waardijns)_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "steen-jolet": {
+            "file": "steen-jolet.jpg",
+            "title": "Jólétben vigyázz!",
+            "creator": "Jan Steen",
+            "date": "1663 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: felfordult szobában borozó, elbóbiskoló társaság, a földön kártyák és kiömlött hordó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_004b.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "blake-napok-orege": {
+            "file": "blake-napok-orege.jpg",
+            "title": "A Napok Öregje",
+            "creator": "William Blake",
+            "date": "1794",
+            "holder": "Fitzwilliam Museum, Cambridge",
+            "alt": "Színezett metszet: fénykorongból lehajoló, fehér szakállú alak körzővel méri a mélységet.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Europe_a_Prophecy_copy_K_plate_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "caravaggio-jeromos": {
+            "file": "caravaggio-jeromos.jpg",
+            "title": "Szent Jeromos írás közben",
+            "creator": "Caravaggio",
+            "date": "1605–1606 körül",
+            "holder": "Galleria Borghese, Róma",
+            "alt": "Festmény: vörös köpenyes, könyvek fölé hajoló öreg tudós tollal a kezében, az asztalon koponya.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Jerome_Writing-Caravaggio_(1605-6).jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "murillo-koldusfiu": {
+            "file": "murillo-koldusfiu.jpg",
+            "title": "A koldusfiú",
+            "creator": "Bartolomé Esteban Murillo",
+            "date": "1645–1650 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: kopár falnál ülő, rongyos kisfiú, mellette korsó és kosár, rásüt a nap.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Murillo_-_The_Young_Beggar.JPG",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "bruegel-alkimista": {
+            "file": "bruegel-alkimista.jpg",
+            "title": "Az alkimista",
+            "creator": "Id. Pieter Bruegel nyomán",
+            "date": "1558 után",
+            "holder": null,
+            "alt": "Rézmetszet: lombikok közt kísérletező férfi, mellette üres erszényét mutató asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Alchemist.JPG",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "bruegel-okossag": {
+            "file": "bruegel-okossag.jpg",
+            "title": "Az okosság",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1559",
+            "holder": "Musées royaux des Beaux-Arts, Brüsszel",
+            "alt": "Tollrajz: emberek élelmet tartósítanak, fát gyűjtenek és házat javítanak télire.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Prudence_-_WGA03540.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "massys-szerelmesek": {
+            "file": "massys-szerelmesek.jpg",
+            "title": "Össze nem illő szerelmespár",
+            "creator": "Quentin Massys",
+            "date": "1520–1525 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: fiatal nő cirógatja az öreg férfit, és közben átadja az erszényét egy bohócnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Quentin_Massys_-_Ill-Matched_Lovers,_c._1520-25.jpg",
+            "focus": [
+                45,
+                35
+            ]
+        },
+        "daumier-ugyvedek": {
+            "file": "daumier-ugyvedek.jpg",
+            "title": "Ügyvédek találkozása",
+            "creator": "Honoré Daumier",
+            "date": "1858–1862",
+            "holder": null,
+            "alt": "Festmény: fekete taláros férfiak fölszegett fejjel, élesen megvilágítva.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Honor%C3%A9_Daumier_-_A_Meeting_of_Lawyers_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "steen-iskola": {
+            "file": "steen-iskola.jpg",
+            "title": "Fiúk és lányok iskolája",
+            "creator": "Jan Steen",
+            "date": "1670 körül",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Festmény: zsúfolt tanteremben rosszalkodó gyerekek, középen a tanító tollat hegyez.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_A_School_for_Boys_and_Girls_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "steen-boseg": {
+            "file": "steen-boseg.jpg",
+            "title": "Óvakodj a bőségtől",
+            "creator": "Jan Steen",
+            "date": "1663",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: felfordult szobában mulatozó társaság, alvó háziasszony és rendetlenkedő gyerekek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_Beware_of_Luxury_(%E2%80%9CIn_Weelde_Siet_Toe%E2%80%9D)_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "hollosy-aratas-utan": {
+            "file": "hollosy-aratas-utan.jpg",
+            "title": "Aratás után",
+            "creator": "Hollósy Simon",
+            "date": "1908",
+            "holder": null,
+            "alt": "Festmény: kévekeresztek a learatott, sárga mezőn.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holl%C3%B3sy,_Simon_-_After_the_Harvest_(1908).jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "tarsia-bolcsesseg": {
+            "file": "tarsia-bolcsesseg.jpg",
+            "title": "A Bölcsesség diadala",
+            "creator": "Bartolomeo Tarsia",
+            "date": "1750 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Rajz mennyezetképhez: felhőkön lebegő alakok sokasága.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolomeo_Tarsia,_The_Triumph_of_Wisdom,_c._1750,_NGA_117358.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "fenykep-saskajaras": {
+            "file": "fenykep-saskajaras.jpg",
+            "title": "Sáskajárás Palesztinában",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: sáskaraj a felhős égen a dombok fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Locust_in_the_sky_LOC_matpc.10285.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "millet-kapas": {
+            "file": "millet-kapas.jpg",
+            "title": "Ember kapával",
+            "creator": "Jean-François Millet",
+            "date": "1860–1862",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: göröngyös földön kapájára támaszkodó, fáradt földműves.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_L%27Homme_%C3%A0_la_houe_(1860-62).jpg",
+            "focus": [
+                45,
+                30
+            ]
+        }
+    }
+}

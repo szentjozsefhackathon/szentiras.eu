@@ -1,0 +1,368 @@
+{
+    "chapters": {
+        "1": "mozes-jozsue-sator",
+        "2": "rosselli-rahab",
+        "3": "west-jordan",
+        "4": "montero-frigylada",
+        "5": "bol-jozsue",
+        "6": "hoet-jeriko",
+        "7": "dore-akan",
+        "8": "dore-ai",
+        "9": "millet-rozseszedok",
+        "10": "martin-jozsue",
+        "11": "poussin-amoriak",
+        "12": "roberts-tiberias",
+        "13": "roberts-gaza",
+        "14": "roberts-hebron",
+        "15": "lear-holt-tenger",
+        "16": "roberts-jeriko",
+        "17": "hoet-sorsolas",
+        "18": "lear-jeriko",
+        "19": "roberts-tirusz",
+        "20": "roberts-szikem",
+        "21": "fenykep-gibeon",
+        "22": "roberts-jordan",
+        "23": "tissot-jozsue-a-satorban",
+        "24": "hoet-jozsue-szovetseg"
+    },
+    "pictures": {
+        "rosselli-rahab": {
+            "file": "rosselli-rahab.jpg",
+            "title": "Ráháb és Józsue küldöttei",
+            "creator": "Matteo Rosselli",
+            "date": "17. század",
+            "holder": "Musée des Beaux-Arts, Nîmes",
+            "alt": "Festmény: kék szoknyás, vörös ruhaderekú nő az útra mutat a két kémnek, akik indulni készülnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rahab_and_the_Emissaries_of_Joshua.jpg",
+            "focus": [
+                45,
+                25
+            ]
+        },
+        "west-jordan": {
+            "file": "west-jordan.jpg",
+            "title": "Józsue átkel a Jordánon a szövetség ládájával",
+            "creator": "Benjamin West",
+            "date": "1800",
+            "holder": "Art Gallery of New South Wales, Sydney",
+            "alt": "Festmény: fehér ruhás papok viszik át a ládát a folyón, fölöttük fényoszlop, balra fehér lovon Józsue.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Benjamin_West_-_Joshua_passing_the_River_Jordan_with_the_Ark_of_the_Covenant_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "bol-jozsue": {
+            "file": "bol-jozsue.jpg",
+            "title": "Az Úr seregének vezére megjelenik Józsuénak",
+            "creator": "Ferdinand Bol",
+            "date": "1660–1663",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: viharfelhők alatt vörös ruhás alak emeli fel a kezét, a páncélos Józsue meghajol előtte.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:De_%27Vorst_van_het_Heir_des_Heeren%27_verschijnt_aan_Jozua_bij_Jericho_(Jozua_513),_SK-A-1578.jpg",
+            "focus": [
+                50,
+                68
+            ]
+        },
+        "martin-jozsue": {
+            "file": "martin-jozsue.jpg",
+            "title": "Józsue megállítja a Napot",
+            "creator": "John Martin",
+            "date": "1840 körül",
+            "holder": "Yale Center for British Art, New Haven",
+            "alt": "Festmény: sötét viharfelhők között áttörő fény világítja meg a hegyi várost, a sziklán apró alakok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Joshua_Commanding_the_Sun_to_Stand_Still_-_Google_Art_Project.jpg",
+            "focus": [
+                70,
+                35
+            ]
+        },
+        "poussin-amoriak": {
+            "file": "poussin-amoriak.jpg",
+            "title": "Józsue győzelme az amoriták felett",
+            "creator": "Nicolas Poussin",
+            "date": "1624–1625",
+            "holder": "Puskin Múzeum, Moszkva",
+            "alt": "Festmény: félmeztelen harcosok sűrű tömege küzd karddal és pajzzsal egy sziklás hegyoldalon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_The_Victory_of_Joshua_over_Amorites_-_Pushkin_museum.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "dore-akan": {
+            "file": "dore-akan.jpg",
+            "title": "Ákán megkövezése",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: kopár völgyben kövek között fekvő halott, fölötte vonuló madarak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:048.Achan_Is_Stoned_to_Death.jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "dore-ai": {
+            "file": "dore-ai.jpg",
+            "title": "Józsue felgyújtatja Ai városát",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: lándzsás harcosok nézik a távolban égő várost és a magasba szálló füstöt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:049.Joshua_Burns_the_Town_of_Ai.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "montero-frigylada": {
+            "file": "montero-frigylada.jpg",
+            "title": "Átkelés a Jordánon a frigyládával",
+            "creator": "Juan Montero de Rojas",
+            "date": "1667 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: papok vállukon viszik az aranyozott ládát a meder kövei között, mögöttük a nép.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Juan_montero_rojas-arca-prado.jpg",
+            "focus": [
+                65,
+                55
+            ]
+        },
+        "mozes-jozsue-sator": {
+            "file": "mozes-jozsue-sator.jpg",
+            "title": "Mózes és Józsue a szentsátornál",
+            "creator": "Ismeretlen művész",
+            "date": "1873",
+            "holder": "",
+            "alt": "Metszet: a felhő előtt Mózes a földre borul, mellette a lándzsás Józsue.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moses_and_Joshua_at_the_tabernacle.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "lear-holt-tenger": {
+            "file": "lear-holt-tenger.jpg",
+            "title": "A Holt-tenger",
+            "creator": "Edward Lear",
+            "date": "1858",
+            "holder": null,
+            "alt": "Vízfestmény: kopár sziklás part bokrokkal, mögötte a tenger kék csíkja és a hegyek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Edward_Lear_-_The_Dead_Sea,_16_and_17_April_1858_-_Google_Art_Project.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "lear-jeriko": {
+            "file": "lear-jeriko.jpg",
+            "title": "Jerikó",
+            "creator": "Edward Lear",
+            "date": "1858",
+            "holder": null,
+            "alt": "Vízfestmény: széles síkság néhány romos boltívvel, mögötte kopár hegyek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Jericho,_7_May_1858_(157)_-_Google_Art_Project.jpg",
+            "focus": [
+                35,
+                60
+            ]
+        },
+        "roberts-jordan": {
+            "file": "roberts-jordan.jpg",
+            "title": "A Jordán partja",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: zarándokok a folyóparton, a vízen túl sziklás dombvonulat.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Banks_of_the_Jordan_-_1927.78_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "roberts-szikem": {
+            "file": "roberts-szikem.jpg",
+            "title": "Nablusz bejárata",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: úton haladó lovasok a két hegy közt fekvő fehér város felé.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Entrance_to_Nablus_-_1927.133_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "roberts-hebron": {
+            "file": "roberts-hebron.jpg",
+            "title": "Hebron",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: dombok közt elterülő fehér házak, az előtérben pihenő emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Hebron_-_1927.140_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "roberts-jeriko": {
+            "file": "roberts-jeriko.jpg",
+            "title": "Jerikó",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: elszórt sátrak a síkságon holdfényben, távolabb magányos torony és a Jordán vize.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Jericho_-_1927.106_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "roberts-tirusz": {
+            "file": "roberts-tirusz.jpg",
+            "title": "Szúr, az ókori Tírusz a földszoros felől",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: tengerbe nyúló város, előtte romok és egy lovas csoport.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Sur_or_Tsor,_Ancient_Tyre_from_the_Isthmus_-_1927.135_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "roberts-tiberias": {
+            "file": "roberts-tiberias.jpg",
+            "title": "Tibériás, a Libanon felé nézve",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: romok és emberek a Galileai-tó partján, a háttérben havas hegy.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Town_of_Tiberias_Looking_Towards_Lebanon_-_1927.91_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "millet-rozseszedok": {
+            "file": "millet-rozseszedok.jpg",
+            "title": "Rőzseszedők",
+            "creator": "Jean-François Millet",
+            "date": "1850-es évek",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Festmény: két fáradt asszony áll és ül a rőzseköteg mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Faggot_Gatherers_-_NG_2887_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "hoet-sorsolas": {
+            "file": "hoet-sorsolas.jpg",
+            "title": "Az ország kisorsolása",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: Józsué és Eleazár pap az asztalnál, előttük egy férfi korsóból sorsot húz, mások térképet tartanak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753301).jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "hoet-jeriko": {
+            "file": "hoet-jeriko.jpg",
+            "title": "Jerikó körüljárása",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: kürtösök és a letakart láda menete a város falai előtt, elöl Józsué a katonákkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753240).jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "roberts-gaza": {
+            "file": "roberts-gaza.jpg",
+            "title": "Gáza",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: ledőlt oszlopfők a domboldalon, távolabb a város házai.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Gaza_-_1927.138_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "hoet-jozsue-szovetseg": {
+            "file": "hoet-jozsue-szovetseg.jpg",
+            "title": "Józsué szövetsége",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: Józsué a tölgyfa alatt felállított nagy kőnél, mellette egy férfi ír, mögötte a nép.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753320).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tissot-jozsue-a-satorban": {
+            "file": "tissot-jozsue-a-satorban.jpg",
+            "title": "Józsue a szent sátorban",
+            "creator": "James Tissot",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: sisakos férfi felemelt karral imádkozik egy kárpit előtt.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Josu%C3%A9_dans_le_tabernacle_(Joshua_1_2)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_James_Tissot_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                50,
+                18
+            ]
+        },
+        "fenykep-gibeon": {
+            "file": "fenykep-gibeon.jpg",
+            "title": "El-Dzsíb, az ókori Gibeon",
+            "creator": "Matson-gyűjtemény",
+            "date": "1934–1939",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: dombtetőn álló kőházas falu, alatta fák és három gyalogló asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

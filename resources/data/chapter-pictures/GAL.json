@@ -1,0 +1,96 @@
+{
+    "chapters": {
+        "1": "bruegel-pal",
+        "2": "rembrandt-ket-ven",
+        "3": "lastman-abraham-utja",
+        "4": "fabritius-hagar",
+        "5": "bosch-hetfobun",
+        "6": "valentin-pal"
+    },
+    "pictures": {
+        "fabritius-hagar": {
+            "file": "fabritius-hagar.jpg",
+            "title": "Hágár és az angyal",
+            "creator": "Carel Fabritius",
+            "date": "1645 körül",
+            "holder": "The Leiden Collection, New York",
+            "alt": "Festmény: sötét erdőben fénylő, fehér ruhás angyal teszi a kezét a térdelő, síró asszonyra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hagar_and_the_Angel,_Carel_Fabritius,_1645,_oil_on_canvas,_157.5_by_136_cm,_The_Leiden_Collection.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "bruegel-pal": {
+            "file": "bruegel-pal.jpg",
+            "title": "Pál megtérése",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1567",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: hegyi szorosban vonuló sereg közepén lováról leesett, földön fekvő Pál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Conversion_of_Paul_(Bruegel).jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "rembrandt-ket-ven": {
+            "file": "rembrandt-ket-ven.jpg",
+            "title": "Két vitatkozó öregember",
+            "creator": "Rembrandt",
+            "date": "1628",
+            "holder": "National Gallery of Victoria, Melbourne",
+            "alt": "Festmény: könyvekkel teli szobában két ősz férfi egy nyitott könyv fölött beszélget.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Two_old_men_disputing_1628.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "valentin-pal": {
+            "file": "valentin-pal.jpg",
+            "title": "Pál levelet ír",
+            "creator": "Valentin de Boulogne",
+            "date": "1618–1620 körül",
+            "holder": "Museum of Fine Arts, Houston",
+            "alt": "Festmény: vörös köpenyes, szakállas férfi asztalnál ír, előtte könyvek és papírlapok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Probably_Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "lastman-abraham-utja": {
+            "file": "lastman-abraham-utja.jpg",
+            "title": "Ábrahám útja Kánaánba",
+            "creator": "Pieter Lastman",
+            "date": "1614",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: dombos tájban karaván: szamáron ülő asszony, málhás állatok, kecske, elöl az ülő Ábrahám.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lastman,_Pieter_-_Abraham%27s_Journey_to_Canaan_-_1614.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "bosch-hetfobun": {
+            "file": "bosch-hetfobun.jpg",
+            "title": "A hét főbűn és az utolsó négy dolog",
+            "creator": "Hieronymus Bosch",
+            "date": "1505–1510 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: kör alakban elrendezett életképek a hét főbűnről, középen Krisztus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch-_The_Seven_Deadly_Sins_and_the_Four_Last_Things.JPG",
+            "focus": [
+                50,
+                48
+            ]
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "chapters": {
+        "1": "masodik-templom",
+        "2": "michelangelo-zerubbabel"
+    },
+    "pictures": {
+        "michelangelo-zerubbabel": {
+            "file": "michelangelo-zerubbabel.jpg",
+            "title": "Zerubbábel, Abiud és Eljakim",
+            "creator": "Michelangelo",
+            "date": "1511–1512",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: névtábla két oldalán gyermekét ölelő anya és ülő férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_lunetta,_Zerubbabel_-_Abiud_-_Eliakim_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

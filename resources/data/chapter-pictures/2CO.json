@@ -1,0 +1,173 @@
+{
+    "chapters": {
+        "1": "scheffer-vigasztalo",
+        "2": "titus-menora",
+        "3": "rembrandt-tizparancsolat",
+        "4": "olajlampa",
+        "5": "beduin-satrak",
+        "6": "rembrandt-pal",
+        "7": "luyken-level-felolvasasa",
+        "8": "murillo-villanueva",
+        "9": "murillo-ruhak",
+        "10": "durer-pal",
+        "11": "la-hyre-hajotores",
+        "12": "poussin-pal",
+        "13": "durer-szentharomsag"
+    },
+    "pictures": {
+        "rembrandt-tizparancsolat": {
+            "file": "rembrandt-tizparancsolat.jpg",
+            "title": "Mózes a Tízparancsolattal",
+            "creator": "Rembrandt",
+            "date": "1659",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: szakállas Mózes feje fölé emeli a két héber feliratú, fekete kőtáblát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "poussin-pal": {
+            "file": "poussin-pal.jpg",
+            "title": "Szent Pál elragadtatása",
+            "creator": "Nicolas Poussin",
+            "date": "1649–1650",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: három angyal a felhők közé emeli a széttárt karú apostolt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Le_Ravissement_de_saint_Paul_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7288_;_MR_2325.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "durer-szentharomsag": {
+            "file": "durer-szentharomsag.jpg",
+            "title": "A Szentháromság imádása",
+            "creator": "Albrecht Dürer",
+            "date": "1511",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: az Atya a keresztre feszített Fiút tartja, fölöttük a galamb, körülöttük szentek sokasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_003.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "murillo-villanueva": {
+            "file": "murillo-villanueva.jpg",
+            "title": "Villanovai Szent Tamás alamizsnát oszt",
+            "creator": "Bartolomé Esteban Murillo",
+            "date": "1670 körül",
+            "holder": "Wallace Collection, London",
+            "alt": "Festmény: fekete ruhás szerzetes pénzt ad rongyos koldusoknak és egy kisgyermekes anyának.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Murillo_(1617-1682)_-_The_Charity_of_Saint_Thomas_of_Villanueva_-_P97_-_The_Wallace_Collection.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "la-hyre-hajotores": {
+            "file": "la-hyre-hajotores.jpg",
+            "title": "A hajótörött Szent Pál Máltán",
+            "creator": "Laurent de La Hyre",
+            "date": "1630 körül",
+            "holder": "Birmingham Museum of Art, Alabama",
+            "alt": "Festmény: viharos parton tüzet raknak a hajótöröttek, a szakállas Pál a tűz fölé hajol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Laurent_de_La_Hyre%27s_Saint_Paul_Shipwrecked_on_Malta.jpg",
+            "focus": [
+                75,
+                35
+            ]
+        },
+        "murillo-ruhak": {
+            "file": "murillo-ruhak.jpg",
+            "title": "Villanovai Szent Tamás szétosztja ruháit koldusgyerekek között",
+            "creator": "Bartolomé Esteban Murillo",
+            "date": "1667 körül",
+            "holder": "Cincinnati Art Museum",
+            "alt": "Festmény: világos ruhás kisfiú rongyos gyerekeknek adja öltözékét egy utcán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteb%C3%A1n_Murillo_-_Saint_Thomas_of_Villanueva_Dividing_His_Clothes_Among_Beggar_Boys_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "durer-pal": {
+            "file": "durer-pal.jpg",
+            "title": "Pál apostol",
+            "creator": "Albrecht Dürer",
+            "date": "1514",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Rézmetszet: köpenyes, könyvet olvasó szent, lábánál kard hever.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Saint_Paul,_1514,_NGA_6644.jpg",
+            "focus": [
+                50,
+                2
+            ]
+        },
+        "scheffer-vigasztalo": {
+            "file": "scheffer-vigasztalo.jpg",
+            "title": "Krisztus, a vigasztaló",
+            "creator": "Ary Scheffer",
+            "date": "1851",
+            "holder": null,
+            "alt": "Festmény: trónon ülő Krisztus, körülötte szenvedők, rabok és gyászolók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ary_Scheffer_-_Christus_Consolator_-_Google_Art_Project.jpg",
+            "focus": [
+                48,
+                35
+            ]
+        },
+        "titus-menora": {
+            "file": "titus-menora.jpg",
+            "title": "A jeruzsálemi templom hétágú lámpatartója Titus diadalívén",
+            "creator": "Ismeretlen római szobrász",
+            "date": "81 körül",
+            "holder": "Titus diadalíve, Róma",
+            "alt": "Dombormű: babérkoszorús katonák vállukon viszik a hétágú lámpatartót.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png",
+            "focus": [
+                35,
+                40
+            ]
+        },
+        "rembrandt-pal": {
+            "file": "rembrandt-pal.jpg",
+            "title": "Önarckép Pál apostolként",
+            "creator": "Rembrandt",
+            "date": "1661",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: fehér turbános, idős férfi iratot tart, köpenye alól kard markolata látszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Zelfportret_als_de_apostel_Paulus_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "luyken-level-felolvasasa": {
+            "file": "luyken-level-felolvasasa.jpg",
+            "title": "Apostoli levél felolvasása a gyülekezetben",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: egy férfi iratot olvas fel a körülötte ülő hívőknek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Voorlezing_van_een_zendbrief_voor_een_grote_menigte_Christenen,_RP-P-OB-46.094.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

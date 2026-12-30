@@ -5,6 +5,7 @@
 namespace SzentirasHu\Providers;
 
 use Illuminate\Support\ServiceProvider;
+use SzentirasHu\Http\ViewComposers\BookNavigationComposer;
 
 class ViewComposerServiceProvider extends ServiceProvider
 {
@@ -13,6 +14,7 @@ class ViewComposerServiceProvider extends ServiceProvider
     {
         view()->composer('menu', 'SzentirasHu\\Http\\ViewComposers\\MenuComposer');
         view()->composer('bookAbbrevList', '\\SzentirasHu\\Http\\ViewComposers\\BookAbbrevListComposer');
+        view()->composer(['bookNavigation', 'textDisplay.bookDirectory'], BookNavigationComposer::class);
     }
 
     /**

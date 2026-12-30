@@ -1,0 +1,37 @@
+{
+    "chapters": {
+        "1": "beer-seva-oltar",
+        "2": "oppenheim-eskuvo",
+        "3": "angeli-illes"
+    },
+    "pictures": {
+        "angeli-illes": {
+            "file": "angeli-illes.jpg",
+            "title": "Illés elragadtatása a tüzes szekéren",
+            "creator": "Giuseppe Angeli",
+            "date": "1740 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: lángoló szekéren, fehér lovakkal emelkedik Illés, lent Elizeus kitárja a karját.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Elijah_Taken_Up_in_a_Chariot_of_Fire_E11219.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "oppenheim-eskuvo": {
+            "file": "oppenheim-eskuvo.jpg",
+            "title": "Az esküvő",
+            "creator": "Moritz Daniel Oppenheim",
+            "date": "1866",
+            "holder": "The Jewish Museum, New York",
+            "alt": "Szürke árnyalatú festmény: udvaron baldachin alatt imakendős vőlegény és menyasszony, körülöttük a násznép.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_The_Wedding_(Die_Trauung)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}

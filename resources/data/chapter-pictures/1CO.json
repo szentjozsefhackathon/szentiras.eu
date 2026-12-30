@@ -1,0 +1,218 @@
+{
+    "chapters": {
+        "1": "church-parthenon",
+        "2": "friedrich-kereszt",
+        "3": "raffaello-athen-iskola",
+        "4": "el-greco-pal",
+        "5": "bouts-paszka",
+        "6": "reymerswaele-ugyved",
+        "7": "steen-lakodalom",
+        "8": "korintus-apollon",
+        "9": "amfora-futok",
+        "10": "jordaens-szikla",
+        "11": "juanes-utolso-vacsora",
+        "12": "restout-punkosd",
+        "13": "van-gogh-szamaritanus",
+        "14": "memling-zeneszek",
+        "15": "piero-feltamadas",
+        "16": "peter-pal-csok"
+    },
+    "pictures": {
+        "jordaens-szikla": {
+            "file": "jordaens-szikla.jpg",
+            "title": "Mózes vizet fakaszt a sziklából",
+            "creator": "Jacob Jordaens",
+            "date": "1645–1650 körül",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: emberek és tevék zsúfolt tömege, jobbra vörös köpenyes Mózes üt a sziklára.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Moses_Striking_Water_from_the_Rock_-_79.PA.136_-_J._Paul_Getty_Museum.jpg",
+            "focus": [
+                85,
+                45
+            ]
+        },
+        "church-parthenon": {
+            "file": "church-parthenon.jpg",
+            "title": "A Parthenón",
+            "creator": "Frederic Edwin Church",
+            "date": "1871",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: napfényes antik templomrom a sziklás dombtetőn, elöl oszlop és kőtömbök.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Parthenon_(1871)_Frederic_Edwin_Church.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "juanes-utolso-vacsora": {
+            "file": "juanes-utolso-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Juan de Juanes",
+            "date": "1562 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: asztal közepén ostyát felmutató Jézus, előtte kehely, körülötte az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%C3%9Altima_Cena_-_Juan_de_Juanes.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "friedrich-kereszt": {
+            "file": "friedrich-kereszt.jpg",
+            "title": "Kereszt a hegyen (A tetscheni oltár)",
+            "creator": "Caspar David Friedrich",
+            "date": "1807–1808",
+            "holder": "Galerie Neue Meister, Drezda",
+            "alt": "Festmény: fenyők közt sziklacsúcson álló feszület, mögötte fénysugarak a vöröslő égen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Das_Kreuz_im_Gebirge.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "raffaello-athen-iskola": {
+            "file": "raffaello-athen-iskola.jpg",
+            "title": "Az athéni iskola",
+            "creator": "Raffaello",
+            "date": "1509–1511",
+            "holder": "Raffaello-stanzák, Vatikán",
+            "alt": "Falfestmény: boltíves csarnokban vitatkozó, tanító és író ókori bölcsek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "piero-feltamadas": {
+            "file": "piero-feltamadas.jpg",
+            "title": "A feltámadás",
+            "creator": "Piero della Francesca",
+            "date": "1463–1465 körül",
+            "holder": "Museo Civico, Sansepolcro",
+            "alt": "Falfestmény: sírjából zászlóval kilépő Krisztus, előtte négy alvó katona.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_Resurrection_-_WGA17609.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "amfora-futok": {
+            "file": "amfora-futok.jpg",
+            "title": "Futókat ábrázoló győzelmi amfora",
+            "creator": "Euphilétosz festő",
+            "date": "Kr. e. 530 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festett görög agyagedény: öt versenyző fut egymás nyomában a panathénaiai játékok díjedényén.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Terracotta_Panathenaic_prize_amphora_MET_DP245711.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "bouts-paszka": {
+            "file": "bouts-paszka.jpg",
+            "title": "A húsvéti vacsora",
+            "creator": "Dieric Bouts",
+            "date": "1464–1468",
+            "holder": "Szent Péter-templom, Leuven",
+            "alt": "Festmény: bottal, úti ruhában asztal körül álló család a húsvéti bárányt eszi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dieric_Bouts_-_The_Feast_of_the_Passover_-_WGA03013.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "el-greco-pal": {
+            "file": "el-greco-pal.jpg",
+            "title": "Szent Pál",
+            "creator": "El Greco",
+            "date": "1598–1600",
+            "holder": "Saint Louis Art Museum",
+            "alt": "Festmény: vörös köpenyes férfi levelet és kardot tart.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_St._Paul,_1598%E2%80%931600.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "peter-pal-csok": {
+            "file": "peter-pal-csok.jpg",
+            "title": "Szent Péter és Szent Pál ölelése",
+            "creator": "Ismeretlen ikonfestő",
+            "date": "1500 körül",
+            "holder": "Fogg Museum, Cambridge (Massachusetts)",
+            "alt": "Ikon, fekete-fehér felvétel: egymást átölelő, dicsfényes apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Unidentified_Artist_-_The_Embrace_of_Saint_Peter_and_Saint_Paul_-_1958.160_-_Fogg_Museum.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "reymerswaele-ugyved": {
+            "file": "reymerswaele-ugyved.jpg",
+            "title": "Az ügyvéd irodája",
+            "creator": "Marinus van Reymerswaele",
+            "date": "1542",
+            "holder": "Alte Pinakothek, München",
+            "alt": "Festmény: iratokkal teli szobában ügyvéd és írnoka, előttük várakozó ügyfelek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marinus_van_Reymerswaele_-_A_lawyer.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "steen-lakodalom": {
+            "file": "steen-lakodalom.jpg",
+            "title": "Lakodalom",
+            "creator": "Jan Steen",
+            "date": "1667",
+            "holder": null,
+            "alt": "Festmény: zenészek és vigadó vendégek a megterített asztal körül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_A_Wedding_Party_(1667).jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "restout-punkosd": {
+            "file": "restout-punkosd.jpg",
+            "title": "Pünkösd",
+            "creator": "Jean Restout",
+            "date": "1732",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: oszlopos csarnok emelvényén Mária és az apostolok, fölöttük fénylő felhők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Restout_-_La_Pentec%C3%B4te_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "memling-zeneszek": {
+            "file": "memling-zeneszek.jpg",
+            "title": "Krisztus éneklő és zenélő angyalokkal",
+            "creator": "Hans Memling",
+            "date": "1480-as évek",
+            "holder": "Koninklijk Museum voor Schone Kunsten, Antwerpen",
+            "alt": "Festmény: lantot, hárfát, trombitát tartó angyalok sora Krisztus mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hans_Memling_-_Christ_with_Singing_and_Music-Making_Angels_-_KMSKA_778-780.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

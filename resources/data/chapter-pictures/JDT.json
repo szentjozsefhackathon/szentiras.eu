@@ -1,0 +1,246 @@
+{
+    "chapters": {
+        "1": "layard-szarnyas-bika",
+        "2": "holofernesz-megbizasa",
+        "3": "delacroix-lovasok",
+        "4": "swanenburg-betulia",
+        "5": "heemskerck-achior",
+        "6": "achior-a-fanal",
+        "7": "betulia-tabor",
+        "8": "judit-vening",
+        "9": "portaels-judit",
+        "10": "veronese-judit",
+        "11": "fiammingo-judit",
+        "12": "gionima-judit",
+        "13": "liss-judit",
+        "14": "giordano-judit",
+        "15": "betuliai-asszonyok",
+        "16": "giordano-judit-diadala"
+    },
+    "pictures": {
+        "swanenburg-betulia": {
+            "file": "swanenburg-betulia.jpg",
+            "title": "Betúlia ostroma",
+            "creator": "Jacob van Swanenburg",
+            "date": "1615",
+            "holder": "Museum De Lakenhal, Leiden",
+            "alt": "Festmény: romos falú hegyi város előtt katonai tábor, jobbra vörös sátor, elöl lovasok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_van_Swanenburg_-_The_siege_of_Bethulia.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "portaels-judit": {
+            "file": "portaels-judit.jpg",
+            "title": "Judit imája",
+            "creator": "Jean-François Portaels",
+            "date": "1872",
+            "holder": "Koninklijk Museum voor Schone Kunsten, Antwerpen",
+            "alt": "Festmény: sátorban díszes ékszereket viselő nő összekulcsolt kézzel az égre néz, mögötte szolgálója les ki.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Portaels_-_Judith%27s_prayer.jpg",
+            "focus": [
+                40,
+                18
+            ]
+        },
+        "liss-judit": {
+            "file": "liss-judit.jpg",
+            "title": "Judit Holofernész sátrában",
+            "creator": "Johann Liss",
+            "date": "1624 körül",
+            "holder": "Szépművészeti Múzeum, Budapest",
+            "alt": "Festmény: fehér ruhás, turbános Judit visszanéz a vállán át, előtte a legyőzött Holofernész.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Judith_in_the_Tent_of_Holofernes_by_Johann_Liss_Budapest_version.jpg",
+            "focus": [
+                55,
+                18
+            ]
+        },
+        "giordano-judit": {
+            "file": "giordano-judit.jpg",
+            "title": "Judit felmutatja Holofernész fejét",
+            "creator": "Luca Giordano",
+            "date": "1703–1704 körül",
+            "holder": "Saint Louis Art Museum",
+            "alt": "Festmény: fénylő felhők alatt magas helyen álló Judit, lent menekülő katonák és lovak kavarodása.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Luca_Giordano_-_Judith_Displaying_the_Head_of_Holofernes_-_60-1965_-_Saint_Louis_Art_Museum.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "betuliai-asszonyok": {
+            "file": "betuliai-asszonyok.jpg",
+            "title": "Betúlia asszonyai ünneplik Judit győzelmét",
+            "creator": "Guido Reni követője",
+            "date": "17. század",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Fekete-fehér felvétel a festményről: négy nő énekel egy kottafüzet fölött, egyikük turbánt visel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:French_-_The_Women_of_Bethulia_Celebrating_the_Triumph_of_Judith_over_Holophernes_-_Walters_37574.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "giordano-judit-diadala": {
+            "file": "giordano-judit-diadala.jpg",
+            "title": "Judit diadala",
+            "creator": "Luca Giordano",
+            "date": "1703–1704",
+            "holder": "Certosa di San Martino, Nápoly",
+            "alt": "Mennyezetfreskó: aranyló fényű égbolt angyalokkal, körben a csata alakjai.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Luca_Giordano_-_Triumph_of_Judith_-_WGA09026.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "veronese-judit": {
+            "file": "veronese-judit.jpg",
+            "title": "Judit elhagyja Betuliát",
+            "creator": "Paolo Veronese köre",
+            "date": "16. század",
+            "holder": "Ashmolean Museum, Oxford",
+            "alt": "Festmény: kőkapun át katonák között kilépő, aranyszínű ruhás asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paolo_Veronese_(1528-1588)_(circle_of)_-_Judith_leaving_Bethulia_-_WA1926.4_-_Ashmolean_Museum.jpg",
+            "focus": [
+                32,
+                45
+            ]
+        },
+        "fiammingo-judit": {
+            "file": "fiammingo-judit.jpg",
+            "title": "Juditot Holofernész elé vezetik",
+            "creator": "Paolo Fiammingo",
+            "date": "1585 körül",
+            "holder": "Castello Sforzesco, Milánó",
+            "alt": "Festmény: sátortáborban az asszony térdre borul a páncélos hadvezér előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paolo_Fiammingo_-_Judith_brought_before_Holofernes.jpg",
+            "focus": [
+                65,
+                45
+            ]
+        },
+        "layard-szarnyas-bika": {
+            "file": "layard-szarnyas-bika.jpg",
+            "title": "Szárnyas bika elszállítása Ninivéből",
+            "creator": "Austen Henry Layard",
+            "date": "1852",
+            "holder": null,
+            "alt": "Litográfia: munkások kötelekkel engedik le a hatalmas asszír szobrot az ásatáson.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Layard_Nineveh.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "holofernesz-megbizasa": {
+            "file": "holofernesz-megbizasa.jpg",
+            "title": "Nebukadnezár megbízza Holofernészt",
+            "creator": "Jan Snellinck rajza után",
+            "date": "1547–1591",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézmetszet: a trónon ülő király parancsot ad a sisakos hadvezérnek, körülöttük katonák.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holofernes_bij_Nebukadnessar,_RP-P-1991-117.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "delacroix-lovasok": {
+            "file": "delacroix-lovasok.jpg",
+            "title": "Mór lovasok összecsapása",
+            "creator": "Eugène Delacroix",
+            "date": "1843–1844",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: két lovas ágaskodó lova egymásnak ütközik, mögöttük csata.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Collision_of_Moorish_Horsemen_-_Walters_376.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "heemskerck-achior": {
+            "file": "heemskerck-achior.jpg",
+            "title": "Achior Holofernész előtt",
+            "creator": "Philips Galle, Maarten van Heemskerck után",
+            "date": "1564",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézmetszet: a trónon ülő hadvezér előtt katonák megkötözik Achiort.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Achior_voor_Holofernes_Geschiedenis_van_Judit_en_Holofernes_(serietitel),_RP-P-1904-3289.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "achior-a-fanal": {
+            "file": "achior-a-fanal.jpg",
+            "title": "Áchiort fához kötözik",
+            "creator": "",
+            "date": "1547–1559 körül",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: fához kötözött szakállas férfi, mögötte sisakos katonák és a hegyi város.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Achior_vastgebonden_aan_een_boom_Judit_en_Holofernes_(serietitel),_RP-P-OB-7309.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "betulia-tabor": {
+            "file": "betulia-tabor.jpg",
+            "title": "Tájkép Judittal és Holofernésszel",
+            "creator": "",
+            "date": "1540",
+            "holder": null,
+            "alt": "Festmény: sátortábor egy fallal kerített város alatt, éjszakai ég holddal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:A_Landscape_with_Judith_and_Holofernes.PNG",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "judit-vening": {
+            "file": "judit-vening.jpg",
+            "title": "Judit Betúlia vezetőihez beszél",
+            "creator": "",
+            "date": "1645–1646",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Metszet: oszlopok között fátyolos asszony beszél a süveges, szakállas vénekhez.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Judit_vermaant_de_bestuurders_van_Betulia,_RP-P-2015-17-125-2.jpg",
+            "focus": [
+                60,
+                40
+            ]
+        },
+        "gionima-judit": {
+            "file": "gionima-judit.jpg",
+            "title": "Judit Holofernész előtt",
+            "creator": "Antonio Gionima",
+            "date": "1720-as évek",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Festmény: páncélos, tollas sisakú vezér ül szemben a lila köpenyes Judittal, köztük a szolgáló.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Gionima_-_Judith_Presenting_Herself_to_Holofernes_-_62.45_-_Minneapolis_Institute_of_Arts.jpg",
+            "focus": [
+                60,
+                22
+            ]
+        }
+    }
+}

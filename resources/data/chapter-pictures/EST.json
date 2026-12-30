@@ -1,0 +1,156 @@
+{
+    "chapters": {
+        "1": "dore-vasti",
+        "2": "millais-eszter",
+        "3": "de-gelder-ahasverus",
+        "4": "bol-eszter",
+        "5": "gentileschi-eszter",
+        "6": "de-troy-mardokeus",
+        "7": "rembrandt-eszter",
+        "8": "gelder-mardokeus",
+        "9": "oppenheim-purim",
+        "10": "lippi-mardokeus"
+    },
+    "pictures": {
+        "millais-eszter": {
+            "file": "millais-eszter.jpg",
+            "title": "Eszter",
+            "creator": "John Everett Millais",
+            "date": "1865",
+            "holder": "",
+            "alt": "Festmény: hosszú vörös hajú nő sárga palástban, koronáját igazítva áll egy kék függöny előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Esthermillais.jpg",
+            "focus": [
+                50,
+                15
+            ]
+        },
+        "de-gelder-ahasverus": {
+            "file": "de-gelder-ahasverus.jpg",
+            "title": "Achasvéros király",
+            "creator": "Arent de Gelder",
+            "date": "1680 körül",
+            "holder": "National Gallery of Victoria, Melbourne",
+            "alt": "Festmény: tollas turbánú, ékszeres király az asztalnál tőrt markol, előtte ezüst serleg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arent_de_Gelder_-_King_Ahasuerus_condemning_Haman_Fd104762.jpg",
+            "focus": [
+                48,
+                30
+            ]
+        },
+        "bol-eszter": {
+            "file": "bol-eszter.jpg",
+            "title": "Eszter és Mardokeus",
+            "creator": "Ferdinand Bol",
+            "date": "1654",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: világos ruhás Eszter a szívére teszi a kezét, mellette az asztalnál az idős Mardokeus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%27Esther_and_Mordecai%27_by_Ferdinand_Bol,_1654,_The_Hermitage.JPG",
+            "focus": [
+                62,
+                28
+            ]
+        },
+        "gentileschi-eszter": {
+            "file": "gentileschi-eszter.jpg",
+            "title": "Eszter Achasvéros előtt",
+            "creator": "Artemisia Gentileschi",
+            "date": "1628–1635 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: sárga ruhás Eszter elájul, szolgálói tartják, a király felugrani készül a trónjáról.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gentileschi,_Artemisia_-_Esther_before_Ahasuerus_-_c._1628%E2%80%931635.jpg",
+            "focus": [
+                35,
+                35
+            ]
+        },
+        "de-troy-mardokeus": {
+            "file": "de-troy-mardokeus.jpg",
+            "title": "Mardokeus diadalmenete",
+            "creator": "Jean-François de Troy",
+            "date": "1736 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: fehér lovon ülő Mardokeust vezetik a városon át, a nép hódol előtte.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Mordecai_MET_DP-14284-001FXD.jpg",
+            "focus": [
+                58,
+                45
+            ]
+        },
+        "rembrandt-eszter": {
+            "file": "rembrandt-eszter.jpg",
+            "title": "Achasvéros, Hámán és Eszter",
+            "creator": "Rembrandt",
+            "date": "1660",
+            "holder": "Puskin Múzeum, Moszkva",
+            "alt": "Festmény: sötétben fénylő asztalnál a koronás király, aranyruhás Eszter és az árnyékban ülő Hámán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Ahasuerus,_Haman_and_Esther_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "oppenheim-purim": {
+            "file": "oppenheim-purim.jpg",
+            "title": "Púrim, Eszter ünnepe",
+            "creator": "Moritz Daniel Oppenheim",
+            "date": "1873",
+            "holder": "The Jewish Museum, New York",
+            "alt": "Szürke árnyalatú festmény: szobában zenélő és jelmezes gyermekek vidám társasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Purim_(Feast_of_Esther)_(Das_Purim-Fest)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "dore-vasti": {
+            "file": "dore-vasti.jpg",
+            "title": "Vásti királyné nem engedelmeskedik Ahasvérosnak",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: trónterem bejáratában büszkén elforduló, fehér ruhás királyné.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:114.Queen_Vashti_Refuses_to_Obey_Ahasuerus%27_Command.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "lippi-mardokeus": {
+            "file": "lippi-mardokeus.jpg",
+            "title": "Mardokeus diadala",
+            "creator": "Filippino Lippi",
+            "date": "1475 körül",
+            "holder": "National Gallery of Canada, Ottawa",
+            "alt": "Festmény: vörös ruhás, lovon ülő férfi, a lovat zöld köpenyes ember vezeti.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Botticelli_-_The_Triumph_of_Mordecai,_from_The_Book_of_Esther,_c._1475,_6086.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "gelder-mardokeus": {
+            "file": "gelder-mardokeus.jpg",
+            "title": "Eszter és Mardokeus levelet ír",
+            "creator": "Arent de Gelder",
+            "date": "1685 körül",
+            "holder": "Gemäldegalerie Alte Meister, Drezda",
+            "alt": "Festmény: asztalnál ülő, gyöngyös ruhájú királyné és tollat tartó, írásra készülő férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arent_de_Gelder_-_Mordechai_schrijft_de_eerste_Poerim-brief_(Ester_8)_-_Gal.-Nr._1792_A_-_Staatliche_Kunstsammlungen_Dresden.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "chapters": {
+        "1": "cuyp-pal",
+        "2": "breton-nagyapa",
+        "3": "caravaggio-irgalmassag"
+    },
+    "pictures": {
+        "caravaggio-irgalmassag": {
+            "file": "caravaggio-irgalmassag.jpg",
+            "title": "Az irgalmasság hét cselekedete",
+            "creator": "Caravaggio",
+            "date": "1607",
+            "holder": "Pio Monte della Misericordia, Nápoly",
+            "alt": "Festmény: éjszakai utcán rászorulókon segítő emberek, fölöttük angyalok és Mária a gyermekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Seven_Works_of_Mercy-Caravaggio_(1607).jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "breton-nagyapa": {
+            "file": "breton-nagyapa.jpg",
+            "title": "A nagyapa ünnepe",
+            "creator": "Jules Breton",
+            "date": "1864",
+            "holder": null,
+            "alt": "Festmény: unokáját ölelő öregember, előtte tálat hozó gyerekek és asszonyok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jules_Breton,_1864_-_La_f%C3%AAte_du_grand-p%C3%A8re.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "cuyp-pal": {
+            "file": "cuyp-pal.jpg",
+            "title": "Pál az íróasztalánál",
+            "creator": "Jacob Gerritsz. Cuyp",
+            "date": "1627",
+            "holder": "Dordrechts Museum",
+            "alt": "Festmény: könyvekkel teli asztalnál levelet író, felpillantó, szakállas apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Gerritsz._Cuyp_-_Paulus_aan_zijn_schrijftafel_-_DM-986-646_-_Dordrechts_Museum.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        }
+    }
+}

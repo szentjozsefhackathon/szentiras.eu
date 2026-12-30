@@ -1,0 +1,516 @@
+{
+    "chapters": {
+        "1": "lanfranco-kovetek",
+        "2": "bassano-pusztaban",
+        "3": "weir-mozes",
+        "4": "ralli-rabbik",
+        "5": "nash-papirusz",
+        "6": "repin-imadkozo",
+        "7": "breton-aldas",
+        "8": "chardin-aldas",
+        "9": "reni-mozes",
+        "10": "bol-mozes-tablak",
+        "11": "laureus-rabbi",
+        "12": "carracci-hentesek",
+        "13": "luyken-balvanyaldozat",
+        "14": "courbet-ozek",
+        "15": "gottlieb-alamizsna",
+        "16": "oppenheim-savuot",
+        "17": "gottlieb-toramasolo",
+        "18": "millet-juhnyiras",
+        "19": "millet-favago",
+        "20": "hodler-favago",
+        "21": "millet-tehen",
+        "22": "bruegel-feszekrablo",
+        "23": "millet-szolo",
+        "24": "breton-kalaszszedok",
+        "25": "bonheur-nyomtatas",
+        "26": "roberts-kivonulas",
+        "27": "roberts-szikem",
+        "28": "toorenvliet-atok",
+        "29": "hoet-mozes-torvenyt-magyaraz",
+        "30": "dou-bibliaolvasas",
+        "31": "hart-toraorom",
+        "32": "church-nebo",
+        "33": "aleppoi-kodex",
+        "34": "signorelli-mozes"
+    },
+    "pictures": {
+        "church-nebo": {
+            "file": "church-nebo.jpg",
+            "title": "Mózes megpillantja az ígéret földjét",
+            "creator": "Frederic Edwin Church",
+            "date": "1846",
+            "holder": "magángyűjtemény",
+            "alt": "Ovális festmény: sziklacsúcson Mózes apró alakja, előtte a lenyugvó nap fényében végtelen táj.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moses_Viewing_the_Promised_Land_Frederic_Edwin_Church.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "signorelli-mozes": {
+            "file": "signorelli-mozes.jpg",
+            "title": "Mózes végrendelete és halála",
+            "creator": "Luca Signorelli, Bartolomeo della Gatta",
+            "date": "1481–1482",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Freskó: jobbra az idős Mózes a népéhez beszél, középen a hegyen egy angyal az ígéret földjére mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Signorelli,_Luca_-_Moses%27s_Testament_and_Death_-_1481-82.jpg",
+            "focus": [
+                80,
+                50
+            ]
+        },
+        "ralli-rabbik": {
+            "file": "ralli-rabbik.jpg",
+            "title": "Hét rabbi Jeruzsálemben",
+            "creator": "Théodore Ralli",
+            "date": "1895–1907 között",
+            "holder": null,
+            "alt": "Festmény: hét szakállas férfi ül egy asztal körül az ablaknál, könyveket olvasnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Seven_Rabbis_In_Jerusalem.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "repin-imadkozo": {
+            "file": "repin-imadkozo.jpg",
+            "title": "Imádkozó zsidó",
+            "creator": "Ilja Repin",
+            "date": "1875",
+            "holder": "Tretyakov Képtár, Moszkva",
+            "alt": "Festmény: fekete kalapos, ősz szakállú férfi csíkos imakendőben, kezét a mellén tartva.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jew_on_a_Prayer_by_Repin.jpg",
+            "focus": [
+                50,
+                28
+            ]
+        },
+        "gottlieb-alamizsna": {
+            "file": "gottlieb-alamizsna.jpg",
+            "title": "Alamizsna",
+            "creator": "Maurycy Gottlieb",
+            "date": "1878",
+            "holder": null,
+            "alt": "Festmény: díszes lépcső tövében rászorulók ülnek és térdelnek, a lépcsőn díszes ruhás emberek jönnek lefelé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jalmuzna.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "oppenheim-savuot": {
+            "file": "oppenheim-savuot.jpg",
+            "title": "Sávuót (a hetek ünnepe)",
+            "creator": "Moritz Daniel Oppenheim",
+            "date": "1880",
+            "holder": "The Jewish Museum, New York",
+            "alt": "Festmény: virágfüzérekkel díszített zsinagóga lépcsőjén tóratekercset visznek a gyülekezet elé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Shavuot_(Pentecost)_(Das_Wochen-_oder_Pfingst-Fest)_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "gottlieb-toramasolo": {
+            "file": "gottlieb-toramasolo.jpg",
+            "title": "Tóramásoló",
+            "creator": "Maurycy Gottlieb",
+            "date": "1876",
+            "holder": "Nemzeti Múzeum, Wrocław",
+            "alt": "Festmény: gyertyafénynél kalapos férfi hajol az asztal fölé, és pergamenre ír.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Torah_Scribe.jpg",
+            "focus": [
+                62,
+                38
+            ]
+        },
+        "breton-kalaszszedok": {
+            "file": "breton-kalaszszedok.jpg",
+            "title": "A kalászszedők hazahívása",
+            "creator": "Jules Breton",
+            "date": "1859",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: alkonyi mezőn kévéket cipelő mezítlábas asszonyok és gyermekek indulnak haza.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jules_Breton_-_Calling_in_the_Gleaners_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "bonheur-nyomtatas": {
+            "file": "bonheur-nyomtatas.jpg",
+            "title": "A búza nyomtatása Camargue-ban",
+            "creator": "Rosa Bonheur",
+            "date": "1864–1899",
+            "holder": "Musée des Beaux-Arts, Bordeaux",
+            "alt": "Festmény: vágtató fekete és fehér lovak tapossák ki a búzát, középen a hajtó ostorral.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:La_Foulaison_du_bl%C3%A9_en_Camargue_-_Rosa_Bonheur.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "hart-toraorom": {
+            "file": "hart-toraorom.jpg",
+            "title": "A tóra örömünnepe a livornói zsinagógában",
+            "creator": "Solomon Alexander Hart",
+            "date": "1850",
+            "holder": "The Jewish Museum, New York",
+            "alt": "Festmény: boltíves, fényes zsinagógában díszes ruhás férfiak tóratekercseket hordoznak körbe.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Solomon_Alexander_Hart_-_The_Feast_of_the_Rejoicing_of_the_Law_at_the_Synagogue_in_Leghorn,_Italy_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "laureus-rabbi": {
+            "file": "laureus-rabbi.jpg",
+            "title": "Zsidó rabbi a Bibliát olvassa családjának",
+            "creator": "Alexander Lauréus",
+            "date": "1816",
+            "holder": "Ateneum, Finn Nemzeti Galéria, Helsinki",
+            "alt": "Festmény: gyertyafényes szobában könyvből olvasó ősz férfi, körülötte család hallgatja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Alexander_Laur%C3%A9us_-_Jewish_Rabbi_Reading_the_Bible_to_His_Family_-_A_I_9_-_Finnish_National_Gallery.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "chardin-aldas": {
+            "file": "chardin-aldas.jpg",
+            "title": "Asztali áldás",
+            "creator": "Jean-Baptiste-Siméon Chardin",
+            "date": "1740 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: terített asztalnál anya, két kislánya összetett kézzel mondja az étkezés előtti imát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Le_B%C3%A9n%C3%A9dicit%C3%A9_de_Jean_Sim%C3%A9on_Chardin.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "toorenvliet-atok": {
+            "file": "toorenvliet-atok.jpg",
+            "title": "Az átok felolvasása a zsinagógában",
+            "creator": "Jacob Toorenvliet",
+            "date": "1670-es évek",
+            "holder": "Nasjonalmuseet, Oslo",
+            "alt": "Festmény: könyvek fölé hajoló, aggodalmas arcú, kalapos férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Toorenvliet_-_Malediction_Being_Read_in_the_Synagogue_-_NG.M.00095_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "reni-mozes": {
+            "file": "reni-mozes.jpg",
+            "title": "Mózes összetöri a törvény tábláit",
+            "creator": "Guido Reni",
+            "date": "1624–1625",
+            "holder": "Galleria Borghese, Róma",
+            "alt": "Festmény: vörös köpenyes, szakállas férfi magasba emeli a kőtáblát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moses_Breaking_the_Tablets_of_the_Law,_by_Guido_Reni.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "weir-mozes": {
+            "file": "weir-mozes.jpg",
+            "title": "Mózes szemléli az ígéret földjét",
+            "creator": "Robert Walter Weir",
+            "date": "1860–1865 körül",
+            "holder": "Smithsonian American Art Museum, Washington",
+            "alt": "Festmény: sziklacsúcson térdelő férfi, fölötte szárnyas angyal mutat a messzeségbe.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Walter_Weir_-_(Moses_Viewing_the_Promised_Land)_-_1972.150_-_Smithsonian_American_Art_Museum.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "lanfranco-kovetek": {
+            "file": "lanfranco-kovetek.jpg",
+            "title": "Mózes és a Kánaánból visszatérő kémek",
+            "creator": "Giovanni Lanfranco",
+            "date": "1621–1624",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: óriási szőlőfürtöt cipelő férfiak Mózes előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Lanfranco_-_Moses_and_the_Messengers_from_Canaan_-_69.PA.4_-_J._Paul_Getty_Museum.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "bol-mozes-tablak": {
+            "file": "bol-mozes-tablak.jpg",
+            "title": "Mózes lejön a Sínai-hegyről a Tízparancsolattal",
+            "creator": "Ferdinand Bol",
+            "date": "1662",
+            "holder": "Királyi Palota, Amszterdam",
+            "alt": "Festmény: fent a felhők között Mózes a kőtáblákkal, lent a nép térdre hull.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ferdinand_Bol_-_Moses_descends_from_Mount_Siniai_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+            "focus": [
+                70,
+                10
+            ]
+        },
+        "dou-bibliaolvasas": {
+            "file": "dou-bibliaolvasas.jpg",
+            "title": "Bibliaolvasás",
+            "creator": "Gerrit Dou",
+            "date": "1645 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: ablak mellett idős asszony könyvből olvas fel férjének, mellettük rokka.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_Dou_-_Reading_the_Bible_-_WGA06644.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "roberts-kivonulas": {
+            "file": "roberts-kivonulas.jpg",
+            "title": "Az izraeliták kivonulása Egyiptomból",
+            "creator": "David Roberts",
+            "date": "1829–1830",
+            "holder": "Birmingham Museum and Art Gallery",
+            "alt": "Festmény: óriási egyiptomi oszlopcsarnokok közt kivonuló nép beláthatatlan sokasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_001.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "bassano-pusztaban": {
+            "file": "bassano-pusztaban.jpg",
+            "title": "Az izraeliták a pusztában",
+            "creator": "Jacopo Bassano",
+            "date": "16. század",
+            "holder": "",
+            "alt": "Festmény: erdős tájban letáborozó nép juhokkal, lovakkal és edényekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Israelites_in_the_Wilderness.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "carracci-hentesek": {
+            "file": "carracci-hentesek.jpg",
+            "title": "A hentesbolt",
+            "creator": "Annibale Carracci",
+            "date": "1580-as évek eleje",
+            "holder": "Kimbell Art Museum, Fort Worth",
+            "alt": "Festmény: két hentes felfüggesztett húsok közt dolgozik a pultnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_The_Butcher%27s_Shop_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "aleppoi-kodex": {
+            "file": "aleppoi-kodex.jpg",
+            "title": "Az aleppói kódex egy lapja (Második törvénykönyv)",
+            "creator": "Slomó ben Bujáa",
+            "date": "10. század",
+            "holder": null,
+            "alt": "Kézirat: három hasábba írt héber bibliaszöveg pergamenlapon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aleppo_Codex_(Deut).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "nash-papirusz": {
+            "file": "nash-papirusz.jpg",
+            "title": "A Nash-papirusz a tízparancsolattal",
+            "creator": "Ismeretlen másoló",
+            "date": "Kr. e. 2–1. század",
+            "holder": "Cambridge University Library",
+            "alt": "Kézirat: töredezett szélű papiruszlap, sűrű héber írással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2nd_century_Hebrew_decalogue.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "breton-aldas": {
+            "file": "breton-aldas.jpg",
+            "title": "A búza megáldása Artois-ban",
+            "creator": "Jules Breton",
+            "date": "1857",
+            "holder": "Musée des Beaux-Arts, Arras",
+            "alt": "Festmény: körmenet halad az érett búzatábla mentén, szélén térdelő falusiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jules_Breton_-_La_B%C3%A9n%C3%A9diction_des_bl%C3%A9s_en_Artois.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "bruegel-feszekrablo": {
+            "file": "bruegel-feszekrablo.jpg",
+            "title": "A paraszt és a fészekrabló",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1568",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: fára mászó fiú kapaszkodik egy madárfészek mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Peasant_and_the_Birdnester_-_WGA3520.jpg",
+            "focus": [
+                60,
+                25
+            ]
+        },
+        "millet-favago": {
+            "file": "millet-favago.jpg",
+            "title": "Favágó",
+            "creator": "Jean-François Millet",
+            "date": "1850 körül",
+            "holder": null,
+            "alt": "Festmény: homlokát törlő, fáradt férfi az erdőben, lába előtt izzó hasábok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_B%C3%BBcheron_(1850).jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "millet-juhnyiras": {
+            "file": "millet-juhnyiras.jpg",
+            "title": "Juhnyírás a csűrben",
+            "creator": "Jean-François Millet",
+            "date": "1852",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: földre hajló férfiak juhokat nyírnak, az ajtóban egy asszony ül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Three_Men_Shearing_Sheep_in_a_Barn_-_2000.1221_-_Museum_of_Fine_Arts.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "millet-szolo": {
+            "file": "millet-szolo.jpg",
+            "title": "A szőlőben",
+            "creator": "Jean-François Millet",
+            "date": "1852–1853",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: kalapos férfi karóhoz kötözi a szőlőt a zöld tőkék között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_In_the_Vineyard_-_17.1487_-_Museum_of_Fine_Arts.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "millet-tehen": {
+            "file": "millet-tehen.jpg",
+            "title": "Tehenét itató parasztasszony, este",
+            "creator": "Jean-François Millet",
+            "date": "19. század közepe",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: patakból ivó tehén, kötelét egy asszony tartja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Peasant_Watering_her_Cow,_Evening_-_17.1531_-_Museum_of_Fine_Arts.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "hoet-mozes-torvenyt-magyaraz": {
+            "file": "hoet-mozes-torvenyt-magyaraz.jpg",
+            "title": "Mózes a törvényt magyarázza a népnek",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: Mózes az összegyűlt néphez beszél, mögötte a szent sátor, amely fölött füstoszlop áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753192).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "courbet-ozek": {
+            "file": "courbet-ozek.jpg",
+            "title": "Őzek a Plaisir-Fontaine-patak menedékében",
+            "creator": "Gustave Courbet",
+            "date": "1866",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: sűrű, árnyas erdőben, sziklák közt folyó pataknál álló és pihenő őzek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Courbet_-_Remise_de_chevreuils_au_ruisseau_de_Plaisir-Fontaine,_RF_583.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "hodler-favago": {
+            "file": "hodler-favago.jpg",
+            "title": "A favágó",
+            "creator": "Ferdinand Hodler",
+            "date": "1910",
+            "holder": null,
+            "alt": "Festmény: terpeszben álló férfi feje fölé emelt fejszével sújtani készül a fára.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ferdinand_Hodler_-_Der_Holzf%C3%A4ller,_1910.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "roberts-szikem": {
+            "file": "roberts-szikem.jpg",
+            "title": "Nablusz bejárata",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: úton haladó lovasok a két hegy közt fekvő fehér város felé.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Entrance_to_Nablus_-_1927.133_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "luyken-balvanyaldozat": {
+            "file": "luyken-balvanyaldozat.jpg",
+            "title": "Áldozat bálványszobrok előtt",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: füstölő oltár egy szobor előtt, mellette leboruló emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Isra%C3%ABlieten_brengen_offers_aan_de_afgodsbeelden,_RP-P-OB-45.907.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

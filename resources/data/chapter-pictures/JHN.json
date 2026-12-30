@@ -1,0 +1,307 @@
+{
+    "chapters": {
+        "1": "zurbaran-isten-baranya",
+        "2": "veronese-kana",
+        "3": "tanner-nikodemus",
+        "4": "carracci-szamariai",
+        "5": "bateman-bethesda",
+        "6": "murillo-kenyerek",
+        "7": "tissot-nikodemus",
+        "8": "jarnefelt-hazassagtoro",
+        "9": "el-greco-vak",
+        "10": "tanner-jo-pasztor",
+        "11": "tanner-lazar",
+        "12": "lorenzetti-bevonulas",
+        "13": "tintoretto-labmosas",
+        "14": "dagnan-bouveret-vacsora",
+        "15": "igazi-szoloto",
+        "16": "restout-punkosd",
+        "17": "el-greco-megvalto",
+        "18": "munkacsy-pilatus",
+        "19": "ciseri-ecce-homo",
+        "20": "caravaggio-tamas",
+        "21": "raffaello-megbizas"
+    },
+    "pictures": {
+        "zurbaran-isten-baranya": {
+            "file": "zurbaran-isten-baranya.jpg",
+            "title": "Isten Báránya (Agnus Dei)",
+            "creator": "Francisco de Zurbarán",
+            "date": "1635–1640 körül",
+            "holder": "San Diego Museum of Art",
+            "alt": "Festmény: megkötött lábú, fehér gyapjas bárány fekszik egy szürke asztalon, sötét háttér előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Agnus_Dei_(The_Lamb_of_God),_by_Francisco_de_Zurbaran,_c._1635-1640_-_San_Diego_Museum_of_Art_-_DSC06627.JPG",
+            "focus": [
+                18,
+                50
+            ]
+        },
+        "veronese-kana": {
+            "file": "veronese-kana.jpg",
+            "title": "A kánai menyegző",
+            "creator": "Paolo Veronese",
+            "date": "1562–1563",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: oszlopos palotaudvaron népes lakoma, az asztal közepén Jézus ül, alul zenészek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_;_MR_384.jpg",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "carracci-szamariai": {
+            "file": "carracci-szamariai.jpg",
+            "title": "A szamariai asszony a kútnál",
+            "creator": "Annibale Carracci",
+            "date": "1595 körül",
+            "holder": "Pinacoteca di Brera, Milánó",
+            "alt": "Festmény: a kút mellett ülő Jézus egy vödörre támaszkodó, sárga köpenyes asszonnyal beszél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_The_Samaritan_Woman_at_the_Well_-_WGA4446.jpg",
+            "focus": [
+                75,
+                35
+            ]
+        },
+        "bateman-bethesda": {
+            "file": "bateman-bethesda.jpg",
+            "title": "A Beteszda-tó",
+            "creator": "Robert Bateman",
+            "date": "1877",
+            "holder": "Yale Center for British Art, New Haven",
+            "alt": "Festmény: fallal körülvett medence, lépcsőjén szárnyas angyal jön a vízhez, túlnan betegek várakoznak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Bateman_-_The_Pool_of_Bethesda_-_Google_Art_Project.jpg",
+            "focus": [
+                80,
+                40
+            ]
+        },
+        "murillo-kenyerek": {
+            "file": "murillo-kenyerek.jpg",
+            "title": "A kenyerek és halak csodája",
+            "creator": "Bartolomé Esteban Murillo",
+            "date": "1667–1682 között",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Festmény: a bal szélen Jézus ölében kenyerek, egy fiú kosarat és halat hoz, a völgyben óriási tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Murillo_-_The_Miracle_of_the_Loaves_and_the_Fishes_-_NG_2796_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                28,
+                50
+            ]
+        },
+        "tissot-nikodemus": {
+            "file": "tissot-nikodemus.jpg",
+            "title": "Nikodémus (Nicodème)",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: csíkos köpenybe burkolózó, szakállas férfi arcképe rácsos ablak előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Nicodemus_(Nicod%C3%A8me)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                55,
+                25
+            ]
+        },
+        "jarnefelt-hazassagtoro": {
+            "file": "jarnefelt-hazassagtoro.jpg",
+            "title": "Jézus és a házasságtörő asszony",
+            "creator": "Eero Järnefelt",
+            "date": "1908",
+            "holder": "A lietói templom, Finnország",
+            "alt": "Festmény: fal előtt fehér ruhás Jézus lehajtott fejjel áll a földre borult asszony mellett, balra vádlók és gyerekek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:J%C3%A4rnefelt,_Jeesus_ja_aviorikoksesta_tavattu_nainen.jpg",
+            "focus": [
+                70,
+                40
+            ]
+        },
+        "el-greco-vak": {
+            "file": "el-greco-vak.jpg",
+            "title": "Krisztus meggyógyítja a vakot",
+            "creator": "El Greco",
+            "date": "1570 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: kék köpenyes Jézus egy térdelő vak férfi szemét érinti, körülöttük vitatkozó férfiak egy téren.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Healing_the_Blind_MET_DT407.jpg",
+            "focus": [
+                28,
+                35
+            ]
+        },
+        "tanner-jo-pasztor": {
+            "file": "tanner-jo-pasztor.jpg",
+            "title": "A jó pásztor",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1902–1903",
+            "holder": "Zimmerli Art Museum, New Brunswick",
+            "alt": "Festmény: kékes holdfényben nagy fák állnak a dombon, alattuk egy pásztor magányos alakja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Good_Shepherd_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tanner-lazar": {
+            "file": "tanner-lazar.jpg",
+            "title": "Lázár feltámasztása",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1896",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: sziklasírban Jézus áll a földön fekvő, lepelbe csavart Lázár mellett, körben döbbent emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Resurrection_of_Lazarus_by_Henry_Ossawa_Tanner.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "lorenzetti-bevonulas": {
+            "file": "lorenzetti-bevonulas.jpg",
+            "title": "Krisztus bevonulása Jeruzsálembe",
+            "creator": "Pietro Lorenzetti",
+            "date": "1320 körül",
+            "holder": "Szent Ferenc-bazilika, Assisi",
+            "alt": "Freskó: Jézus szamáron érkezik a díszes városkapuhoz, mögötte az apostolok, előtte gyermekek ruhákat terítenek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Entry_of_Christ_into_Jerusalem_-_WGA13502.jpg",
+            "focus": [
+                42,
+                75
+            ]
+        },
+        "tintoretto-labmosas": {
+            "file": "tintoretto-labmosas.jpg",
+            "title": "A lábmosás",
+            "creator": "Jacopo Tintoretto",
+            "date": "1548–1549",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: tágas teremben hosszú asztal, jobbra Jézus térdelve Péter lábát mossa.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Lavatorio_(Tintoretto).jpg",
+            "focus": [
+                83,
+                60
+            ]
+        },
+        "dagnan-bouveret-vacsora": {
+            "file": "dagnan-bouveret-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Pascal Dagnan-Bouveret",
+            "date": "1896",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: hosszú, fehér terítős asztalnál fényben álló Jézus felemeli a poharat, két oldalán a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bouveret_Last_Supper.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "igazi-szoloto": {
+            "file": "igazi-szoloto.jpg",
+            "title": "Krisztus, az igazi szőlőtő, ikon",
+            "creator": "Ismeretlen ikonfestő",
+            "date": "16. század",
+            "holder": "Bizánci és Keresztény Múzeum, Athén",
+            "alt": "Ikon: aranyszínű háttéren szőlőtő, közepén Jézus nyitott könyvvel, az ágakon a tizenkét apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_the_True_Vine_icon_(Athens,_16th_century).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "restout-punkosd": {
+            "file": "restout-punkosd.jpg",
+            "title": "Pünkösd",
+            "creator": "Jean Restout",
+            "date": "1732",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: oszlopos csarnok emelvényén Mária és az apostolok, fölöttük fénylő felhők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Restout_-_La_Pentec%C3%B4te_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "el-greco-megvalto": {
+            "file": "el-greco-megvalto.jpg",
+            "title": "Krisztus, a Megváltó",
+            "creator": "El Greco",
+            "date": "1610–1614",
+            "holder": "Museo del Greco, Toledo",
+            "alt": "Festmény: vörös ruhás, kék köpenyes Jézus szemből, jobb kezét áldásra emeli, a bal a földgömbön.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_Christ_as_Saviour_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                18
+            ]
+        },
+        "munkacsy-pilatus": {
+            "file": "munkacsy-pilatus.jpg",
+            "title": "Krisztus Pilátus előtt",
+            "creator": "Munkácsy Mihály",
+            "date": "1881",
+            "holder": "Déri Múzeum, Debrecen",
+            "alt": "Festmény: fehér ruhás Jézus megkötött kézzel áll a magas székben ülő Pilátus előtt, körülöttük kiáltozó tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Munkacsy_-_Christ_in_front_of_Pilate.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "ciseri-ecce-homo": {
+            "file": "ciseri-ecce-homo.jpg",
+            "title": "Ecce homo",
+            "creator": "Antonio Ciseri",
+            "date": "19. század második fele",
+            "holder": "Palazzo Pitti, Firenze",
+            "alt": "Festmény: erkélyen Pilátus háttal állva a megkötözött, félmeztelen Jézusra mutat, lent a téren tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Ciseri_-_Ecce_Homo.jpg",
+            "focus": [
+                42,
+                55
+            ]
+        },
+        "caravaggio-tamas": {
+            "file": "caravaggio-tamas.jpg",
+            "title": "Szent Tamás hitetlensége",
+            "creator": "Caravaggio",
+            "date": "1601–1602",
+            "holder": "Bildergalerie, Potsdam",
+            "alt": "Festmény: Jézus Tamás ujját az oldalán lévő sebhez vezeti, két másik tanítvány figyeli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Incredulity_of_Saint_Thomas-Caravaggio_(1601-2).jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "raffaello-megbizas": {
+            "file": "raffaello-megbizas.jpg",
+            "title": "Krisztus megbízza Pétert",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: a feltámadt Jézus a juhnyájra mutat, a kulcsot tartó Péter előtte térdel, mögötte az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:V%26A_-_Raphael,_Christ%27s_Charge_to_Peter_(1515).jpg",
+            "focus": [
+                18,
+                45
+            ]
+        }
+    }
+}

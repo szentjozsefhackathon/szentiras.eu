@@ -1,5 +1,7 @@
 {% set externalIcon %}<i class="bi bi-box-arrow-up-right"></i>{% endset %}
 
+{% set menuPath = app.request.pathInfo %}
+
 <nav class="navbar navbar-light navbar-expand-md" role="navigation">
     <div class="container-fluid">
     <a class="navbar-brand" href="/">Szentírás.eu</a>
@@ -10,11 +12,11 @@
         <div class="collapse navbar-collapse" id="navbar">
             <ul class="navbar-nav mr-auto">
                 <li class="nav-item dropdown">
-                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Fordítások</a>
+                    <a href="#" class="nav-link dropdown-toggle{{ (translation is defined and translation) ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-book sidebar-only" aria-hidden="true"></i> Fordítások</a>
                     <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <!--a class="dropdown-item" href="/KNB">Káldi-Neovulgáta (KNB)</a-->
+                        <a class="dropdown-item" href="/KNB">Káldi-Neovulgáta (KNB)</a>
                         <a class="dropdown-item" href="/SZIT">Szent István Társulati Biblia (SZIT)</a>
-                        <a class="dropdown-item" href="/BD">Békés-Dalos Újszövetségi Szentírás (BD)</a></a>
+                        <a class="dropdown-item" href="/BD">Békés-Dalos Újszövetségi Szentírás (BD)</a>
                         <a class="dropdown-item" href="/STL">Simon Tamás László Újszövetség-fordítása (STL)</a>
                         <div class="dropdown-divider"></div>
                         <a class="dropdown-item" href="/RUF">Magyar Bibliatársulat Újfordítású Bibliája 2014 (RUF)</a>
@@ -27,9 +29,9 @@
                         <div class="dropdown-divider"></div>
                         <a class="dropdown-item" href="/forditasok">Ismertetés a fordításokról/licenszek</a>
                       </div>
-                <li class="nav-item"><a class="nav-link" href="/tervek">Tervek</a></li>
+                <li class="nav-item"><a class="nav-link{{ menuPath starts with '/tervek' ? ' active' : '' }}" href="/tervek"><i class="bi bi-calendar-week sidebar-only" aria-hidden="true"></i> Tervek</a></li>
                 <li class="nav-item dropdown">
-                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Eszközök</a>
+                    <a href="#" class="nav-link dropdown-toggle{{ (menuPath starts with '/tools' or menuPath starts with '/quiz') ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-puzzle sidebar-only" aria-hidden="true"></i> Eszközök</a>
                     <div class="dropdown-menu">
                         <a class="dropdown-item" href="/tools/memorygame">
                             <i class="bi bi-puzzle"></i> Memóriajáték készítő
@@ -55,7 +57,7 @@
                     </div>
                 </li>
                 <li class="nav-item dropdown">
-                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Honlapok</a>
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-globe sidebar-only" aria-hidden="true"></i> Honlapok</a>
                     <div class="dropdown-menu">
                         <a class="dropdown-item" href="https://szentjozsefhackathon.github.io/napi-lelki-batyu/naptar.html" target="_new">Katolikus igenaptár {{ externalIcon }}</a>
                         <a class="dropdown-item" href="https://zsolozsma.katolikus.hu" target="_new">Zsolozsma {{ externalIcon }}</a>
@@ -64,13 +66,16 @@
                     </div>
                 </li>
                 <li class="nav-item dropdown">
-                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Információk</a>
+                    <a href="#" class="nav-link dropdown-toggle{{ (menuPath starts with '/informaciok') ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-info-circle sidebar-only" aria-hidden="true"></i> Információk</a>
                     <div class="dropdown-menu">
                         <a class="dropdown-item" href="/informaciok">
                             <i class="bi bi-info-square"></i> Áttekintés
                         </a>
                         <a class="dropdown-item" href="{{ route('guides.index') }}">
                             <i class="bi bi-journal-text"></i> Útmutatók/Cikkek
+                        </a>
+                        <a class="dropdown-item" href="{{ config_get('settings.youtubeUrl') }}">
+                            <i class="bi bi-youtube"></i> YouTube-csatorna {{ externalIcon }}
                         </a>
                         <a class="dropdown-item" href="{{ route('famousPassages.index') }}">
                             <i class="bi bi-bookmark-star"></i> Nevezetes szentírási szakaszok
@@ -82,7 +87,7 @@
                 </li>
                 {% if isEditor() %}
                 <li class="nav-item dropdown">
-                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Szerkesztés</a>
+                    <a href="#" class="nav-link dropdown-toggle{{ (menuPath starts with '/editor') ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-pencil-square sidebar-only" aria-hidden="true"></i> Szerkesztés</a>
                     <div class="dropdown-menu">
                         <a class="dropdown-item" href="{{ route('editor.commentaries.index') }}">
                             <i class="bi bi-chat-left-text"></i> Kommentárok
@@ -119,6 +124,7 @@
                 <li class="nav-item my-auto">
                     <a class="nav-link" href="/contact" title="Kapcsolatfelvétel" aria-label="Kapcsolatfelvétel">
                         <i class="bi bi-envelope" aria-hidden="true"></i>
+                        <span class="sidebar-only">Kapcsolat</span>
                     </a>
                 </li>
                 <li class="nav-item">
@@ -126,6 +132,7 @@
                     {% set currentPath = app.request.pathInfo %}
                     <a class="nav-link" href="/login{% if currentPath != '/login' %}?r={{ currentPath|url_encode }}{% endif %}" title="Belépés" aria-label="Belépés">
                         <i class="bi bi-person bi-large" aria-hidden="true"></i>
+                        <span class="sidebar-only">Belépés</span>
                     </a>
                     {% else %}
                         {% set profileLabel %}{% if isEditor() %}Szerkesztő{% else %}Felhasználó{% endif %}{% endset %}
@@ -133,8 +140,10 @@
                             {% if isEditor() %}
                                 <i class="bi bi-person-gear bi-large" style="color: #28a745;" aria-hidden="true"></i>
                                 <span class="badge bg-success ms-1" style="font-size: 0.6em;">Szerk.</span>
+                        <span class="sidebar-only">Profil</span>
                             {% else %}
                                 <i class="bi bi-person-check bi-large" aria-hidden="true"></i>
+                        <span class="sidebar-only">Profil</span>
                             {% endif %}
                         </a>
                     {% endif %}
@@ -155,6 +164,7 @@
                 <li class="nav-item my-auto">
                     <button class="btn btn-link nav-link theme-toggle" type="button" title="Sötét/világos mód váltása" aria-label="Sötét/világos mód váltása">
                         <i class="bi bi-sun theme-icon" aria-hidden="true"></i>
+                        <span class="sidebar-only">Megjelenés</span>
                     </button>
                 </li>
              </ul>

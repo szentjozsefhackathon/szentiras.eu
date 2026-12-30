@@ -105,7 +105,7 @@
                     <h5 class="card-title"><i class="bi bi-columns-gap"></i> Párhuzamos olvasás</h5>
                     <p class="card-text">
                         A görög szöveget bármelyik magyar fordítással <strong>párhuzamosan, egymás mellett</strong>
-                        olvashatja. A fejezet fölötti választóval bármikor kiválaszthatja a fordítást.
+                        olvashatod. A fejezet fölötti választóval bármikor kiválaszthatod a fordítást.
                     </p>
                 </div>
             </div>
@@ -135,16 +135,7 @@
     {% endif %}
 
     {% if not showLanding %}
-    <div class="card mb-2">
-    <div class="card-body text-center">
-        {{
-            books
-                |map(b => (b == book) ? "<b>#{b.abbrev}</b>" :  "<a href=\"/GNT/#{b.abbrev}\" class=\"minilink\">#{b.abbrev}</a>")
-                |join(" ◦ ")|raw
-        }}
-    </div>
-
-</div>
+    {% include 'bookNavigation' with { books: books, translationAbbrev: 'GNT', currentBook: book ?? null } only %}
 
     {% if currentChapter is not null %}
     <div class="card mb-2">

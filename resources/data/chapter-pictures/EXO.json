@@ -1,0 +1,592 @@
+{
+    "chapters": {
+        "1": "poynter-izrael-egyiptomban",
+        "2": "alma-tadema-mozes",
+        "3": "bourdon-csipkebokor",
+        "4": "weenix-korulmeteles",
+        "5": "tissot-mozes-farao",
+        "6": "dinteville-farao",
+        "7": "poussin-aron-vesszeje",
+        "8": "tissot-legyek",
+        "9": "martin-jegeso",
+        "10": "dore-sotetseg",
+        "11": "pearce-elsoszulott",
+        "12": "alma-tadema-farao-fia",
+        "13": "bassano-pusztaban",
+        "14": "ajvazovszkij-voros-tenger",
+        "15": "feuerbach-mirjam",
+        "16": "bacchiacca-manna",
+        "17": "jordaens-szikla",
+        "18": "bronckhorst-jetro",
+        "19": "gerome-sinai",
+        "20": "rembrandt-tizparancsolat",
+        "21": "johnson-menekulok",
+        "22": "scheffer-arvak",
+        "23": "hirszenberg-szombat",
+        "24": "tissot-mozes-sinai",
+        "25": "field-lada",
+        "26": "holman-szentsator",
+        "27": "tissot-oltar",
+        "28": "maffei-aron",
+        "29": "hoet-aron-felszentelese",
+        "30": "tissot-fustoloaldozat-oltara",
+        "31": "gierymski-szombat",
+        "32": "perrier-aranyborju",
+        "33": "mozes-jozsue-sator",
+        "34": "bol-mozes-tablak",
+        "35": "oppenheim-szombat",
+        "36": "stalbemt-adomanyok",
+        "37": "tissot-lada",
+        "38": "holman-udvar",
+        "39": "tissot-szabo",
+        "40": "dura-aron"
+    },
+    "pictures": {
+        "poynter-izrael-egyiptomban": {
+            "file": "poynter-izrael-egyiptomban.jpg",
+            "title": "Izrael Egyiptomban",
+            "creator": "Edward Poynter",
+            "date": "1867",
+            "holder": "Guildhall Art Gallery, London",
+            "alt": "Festmény: rabszolgák hosszú sora vontat egy hatalmas vörös kőoroszlánt egyiptomi templomok előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1867_Edward_Poynter_-_Israel_in_Egypt.jpg",
+            "focus": [
+                38,
+                50
+            ]
+        },
+        "alma-tadema-mozes": {
+            "file": "alma-tadema-mozes.jpg",
+            "title": "Mózes megtalálása",
+            "creator": "Lawrence Alma-Tadema",
+            "date": "1904",
+            "holder": "magángyűjtemény",
+            "alt": "Festmény: hordszékben ülő fáraólány előtt két nő virágos kosárban viszi a csecsemőt, mögöttük a Nílus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1904_Lawrence_Alma-Tadema_-_The_Finding_of_Moses.jpg",
+            "focus": [
+                42,
+                40
+            ]
+        },
+        "bourdon-csipkebokor": {
+            "file": "bourdon-csipkebokor.jpg",
+            "title": "Az égő csipkebokor",
+            "creator": "Sébastien Bourdon",
+            "date": "17. század",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: Mózes az arcát eltakarva térdel a lángoló bokor előtt, fölötte a felhőkben Isten.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bourdon,_S%C3%A9bastien_-_Burning_bush.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dinteville-farao": {
+            "file": "dinteville-farao.jpg",
+            "title": "Mózes és Áron a fáraó előtt",
+            "creator": "A Dinteville-allegória mestere",
+            "date": "1537",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: csíkos köpenyes Mózes áll kígyóvá vált bottal a trónon ülő, koronás fáraó előtt.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moses_and_Aaron_before_Pharaoh-_An_Allegory_of_the_Dinteville_Family_MET_DT1462.jpg",
+            "focus": [
+                60,
+                20
+            ]
+        },
+        "poussin-aron-vesszeje": {
+            "file": "poussin-aron-vesszeje.jpg",
+            "title": "Mózes kígyóvá változtatja Áron vesszejét",
+            "creator": "Nicolas Poussin",
+            "date": "1645–1648 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: a trónon ülő fáraó előtt a padlón két kígyó küzd, egyiptomi papok és Mózes nézik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mo%C3%AFse_changeant_en_serpent_la_verge_d%27Aaron_-_1646-1647_-_Nicolas_Poussin_-_Louvre_-_INV_7274_;_MR_2318.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "martin-jegeso": {
+            "file": "martin-jegeso.jpg",
+            "title": "A hetedik csapás",
+            "creator": "John Martin",
+            "date": "1823",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: örvénylő viharfelhő alatt villám és jégeső sújtja az egyiptomi várost, a falon Mózes emeli fel a karját.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Martin,_John_-_The_Seventh_Plague_-_1823.jpg",
+            "focus": [
+                35,
+                45
+            ]
+        },
+        "pearce-elsoszulott": {
+            "file": "pearce-elsoszulott.jpg",
+            "title": "Siratás Egyiptom elsőszülöttjének halálán",
+            "creator": "Charles Sprague Pearce",
+            "date": "1877",
+            "holder": "Smithsonian American Art Museum, Washington",
+            "alt": "Festmény: két gyászoló ül lehajtott fejjel egy kis festett koporsó mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Sprague_Pearce_-_Lamentations_over_the_Death_of_the_First-Born_of_Egypt.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "alma-tadema-farao-fia": {
+            "file": "alma-tadema-farao-fia.jpg",
+            "title": "A fáraó elsőszülött fiának halála",
+            "creator": "Lawrence Alma-Tadema",
+            "date": "1872",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: sötét teremben a fáraó mozdulatlanul ül, ölében halott fia, anyja ráborul.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1872_Lawrence_Alma-Tadema_-_Death_of_the_Pharaoh_Firstborn_son.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "bassano-pusztaban": {
+            "file": "bassano-pusztaban.jpg",
+            "title": "Az izraeliták a pusztában",
+            "creator": "Jacopo Bassano",
+            "date": "16. század",
+            "holder": "",
+            "alt": "Festmény: erdős tájban letáborozó nép juhokkal, lovakkal és edényekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Israelites_in_the_Wilderness.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "feuerbach-mirjam": {
+            "file": "feuerbach-mirjam.jpg",
+            "title": "Mirjám",
+            "creator": "Anselm Feuerbach",
+            "date": "1862",
+            "holder": "Alte Nationalgalerie, Berlin",
+            "alt": "Festmény: zöld ruhás, sötét hajú nő nagy dobot tart, és a távolba néz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anselm_Feuerbach_-_Miriam_-_WGA07870.jpg",
+            "focus": [
+                60,
+                12
+            ]
+        },
+        "bacchiacca-manna": {
+            "file": "bacchiacca-manna.jpg",
+            "title": "A manna gyűjtése",
+            "creator": "Francesco Bacchiacca",
+            "date": "1540–1555 között",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: tarka ruhás tömeg edényekbe gyűjti a mannát nagy fák alatt, köztük zsiráf és más állatok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Gathering_of_Manna-1540_1555-Bacchiacca.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "jordaens-szikla": {
+            "file": "jordaens-szikla.jpg",
+            "title": "Mózes vizet fakaszt a sziklából",
+            "creator": "Jacob Jordaens",
+            "date": "1645–1650 körül",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: emberek és tevék zsúfolt tömege, jobbra vörös köpenyes Mózes üt a sziklára.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Moses_Striking_Water_from_the_Rock_-_79.PA.136_-_J._Paul_Getty_Museum.jpg",
+            "focus": [
+                85,
+                45
+            ]
+        },
+        "bronckhorst-jetro": {
+            "file": "bronckhorst-jetro.jpg",
+            "title": "Jetró tanácsot ad Mózesnek",
+            "creator": "Jan van Bronckhorst",
+            "date": "1659",
+            "holder": "Királyi Palota, Amszterdam",
+            "alt": "Festmény: viharos ég alatt Mózes és a sárga ruhás Jetró beszélget, mögöttük a vének.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_van_Bronchorst_-_Jethro_advising_Moses_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "gerome-sinai": {
+            "file": "gerome-sinai.jpg",
+            "title": "Mózes a Sínai-hegyen",
+            "creator": "Jean-Léon Gérôme",
+            "date": "1895–1900",
+            "holder": "",
+            "alt": "Festmény: kék hegy csúcsán lángoló fényben Mózes apró alakja, lent a síkságon óriási tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%A9r%C3%B4me,_Jean-L%C3%A9on_-_Moses_on_Mount_Sinai_Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-1895-1900.jpg",
+            "focus": [
+                72,
+                35
+            ]
+        },
+        "rembrandt-tizparancsolat": {
+            "file": "rembrandt-tizparancsolat.jpg",
+            "title": "Mózes a Tízparancsolattal",
+            "creator": "Rembrandt",
+            "date": "1659",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: szakállas Mózes feje fölé emeli a két héber feliratú, fekete kőtáblát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "holman-szentsator": {
+            "file": "holman-szentsator.jpg",
+            "title": "A szentsátor a pusztában",
+            "creator": "Az 1890-es Holman Biblia illusztrátora",
+            "date": "1890",
+            "holder": "",
+            "alt": "Színezett metszet: függönyökkel kerített udvar közepén a szentsátor, fölötte tűz és füst, körben sátrak ezrei.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holman_The_Tabernacle_in_the_Wilderness.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "holman-udvar": {
+            "file": "holman-udvar.jpg",
+            "title": "A szentsátor és udvara",
+            "creator": "Az 1890-es Holman Biblia illusztrátora",
+            "date": "1890",
+            "holder": "",
+            "alt": "Metszet: hegyek előtt kerített udvar az égőáldozati oltárral és a sátorral.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holman_The_Tabernacle.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "maffei-aron": {
+            "file": "maffei-aron.jpg",
+            "title": "Áron főpap füstölővel és könyvvel",
+            "creator": "Francesco Maffei",
+            "date": "1657–1660 körül",
+            "holder": "Agnes Etherington Art Centre, Kingston",
+            "alt": "Festmény: sötét háttér előtt szakállas, fejkendős férfi, előtte nyitott könyv és füstölő.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Francesco_Maffei_-_The_High_Priest_Aaron_Holding_a_Censer_and_a_Book,_circa_1657-1660.jpg",
+            "focus": [
+                55,
+                30
+            ]
+        },
+        "perrier-aranyborju": {
+            "file": "perrier-aranyborju.jpg",
+            "title": "Az aranyborjú imádása",
+            "creator": "François Perrier",
+            "date": "1642 körül",
+            "holder": "Capitoliumi Múzeumok, Róma",
+            "alt": "Festmény: pálmák között az emberek az aranyborjú körül táncolnak, elöl ledőlt táblák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Perrier_-_Adoration_of_the_Golden_Calf_-_Google_Art_Project.jpg",
+            "focus": [
+                70,
+                55
+            ]
+        },
+        "mozes-jozsue-sator": {
+            "file": "mozes-jozsue-sator.jpg",
+            "title": "Mózes és Józsue a szentsátornál",
+            "creator": "Ismeretlen művész",
+            "date": "1873",
+            "holder": "",
+            "alt": "Metszet: a felhő előtt Mózes a földre borul, mellette a lándzsás Józsue.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moses_and_Joshua_at_the_tabernacle.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "bol-mozes-tablak": {
+            "file": "bol-mozes-tablak.jpg",
+            "title": "Mózes lejön a Sínai-hegyről a Tízparancsolattal",
+            "creator": "Ferdinand Bol",
+            "date": "1662",
+            "holder": "Királyi Palota, Amszterdam",
+            "alt": "Festmény: fent a felhők között Mózes a kőtáblákkal, lent a nép térdre hull.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ferdinand_Bol_-_Moses_descends_from_Mount_Siniai_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+            "focus": [
+                70,
+                10
+            ]
+        },
+        "dura-aron": {
+            "file": "dura-aron.jpg",
+            "title": "A szentsátor és papjai felszentelése",
+            "creator": "Ismeretlen művész",
+            "date": "3. század",
+            "holder": "Dura-Európosz zsinagógája",
+            "alt": "Falfestmény: középen a hétágú gyertyatartó és a szentély, mellette díszes ruhában Áron főpap, állatok és kürtösök.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Consecration_of_the_tabernacle.png",
+            "focus": [
+                55,
+                35
+            ]
+        },
+        "hirszenberg-szombat": {
+            "file": "hirszenberg-szombat.jpg",
+            "title": "Szombati pihenő",
+            "creator": "Samuel Hirszenberg",
+            "date": "1894",
+            "holder": null,
+            "alt": "Festmény: szegényes szobában, ablak mellett ülő család a szombati asztalnál, egyikük olvas.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sabbath_Rest_-_Samuel_Hirszenberg_-_Google_Arts_%26_Culture.jpg",
+            "focus": [
+                40,
+                40
+            ]
+        },
+        "gierymski-szombat": {
+            "file": "gierymski-szombat.jpg",
+            "title": "Zsidók imádsága szombaton",
+            "creator": "Maksymilian Gierymski",
+            "date": "1871",
+            "holder": "Oblastní galerie, Liberec",
+            "alt": "Festmény: felhős esti ég alatt, egy domb tövében imádkozó emberek sötét csoportja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gierymski-Modlitwa_%C5%BByd%C3%B3w_w_dzie%C5%84_sabatu.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "oppenheim-szombat": {
+            "file": "oppenheim-szombat.jpg",
+            "title": "Szombati pihenő az utcán",
+            "creator": "Moritz Daniel Oppenheim",
+            "date": "1866",
+            "holder": "The Jewish Museum, New York",
+            "alt": "Szürke árnyalatú festmény: házuk előtti padon pihenő család, az asszony könyvet olvas.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Sabbath_Rest_(Sabbath-Ruhe_auf_der_Gasse)_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "field-lada": {
+            "file": "field-lada.jpg",
+            "title": "A szövetség ládája",
+            "creator": "Erastus Salisbury Field",
+            "date": "1865–1880 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: aratók a búzatáblán, mögöttük szekéren érkezik a szövetség ládája.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ark_of_the_Covenant_(Erastus_Salisbury_Field).jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "stalbemt-adomanyok": {
+            "file": "stalbemt-adomanyok.jpg",
+            "title": "A zsidók adományokat hoznak a szent sátorhoz",
+            "creator": "Adriaen van Stalbemt (?)",
+            "date": "1609–1611 körül",
+            "holder": "Germanisches Nationalmuseum, Nürnberg",
+            "alt": "Festmény: erdei tisztáson edényeket, kelméket hozó emberek sokasága a sátor előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Adriaen_van_Stalbemt_(Attr.)_-_The_Jews_bring_their_offerings_for_the_Tabernacle.jpeg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "weenix-korulmeteles": {
+            "file": "weenix-korulmeteles.jpg",
+            "title": "Mózes fiának körülmetélése",
+            "creator": "Jan Baptist Weenix",
+            "date": "1640 körül",
+            "holder": "Muzeum Narodowe, Varsó",
+            "alt": "Festmény: félhomályos tájban angyal ereszkedik Mózes fölé, mögötte Cippóra a gyermekekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Weenix_Circumcision_of_son_of_Moses.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "johnson-menekulok": {
+            "file": "johnson-menekulok.jpg",
+            "title": "Lovaglás a szabadságért – a szökött rabszolgák",
+            "creator": "Eastman Johnson",
+            "date": "1862 körül",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Festmény: hajnali derengésben vágtató lovon menekülő fekete család.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eastman_Johnson_-_A_Ride_for_Liberty_--_The_Fugitive_Slaves_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "scheffer-arvak": {
+            "file": "scheffer-arvak.jpg",
+            "title": "Az árvák",
+            "creator": "Ary Scheffer",
+            "date": "1823",
+            "holder": "Dordrechts Museum",
+            "alt": "Festmény: három testvér áll egymáshoz bújva egy friss sír mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ary_Scheffer_-_De_wezen_-_DM-S-12_-_Dordrechts_Museum.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "dore-sotetseg": {
+            "file": "dore-sotetseg.jpg",
+            "title": "A kilencedik csapás: a sötétség",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: sötét ég alatt lépcsőkön összebújó, leboruló egyiptomiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:034.The_Ninth_Plague._Darkness.jpg",
+            "focus": [
+                35,
+                60
+            ]
+        },
+        "tissot-mozes-farao": {
+            "file": "tissot-mozes-farao.jpg",
+            "title": "Mózes a fáraóhoz szól",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "Jewish Museum, New York",
+            "alt": "Akvarell: a trónon ülő fáraó előtt fehér ruhás, szakállas Mózes és Áron áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moses_Speaks_to_Pharaoh,_by_James_Tissot.jpg",
+            "focus": [
+                65,
+                40
+            ]
+        },
+        "tissot-legyek": {
+            "file": "tissot-legyek.jpg",
+            "title": "A legyek csapása",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "Jewish Museum, New York",
+            "alt": "Akvarell: a fáraó karjával védi arcát a rovaroktól, szolgái legyezőkkel hajtják őket.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_The_Plague_of_Flies.jpg",
+            "focus": [
+                60,
+                30
+            ]
+        },
+        "tissot-mozes-sinai": {
+            "file": "tissot-mozes-sinai.jpg",
+            "title": "Mózes megtiltja a népnek, hogy kövesse",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "Jewish Museum, New York",
+            "alt": "Akvarell: Mózes és egy társa bottal a hegyoldalon, előttük a nép.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Moses_Forbids_the_People_to_Follow_Him.jpg",
+            "focus": [
+                65,
+                30
+            ]
+        },
+        "tissot-szabo": {
+            "file": "tissot-szabo.jpg",
+            "title": "A szabó",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "Jewish Museum, New York",
+            "alt": "Akvarell: földön ülő, fehér süveges férfi rózsaszín kelmét szab.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Tailor.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "tissot-oltar": {
+            "file": "tissot-oltar.jpg",
+            "title": "A hordozható oltár",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: négy szarvval díszített, rúdon hordozható, rácsos oldalú oltár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_148_The_portable_altar_(Exodus_27_1)_for_Brunoff_142_L%27autel_portatif.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-fustoloaldozat-oltara": {
+            "file": "tissot-fustoloaldozat-oltara.jpg",
+            "title": "Az illatáldozat oltára",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: keskeny, szarvakkal díszített oltár hordozórudakkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_153_The_altar_of_incense_(Exodus_30_1)_for_Brunoff_144_L%27autel_des_parfums.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-lada": {
+            "file": "tissot-lada.jpg",
+            "title": "A szövetség ládája",
+            "creator": "James Tissot",
+            "date": "1904",
+            "holder": null,
+            "alt": "Metszet: két kerubbal díszített láda hosszú hordozórudakkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_The_Ark_of_the_Covenant.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "hoet-aron-felszentelese": {
+            "file": "hoet-aron-felszentelese.jpg",
+            "title": "Áron és fiainak felszentelése",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: Mózes az oltárnál áldozatot mutat be, előtte Áron főpapi öltözékben, körülöttük a papok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753044).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

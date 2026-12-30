@@ -498,7 +498,7 @@
 
 .home-more {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 0.75rem;
     margin-top: 0.6rem;
 }
@@ -559,9 +559,6 @@
     white-space: nowrap;
 }
 
-.home-more > a { grid-column: span 2; }
-.home-more > a:nth-child(n + 4) { grid-column: span 3; }
-
 /* The picture heights level the cards of a row, whose controls differ in length. */
 @media (min-width: 1200px) {
     .home-card-new,
@@ -570,8 +567,6 @@
     .home-card-new img,
     .home-card-old img,
     .home-card-psalms img { height: 27rem; object-fit: cover; object-position: 50% 60%; }
-    .home-more { grid-template-columns: repeat(5, 1fr); }
-    .home-more > a:nth-child(n) { grid-column: auto; }
 }
 
 @media (max-width: 1199.98px) {
@@ -588,7 +583,6 @@
     .home-card { --art-space: 12.5rem; }
     .home-card-psalms img { height: 20rem; object-fit: cover; object-position: 50% 18%; }
     .home-more { grid-template-columns: 1fr; }
-    .home-more > a:nth-child(n) { grid-column: auto; }
 }
 
 @media (max-width: 575.98px) {

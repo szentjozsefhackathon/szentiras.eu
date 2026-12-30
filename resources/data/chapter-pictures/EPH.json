@@ -1,0 +1,82 @@
+{
+    "chapters": {
+        "1": "le-sueur-efezus",
+        "2": "masodik-templom",
+        "3": "rembrandt-pal",
+        "4": "durer-negy-apostol",
+        "5": "oppenheim-eskuvo",
+        "6": "durer-lovag"
+    },
+    "pictures": {
+        "le-sueur-efezus": {
+            "file": "le-sueur-efezus.jpg",
+            "title": "Szent Pál prédikál Efezusban",
+            "creator": "Eustache Le Sueur",
+            "date": "1649",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: vörös köpenyes Pál a lépcsőn beszél, előtte könyveket hordanak halomba és égetnek el.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eustache_Le_Sueur_-_The_Preaching_of_St_Paul_at_Ephesus_-_WGA12613.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "durer-lovag": {
+            "file": "durer-lovag.jpg",
+            "title": "A lovag, a halál és az ördög",
+            "creator": "Albrecht Dürer",
+            "date": "1513",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Rézmetszet: páncélos lovag rendületlenül halad lován a halál és az ördög mellett.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Knight,_Death_and_Devil,_1513,_NGA_6637.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "oppenheim-eskuvo": {
+            "file": "oppenheim-eskuvo.jpg",
+            "title": "Az esküvő",
+            "creator": "Moritz Daniel Oppenheim",
+            "date": "1866",
+            "holder": "The Jewish Museum, New York",
+            "alt": "Szürke árnyalatú festmény: udvaron baldachin alatt imakendős vőlegény és menyasszony, körülöttük a násznép.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_The_Wedding_(Die_Trauung)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "rembrandt-pal": {
+            "file": "rembrandt-pal.jpg",
+            "title": "Önarckép Pál apostolként",
+            "creator": "Rembrandt",
+            "date": "1661",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: fehér turbános, idős férfi iratot tart, köpenye alól kard markolata látszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Zelfportret_als_de_apostel_Paulus_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "durer-negy-apostol": {
+            "file": "durer-negy-apostol.jpg",
+            "title": "A négy apostol: János, Péter, Márk és Pál",
+            "creator": "Albrecht Dürer",
+            "date": "1526",
+            "holder": "Alte Pinakothek, München",
+            "alt": "Festmény: két keskeny táblán két-két álló alak, János és Pál nyitott, illetve csukott könyvvel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_The_Four_Apostles,_Saints_John,_Peter,_Mark_and_Paul.jpg",
+            "focus": [
+                50,
+                20
+            ]
+        }
+    }
+}

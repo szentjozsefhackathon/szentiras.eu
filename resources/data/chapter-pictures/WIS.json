@@ -1,0 +1,277 @@
+{
+    "chapters": {
+        "1": "lorenzetti-kormanyzas",
+        "2": "bruegel-ido",
+        "3": "bouguereau-halottak-napja",
+        "4": "friedrich-temeto",
+        "5": "csontvary-hajotores",
+        "6": "tarsia-bolcsesseg",
+        "7": "vermeer-csillagasz",
+        "8": "raffaello-athen-iskola",
+        "9": "giordano-salamon",
+        "10": "cole-vizozon-apadasa",
+        "11": "tintoretto-viz",
+        "12": "martin-jozsue",
+        "13": "wentzel-asztalos",
+        "14": "brueghel-barka",
+        "15": "alma-tadema-fazekas",
+        "16": "van-dyck-rezkigyo",
+        "17": "dore-sotetseg",
+        "18": "pearce-elsoszulott",
+        "19": "ajvazovszkij-voros-tenger"
+    },
+    "pictures": {
+        "cole-vizozon-apadasa": {
+            "file": "cole-vizozon-apadasa.jpg",
+            "title": "A vízözön vizeinek apadása",
+            "creator": "Thomas Cole",
+            "date": "1829",
+            "holder": "Smithsonian American Art Museum, Washington",
+            "alt": "Festmény: sötét sziklák között derengő aranyos ég, a távolban a bárka a csendes vízen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_Subsiding_of_the_Waters_of_the_Deluge_-_Smithsonian.jpg",
+            "focus": [
+                55,
+                30
+            ]
+        },
+        "tintoretto-viz": {
+            "file": "tintoretto-viz.jpg",
+            "title": "Mózes vizet fakaszt a sziklából",
+            "creator": "Jacopo Tintoretto",
+            "date": "1577",
+            "holder": "Scuola Grande di San Rocco, Velence",
+            "alt": "Festmény: Mózes a sziklára üt, a víz széles ívben tör elő, a szomjazók edényekkel fogják fel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:File-Tintoretto,_Jacopo_-_Moses_Striking_Water_from_the_Rock_-_1577_-_122kb.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "wentzel-asztalos": {
+            "file": "wentzel-asztalos.jpg",
+            "title": "Asztalosműhely",
+            "creator": "Gustav Wentzel",
+            "date": "1881",
+            "holder": "Nasjonalmuseet, Oslo",
+            "alt": "Festmény: szerszámokkal teli műhelyben gyalupadja fölé hajoló asztalos, a padlón forgács.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gustav_Wentzel_-_A_Carpenter%27s_Workshop_-_NMK.2004.0340_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "brueghel-barka": {
+            "file": "brueghel-barka.jpg",
+            "title": "Az állatok bemennek Noé bárkájába",
+            "creator": "Idősebb Jan Brueghel",
+            "date": "1613",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: erdei tisztáson fehér ló, oroszlánok, párducok és madarak sokasága vonul.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Elder_-_The_Entry_of_the_Animals_into_Noah%27s_Ark_-_Google_Art_Project.jpg",
+            "focus": [
+                52,
+                60
+            ]
+        },
+        "alma-tadema-fazekas": {
+            "file": "alma-tadema-fazekas.jpg",
+            "title": "Római fazekas",
+            "creator": "Lawrence Alma-Tadema",
+            "date": "1884",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: háttal álló fazekas lépcsőn viszi az edényekkel megrakott tálcát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Roman_Potter_by_Lawrence_Alma-Tadema_(1).jpg",
+            "focus": [
+                50,
+                2
+            ]
+        },
+        "van-dyck-rezkigyo": {
+            "file": "van-dyck-rezkigyo.jpg",
+            "title": "A rézkígyó",
+            "creator": "Anthony van Dyck",
+            "date": "1618–1620",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: Mózes a póznára tekeredő rézkígyóra mutat, a kígyóktól gyötört emberek felé nyújtják a kezüket.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_The_Brazen_Serpent.jpg",
+            "focus": [
+                40,
+                35
+            ]
+        },
+        "pearce-elsoszulott": {
+            "file": "pearce-elsoszulott.jpg",
+            "title": "Siratás Egyiptom elsőszülöttjének halálán",
+            "creator": "Charles Sprague Pearce",
+            "date": "1877",
+            "holder": "Smithsonian American Art Museum, Washington",
+            "alt": "Festmény: két gyászoló ül lehajtott fejjel egy kis festett koporsó mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Charles_Sprague_Pearce_-_Lamentations_over_the_Death_of_the_First-Born_of_Egypt.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "tarsia-bolcsesseg": {
+            "file": "tarsia-bolcsesseg.jpg",
+            "title": "A Bölcsesség diadala",
+            "creator": "Bartolomeo Tarsia",
+            "date": "1750 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Rajz mennyezetképhez: felhőkön lebegő alakok sokasága.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolomeo_Tarsia,_The_Triumph_of_Wisdom,_c._1750,_NGA_117358.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "vermeer-csillagasz": {
+            "file": "vermeer-csillagasz.jpg",
+            "title": "A csillagász",
+            "creator": "Johannes Vermeer",
+            "date": "1668 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: kék köntösű tudós az ablaknál álló éggömb felé nyúl, előtte nyitott könyv.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_WGA24685.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "lorenzetti-kormanyzas": {
+            "file": "lorenzetti-kormanyzas.jpg",
+            "title": "A jó kormányzás allegóriája",
+            "creator": "Ambrogio Lorenzetti",
+            "date": "1338–1339",
+            "holder": "Palazzo Pubblico, Siena",
+            "alt": "Falfestmény: trónoló erények sora és polgárok menete; balra az Igazságosság, feje fölött a Bölcsesség könyvének első szavaival.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Allegory_of_Good_Government_-_Google_Art_Project.jpg",
+            "focus": [
+                35,
+                40
+            ]
+        },
+        "bouguereau-halottak-napja": {
+            "file": "bouguereau-halottak-napja.jpg",
+            "title": "Halottak napja",
+            "creator": "William-Adolphe Bouguereau",
+            "date": "1859",
+            "holder": "Musée des Beaux-Arts, Bordeaux",
+            "alt": "Festmény: két fekete ruhás asszony egymást átölelve koszorút helyez a sírkeresztre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_The_Day_of_the_Dead_(1859).jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "giordano-salamon": {
+            "file": "giordano-salamon.jpg",
+            "title": "Salamon álma",
+            "creator": "Luca Giordano",
+            "date": "1694–1695 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: ágyán alvó ifjú királyra fénysugár hull az égből, fölötte felhőkön trónoló alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Luca_Giordano_-_Dream_of_Solomon_-_WGA09004.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "csontvary-hajotores": {
+            "file": "csontvary-hajotores.jpg",
+            "title": "Hajótörés",
+            "creator": "Csontváry Kosztka Tivadar",
+            "date": "1903",
+            "holder": null,
+            "alt": "Festmény: hullámok közt hánykolódó hajóorrban kapaszkodó, integető emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Csontv%C3%A1ry_Kosztka_Tivadar_-_1903_-_Haj%C3%B3t%C3%B6r%C3%A9s.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "bruegel-ido": {
+            "file": "bruegel-ido.jpg",
+            "title": "Az idő diadala",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1574",
+            "holder": null,
+            "alt": "Rézmetszet: szekéren ülő, saját gyermekét faló Idő, mögötte lovon a halál kaszával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Triumph_of_Time.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "friedrich-temeto": {
+            "file": "friedrich-temeto.jpg",
+            "title": "Temető holdfényben",
+            "creator": "Caspar David Friedrich",
+            "date": "1830-as évek",
+            "holder": null,
+            "alt": "Rajz: frissen hantolt sírba szúrt ásón ülő bagoly, mögötte sírjelek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Friedhof_im_Mondschein.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "raffaello-athen-iskola": {
+            "file": "raffaello-athen-iskola.jpg",
+            "title": "Az athéni iskola",
+            "creator": "Raffaello",
+            "date": "1509–1511",
+            "holder": "Raffaello-stanzák, Vatikán",
+            "alt": "Falfestmény: boltíves csarnokban vitatkozó, tanító és író ókori bölcsek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "martin-jozsue": {
+            "file": "martin-jozsue.jpg",
+            "title": "Józsue megállítja a Napot",
+            "creator": "John Martin",
+            "date": "1840 körül",
+            "holder": "Yale Center for British Art, New Haven",
+            "alt": "Festmény: sötét viharfelhők között áttörő fény világítja meg a hegyi várost, a sziklán apró alakok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Joshua_Commanding_the_Sun_to_Stand_Still_-_Google_Art_Project.jpg",
+            "focus": [
+                70,
+                35
+            ]
+        },
+        "dore-sotetseg": {
+            "file": "dore-sotetseg.jpg",
+            "title": "A kilencedik csapás: a sötétség",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: sötét ég alatt lépcsőkön összebújó, leboruló egyiptomiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:034.The_Ninth_Plague._Darkness.jpg",
+            "focus": [
+                35,
+                60
+            ]
+        }
+    }
+}

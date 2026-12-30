@@ -1,0 +1,21 @@
+{
+    "chapters": {
+        "1": "church-petra"
+    },
+    "pictures": {
+        "church-petra": {
+            "file": "church-petra.jpg",
+            "title": "El-Kazne, Petra",
+            "creator": "Frederic Edwin Church",
+            "date": "1874",
+            "holder": "Olana, New York állam",
+            "alt": "Festmény: sötét sziklahasadékon át napfényben ragyogó, sziklába vájt oszlopos homlokzat az egykori Edom földjén.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Khasne,_Petra_Frederic_Edwin_Church.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

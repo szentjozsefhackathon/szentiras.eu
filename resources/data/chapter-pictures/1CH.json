@@ -1,0 +1,419 @@
+{
+    "chapters": {
+        "1": "michelangelo-nap-hold",
+        "2": "zurbaran-juda",
+        "3": "michelangelo-jozija",
+        "4": "alma-tadema-fazekas",
+        "5": "lakis-foglyok",
+        "6": "maffei-aron",
+        "7": "rembrandt-jakob-aldasa",
+        "8": "rembrandt-saul",
+        "9": "dura-aron",
+        "10": "saul-halala",
+        "11": "david-betlehem",
+        "12": "gerome-lovasok",
+        "13": "tissot-uzza",
+        "14": "abildgaard-david",
+        "15": "de-bray-david",
+        "16": "bramer-david",
+        "17": "palma-natan",
+        "18": "delacroix-lovasok",
+        "19": "dore-ammoniak",
+        "20": "de-poorter-korona",
+        "21": "tissot-angyal-jeruzsalem-felett",
+        "22": "de-vos-jogar",
+        "23": "honthorst-david",
+        "24": "tissot-papok",
+        "25": "tissot-enekesek",
+        "26": "fenykep-aranykapu",
+        "27": "van-gogh-olajfak",
+        "28": "schussele-salamon",
+        "29": "de-vos-felkenes"
+    },
+    "pictures": {
+        "michelangelo-nap-hold": {
+            "file": "michelangelo-nap-hold.jpg",
+            "title": "A Nap, a Hold és a növények teremtése",
+            "creator": "Michelangelo",
+            "date": "1511",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Freskó: rózsaszín köpenyes, szakállas Teremtő kitárt karral repül, mögötte a Nap korongja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_Creation_of_the_Sun,_Moon,_and_Plants_01.jpg",
+            "focus": [
+                70,
+                40
+            ]
+        },
+        "saul-halala": {
+            "file": "saul-halala.jpg",
+            "title": "Saul halála",
+            "creator": "Johann Rottenhammer követője",
+            "date": "1620 körül",
+            "holder": "Royal Collection, London",
+            "alt": "Festmény: barnás tájban fák között lovasok kavargó csatája.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Imitator_of_Johann_Rottenhammer_the_Elder_(1565-1625)_-_The_Death_of_Saul_-_RCIN_403463_-_Royal_Collection.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "david-betlehem": {
+            "file": "david-betlehem.jpg",
+            "title": "Dávid megkapja a betlehemi ciszterna vizét",
+            "creator": "Antwerpeni manierista mester",
+            "date": "1515–1520 körül",
+            "holder": "Art Institute of Chicago",
+            "alt": "Festmény: katonák edényben vizet nyújtanak a trónjáról felálló Dávidnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antwerp_Mannerist_-_King_David_Receiving_the_Cistern_Water_of_Bethlehem_-_1936.127_-_Art_Institute_of_Chicago.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "honthorst-david": {
+            "file": "honthorst-david.jpg",
+            "title": "Dávid király hárfázik",
+            "creator": "Gerard van Honthorst",
+            "date": "1622",
+            "holder": "Centraal Museum, Utrecht",
+            "alt": "Festmény: koronás, szakállas férfi hermelinpalástban az égre néz, és hárfát penget.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_King_David_Playing_the_Harp_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                18
+            ]
+        },
+        "schussele-salamon": {
+            "file": "schussele-salamon.jpg",
+            "title": "Salamon király és a vasműves",
+            "creator": "Christian Schussele",
+            "date": "1863",
+            "holder": "Pennsylvania Academy of the Fine Arts, Philadelphia",
+            "alt": "Festmény: vörös mennyezet alatt a trón mellett ül a kovács, a fehér ruhás Salamon bemutatja őt a népnek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%27King_Solomon_and_the_Iron_Worker%27_by_Christian_Schussele,_1863.JPG",
+            "focus": [
+                42,
+                50
+            ]
+        },
+        "dore-ammoniak": {
+            "file": "dore-ammoniak.jpg",
+            "title": "Dávid megtámadja az ammonitákat",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: várfal előtt harci szekéren álló király és a csata sokasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:079.David_Attacks_the_Ammonites.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "de-bray-david": {
+            "file": "de-bray-david.jpg",
+            "title": "Dávid király a szövetség ládáját kíséri Jeruzsálembe",
+            "creator": "Jan de Bray",
+            "date": "1670",
+            "holder": "Staatliche Kunsthalle, Karlsruhe",
+            "alt": "Festmény: fehér ruhás, hárfázó király, mellette gyertyavivők és trombitás.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_de_Bray_-_K%C3%B6nig_David_geleitet_die_Bundeslade_nach_Jerusalem_-_2962_-_Staatliche_Kunsthalle_Karlsruhe.jpg",
+            "focus": [
+                55,
+                35
+            ]
+        },
+        "de-vos-felkenes": {
+            "file": "de-vos-felkenes.jpg",
+            "title": "Salamon felkenése",
+            "creator": "Cornelis de Vos",
+            "date": "1630 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: térdelő ifjú fejére olajat önt a főpap, körülötte apródok aranytállal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cornelis_de_Vos_-_The_Anointing_of_Solomon.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "de-vos-jogar": {
+            "file": "de-vos-jogar.jpg",
+            "title": "Dávid átadja a jogart Salamonnak",
+            "creator": "Cornelis de Vos",
+            "date": "17. század első fele",
+            "holder": null,
+            "alt": "Festmény: ágyban ülő öreg király hermelingalléros fiának nyújtja jogarát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cornelis_de_Vos_-_King_David_presenting_the_sceptre_to_Solomon.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "abildgaard-david": {
+            "file": "abildgaard-david.jpg",
+            "title": "Dávid bevonul Jeruzsálembe",
+            "creator": "Nicolai Abildgaard",
+            "date": "1765",
+            "holder": "Dán Királyi Művészeti Akadémia, Koppenhága",
+            "alt": "Festmény: vörös köpenyes, páncélos király a városfal előtt, katonák és nép között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolai_Abidgaard_-_Davids_indtog_i_Jerusalem_-_1765_-_KS_1.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "bramer-david": {
+            "file": "bramer-david.jpg",
+            "title": "Dávid imádkozik a szövetség ládája előtt",
+            "creator": "Leonaert Bramer",
+            "date": "17. század",
+            "holder": "Wallraf-Richartz-Museum, Köln",
+            "alt": "Festmény: félhomályban térdelő király a fénysugárban álló láda előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:King_David_in_prayer_before_the_Ark_of_the_Covenant,_Leonaert_Bramer.jpeg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "dura-aron": {
+            "file": "dura-aron.jpg",
+            "title": "A szentsátor és papjai felszentelése",
+            "creator": "Ismeretlen művész",
+            "date": "3. század",
+            "holder": "Dura-Európosz zsinagógája",
+            "alt": "Falfestmény: középen a hétágú gyertyatartó és a szentély, mellette díszes ruhában Áron főpap, állatok és kürtösök.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Consecration_of_the_tabernacle.png",
+            "focus": [
+                55,
+                35
+            ]
+        },
+        "michelangelo-jozija": {
+            "file": "michelangelo-jozija.jpg",
+            "title": "Jozija, Jekonja és Salatiel",
+            "creator": "Michelangelo",
+            "date": "1511–1512",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: névtábla két oldalán ülő szülők gyermekükkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_lunetta,_Josiah_-_Jechoniah_-_Shealtiel_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "zurbaran-juda": {
+            "file": "zurbaran-juda.jpg",
+            "title": "Júda",
+            "creator": "Francisco de Zurbarán",
+            "date": "1640–1645",
+            "holder": "Auckland Castle, Bishop Auckland",
+            "alt": "Festmény: koronás, prémgalléros férfi jogarral áll a felhős ég előtt, mellette oroszlán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Judah_(Francisco_de_Zurbar%C3%A1n).jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "rembrandt-jakob-aldasa": {
+            "file": "rembrandt-jakob-aldasa.jpg",
+            "title": "Jákob megáldja Efraimot és Manasszét",
+            "creator": "Rembrandt",
+            "date": "1656",
+            "holder": "Gemäldegalerie Alte Meister, Kassel",
+            "alt": "Festmény: az ágyban ülő idős Jákob kezét unokái fejére teszi, József és felesége mellette áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Jacob_blessing_Ephraim_and_Manasseh_(Gem%C3%A4ldegalerie_Alte_Meister_Kassel).jpg",
+            "focus": [
+                48,
+                40
+            ]
+        },
+        "maffei-aron": {
+            "file": "maffei-aron.jpg",
+            "title": "Áron főpap füstölővel és könyvvel",
+            "creator": "Francesco Maffei",
+            "date": "1657–1660 körül",
+            "holder": "Agnes Etherington Art Centre, Kingston",
+            "alt": "Festmény: sötét háttér előtt szakállas, fejkendős férfi, előtte nyitott könyv és füstölő.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Francesco_Maffei_-_The_High_Priest_Aaron_Holding_a_Censer_and_a_Book,_circa_1657-1660.jpg",
+            "focus": [
+                55,
+                30
+            ]
+        },
+        "delacroix-lovasok": {
+            "file": "delacroix-lovasok.jpg",
+            "title": "Mór lovasok összecsapása",
+            "creator": "Eugène Delacroix",
+            "date": "1843–1844",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: két lovas ágaskodó lova egymásnak ütközik, mögöttük csata.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Collision_of_Moorish_Horsemen_-_Walters_376.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "rembrandt-saul": {
+            "file": "rembrandt-saul.jpg",
+            "title": "Saul és Dávid",
+            "creator": "Rembrandt",
+            "date": "1651–1658 körül",
+            "holder": "Mauritshuis, Hága",
+            "alt": "Festmény: turbános Saul lándzsával ül, függönnyel törli a szemét, mellette Dávid hárfázik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Saul_and_David_-_621_-_Mauritshuis.jpg",
+            "focus": [
+                32,
+                30
+            ]
+        },
+        "de-poorter-korona": {
+            "file": "de-poorter-korona.jpg",
+            "title": "Dávid Saul koronájával",
+            "creator": "Willem de Poorter",
+            "date": "1645 körül",
+            "holder": "Agnes Etherington Art Centre, Kingston",
+            "alt": "Festmény: vörös palástos férfi előtt katona térdel és átnyújtja a koronát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Willem_de_Poorter_-_David_and_the_Crown_of_Saul,_circa_1645.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "van-gogh-olajfak": {
+            "file": "van-gogh-olajfak.jpg",
+            "title": "Olajfák",
+            "creator": "Vincent van Gogh",
+            "date": "1889",
+            "holder": "Museum of Modern Art, New York",
+            "alt": "Festmény: kanyargó törzsű olajfák ligete, mögötte kék hegyek és fehér felhő.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_The_Olive_Trees..jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "alma-tadema-fazekas": {
+            "file": "alma-tadema-fazekas.jpg",
+            "title": "Római fazekas",
+            "creator": "Lawrence Alma-Tadema",
+            "date": "1884",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: háttal álló fazekas lépcsőn viszi az edényekkel megrakott tálcát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Roman_Potter_by_Lawrence_Alma-Tadema_(1).jpg",
+            "focus": [
+                50,
+                2
+            ]
+        },
+        "gerome-lovasok": {
+            "file": "gerome-lovasok.jpg",
+            "title": "Lovasok a sivatagban",
+            "creator": "Jean-Léon Gérôme",
+            "date": "19. század második fele",
+            "holder": null,
+            "alt": "Festmény: három színes köpenyes, lándzsás lovas halad a homokon, mögöttük gyalogosok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Riders_Crossing_the_Desert.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "fenykep-aranykapu": {
+            "file": "fenykep-aranykapu.jpg",
+            "title": "Az Aranykapu Jeruzsálem keleti falán",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1914",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: befalazott kettős kapu a városfal tornyában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_(El-Kouds)._Golden_Gate_from_the_east_LOC_matpc.06679.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-angyal-jeruzsalem-felett": {
+            "file": "tissot-angyal-jeruzsalem-felett.jpg",
+            "title": "Megjelenik az angyal",
+            "creator": "Georges Scott, James Tissot vázlata után",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: ragyogó, szárnyas angyal a város fölött, előtte térdelő emberek.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Un_ange_apparut_(1_Chronicles_21_16)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_Georges_Bertin_Scott_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                35,
+                12
+            ]
+        },
+        "tissot-papok": {
+            "file": "tissot-papok.jpg",
+            "title": "A papok",
+            "creator": "Georges Scott, James Tissot vázlata után",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: fehér ruhás, süveges papok sora meghajol.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:336.3_402_Les_pr%C3%A8tres_(1_Chronicles_24_1-2)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_Georges_Bertin_Scott_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                40,
+                30
+            ]
+        },
+        "tissot-enekesek": {
+            "file": "tissot-enekesek.jpg",
+            "title": "Az énekesek",
+            "creator": "Georges Scott, James Tissot vázlata után",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: hosszú fehér ruhás férfiak sorban állnak, karjukat összefonva.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Les_chantres_(1Chronicles_25_1)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_Georges_Bertin_Scott_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "tissot-uzza": {
+            "file": "tissot-uzza.jpg",
+            "title": "Uzza büntetése",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: az ökrös szekér mellett a ládához kapó férfi, távolabb a nép.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_295_The_chastisement_of_Uzzah_2_Samuel_6_7_for_Brunoff_282_Le_ch%C3%A0timent_d%27Oza.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        }
+    }
+}

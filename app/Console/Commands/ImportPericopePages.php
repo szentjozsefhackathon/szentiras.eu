@@ -4,7 +4,6 @@ namespace SzentirasHu\Console\Commands;
 
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\File;
-use Illuminate\Support\Facades\Storage;
 use JsonException;
 use SzentirasHu\Data\Enum\PassageNoteKind;
 use SzentirasHu\Data\Enum\ScenePlacement;
@@ -14,7 +13,7 @@ use SzentirasHu\Models\Picture;
 use SzentirasHu\Service\FamousPassage\ChapterPageCache;
 use SzentirasHu\Service\FamousPassage\FamousPassageService;
 use SzentirasHu\Service\FamousPassage\PericopePageService;
-use SzentirasHu\Service\FamousPassage\PictureStorage;
+use SzentirasHu\Service\FamousPassage\PictureImporter;
 
 /**
  * Creates and updates the picture pages described in resources/data/pericope-pages: pictures.json
@@ -30,8 +29,6 @@ class ImportPericopePages extends Command
 {
     private const DATA_DIRECTORY = 'data/pericope-pages';
 
-    private const PICTURE_DIRECTORY = 'pericope-pictures';
-
     protected $signature = 'szentiras:import-pericope-pages
         {slugs?* : Only these pages}
         {--directory= : Folder of the JSON files instead of resources/data/pericope-pages}
@@ -40,20 +37,10 @@ class ImportPericopePages extends Command
 
     protected $description = 'Create and update the picture pages of the readings from the data files.';
 
-    /**
-     * @var array<string, array<string, mixed>>
-     */
-    private array $pictureData = [];
-
-    /**
-     * @var array<string, Picture>
-     */
-    private array $pictures = [];
-
     public function __construct(
         protected FamousPassageService $famousPassageService,
         protected PericopePageService $pericopePageService,
-        protected PictureStorage $pictureStorage,
+        protected PictureImporter $pictureImporter,
         protected ChapterPageCache $chapterPageCache,
     ) {
         parent::__construct();
@@ -62,9 +49,8 @@ class ImportPericopePages extends Command
     public function handle(): int
     {
         $directory = $this->option('directory') ?? resource_path(self::DATA_DIRECTORY);
-        $this->pictures = [];
         try {
-            $this->pictureData = $this->read("{$directory}/pictures.json");
+            $this->pictureImporter->start($this->read("{$directory}/pictures.json"), $this->option('disk'));
             $pages = [];
             foreach (File::glob("{$directory}/*.json") as $file) {
                 $slug = basename($file, '.json');
@@ -188,7 +174,7 @@ class ImportPericopePages extends Command
             if (isset($item['reference']) && ! $this->pericopePageService->canQuote($item['reference'], $item['excerpt'] ?? null)) {
                 $problems[] = "{$label}: az idézet nincs szó szerint a szövegben ({$item['reference']}: ".($item['excerpt'] ?? 'nincs ilyen hely').').';
             }
-            if (isset($item['picture']) && ! $this->pictureExists($item['picture'])) {
+            if (isset($item['picture']) && ! $this->pictureImporter->exists($item['picture'])) {
                 $problems[] = "{$label}: hiányzó kép vagy képadat ({$item['picture']}).";
             }
         }
@@ -214,48 +200,9 @@ class ImportPericopePages extends Command
         return $problems;
     }
 
-    private function pictureExists(string $slug): bool
-    {
-        return isset($this->pictureData[$slug]) && Storage::disk($this->option('disk'))->exists($this->picturePath($slug));
-    }
-
-    /**
-     * The files are rendered again only when the picture is new or its file or focus has changed.
-     */
     private function picture(?string $slug): ?Picture
     {
-        if ($slug === null || isset($this->pictures[$slug])) {
-            return $slug === null ? null : $this->pictures[$slug];
-        }
-        $data = $this->pictureData[$slug];
-        $picture = Picture::query()->firstOrNew(['slug' => $slug]);
-        [$focusX, $focusY] = $data['focus'] ?? [50, 50];
-        $picture->fill([
-            'title' => $data['title'],
-            'creator' => $data['creator'] ?? null,
-            'date' => $data['date'] ?? null,
-            'holder' => $data['holder'] ?? null,
-            'alt' => $data['alt'],
-            'license' => $data['license'],
-            'license_url' => $data['license_url'] ?? null,
-            'attribution' => $data['attribution'] ?? null,
-            'source_url' => $data['source_url'] ?? null,
-            'focus_x' => $focusX,
-            'focus_y' => $focusY,
-        ]);
-        $contents = (string) Storage::disk($this->option('disk'))->get($this->picturePath($slug));
-        if (! $picture->exists || $picture->isDirty(['focus_x', 'focus_y'])
-            || $this->pictureStorage->get($picture->uuid, 'original') !== $contents) {
-            $this->pictureStorage->store($picture, $contents);
-        }
-        $picture->save();
-
-        return $this->pictures[$slug] = $picture;
-    }
-
-    private function picturePath(string $slug): string
-    {
-        return self::PICTURE_DIRECTORY.'/'.$this->pictureData[$slug]['file'];
+        return $slug === null ? null : $this->pictureImporter->import($slug);
     }
 
     /**

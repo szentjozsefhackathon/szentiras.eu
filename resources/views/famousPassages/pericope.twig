@@ -1,12 +1,7 @@
 {% extends 'layout.twig' %}
 
 {% import _self as parts %}
-
-{% macro credit(picture) %}
-    {{- picture.caption() -}}
-    {%- if picture.attribution %} · Fotó: {{ picture.attribution }}{% endif -%}
-    {%- if not picture.isPublicDomain() %} · {% if picture.license_url %}<a href="{{ picture.license_url }}" rel="license noopener" target="_blank">{{ picture.license }}</a>{% else %}{{ picture.license }}{% endif %}{% endif -%}
-{% endmacro %}
+{% import 'pictureCredit.twig' as pictures %}
 
 {% macro quotation(quotation) %}
     <blockquote>{{ quotation.text }}<cite><a href="{{ quotation.url }}">{{ quotation.reference }}</a></cite></blockquote>
@@ -14,11 +9,12 @@
 
 {% macro note(note) %}
     {% import _self as parts %}
+    {% import 'pictureCredit.twig' as pictures %}
     <div class="note{{ note.kind == 'quotation' ? ' note-quotation' }}" id="jegyzet-{{ note.id }}" data-kind="{{ note.kind }}">
         {% if note.picture %}
             <figure>
                 <img src="{{ note.picture.url('small') }}" width="{{ note.picture.width }}" height="{{ note.picture.height }}" alt="{{ note.picture.alt }}" loading="lazy" style="object-position: {{ note.picture.focus_x }}% {{ note.picture.focus_y }}%">
-                <figcaption>{{ parts.credit(note.picture) }}</figcaption>
+                <figcaption>{{ pictures.credit(note.picture) }}</figcaption>
             </figure>
         {% endif %}
         <h3>{{ note.title }}</h3>
@@ -48,6 +44,8 @@
 {% block extraHead %}
     {{ vite('resources/assets/css/pericope.css')|raw }}
 {% endblock %}
+
+{% block bodyClass %}{% endblock %}
 
 {% block page %}
 <div class="container">{% include 'navbar' %}</div>
@@ -80,7 +78,7 @@
                     </p>
                 {% endif %}
             </div>
-            {% if scene.picture %}<p class="credit">{{ parts.credit(scene.picture) }}</p>{% endif %}
+            {% if scene.picture %}<p class="credit">{{ pictures.credit(scene.picture) }}</p>{% endif %}
         </section>
     {% endfor %}
 
@@ -115,7 +113,7 @@
                 {% if scene.picture %}
                     <figure>
                         <img src="{{ scene.picture.url('large') }}" width="{{ scene.picture.width }}" height="{{ scene.picture.height }}" alt="{{ scene.picture.alt }}" loading="lazy">
-                        <figcaption class="credit">{{ parts.credit(scene.picture) }}</figcaption>
+                        <figcaption class="credit">{{ pictures.credit(scene.picture) }}</figcaption>
                     </figure>
                 {% endif %}
                 <div>

@@ -1,0 +1,548 @@
+{
+    "chapters": {
+        "1": "giordano-salamon",
+        "2": "dore-cedrusok",
+        "3": "tissot-oszlopok-ontoje",
+        "4": "holman-rezmedence",
+        "5": "tissot-salamon-templomszentelese",
+        "6": "blocke-salamon",
+        "7": "koninck-salamon",
+        "8": "fenykep-palmyra",
+        "9": "poynter-saba",
+        "10": "michelangelo-roboam",
+        "11": "roberts-hebron",
+        "12": "sisak-kifosztja-a-templomot",
+        "13": "lairesse-jeroboam",
+        "14": "nome-asza",
+        "15": "gierymski-trombitak",
+        "16": "fildes-orvos",
+        "17": "lombard-jozafat",
+        "18": "luyken-mikeas",
+        "19": "raffaello-igazsagossag",
+        "20": "dore-moabiak",
+        "21": "roberts-kiralysirok",
+        "22": "dore-atalja",
+        "23": "tissot-atalja",
+        "24": "coypel-atalja",
+        "25": "roberts-petra-iv",
+        "26": "rembrandt-uzija",
+        "27": "michelangelo-uzija",
+        "28": "picart-oded",
+        "29": "luyken-hiszkija",
+        "30": "bouts-paszka",
+        "31": "ruisdael-gabonafold",
+        "32": "rubens-szancherib",
+        "33": "de-vos-manassze",
+        "34": "michelangelo-jozija",
+        "35": "tissot-paszka",
+        "36": "delacroix-fogsag"
+    },
+    "pictures": {
+        "koninck-salamon": {
+            "file": "koninck-salamon.jpg",
+            "title": "Salamon felszenteli a templomot",
+            "creator": "Philips Koninck",
+            "date": "1664",
+            "holder": "Agnes Etherington Art Centre, Kingston",
+            "alt": "Festmény: viharos ég alatt fehér ruhás papok és díszes ruhás király a szabadban, mögöttük hatalmas tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Philips_Koninck_-_Solomon_Dedicating_the_Temple_outside_Jerusalem,_circa_1664.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "poynter-saba": {
+            "file": "poynter-saba.jpg",
+            "title": "Sába királynőjének látogatása Salamon királynál",
+            "creator": "Edward Poynter",
+            "date": "1890",
+            "holder": "Art Gallery of New South Wales, Sydney",
+            "alt": "Festmény: vörös oszlopos trónteremben Sába királynője felmegy az oroszlánokkal díszített lépcsőn Salamonhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Edward_John_Poynter_-_The_visit_of_the_Queen_of_Sheba_to_King_Solomon_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "rubens-szancherib": {
+            "file": "rubens-szancherib.jpg",
+            "title": "Szancherib veresége",
+            "creator": "Peter Paul Rubens",
+            "date": "1612–1614 körül",
+            "holder": "Alte Pinakothek, München",
+            "alt": "Festmény: éjszakai égen lecsapó angyalok, alattuk ágaskodó lovak és menekülő harcosok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_082.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "de-vos-manassze": {
+            "file": "de-vos-manassze.jpg",
+            "title": "Manassze király a száműzetésben",
+            "creator": "Maerten de Vos",
+            "date": "16. század második fele",
+            "holder": "Musée Magnin, Dijon",
+            "alt": "Festmény: erdő szélén rózsaszín köpenyes, koronás öregember ül magányosan, a távolban tó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Maerten_de_Vos_-_King_Manasseh_in_exile.jpg",
+            "focus": [
+                47,
+                45
+            ]
+        },
+        "delacroix-fogsag": {
+            "file": "delacroix-fogsag.jpg",
+            "title": "A babiloni fogság",
+            "creator": "Eugène Delacroix",
+            "date": "1838–1847",
+            "holder": "Palais Bourbon, Párizs",
+            "alt": "Mennyezetkép: fűzfa alatt, folyóparton egymáshoz bújva pihenő család, a fán hárfa.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon,_Malerei_in_der_Kuppel_der_Theologie,_Szene-_Babylonische_Gefangenschaft_(Eug%C3%A8ne_Delacroix).jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "dore-cedrusok": {
+            "file": "dore-cedrusok.jpg",
+            "title": "Cédrusokat vágnak ki a jeruzsálemi templomhoz",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: meredek erdőben hatalmas gerendákat vontató lovak és munkások.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:085.Cedars_Are_Cut_Down_for_the_Jerusalem_Temple.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "giordano-salamon": {
+            "file": "giordano-salamon.jpg",
+            "title": "Salamon álma",
+            "creator": "Luca Giordano",
+            "date": "1694–1695 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: ágyán alvó ifjú királyra fénysugár hull az égből, fölötte felhőkön trónoló alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Luca_Giordano_-_Dream_of_Solomon_-_WGA09004.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "michelangelo-roboam": {
+            "file": "michelangelo-roboam.jpg",
+            "title": "Roboám és Abija",
+            "creator": "Michelangelo",
+            "date": "1511–1512",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: névtábla két oldalán ülő anya és előrehajló, alvó alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_lunetta,_Rehoboam_-_Abijah_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "coypel-atalja": {
+            "file": "coypel-atalja.jpg",
+            "title": "Atalját elűzik a templomból",
+            "creator": "Antoine Coypel",
+            "date": "1696 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: trónon ülő gyermekkirály, mellette főpap, a királynőt katonák űzik ki.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antoine_coypel,_atalia_cacciata_dal_tempio,_ante_1697.JPG",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "bouts-paszka": {
+            "file": "bouts-paszka.jpg",
+            "title": "A húsvéti vacsora",
+            "creator": "Dieric Bouts",
+            "date": "1464–1468",
+            "holder": "Szent Péter-templom, Leuven",
+            "alt": "Festmény: bottal, úti ruhában asztal körül álló család a húsvéti bárányt eszi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dieric_Bouts_-_The_Feast_of_the_Passover_-_WGA03013.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "dore-moabiak": {
+            "file": "dore-moabiak.jpg",
+            "title": "Az ammoniak és a moábiak seregének pusztulása",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: felhős ég alatt elesett hadsereg borítja a völgyet.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:103.The_Ammonite_and_Moabite_Armies_Are_Destroyed.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "blocke-salamon": {
+            "file": "blocke-salamon.jpg",
+            "title": "Salamon imádkozik a templomban",
+            "creator": "Isaac van den Blocke",
+            "date": "1611–1614",
+            "holder": "Germanisches Nationalmuseum, Nürnberg",
+            "alt": "Festmény: aranyló palástban térdelő király kitárt karral imádkozik egy oszlopos templomban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Isaac_van_den_Blocke_-_Solomon_praying_in_the_temple.jpeg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "michelangelo-jozija": {
+            "file": "michelangelo-jozija.jpg",
+            "title": "Jozija, Jekonja és Salatiel",
+            "creator": "Michelangelo",
+            "date": "1511–1512",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: névtábla két oldalán ülő szülők gyermekükkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_lunetta,_Josiah_-_Jechoniah_-_Shealtiel_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "nome-asza": {
+            "file": "nome-asza.jpg",
+            "title": "Ásza király leromboltatja a bálványokat",
+            "creator": "François de Nomé",
+            "date": "17. század",
+            "holder": "Fitzwilliam Museum, Cambridge",
+            "alt": "Festmény: sötétből kiemelkedő, aranyló oszlopcsarnok, jobb oldala darabokra hullik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_de_Nom%C3%A9_(c.1593-after_1644)_-_King_Asa_of_Judah_Destroying_the_Idols_-_PD.12-1962_-_Fitzwilliam_Museum.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "michelangelo-uzija": {
+            "file": "michelangelo-uzija.jpg",
+            "title": "Uzija, Jotám és Acház",
+            "creator": "Michelangelo",
+            "date": "1511–1512",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: névtábla két oldalán ülő férfi és gyermekét tartó anya.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_lunetta,_Uzziah_-_Jotham_-_Ahaz_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "rembrandt-uzija": {
+            "file": "rembrandt-uzija.jpg",
+            "title": "Uzija király leprával sújtva (?)",
+            "creator": "Rembrandt után",
+            "date": "17. század közepe",
+            "holder": "Kingston Lacy, Dorset",
+            "alt": "Festmény: aranyos turbánt és láncot viselő, komor tekintetű férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_(1606-1669)_(after)_-_King_Uzziah_Stricken_with_Leprosy_(%5E)_-_1257105_-_National_Trust.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "dore-atalja": {
+            "file": "dore-atalja.jpg",
+            "title": "Atalja halála",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: lándzsás őrök egy fal tövébe roskadt asszony felé rontanak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:099.The_Death_of_Athaliah.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "roberts-kiralysirok": {
+            "file": "roberts-kiralysirok.jpg",
+            "title": "A Királyok sírjainak bejárata, Jeruzsálem",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: faragott kőpárkány alatt nyíló sziklasír, előtte színes köpenyű férfiak.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Entrance_to_the_Tombs_of_the_Kings,_Jerusalem_-_1927.123_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "ruisdael-gabonafold": {
+            "file": "ruisdael-gabonafold.jpg",
+            "title": "Gabonaföldek",
+            "creator": "Jacob van Ruisdael",
+            "date": "1670 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: kanyargó homokos út gabonatáblák között, fölötte nagy felhők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_van_Ruisdael_-_Grainfields.jpg",
+            "focus": [
+                55,
+                65
+            ]
+        },
+        "roberts-petra-iv": {
+            "file": "roberts-petra-iv.jpg",
+            "title": "A Petrába vezető szurdok fölött átívelő boltív",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: szűk sziklaszurdok magasban átvezető kőívvel, alul pihenő emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Triumphal_Arch_Crossing_the_Ravine_Leading_to_Petra_-_1927.109_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "luyken-mikeas": {
+            "file": "luyken-mikeas.jpg",
+            "title": "Mikeás próféta Jozafát és Acháb előtt",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: a két király trónon ül, előttük a próféta és a nép.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Profeet_Micha_voor_Josafat_en_Achab,_RP-P-OB-45.893.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "luyken-hiszkija": {
+            "file": "luyken-hiszkija.jpg",
+            "title": "Hiszkija leromboltatja a bálványokat",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: a király kinyújtott jogarral irányít, előtte összetört szobrok, a háttérben a rézkígyót döntik le.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Koning_Hizk%C3%ADa_verwoest_heiligdommen,_RP-P-OB-45.908.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "lombard-jozafat": {
+            "file": "lombard-jozafat.jpg",
+            "title": "Jozafát",
+            "creator": "Ismeretlen lombardiai festő",
+            "date": "1485",
+            "holder": null,
+            "alt": "Festmény: szakállas férfi rózsaszín ruhában, kerek keretben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:15th-century_unknown_painters_-_Josaphat_-_WGA23923.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "holman-rezmedence": {
+            "file": "holman-rezmedence.jpg",
+            "title": "A réz „tenger”",
+            "creator": "A Holman-Biblia illusztrátora",
+            "date": "1890",
+            "holder": null,
+            "alt": "Színes nyomat: nagy medence, amelyet tizenkét réz ökör tart.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holman_Molten_Sea.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "raffaello-igazsagossag": {
+            "file": "raffaello-igazsagossag.jpg",
+            "title": "Az igazságosság",
+            "creator": "Raffaello",
+            "date": "1509–1511",
+            "holder": "Raffaello-stanzák, Vatikán",
+            "alt": "Mennyezetfestmény: felhőkön ülő, kardot és mérleget tartó koronás nőalak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Volta_della_stanza_della_segnatura_05_giustizia.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "fenykep-palmyra": {
+            "file": "fenykep-palmyra.jpg",
+            "title": "Palmyra (Tadmor)",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1920",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: oszlopok és romok a sivatagi síkságon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Palmyra._Distant_view._Looking_down_from_western_castle_hill_LOC_matpc.00231.jpg",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "fildes-orvos": {
+            "file": "fildes-orvos.jpg",
+            "title": "Az orvos",
+            "creator": "Luke Fildes",
+            "date": "1891",
+            "holder": "Tate, London",
+            "alt": "Festmény: szegényes szobában orvos figyeli a két székre fektetett beteg gyermeket.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Luke_Fildes_(1891)_The_Doctor.png",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "tissot-salamon-templomszentelese": {
+            "file": "tissot-salamon-templomszentelese.jpg",
+            "title": "Salamon felszenteli a jeruzsálemi templomot",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "Jewish Museum, New York",
+            "alt": "Akvarell: lépcsőn álló, karját égre emelő király a térdelő nép előtt, mögötte oszlopok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Solomon_Dedicates_the_Temple_at_Jerusalem.jpg",
+            "focus": [
+                60,
+                15
+            ]
+        },
+        "tissot-paszka": {
+            "file": "tissot-paszka.jpg",
+            "title": "A zsidók húsvéti vacsorája",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "Jewish Museum, New York",
+            "alt": "Akvarell: bottal a kezükben, állva étkező férfiak az asztal körül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Passover.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "tissot-oszlopok-ontoje": {
+            "file": "tissot-oszlopok-ontoje.jpg",
+            "title": "A templom oszlopainak öntője",
+            "creator": "Michel Simonidy, James Tissot vázlata után",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: kötényes mesterember oszlopfők és nagy edények között.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Le_fondeur_des_colonnes_du_temple_(1_Kings_7_14)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_Michel_Simonidy_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                50,
+                18
+            ]
+        },
+        "tissot-atalja": {
+            "file": "tissot-atalja.jpg",
+            "title": "Atalja és Joás",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: feltárt karú királynő a tömeg előtt, balra trónon ül a gyermek király.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_354_Athaliah_and_Joash_2_Kings_11_14_for_Brunoff_326_Athalie_et_Joas.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "roberts-hebron": {
+            "file": "roberts-hebron.jpg",
+            "title": "Hebron",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: dombok közt elterülő fehér házak, az előtérben pihenő emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Hebron_-_1927.140_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "lairesse-jeroboam": {
+            "file": "lairesse-jeroboam.jpg",
+            "title": "Jeroboám áldozatot mutat be az aranyborjúnak",
+            "creator": "Gerard de Lairesse",
+            "date": "17. század második fele",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény (fekete-fehér felvétel): oszlop tetején álló borjú körül hódoló tömeg, az oltárnál a király.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_de_Lairesse_-_King_Jeroboam_Making_Sacrifice_to_the_Golden_Calf_(Jeroboam%27s_Sin)_-_KMSsp308_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "sisak-kifosztja-a-templomot": {
+            "file": "sisak-kifosztja-a-templomot.jpg",
+            "title": "Sisák egyiptomi király elviszi a templom kincseit",
+            "creator": "",
+            "date": "1552",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Fametszet: lovon ülő koronás király előtt katonák edényeket és ládát visznek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Shishak_van_Egypte_rooft_de_tempelschatten,_RP-P-OB-21.768.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "picart-oded": {
+            "file": "picart-oded.jpg",
+            "title": "Odéd próféta a szamariai seregnél",
+            "creator": "Bernard Picart",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: hátrakötött kezű foglyok menete előtt egy férfi felemelt karral megállítja a katonákat, mögöttük megrakott szekér.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753773).jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "gierymski-trombitak": {
+            "file": "gierymski-trombitak.jpg",
+            "title": "A trombiták ünnepe",
+            "creator": "Aleksander Gierymski",
+            "date": "1884",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: alkonyi folyóparton fekete ruhás férfiak imádkoznak a víznél, mögöttük kikötött hajók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aleksander_Gierymski,_%C5%9Awi%C4%99to_Tr%C4%85bek_I.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        }
+    }
+}

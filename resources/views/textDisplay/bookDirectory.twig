@@ -1,0 +1,53 @@
+{# Needs: books, translationAbbrev, bookHeaders, toc. The testaments come from BookNavigationComposer. #}
+{% set pictures = {
+    gospels: { file: 'evangeliumok', width: 800, height: 916, credit: 'Jacob Jordaens: A négy evangélista, 1625–1630' },
+    pauline: { file: 'pali-levelek', width: 1100, height: 808, credit: 'Valentin de Boulogne: Szent Pál a leveleit írja, 1618–1620 körül' },
+    general: { file: 'egyetemes-levelek', width: 800, height: 726, credit: 'Tiziano és műhelye: Szent János Patmosz szigetén, 1553–1555 körül' },
+    pentateuch: { file: 'oszovetseg', width: 800, height: 998, credit: 'Rembrandt: Mózes a törvénytáblákkal, 1659' },
+    historical: { file: 'torteneti-konyvek', width: 1100, height: 730, credit: 'Nicolas Poussin: Salamon ítélete, 1649' },
+    wisdom: { file: 'zsoltarok', width: 800, height: 999, credit: 'Gerard van Honthorst: Hárfázó Dávid király, 1622' },
+    prophets: { file: 'profetak', width: 1200, height: 1526, credit: 'Rembrandt: Jeremiás Jeruzsálem pusztulását siratja, 1630' },
+    other: { file: 'olvasas', width: 1280, height: 760, credit: 'Vincent van Gogh: Csendélet Bibliával, 1885' },
+} %}
+<div class="home book-directory{{ toc ? ' book-directory-toc' : '' }}">
+    {% for testament in testaments %}
+        <section>
+            <h2>{{ testament.name }}</h2>
+            <div class="book-groups">
+            {% for part in testament.groups %}
+                {% set picture = pictures[part.group.value] %}
+                <div class="home-card book-group book-group-{{ part.group.value }}">
+                    {% include 'homeCardPicture' with { file: picture.file, width: picture.width, height: picture.height, eager: loop.parent.loop.first } only %}
+                    <div class="home-card-body">
+                    <h3>{{ part.group.label() }}</h3>
+                    <ul class="book-list">
+                        {% for item in part.books %}
+                            <li>
+                                <a class="book-link" href="/{{ translationAbbrev }}/{{ item.abbrev }}"><span class="book-abbrev">{{ item.abbrev }}</span> <span>{{ item.name }}</span></a>
+                                {% set chapters = toc ? (bookHeaders[item.abbrev].headings ?? []) : [] %}
+                                {% if chapters is not empty %}
+                                    <ul class="chapter-list">
+                                        {% for chapterId, headings in chapters %}
+                                            {% set chapterLink = '/' ~ translationAbbrev ~ '/' ~ item.abbrev ~ chapterId %}
+                                            <li>
+                                                <a class="chapter-number" href="{{ chapterLink }}">{{ chapterId }}</a>
+                                                <span class="chapter-headings">
+                                                    {%- for heading in headings -%}
+                                                        <a href="{{ chapterLink }}#heading_{{ heading.gepi }}_{{ heading.headingLevel }}">{{ heading.content|striptags('<br>')|raw }}</a>
+                                                    {%- endfor -%}
+                                                </span>
+                                            </li>
+                                        {% endfor %}
+                                    </ul>
+                                {% endif %}
+                            </li>
+                        {% endfor %}
+                    </ul>
+                    <p class="home-card-credit">{{ picture.credit }}</p>
+                    </div>
+                </div>
+            {% endfor %}
+            </div>
+        </section>
+    {% endfor %}
+</div>

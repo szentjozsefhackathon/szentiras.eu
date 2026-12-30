@@ -1,0 +1,246 @@
+{
+    "chapters": {
+        "1": "cuyp-pal",
+        "2": "rembrandt-tizparancsolat",
+        "3": "holbein-ket-szovetseg",
+        "4": "lastman-abraham-utja",
+        "5": "watts-remeny",
+        "6": "backer-kereszteles",
+        "7": "cranach-torveny-kegyelem",
+        "8": "gerome-vertanuk",
+        "9": "rubens-jakob-ezsau",
+        "10": "van-gogh-biblia",
+        "11": "van-gogh-olajfak",
+        "12": "alkmaar-irgalmassag",
+        "13": "lorenzetti-kormanyzas",
+        "14": "fenyes-ebed",
+        "15": "cranach-pal",
+        "16": "venne-priszka"
+    },
+    "pictures": {
+        "watts-remeny": {
+            "file": "watts-remeny.jpg",
+            "title": "Remény",
+            "creator": "George Frederic Watts",
+            "date": "1886",
+            "holder": "Tate, London",
+            "alt": "Festmény: földgömbön ülő, bekötött szemű nőalak az utolsó megmaradt húrra hajol lantján.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Assistants_and_George_Frederic_Watts_-_Hope_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "lastman-abraham-utja": {
+            "file": "lastman-abraham-utja.jpg",
+            "title": "Ábrahám útja Kánaánba",
+            "creator": "Pieter Lastman",
+            "date": "1614",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: dombos tájban karaván: szamáron ülő asszony, málhás állatok, kecske, elöl az ülő Ábrahám.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lastman,_Pieter_-_Abraham%27s_Journey_to_Canaan_-_1614.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "rubens-jakob-ezsau": {
+            "file": "rubens-jakob-ezsau.jpg",
+            "title": "Jákob és Ézsau kibékülése",
+            "creator": "Peter Paul Rubens",
+            "date": "1624",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Festmény: páncélos Ézsau kezet nyújt a meghajló Jákobnak, körülöttük asszonyok, gyermekek és juhok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens_-_The_Reconciliation_of_Jacob_and_Esau_-_NG_2397_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "van-gogh-olajfak": {
+            "file": "van-gogh-olajfak.jpg",
+            "title": "Olajfák",
+            "creator": "Vincent van Gogh",
+            "date": "1889",
+            "holder": "Museum of Modern Art, New York",
+            "alt": "Festmény: kanyargó törzsű olajfák ligete, mögötte kék hegyek és fehér felhő.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_The_Olive_Trees..jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "backer-kereszteles": {
+            "file": "backer-kereszteles.jpg",
+            "title": "Keresztelő a tanumi templomban",
+            "creator": "Harriet Backer",
+            "date": "1892",
+            "holder": "Nasjonalmuseet, Oslo",
+            "alt": "Festmény: fatemplom nyitott ajtaján át látszik a kisgyermekkel érkező, ünneplőbe öltözött család.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Harriet_Backer_-_Christening_in_Tanum_Church_-_Google_Art_Project.jpg",
+            "focus": [
+                35,
+                55
+            ]
+        },
+        "cuyp-pal": {
+            "file": "cuyp-pal.jpg",
+            "title": "Pál az íróasztalánál",
+            "creator": "Jacob Gerritsz. Cuyp",
+            "date": "1627",
+            "holder": "Dordrechts Museum",
+            "alt": "Festmény: könyvekkel teli asztalnál levelet író, felpillantó, szakállas apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Gerritsz._Cuyp_-_Paulus_aan_zijn_schrijftafel_-_DM-986-646_-_Dordrechts_Museum.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "alkmaar-irgalmassag": {
+            "file": "alkmaar-irgalmassag.jpg",
+            "title": "Az irgalmasság cselekedetei",
+            "creator": "Az alkmaari mester",
+            "date": "1504",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: városi utcán kenyeret, italt és ruhát osztó polgárok a rászorulóknak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:De_zeven_werken_van_barmhartigheid_Rijksmuseum_SK-A-2815.jpeg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "lorenzetti-kormanyzas": {
+            "file": "lorenzetti-kormanyzas.jpg",
+            "title": "A jó kormányzás allegóriája",
+            "creator": "Ambrogio Lorenzetti",
+            "date": "1338–1339",
+            "holder": "Palazzo Pubblico, Siena",
+            "alt": "Falfestmény: trónoló erények sora és polgárok menete; balra az Igazságosság, feje fölött a Bölcsesség könyvének első szavaival.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Allegory_of_Good_Government_-_Google_Art_Project.jpg",
+            "focus": [
+                35,
+                40
+            ]
+        },
+        "rembrandt-tizparancsolat": {
+            "file": "rembrandt-tizparancsolat.jpg",
+            "title": "Mózes a Tízparancsolattal",
+            "creator": "Rembrandt",
+            "date": "1659",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: szakállas Mózes feje fölé emeli a két héber feliratú, fekete kőtáblát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "venne-priszka": {
+            "file": "venne-priszka.jpg",
+            "title": "Pál Akvilánál és Priszkánál",
+            "creator": "Jan van de Venne",
+            "date": "17. század első fele",
+            "holder": "Museum Plantin-Moretus, Antwerpen",
+            "alt": "Festmény: műhelyben asztalnál író Pál, mögötte szövő férfi és rokkánál ülő asszony.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_van_de_Venne_-_Saint_Paul_with_Saints_Aquila_and_Priscilla.jpg",
+            "focus": [
+                30,
+                45
+            ]
+        },
+        "cranach-pal": {
+            "file": "cranach-pal.jpg",
+            "title": "Pál apostol a dolgozószobájában",
+            "creator": "Ifjabb Lucas Cranach",
+            "date": "1547",
+            "holder": null,
+            "alt": "Festmény: vörös ruhás, hosszú szakállú férfi írópultnál ír, mellette kard, háttérben vár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.J._-_Der_heilige_Paulus_in_seinem_Studierzimmer.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "holbein-ket-szovetseg": {
+            "file": "holbein-ket-szovetseg.jpg",
+            "title": "Az Ó- és Újszövetség allegóriája",
+            "creator": "Ifjabb Hans Holbein",
+            "date": "1530-as évek",
+            "holder": "Scottish National Gallery, Edinburgh",
+            "alt": "Festmény: fa alatt ülő ember, akinek egy próféta és Keresztelő János mutatja a keresztet; balra a kőtáblák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_An_Allegory_of_the_Old_and_New_Testaments_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "van-gogh-biblia": {
+            "file": "van-gogh-biblia.jpg",
+            "title": "Csendélet Bibliával",
+            "creator": "Vincent van Gogh",
+            "date": "1885",
+            "holder": "Van Gogh Museum, Amszterdam",
+            "alt": "Festmény: asztalon nagy, nyitott Biblia, mellette kialudt gyertya és egy kis sárga könyv.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Bible_-_Stilleven_met_bijbel_-_Vincent_van_Gogh.png",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "gerome-vertanuk": {
+            "file": "gerome-vertanuk.jpg",
+            "title": "A keresztény vértanúk utolsó imája",
+            "creator": "Jean-Léon Gérôme",
+            "date": "1863–1883",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: a cirkusz homokján térdelő csoport, előttük kilépő oroszlán, körben tömött lelátók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Christian_Martyrs%27_Last_Prayer_-_Walters_37113.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "fenyes-ebed": {
+            "file": "fenyes-ebed.jpg",
+            "title": "Ebéd",
+            "creator": "Fényes Adolf",
+            "date": "1905 körül",
+            "holder": null,
+            "alt": "Festmény: két falusi gyerek egyszerű ételt eszik egy pad és asztal mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9nyes_Adolf_-_1905_k%C3%B6r%C3%BCl_-_Eb%C3%A9d_(szeg%C3%A9nyek_eb%C3%A9dje).jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "cranach-torveny-kegyelem": {
+            "file": "cranach-torveny-kegyelem.jpg",
+            "title": "Törvény és kegyelem",
+            "creator": "Id. Lucas Cranach",
+            "date": "1529",
+            "holder": "Herzogliches Museum, Gotha",
+            "alt": "Festmény: középen félig kopár fa, balra Mózes a törvény tábláival, jobbra a megfeszített és a feltámadt Krisztus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gesetz_und_Gnade_-_Schloss_Friedenstein,_Gotha,_SG676.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "chapters": {
+        "1": "tissot-janos-evangelista",
+        "2": "friedrich-eletkorok",
+        "3": "tiziano-kain-abel",
+        "4": "tiziano-salvator",
+        "5": "velazquez-megfeszitett"
+    },
+    "pictures": {
+        "tiziano-kain-abel": {
+            "file": "tiziano-kain-abel.jpg",
+            "title": "Káin és Ábel",
+            "creator": "Tiziano",
+            "date": "1542–1544",
+            "holder": "Santa Maria della Salute, Velence",
+            "alt": "Festmény: füstös ég alatt Káin a lábával a földre taszítja Ábelt, és lesújt rá.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_-_Cain_and_Abel_-_WGA22778.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tiziano-salvator": {
+            "file": "tiziano-salvator.jpg",
+            "title": "Salvator Mundi (A világ Üdvözítője)",
+            "creator": "Tiziano",
+            "date": "1570 körül",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: vörös ruhás, áldást osztó Krisztus keresztes kristálygömbbel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian,_Salvator_Mundi_(Christ_Blessing),_c._1570,_oil_on_canvas,_96_x_80_cm,_Hermitage_Museum.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "friedrich-eletkorok": {
+            "file": "friedrich-eletkorok.jpg",
+            "title": "Az életkorok",
+            "creator": "Caspar David Friedrich",
+            "date": "1834 körül",
+            "holder": "Museum der bildenden Künste, Lipcse",
+            "alt": "Festmény: esti tengerparton öregember, férfi, asszony és gyermekek, a vízen öt hajó közeledik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Die_Lebensstufen_(ca._1834).jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "velazquez-megfeszitett": {
+            "file": "velazquez-megfeszitett.jpg",
+            "title": "A megfeszített Krisztus",
+            "creator": "Diego Velázquez",
+            "date": "1632 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: a megfeszített Jézus sötét háttér előtt, lehajtott fejjel, fölötte a háromnyelvű felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg",
+            "focus": [
+                50,
+                6
+            ]
+        },
+        "tissot-janos-evangelista": {
+            "file": "tissot-janos-evangelista.jpg",
+            "title": "János evangélista",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: felfelé tekintő, karját széttáró fiatal férfi fehér ruhában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Saint_John_the_Evangelist_(Saint_Jean_l%27%C3%89vangeliste)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                14
+            ]
+        }
+    }
+}

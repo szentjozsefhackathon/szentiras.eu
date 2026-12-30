@@ -1,0 +1,51 @@
+{
+    "chapters": {
+        "1": "turner-hovihar",
+        "2": "naum-lemez",
+        "3": "cole-pusztulas"
+    },
+    "pictures": {
+        "turner-hovihar": {
+            "file": "turner-hovihar.jpg",
+            "title": "Hóvihar – gőzhajó a kikötő bejáratánál",
+            "creator": "J. M. W. Turner",
+            "date": "1842 körül",
+            "holder": "Tate, London",
+            "alt": "Festmény: örvénylő hó és hullámok közepén alig kivehető hajó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "cole-pusztulas": {
+            "file": "cole-pusztulas.jpg",
+            "title": "A birodalom útja: Pusztulás",
+            "creator": "Thomas Cole",
+            "date": "1836",
+            "holder": "New-York Historical Society",
+            "alt": "Festmény: égő, ostromlott kikötőváros, menekülő emberek, az előtérben fejetlen óriásszobor.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Course_of_Empire_Destruction_1836.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "naum-lemez": {
+            "file": "naum-lemez.jpg",
+            "title": "Náhum próféta",
+            "creator": "Ismeretlen kölni ötvös",
+            "date": "1180 körül",
+            "holder": "Museum Schnütgen, Köln",
+            "alt": "Aranyozott, zománcozott rézlemez: a próféta alakja feliratos szalaggal, körülötte színes zománcdíszek, középen kulcslyuk.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Platte_mit_Darstellung_des_Propheten_Naum_(Museum_Schn%C3%BCtgen_Inv.Nr._G_525)-WUS-05131.jpg",
+            "focus": [
+                50,
+                20
+            ]
+        }
+    }
+}

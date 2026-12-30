@@ -1,0 +1,156 @@
+{
+    "chapters": {
+        "1": "dore-kurus",
+        "2": "fenykep-karavan",
+        "3": "junes-satoros",
+        "4": "szuzai-oroszlan",
+        "5": "michelangelo-zerubbabel",
+        "6": "dore-templomepites",
+        "7": "lilien-toramasolo",
+        "8": "dore-artaxerxesz",
+        "9": "dore-ezdras-ima",
+        "10": "bauernfeind-siratofal"
+    },
+    "pictures": {
+        "junes-satoros": {
+            "file": "junes-satoros.jpg",
+            "title": "Rabbik a sátoros ünnepen",
+            "creator": "David Junès",
+            "date": "1939 előtt",
+            "holder": null,
+            "alt": "Festmény: félhomályban három szakállas férfi, a középső imakendőben pálmaágat tart.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Jun%C3%A8s_(1874-1938)_Rabbins,_f%C3%AAte_de_Souccot.jpg",
+            "focus": [
+                48,
+                45
+            ]
+        },
+        "lilien-toramasolo": {
+            "file": "lilien-toramasolo.jpg",
+            "title": "Tóramásoló",
+            "creator": "Ephraim Moses Lilien",
+            "date": "1925 előtt",
+            "holder": null,
+            "alt": "Rézkarc: a földön ülő öreg írnok nagy tóratekercs fölé hajolva dolgozik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Torah_scribe.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "dore-kurus": {
+            "file": "dore-kurus.jpg",
+            "title": "Kürosz visszaadja a templom edényeit",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: oszlopcsarnokban álló király, előtte edények és hódoló emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:104.Cyrus_Restores_the_Vessels_of_the_Temple.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-templomepites": {
+            "file": "dore-templomepites.jpg",
+            "title": "Megkezdődik a templom újjáépítése",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: kőtömböket vonszoló munkások, a magas falon karját széttáró pap.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:105.The_Rebuilding_of_the_Temple_Is_Begun.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "dore-artaxerxesz": {
+            "file": "dore-artaxerxesz.jpg",
+            "title": "Artaxerxész szabadságot ad a zsidóknak",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: magas lépcső alján rendeletet hallgató sokaság.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:106.Artaxerxes_Grants_Freedom_to_the_Jews.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-ezdras-ima": {
+            "file": "dore-ezdras-ima.jpg",
+            "title": "Ezdrás térdelve imádkozik",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: leomlott falak közt földre boruló, köpenyes alak, mögötte néma tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:107.Ezra_Kneels_in_Prayer.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "michelangelo-zerubbabel": {
+            "file": "michelangelo-zerubbabel.jpg",
+            "title": "Zerubbábel, Abiud és Eljakim",
+            "creator": "Michelangelo",
+            "date": "1511–1512",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: névtábla két oldalán gyermekét ölelő anya és ülő férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_lunetta,_Zerubbabel_-_Abiud_-_Eliakim_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "fenykep-karavan": {
+            "file": "fenykep-karavan.jpg",
+            "title": "Karaván a Sínai-sivatagban",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1914",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: tevék és emberek egy magányos fa alatt a sivatagban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sinai._Caravan_in_the_heart_of_the_desert_of_el-Ka%27a_(Wilderness_of_Sin)_LOC_matpc.07275.jpg",
+            "focus": [
+                45,
+                70
+            ]
+        },
+        "szuzai-oroszlan": {
+            "file": "szuzai-oroszlan.jpg",
+            "title": "Oroszlán a szúzai palotából",
+            "creator": "",
+            "date": "Kr. e. 510 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Tégladombormű: lépő oroszlán téglafalon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lion_Darius_Palace_Louvre_Sb3298.jpg",
+            "focus": [
+                70,
+                40
+            ]
+        },
+        "bauernfeind-siratofal": {
+            "file": "bauernfeind-siratofal.jpg",
+            "title": "A nyugati fal",
+            "creator": "Gustav Bauernfeind",
+            "date": "1889 körül",
+            "holder": null,
+            "alt": "Festmény: a jeruzsálemi templomhegy hatalmas kőfala előtt imádkozó tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gustav_Bauernfeind_-_The_Western_Wall_(Cleaned,Cropped).jpg",
+            "focus": [
+                50,
+                75
+            ]
+        }
+    }
+}

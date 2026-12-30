@@ -1,0 +1,202 @@
+{
+    "chapters": {
+        "1": "michelangelo-zakarias",
+        "2": "giaquinto-zakarias",
+        "3": "fopapi-oltozet",
+        "4": "michelangelo-zerubbabel",
+        "5": "izajas-tekercs",
+        "6": "dore-negy-szeker",
+        "7": "pilichowski-pusztulas-emleknapja",
+        "8": "bruegel-gyermekjatekok",
+        "9": "strigel-zakarias",
+        "10": "van-gogh-eso",
+        "11": "millet-pasztorlany",
+        "12": "roberts-olajfakrol",
+        "13": "millet-pasztor",
+        "14": "olajfak-hegye"
+    },
+    "pictures": {
+        "michelangelo-zakarias": {
+            "file": "michelangelo-zakarias.jpg",
+            "title": "Zakariás próféta",
+            "creator": "Michelangelo",
+            "date": "1509 körül",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Freskó: ősz szakállas, sárga-zöld ruhás férfi könyvet lapoz, mögötte két gyermek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_profeti,_Zechariah_01.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "dore-negy-szeker": {
+            "file": "dore-negy-szeker.jpg",
+            "title": "Zakariás látomása a négy szekérről",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: sziklák közül felhőkön kirobogó lovas szekerek szárnyas hajtókkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:140.Zechariah%27s_Vision_of_Four_Chariots.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "strigel-zakarias": {
+            "file": "strigel-zakarias.jpg",
+            "title": "Zakariás próféta",
+            "creator": "Bernhard Strigel",
+            "date": "1500 körül",
+            "holder": "Bayerische Staatsgemäldesammlungen, München",
+            "alt": "Festmény: piros sipkás próféta könyököl ki egy ablakon, latin feliratú iratszalagot tart.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Strigel,_Bernhard_%E2%80%94_Der_Prophet_Sachaja_%E2%80%94_c_(cropped).jpg",
+            "focus": [
+                55,
+                30
+            ]
+        },
+        "bruegel-gyermekjatekok": {
+            "file": "bruegel-gyermekjatekok.jpg",
+            "title": "Gyermekjátékok",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1560",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: városi teret és utcát megtöltő, százféle játékot játszó gyerekek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "van-gogh-eso": {
+            "file": "van-gogh-eso.jpg",
+            "title": "Eső",
+            "creator": "Vincent van Gogh",
+            "date": "1889",
+            "holder": "Philadelphia Museum of Art",
+            "alt": "Festmény: ferdén zuhogó eső a bekerített, zöldellő vetés fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh,_Dutch_-_Rain_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "millet-pasztorlany": {
+            "file": "millet-pasztorlany.jpg",
+            "title": "Pásztorlány a nyájával",
+            "creator": "Jean-François Millet",
+            "date": "1863 körül",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: piros kendős, botjára támaszkodó pásztorlány a legelésző juhok előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_Pastora.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "michelangelo-zerubbabel": {
+            "file": "michelangelo-zerubbabel.jpg",
+            "title": "Zerubbábel, Abiud és Eljakim",
+            "creator": "Michelangelo",
+            "date": "1511–1512",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: névtábla két oldalán gyermekét ölelő anya és ülő férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_lunetta,_Zerubbabel_-_Abiud_-_Eliakim_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "giaquinto-zakarias": {
+            "file": "giaquinto-zakarias.jpg",
+            "title": "Zakariás próféta",
+            "creator": "Corrado Giaquinto műhelye",
+            "date": "1750 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: felhőkön ülő, égre tekintő próféta, két oldalán puttók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Der_Prophet_Zacharias_-_GG_6372_-_Kunsthistorisches_Museum.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "roberts-olajfakrol": {
+            "file": "roberts-olajfakrol.jpg",
+            "title": "Jeruzsálem az Olajfák hegyéről",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: a falakkal körülvett város a mély völgy túloldalán.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Jerusalem_from_the_Mount_of_Olives_-_1927.124_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "millet-pasztor": {
+            "file": "millet-pasztor.jpg",
+            "title": "Nyáját őrző pásztor",
+            "creator": "Jean-François Millet",
+            "date": "1860-as évek eleje",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Festmény: köpenyes pásztor botjára támaszkodik, mögötte a nyáj.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Shepherd_Tending_His_Flock_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "izajas-tekercs": {
+            "file": "izajas-tekercs.jpg",
+            "title": "A nagy Izajás-tekercs Kumránból",
+            "creator": "Ismeretlen másoló",
+            "date": "Kr. e. 2. század vége",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Kézirat: kiterített bőrtekercs egymás melletti szöveghasábokkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fopapi-oltozet": {
+            "file": "fopapi-oltozet.jpg",
+            "title": "Főpap ünnepi öltözetben",
+            "creator": "",
+            "date": "1669–1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézmetszet: turbános főpap mellvérttel, csengőkkel díszített ruhában.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hogepriester_in_liturgische_kleding_(variant_B),_RP-P-OB-44.140.jpg",
+            "focus": [
+                45,
+                2
+            ]
+        },
+        "pilichowski-pusztulas-emleknapja": {
+            "file": "pilichowski-pusztulas-emleknapja.jpg",
+            "title": "Megemlékezés a pusztulásról",
+            "creator": "Leopold Pilichowski",
+            "date": "1925",
+            "holder": null,
+            "alt": "Festmény: gyászoló emberek imakönyvekkel a zsinagógában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Remembrance_of_the_Destruction_(Leopold_Pilichowski_1925).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

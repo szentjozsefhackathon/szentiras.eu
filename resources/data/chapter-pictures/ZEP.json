@@ -1,0 +1,51 @@
+{
+    "chapters": {
+        "1": "memling-itelet",
+        "2": "cole-romok",
+        "3": "teniers-pasztor"
+    },
+    "pictures": {
+        "cole-romok": {
+            "file": "cole-romok.jpg",
+            "title": "A birodalom útja: Elhagyatottság",
+            "creator": "Thomas Cole",
+            "date": "1836",
+            "holder": "New-York Historical Society",
+            "alt": "Festmény: holdfényben magányos oszlop és benőtt romok víz partján, az oszlopfőn fészkelő madár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Course_of_Empire_Desolation_1836.jpg",
+            "focus": [
+                35,
+                45
+            ]
+        },
+        "teniers-pasztor": {
+            "file": "teniers-pasztor.jpg",
+            "title": "Pásztor furulyázik a nyájának",
+            "creator": "Ifjabb David Teniers",
+            "date": "17. század",
+            "holder": null,
+            "alt": "Festmény: fa tövében ülő pásztor hangszeren játszik, előtte juhok és egy tehén.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Teniers_(II)_-_A_shepherd_playing_the_flute_to_his_flock.jpg",
+            "focus": [
+                65,
+                60
+            ]
+        },
+        "memling-itelet": {
+            "file": "memling-itelet.jpg",
+            "title": "Az utolsó ítélet",
+            "creator": "Hans Memling",
+            "date": "1467–1473 körül",
+            "holder": "Nemzeti Múzeum, Gdańsk",
+            "alt": "Festmény: szárnyas oltár: szivárványon ülő Krisztus, alatta a feltámadókat mérlegelő Mihály arkangyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Das_J%C3%BCngste_Gericht_(Memling).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "chapters": {
+        "1": "tissot-joel",
+        "2": "fenykep-saskajaras",
+        "3": "michelangelo-joel",
+        "4": "van-gogh-arato"
+    },
+    "pictures": {
+        "michelangelo-joel": {
+            "file": "michelangelo-joel.jpg",
+            "title": "Joel próféta",
+            "creator": "Michelangelo",
+            "date": "1509",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: vörös köpenyes, ősz próféta irattekercset olvas.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_profeti,_Joel_01.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "van-gogh-arato": {
+            "file": "van-gogh-arato.jpg",
+            "title": "Búzamező aratóval",
+            "creator": "Vincent van Gogh",
+            "date": "1889",
+            "holder": "Van Gogh Museum, Amszterdam",
+            "alt": "Festmény: sárga nap alatt hullámzó búzatáblában sarlóval dolgozó ember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Wheatfield_with_a_reaper_-_Google_Art_Project.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "fenykep-saskajaras": {
+            "file": "fenykep-saskajaras.jpg",
+            "title": "Sáskajárás Palesztinában",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: sáskaraj a felhős égen a dombok fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Locust_in_the_sky_LOC_matpc.10285.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "tissot-joel": {
+            "file": "tissot-joel.jpg",
+            "title": "Joel",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: karját összefonó, szakállas férfi hosszú ruhában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_405_Joel_Joel_1_1_for_Brunoff_392_Jo%C3%ABl.jpg",
+            "focus": [
+                50,
+                8
+            ]
+        }
+    }
+}

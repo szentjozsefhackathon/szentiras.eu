@@ -1,0 +1,771 @@
+{
+    "chapters": {
+        "1": "friedrich-vandor",
+        "2": "bruegel-turelem",
+        "3": "ghirlandaio-nagyapa",
+        "4": "dore-koldusok",
+        "5": "bosch-fukar",
+        "6": "rembrandt-remete",
+        "7": "jarnefelt-irtas",
+        "8": "bruegel-tizenket",
+        "9": "friedrich-ket-ferfi",
+        "10": "bruegel-kevelyseg",
+        "11": "bruegel-mehesz",
+        "12": "caravaggio-kartyasok",
+        "13": "hollosy-ures-erszeny",
+        "14": "rembrandt-filozofus",
+        "15": "tarsia-bolcsesseg",
+        "16": "tanner-szodoma",
+        "17": "cole-edenkert",
+        "18": "maes-alamizsna",
+        "19": "maes-hallgatozo",
+        "20": "bruegel-kozmondasok",
+        "21": "nevetobolond",
+        "22": "bruegel-szamar",
+        "23": "jarnefelt-hazassagtoro",
+        "24": "csontvary-maganyos-cedrus",
+        "25": "rembrandt-oreg",
+        "26": "vermeer-tejet-onto",
+        "27": "reymerswaele-penzvaltok",
+        "28": "hooch-merleg",
+        "29": "zurbaran-alamizsna",
+        "30": "tanner-bendzso",
+        "31": "steen-jolet",
+        "32": "vernet-mesemondo",
+        "33": "alma-tadema-fazekas",
+        "34": "fenyes-ebed",
+        "35": "teniers-irgalmassag",
+        "36": "gerome-siratofal",
+        "37": "bruegel-falanksag",
+        "38": "lilien-irnok",
+        "39": "kaufmann-rabbi",
+        "40": "repin-hajovontatok",
+        "41": "poussin-arkadia",
+        "42": "massys-adoszedok",
+        "43": "friedrich-szivarvany",
+        "44": "lastman-abraham-utja",
+        "45": "maffei-aron",
+        "46": "martin-jozsue",
+        "47": "veronese-david",
+        "48": "angeli-illes",
+        "49": "raffaello-ezekiel",
+        "50": "fopapi-oltozet",
+        "51": "dou-imadkozo"
+    },
+    "pictures": {
+        "lilien-irnok": {
+            "file": "lilien-irnok.jpg",
+            "title": "Tóramásoló",
+            "creator": "Ephraim Moses Lilien",
+            "date": "1914",
+            "holder": null,
+            "alt": "Rézkarc: turbános, szemüveges öreg írnok tollal ír a térdén tartott pergamenre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Der_Torahschreiber.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "friedrich-szivarvany": {
+            "file": "friedrich-szivarvany.jpg",
+            "title": "Hegyi táj szivárvánnyal",
+            "creator": "Caspar David Friedrich",
+            "date": "1809–1810",
+            "holder": "Museum Folkwang, Essen",
+            "alt": "Festmény: sötét hegyek fölött egyetlen nagy szivárvány, elöl sziklának támaszkodó vándor.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Gebirgslandschaft_mit_Regenbogen.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "vermeer-tejet-onto": {
+            "file": "vermeer-tejet-onto.jpg",
+            "title": "Tejet öntő nő",
+            "creator": "Johannes Vermeer",
+            "date": "1660 körül",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: ablak mellett álló, sárga felsőruhás asszony tejet önt egy cseréptálba.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "dore-koldusok": {
+            "file": "dore-koldusok.jpg",
+            "title": "Burgosi koldusok",
+            "creator": "Gustave Doré",
+            "date": "1875",
+            "holder": null,
+            "alt": "Festmény: fehér fal előtt köpenyekbe burkolózó koldusok sora áll és ül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Dore_-_Les_Mendiants_de_Burgos.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "zurbaran-alamizsna": {
+            "file": "zurbaran-alamizsna.jpg",
+            "title": "Fray Martín de Vizcaya alamizsnát oszt",
+            "creator": "Francisco de Zurbarán",
+            "date": "1639",
+            "holder": "Guadalupe monostora",
+            "alt": "Festmény: fehér ruhás szerzetes kenyeret oszt a kapuban összegyűlt szegényeknek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_-_Friar_Mart%C3%ADn_de_Vizcaya_Giving_Alms.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "alma-tadema-fazekas": {
+            "file": "alma-tadema-fazekas.jpg",
+            "title": "Római fazekas",
+            "creator": "Lawrence Alma-Tadema",
+            "date": "1884",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: háttal álló fazekas lépcsőn viszi az edényekkel megrakott tálcát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Roman_Potter_by_Lawrence_Alma-Tadema_(1).jpg",
+            "focus": [
+                50,
+                2
+            ]
+        },
+        "lastman-abraham-utja": {
+            "file": "lastman-abraham-utja.jpg",
+            "title": "Ábrahám útja Kánaánba",
+            "creator": "Pieter Lastman",
+            "date": "1614",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: dombos tájban karaván: szamáron ülő asszony, málhás állatok, kecske, elöl az ülő Ábrahám.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lastman,_Pieter_-_Abraham%27s_Journey_to_Canaan_-_1614.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "maffei-aron": {
+            "file": "maffei-aron.jpg",
+            "title": "Áron főpap füstölővel és könyvvel",
+            "creator": "Francesco Maffei",
+            "date": "1657–1660 körül",
+            "holder": "Agnes Etherington Art Centre, Kingston",
+            "alt": "Festmény: sötét háttér előtt szakállas, fejkendős férfi, előtte nyitott könyv és füstölő.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Francesco_Maffei_-_The_High_Priest_Aaron_Holding_a_Censer_and_a_Book,_circa_1657-1660.jpg",
+            "focus": [
+                55,
+                30
+            ]
+        },
+        "martin-jozsue": {
+            "file": "martin-jozsue.jpg",
+            "title": "Józsue megállítja a Napot",
+            "creator": "John Martin",
+            "date": "1840 körül",
+            "holder": "Yale Center for British Art, New Haven",
+            "alt": "Festmény: sötét viharfelhők között áttörő fény világítja meg a hegyi várost, a sziklán apró alakok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Joshua_Commanding_the_Sun_to_Stand_Still_-_Google_Art_Project.jpg",
+            "focus": [
+                70,
+                35
+            ]
+        },
+        "veronese-david": {
+            "file": "veronese-david.jpg",
+            "title": "Dávid felkenése",
+            "creator": "Paolo Veronese",
+            "date": "1555 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: tömeg közepén az idős Sámuel olajat önt a térdelő fiatal Dávid fejére.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paolo_Caliari,_called_Veronese_-_The_Anointment_of_David_-_Google_Art_Project.jpg",
+            "focus": [
+                42,
+                55
+            ]
+        },
+        "angeli-illes": {
+            "file": "angeli-illes.jpg",
+            "title": "Illés elragadtatása a tüzes szekéren",
+            "creator": "Giuseppe Angeli",
+            "date": "1740 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: lángoló szekéren, fehér lovakkal emelkedik Illés, lent Elizeus kitárja a karját.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Elijah_Taken_Up_in_a_Chariot_of_Fire_E11219.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "raffaello-ezekiel": {
+            "file": "raffaello-ezekiel.jpg",
+            "title": "Ezekiel látomása",
+            "creator": "Raffaello",
+            "date": "1518 körül",
+            "holder": "Palazzo Pitti, Firenze",
+            "alt": "Festmény: aranyló felhők között az Úr kitárt karral, a négy szárnyas élőlény hordozza.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raffaello_-_Visione_di_Ezechiele.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "rembrandt-oreg": {
+            "file": "rembrandt-oreg.jpg",
+            "title": "Öregember bottal",
+            "creator": "Rembrandt",
+            "date": "1645",
+            "holder": "Calouste Gulbenkian Museum, Lisszabon",
+            "alt": "Festmény: karosszékben ülő, fehér szakállú, kalapos öregember botjára támaszkodik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gulbenkian_rembrandt.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "kaufmann-rabbi": {
+            "file": "kaufmann-rabbi.jpg",
+            "title": "Rabbi imakendőben",
+            "creator": "Isidor Kaufmann",
+            "date": "",
+            "holder": null,
+            "alt": "Festmény: prémes sapkás, vörös szakállú férfi ezüsthímzéses imakendőben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Isidor_Kaufmann_-_Portrait_of_a_Rabbi_with_tallit.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "nevetobolond": {
+            "file": "nevetobolond.jpg",
+            "title": "Nevető bolond",
+            "creator": "Ismeretlen németalföldi festő",
+            "date": "16. század",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Festmény: sárga-piros csuklyás udvari bolond ujjai közt kukucskálva nevet.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anoniem_-_Lachende_nar.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "rembrandt-remete": {
+            "file": "rembrandt-remete.jpg",
+            "title": "Olvasó remete",
+            "creator": "Rembrandt (?)",
+            "date": "1630",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: fatörzs alatt ülő, fehér szakállú férfi ölében tartott könyvbe mélyed.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_A_Hermit_Reading.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "rembrandt-filozofus": {
+            "file": "rembrandt-filozofus.jpg",
+            "title": "Elmélkedő filozófus",
+            "creator": "Rembrandt",
+            "date": "1632",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: ablak mellett ülő öregember, mellette csigalépcső vezet a sötétbe.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Philosopher_in_Meditation.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "repin-hajovontatok": {
+            "file": "repin-hajovontatok.jpg",
+            "title": "Hajóvontatók a Volgán",
+            "creator": "Ilja Repin",
+            "date": "1870–1873",
+            "holder": "Orosz Múzeum, Szentpétervár",
+            "alt": "Festmény: hevederbe fogott, rongyos férfiak vontatnak egy hajót a homokos parton.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_(1844-1930)_-_Volga_Boatmen_(1870-1873).jpg",
+            "focus": [
+                35,
+                55
+            ]
+        },
+        "ghirlandaio-nagyapa": {
+            "file": "ghirlandaio-nagyapa.jpg",
+            "title": "Öregember unokájával",
+            "creator": "Domenico Ghirlandaio",
+            "date": "1490 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: piros ruhás öreg férfi ölében tartott kisfiúra néz, az ablakban táj.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_ghirlandaio,_ritratto_di_nonno_con_nipote.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "jarnefelt-irtas": {
+            "file": "jarnefelt-irtas.jpg",
+            "title": "Járomban (Égetéses irtás)",
+            "creator": "Eero Järnefelt",
+            "date": "1893",
+            "holder": "Ateneum, Finn Nemzeti Galéria, Helsinki",
+            "alt": "Festmény: füstölgő irtáson kormos arcú kislány és rudakkal dolgozó emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eero_J%C3%A4rnefelt_-_Under_the_Yoke_(Burning_the_Brushwood)_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "poussin-arkadia": {
+            "file": "poussin-arkadia.jpg",
+            "title": "Az árkádiai pásztorok",
+            "creator": "Nicolas Poussin",
+            "date": "1638–1640 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: pásztorok egy síremlék feliratát betűzik, mellettük egy nyugodt asszony áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Et_in_Arcadia_ego_(deuxi%C3%A8me_version).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tanner-bendzso": {
+            "file": "tanner-bendzso.jpg",
+            "title": "A bendzsólecke",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1893",
+            "holder": "Hampton University Museum, Virginia",
+            "alt": "Festmény: öregember ölében ülő kisfiút tanít hangszeren játszani.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "steen-jolet": {
+            "file": "steen-jolet.jpg",
+            "title": "Jólétben vigyázz!",
+            "creator": "Jan Steen",
+            "date": "1663 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: felfordult szobában borozó, elbóbiskoló társaság, a földön kártyák és kiömlött hordó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_004b.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "teniers-irgalmassag": {
+            "file": "teniers-irgalmassag.jpg",
+            "title": "Az irgalmasság cselekedetei",
+            "creator": "Ifjabb David Teniers",
+            "date": "1640-es évek",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: falusi téren kenyeret osztó öregember a szegények gyűrűjében.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Teniers_(II)_-_The_Works_of_Mercy_-_WGA22084.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "bruegel-szamar": {
+            "file": "bruegel-szamar.jpg",
+            "title": "A szamár az iskolában",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1556",
+            "holder": "Kupferstichkabinett, Berlin",
+            "alt": "Tollrajz: rendetlenkedő gyerekek tömege a tanító körül, az ablakban kottát néző szamár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Ass_in_the_School_-_WGA03526.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "bruegel-falanksag": {
+            "file": "bruegel-falanksag.jpg",
+            "title": "A falánkság",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1556–1557",
+            "holder": null,
+            "alt": "Rézmetszet: mértéktelenül evő-ivó emberek és torz lények sokasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Gula_(Gluttony)_-_WGA3541.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "bruegel-kevelyseg": {
+            "file": "bruegel-kevelyseg.jpg",
+            "title": "A kevélység",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1556–1557",
+            "holder": null,
+            "alt": "Rézmetszet: tükörbe néző, díszes ruhás hölgy páva és torz lények között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Superbia_(Pride)_-_WGA3539.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "bruegel-mehesz": {
+            "file": "bruegel-mehesz.jpg",
+            "title": "A méhészek és a fészekrabló",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1568 körül",
+            "holder": "Kupferstichkabinett, Berlin",
+            "alt": "Tollrajz: fonott maszkos méhészek kasokkal, mögöttük fára mászó fiú.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Beekeepers_and_the_Birdnester_-_WGA03528.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "bruegel-kozmondasok": {
+            "file": "bruegel-kozmondasok.jpg",
+            "title": "Németalföldi közmondások",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1559",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: falu, ahol minden alak egy-egy közmondást játszik el.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Netherlandish_Proverbs_-_WGA3366.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "bruegel-tizenket": {
+            "file": "bruegel-tizenket.jpg",
+            "title": "Tizenkét közmondás",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1558",
+            "holder": "Museum Mayer van den Bergh, Antwerpen",
+            "alt": "Festmény: vörös alapú kerek képek három sorban, mindegyiken egy közmondás.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Twelve_Proverbs_-_WGA03372.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bruegel-turelem": {
+            "file": "bruegel-turelem.jpg",
+            "title": "A türelem",
+            "creator": "Pieter van der Heyden, id. Pieter Bruegel nyomán",
+            "date": "1557",
+            "holder": null,
+            "alt": "Rézmetszet: kőtömbön ülő, keresztet tartó nőalak torz lényekkel teli tájban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Patience.JPG",
+            "focus": [
+                30,
+                75
+            ]
+        },
+        "friedrich-vandor": {
+            "file": "friedrich-vandor.jpg",
+            "title": "Vándor a ködtenger felett",
+            "creator": "Caspar David Friedrich",
+            "date": "1817 körül",
+            "holder": "Kunsthalle, Hamburg",
+            "alt": "Festmény: sziklacsúcson háttal álló férfi, előtte ködből kiemelkedő hegyek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_-_Wanderer_%C3%BCber_dem_Nebelmeer.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "friedrich-ket-ferfi": {
+            "file": "friedrich-ket-ferfi.jpg",
+            "title": "Két férfi a tengernél",
+            "creator": "Caspar David Friedrich",
+            "date": "1830–1835",
+            "holder": "Puskin Múzeum, Moszkva",
+            "alt": "Rajz: egymás mellett, háttal álló két férfi nézi a holdkeltét a tenger fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Zwei_M%C3%A4nner_am_Meer_(1830-35,_Puschkin_Museum).jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "maes-alamizsna": {
+            "file": "maes-alamizsna.jpg",
+            "title": "Fiú alamizsnát kap egy öregembertől",
+            "creator": "Nicolaes Maes",
+            "date": "1656",
+            "holder": null,
+            "alt": "Festmény: rongyos fiú tartja a kezét a félajtón kihajló, vörös sapkás öregnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolaes_Maes_-_A_young_boy_receiving_alms_from_an_elderly_man.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "maes-hallgatozo": {
+            "file": "maes-hallgatozo.jpg",
+            "title": "A hallgatózó",
+            "creator": "Nicolaes Maes",
+            "date": "1655",
+            "holder": null,
+            "alt": "Festmény: lépcsőn álló asszony ujját szájára téve hallgatózik, jobbra félrehúzott függöny.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolaes_Maes_-_Eavesdropper_with_a_Scolding_Woman_-_WGA13817.jpg",
+            "focus": [
+                38,
+                45
+            ]
+        },
+        "reymerswaele-penzvaltok": {
+            "file": "reymerswaele-penzvaltok.jpg",
+            "title": "A pénzváltók",
+            "creator": "Marinus van Reymerswaele követője",
+            "date": "1548 körül",
+            "holder": null,
+            "alt": "Festmény: két férfi az asztalnál érméket számol és könyvbe jegyez.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marinus_van_Reymerswaele_(Follower_of)_-_The_Money_Changers_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "dou-imadkozo": {
+            "file": "dou-imadkozo.jpg",
+            "title": "Imádkozó öregember",
+            "creator": "Gerrit Dou",
+            "date": "1670",
+            "holder": "Leiden Collection, New York",
+            "alt": "Festmény: fehér szakállú férfi lehajtott fejjel, összekulcsolt kézzel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerrit_Dou_-_Old_Man_Praying_-_GD-107_-_Leiden_Collection.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "hooch-merleg": {
+            "file": "hooch-merleg.jpg",
+            "title": "Mérleggel dolgozó asszony",
+            "creator": "Pieter de Hooch",
+            "date": "1664 körül",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: kék kabátos asszony kis mérleget tart az ablak mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_de_Hooch_-_Die_Goldw%C3%A4gerin_-_001.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "fenyes-ebed": {
+            "file": "fenyes-ebed.jpg",
+            "title": "Ebéd",
+            "creator": "Fényes Adolf",
+            "date": "1905 körül",
+            "holder": null,
+            "alt": "Festmény: két falusi gyerek egyszerű ételt eszik egy pad és asztal mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9nyes_Adolf_-_1905_k%C3%B6r%C3%BCl_-_Eb%C3%A9d_(szeg%C3%A9nyek_eb%C3%A9dje).jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "vernet-mesemondo": {
+            "file": "vernet-mesemondo.jpg",
+            "title": "Az arab mesemondó",
+            "creator": "Horace Vernet",
+            "date": "1833",
+            "holder": "Wallace Collection, London",
+            "alt": "Festmény: fa alatt kör alakban ülő férfiak hallgatják a beszélőt, balra korsót vivő asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Horace_Vernet-Arab_Tale_Teller_1833.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "hollosy-ures-erszeny": {
+            "file": "hollosy-ures-erszeny.jpg",
+            "title": "Üres az erszény",
+            "creator": "Hollósy Simon",
+            "date": "",
+            "holder": null,
+            "alt": "Festmény: köpenyes szegény ember áll a mezőn, és az erszényébe néz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holl%C3%B3sy,_Simon_-_The_Purse_is_Empty.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "massys-adoszedok": {
+            "file": "massys-adoszedok.jpg",
+            "title": "Adószedők",
+            "creator": "Quentin Massys követője",
+            "date": "16. század",
+            "holder": null,
+            "alt": "Festmény: két férfi az asztalnál, az egyik a számadáskönyvbe ír, mellettük pénzérmék.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Quentin_Massys_follower_-_The_Tax_Collectors_2017_NYR_14277_0007.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "bosch-fukar": {
+            "file": "bosch-fukar.jpg",
+            "title": "A halál és a fukar",
+            "creator": "Hieronymus Bosch",
+            "date": "1485–1490 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: boltíves szobában ágyában ülő ember, az ajtón belép a halál, az ágy előtt pénzesláda.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_050.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "caravaggio-kartyasok": {
+            "file": "caravaggio-kartyasok.jpg",
+            "title": "Hamiskártyások",
+            "creator": "Caravaggio",
+            "date": "1594 körül",
+            "holder": "Kimbell Art Museum, Fort Worth",
+            "alt": "Festmény: két csaló összejátszik a kártyázó fiatalember ellen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_I_bari.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "tarsia-bolcsesseg": {
+            "file": "tarsia-bolcsesseg.jpg",
+            "title": "A Bölcsesség diadala",
+            "creator": "Bartolomeo Tarsia",
+            "date": "1750 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Rajz mennyezetképhez: felhőkön lebegő alakok sokasága.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartolomeo_Tarsia,_The_Triumph_of_Wisdom,_c._1750,_NGA_117358.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tanner-szodoma": {
+            "file": "tanner-szodoma.jpg",
+            "title": "Szodoma és Gomorra pusztulása",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1929–1930",
+            "holder": "High Museum of Art, Atlanta",
+            "alt": "Festmény: kék, füstös égbolt gomolyog a vöröses, kopár dombok fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Destruction_of_Sodom_and_Gomorrah_by_Henry_Ossawa_Tanner,_1929-30,_High_Museum_of_Art.jpg",
+            "focus": [
+                75,
+                50
+            ]
+        },
+        "cole-edenkert": {
+            "file": "cole-edenkert.jpg",
+            "title": "Az Édenkert",
+            "creator": "Thomas Cole",
+            "date": "1828",
+            "holder": "Amon Carter Museum of American Art, Fort Worth",
+            "alt": "Festmény: buja fák és pálmák között tó, mögötte ködös hegyek, a tisztáson apró emberalakok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_The_Garden_of_Eden_(1828).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "jarnefelt-hazassagtoro": {
+            "file": "jarnefelt-hazassagtoro.jpg",
+            "title": "Jézus és a házasságtörő asszony",
+            "creator": "Eero Järnefelt",
+            "date": "1908",
+            "holder": "A lietói templom, Finnország",
+            "alt": "Festmény: fal előtt fehér ruhás Jézus lehajtott fejjel áll a földre borult asszony mellett, balra vádlók és gyerekek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:J%C3%A4rnefelt,_Jeesus_ja_aviorikoksesta_tavattu_nainen.jpg",
+            "focus": [
+                70,
+                40
+            ]
+        },
+        "csontvary-maganyos-cedrus": {
+            "file": "csontvary-maganyos-cedrus.jpg",
+            "title": "Magányos cédrus",
+            "creator": "Csontváry Kosztka Tivadar",
+            "date": "1907",
+            "holder": "Csontváry Múzeum, Pécs",
+            "alt": "Festmény: szél formálta cédrus egy irányba nyúló ágakkal, mögötte tenger és színes felhők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cskt-maganyos_cedrus_(1907).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "gerome-siratofal": {
+            "file": "gerome-siratofal.jpg",
+            "title": "Salamon fala, Jeruzsálem",
+            "creator": "Jean-Léon Gérôme",
+            "date": "1867",
+            "holder": null,
+            "alt": "Festmény: napsütötte óriási kövekből álló fal, előtte néhány álló, imádkozó alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Le_Mur_de_Salomon,_1867.jpg",
+            "focus": [
+                50,
+                80
+            ]
+        },
+        "fopapi-oltozet": {
+            "file": "fopapi-oltozet.jpg",
+            "title": "Főpap ünnepi öltözetben",
+            "creator": "",
+            "date": "1669–1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézmetszet: turbános főpap mellvérttel, csengőkkel díszített ruhában.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hogepriester_in_liturgische_kleding_(variant_B),_RP-P-OB-44.140.jpg",
+            "focus": [
+                45,
+                2
+            ]
+        }
+    }
+}

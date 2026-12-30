@@ -46,7 +46,7 @@ class HomeSearchTileTest extends FastDatabaseTestCase
         foreach (['Mt' => 'Máté', 'Jel' => 'Jelenések könyve', 'Ter' => 'Teremtés', '2Mak' => '2. Makkabeusok'] as $abbrev => $name) {
             $response->assertSee("<li><a href=\"{$path}/{$abbrev}\">{$name}</a></li>", false);
         }
-        $this->assertSame(27 + 46, substr_count((string) $response->getContent(), "<li><a href=\"{$path}/"));
+        $this->assertSame(27 + 46, preg_match_all("~<li><a href=\"{$path}/[^\"]+\">~", (string) $response->getContent()));
     }
 
     public function test_chapter_selector_has_its_back_button_after_the_three_steps(): void
@@ -63,6 +63,19 @@ class HomeSearchTileTest extends FastDatabaseTestCase
         $response->assertOk();
         $response->assertDontSee('d-none d-md-block text-center', false);
         $response->assertDontSee('title="MI keresés"', false);
+    }
+
+    public function test_youtube_channel_is_linked_from_the_menu_the_home_page_and_the_footer(): void
+    {
+        $link = 'href="https://www.youtube.com/@szentiraseu"';
+
+        $home = $this->get('/');
+        $home->assertOk();
+        $home->assertSeeInOrder(['<nav', $link, 'További lehetőségek', $link, '<footer>', $link], false);
+
+        $info = $this->get('/info');
+        $info->assertOk();
+        $info->assertSeeInOrder(['<nav', $link, '<footer>', $link], false);
     }
 
     public function test_news_announces_the_renewed_meaning_search(): void

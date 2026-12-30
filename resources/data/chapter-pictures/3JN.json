@@ -1,0 +1,21 @@
+{
+    "chapters": {
+        "1": "dou-tudos"
+    },
+    "pictures": {
+        "dou-tudos": {
+            "file": "dou-tudos.jpg",
+            "title": "Tollat hegyező tudós",
+            "creator": "Gerrit Dou",
+            "date": "1632–1635 körül",
+            "holder": "Leiden Collection, New York",
+            "alt": "Festmény: szemüveges öregember kis késsel lúdtollat farag nyitott könyv fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerrit_Dou_-_Scholar_sharpening_a_quill_pen.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        }
+    }
+}

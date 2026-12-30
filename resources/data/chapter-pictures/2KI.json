@@ -1,0 +1,383 @@
+{
+    "chapters": {
+        "1": "dore-ahazja-kovetei",
+        "2": "angeli-illes",
+        "3": "mesa-sztele",
+        "4": "tintoretto-elizeus",
+        "5": "jacobsz-naaman",
+        "6": "dore-ehseg-szamariaban",
+        "7": "luyken-szamaria-boseg",
+        "8": "rembrandt-sunemi",
+        "9": "tissot-kuldott-a-tanacs-elott",
+        "10": "heemskerck-jehu",
+        "11": "dore-atalja",
+        "12": "coypel-atalja",
+        "13": "allston-elizeus",
+        "14": "roberts-petra-iv",
+        "15": "michelangelo-uzija",
+        "16": "tiglat-pilezer",
+        "17": "dore-oroszlanok",
+        "18": "le-lorrain-hiszkija",
+        "19": "rubens-szancherib",
+        "20": "de-backer-hiszkija",
+        "21": "de-vos-manassze",
+        "22": "michelangelo-jozija",
+        "23": "picart-jozija",
+        "24": "bendemann-szamuzetes",
+        "25": "delacroix-fogsag"
+    },
+    "pictures": {
+        "angeli-illes": {
+            "file": "angeli-illes.jpg",
+            "title": "Illés elragadtatása a tüzes szekéren",
+            "creator": "Giuseppe Angeli",
+            "date": "1740 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: lángoló szekéren, fehér lovakkal emelkedik Illés, lent Elizeus kitárja a karját.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Elijah_Taken_Up_in_a_Chariot_of_Fire_E11219.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "tintoretto-elizeus": {
+            "file": "tintoretto-elizeus.jpg",
+            "title": "Elizeus megszaporítja a kenyeret",
+            "creator": "Jacopo Tintoretto",
+            "date": "1577–1578",
+            "holder": "Scuola Grande di San Rocco, Velence",
+            "alt": "Ovális festmény: Elizeus kosárból kenyeret nyújt a felé forduló éhezőknek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tintoretto,_Jacopo_-_Elisha_Multiplies_the_Bread_-_1577-78.jpg",
+            "focus": [
+                55,
+                65
+            ]
+        },
+        "jacobsz-naaman": {
+            "file": "jacobsz-naaman.jpg",
+            "title": "Elizeus visszautasítja Naámán ajándékait",
+            "creator": "Lambert Jacobsz",
+            "date": "1628–1630 körül",
+            "holder": "The Leiden Collection, New York",
+            "alt": "Festmény: turbános, díszes köpenyes Naámán ajándékot kínál a kezét szívére tevő Elizeusnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lambert_Jacobsz_-_Elisha_Refusing_Naaman%E2%80%99s_Gifts_-_LJ-100_-_Leiden_Collection.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "allston-elizeus": {
+            "file": "allston-elizeus.jpg",
+            "title": "A halott életre kel Elizeus csontjainak érintésére",
+            "creator": "Washington Allston",
+            "date": "1811–1813",
+            "holder": "Pennsylvania Academy of the Fine Arts, Philadelphia",
+            "alt": "Festmény: sírban lepel alól felülő férfi, fölötte rémülten hátráló katonák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Dead_Man_Restored_to_Life_by_Touching_the_Bones_of_the_Prophet_Elisha%27_by_Washington_Allston.JPG",
+            "focus": [
+                55,
+                70
+            ]
+        },
+        "de-backer-hiszkija": {
+            "file": "de-backer-hiszkija.jpg",
+            "title": "Hiszkija gyógyulásának megjövendölése",
+            "creator": "Jacob de Backer",
+            "date": "16. század",
+            "holder": "Museum voor Schone Kunsten, Gent",
+            "alt": "Festmény: baldachinos ágyban fekvő beteg király körül udvari emberek, elöl gazdag ruhás nők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_de_Backer_-_The_Crucifixion_(left_wing),_The_Prophecy_of_the_Recovery_of_Hezekiah_(central_panel),_Abbot_Jacob_D_-_S-94_-_Museum_of_Fine_Arts_Ghent_(MSK).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "de-vos-manassze": {
+            "file": "de-vos-manassze.jpg",
+            "title": "Manassze király a száműzetésben",
+            "creator": "Maerten de Vos",
+            "date": "16. század második fele",
+            "holder": "Musée Magnin, Dijon",
+            "alt": "Festmény: erdő szélén rózsaszín köpenyes, koronás öregember ül magányosan, a távolban tó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Maerten_de_Vos_-_King_Manasseh_in_exile.jpg",
+            "focus": [
+                47,
+                45
+            ]
+        },
+        "delacroix-fogsag": {
+            "file": "delacroix-fogsag.jpg",
+            "title": "A babiloni fogság",
+            "creator": "Eugène Delacroix",
+            "date": "1838–1847",
+            "holder": "Palais Bourbon, Párizs",
+            "alt": "Mennyezetkép: fűzfa alatt, folyóparton egymáshoz bújva pihenő család, a fán hárfa.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon,_Malerei_in_der_Kuppel_der_Theologie,_Szene-_Babylonische_Gefangenschaft_(Eug%C3%A8ne_Delacroix).jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "rubens-szancherib": {
+            "file": "rubens-szancherib.jpg",
+            "title": "Szancherib veresége",
+            "creator": "Peter Paul Rubens",
+            "date": "1612–1614 körül",
+            "holder": "Alte Pinakothek, München",
+            "alt": "Festmény: éjszakai égen lecsapó angyalok, alattuk ágaskodó lovak és menekülő harcosok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_082.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "dore-ahazja-kovetei": {
+            "file": "dore-ahazja-kovetei.jpg",
+            "title": "Illés elpusztítja Ahazja küldötteit",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: villám sújt a hegyoldalon menekülő lovasokra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:094.Elijah_Destroys_the_Messengers_of_Ahaziah.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-ehseg-szamariaban": {
+            "file": "dore-ehseg-szamariaban.jpg",
+            "title": "Éhínség Szamáriában",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: lépcsőn álló fehér köpenyes király és katonái, előttük földön fekvő éhezők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:096.A_Famine_in_Samaria.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "dore-atalja": {
+            "file": "dore-atalja.jpg",
+            "title": "Atalja halála",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: lándzsás őrök egy fal tövébe roskadt asszony felé rontanak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:099.The_Death_of_Athaliah.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-oroszlanok": {
+            "file": "dore-oroszlanok.jpg",
+            "title": "Oroszlánok pusztítják az idegen népeket Szamáriában",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: városi lépcsőkön oroszlánok támadnak a menekülő tömegre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:100.Foreign_Nations_Are_Slain_by_Lions_in_Samaria.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "le-lorrain-hiszkija": {
+            "file": "le-lorrain-hiszkija.jpg",
+            "title": "Hiszkija lerombolja az érckígyót",
+            "creator": "Louis-Joseph Le Lorrain",
+            "date": "1739",
+            "holder": "Musée des Beaux-Arts, Strasbourg",
+            "alt": "Festmény: vörös köpenyes király parancsára férfiak ledöntik az oszlopra tekeredő kígyót.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Le_Lorrain_1739_Ezechias_fait_abattre_le_serpent_d%27airain.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "rembrandt-sunemi": {
+            "file": "rembrandt-sunemi.jpg",
+            "title": "A sunemi asszony távozása",
+            "creator": "Rembrandt műhelye",
+            "date": "1640",
+            "holder": "Victoria and Albert Museum, London",
+            "alt": "Festmény: számáron ülő asszony, mellette ősz szakállú próféta és egy szolga.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Departure_of_the_Shunammite_Woman.1.jpg",
+            "focus": [
+                52,
+                45
+            ]
+        },
+        "michelangelo-jozija": {
+            "file": "michelangelo-jozija.jpg",
+            "title": "Jozija, Jekonja és Salatiel",
+            "creator": "Michelangelo",
+            "date": "1511–1512",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: névtábla két oldalán ülő szülők gyermekükkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_lunetta,_Josiah_-_Jechoniah_-_Shealtiel_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "michelangelo-uzija": {
+            "file": "michelangelo-uzija.jpg",
+            "title": "Uzija, Jotám és Acház",
+            "creator": "Michelangelo",
+            "date": "1511–1512",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: névtábla két oldalán ülő férfi és gyermekét tartó anya.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_lunetta,_Uzziah_-_Jotham_-_Ahaz_01.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "coypel-atalja": {
+            "file": "coypel-atalja.jpg",
+            "title": "Atalját elűzik a templomból",
+            "creator": "Antoine Coypel",
+            "date": "1696 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: trónon ülő gyermekkirály, mellette főpap, a királynőt katonák űzik ki.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antoine_coypel,_atalia_cacciata_dal_tempio,_ante_1697.JPG",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "mesa-sztele": {
+            "file": "mesa-sztele.jpg",
+            "title": "Mésa moábi király győzelmi felirata",
+            "creator": "Ismeretlen moábi kőfaragó",
+            "date": "Kr. e. 9. század",
+            "holder": "Louvre, Párizs",
+            "alt": "Régészeti emlék: lekerekített tetejű, törött bazaltkő, sűrű írással teleróva.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mesha_stele.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "roberts-petra-iv": {
+            "file": "roberts-petra-iv.jpg",
+            "title": "A Petrába vezető szurdok fölött átívelő boltív",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: szűk sziklaszurdok magasban átvezető kőívvel, alul pihenő emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Triumphal_Arch_Crossing_the_Ravine_Leading_to_Petra_-_1927.109_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "luyken-szamaria-boseg": {
+            "file": "luyken-szamaria-boseg.jpg",
+            "title": "Szamaria lakói az elhagyott arám táborban",
+            "creator": "Jan vagy Caspar Luyken",
+            "date": "1708",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: a kiürült tábor sátrai közt emberek zsákokba szedik az élelmet.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Verloste_bewoners_van_Samaria_vinden_overvloedig_levensmiddelen_in_het_door_Syri%C3%ABrs_verlaten_kamp,_RP-P-OB-45.365.jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "heemskerck-jehu": {
+            "file": "heemskerck-jehu.jpg",
+            "title": "Jéhu lerombolja Baál templomát",
+            "creator": "Philips Galle, Maarten van Heemskerck után",
+            "date": "1569",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézmetszet: emberek fejszékkel és tűzzel pusztítják a ledőlt óriási szobrot.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jehu_verwoest_de_tempel_en_het_beeld_van_Baal_De_onheilsdagen_van_het_Joodse_volk_(serietitel),_RP-P-1880-A-4123.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "tissot-kuldott-a-tanacs-elott": {
+            "file": "tissot-kuldott-a-tanacs-elott.jpg",
+            "title": "A küldött a tanács előtt",
+            "creator": "Michel Simonidy, James Tissot vázlata után",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: csíkos ruhás fiatalember bottal áll a sorban ülő vezérek előtt.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:L%27envoy%C3%A9_devant_le_conseil_(2_Kings_9_5)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_Michel_Simonidy_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                65,
+                40
+            ]
+        },
+        "bendemann-szamuzetes": {
+            "file": "bendemann-szamuzetes.jpg",
+            "title": "Gyászoló zsidók a száműzetésben",
+            "creator": "Eduard Bendemann",
+            "date": "1832",
+            "holder": "Wallraf-Richartz-Museum, Köln",
+            "alt": "Festmény: szőlővel befutott fa alatt ülő öregember hárfával, körülötte lehajtott fejű asszonyok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jews_Mourning_in_Exile_-_Eduard_Bendemann_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-6071_(without_frame).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tiglat-pilezer": {
+            "file": "tiglat-pilezer.jpg",
+            "title": "III. Tiglat-Pilezer asszír király domborműve Nimrudból",
+            "creator": "",
+            "date": "Kr. e. 8. század",
+            "holder": "Louvre, Párizs",
+            "alt": "Fénykép: kékes kőlapon oldalnézetben álló, szakállas király.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tiglath-Pileser_III_Nimrud_Louvre_AO19853.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "picart-jozija": {
+            "file": "picart-jozija.jpg",
+            "title": "Jozija megújítja a szövetséget",
+            "creator": "Bernard Picart",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: a hegyoldalban katonák bálványoltárokat rombolnak, elöl papokat ragadnak meg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753743).jpg",
+            "focus": [
+                35,
+                60
+            ]
+        }
+    }
+}

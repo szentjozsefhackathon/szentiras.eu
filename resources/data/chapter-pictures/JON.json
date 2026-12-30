@@ -1,0 +1,66 @@
+{
+    "chapters": {
+        "1": "lastman-jonas",
+        "2": "brueghel-jonas",
+        "3": "rosa-jonas",
+        "4": "cleveland-jonas"
+    },
+    "pictures": {
+        "brueghel-jonas": {
+            "file": "brueghel-jonas.jpg",
+            "title": "Jónás kilép a hal szájából",
+            "creator": "Idősebb Jan Brueghel",
+            "date": "1590-es évek",
+            "holder": "Alte Pinakothek, München",
+            "alt": "Festmény: viharos zöld tenger partján vörös ruhás ember lép ki a nagy hal szájából.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Elder-Jonas_entsteigt_dem_Rachen_des_Walfisches-komplett.JPG",
+            "focus": [
+                65,
+                60
+            ]
+        },
+        "lastman-jonas": {
+            "file": "lastman-jonas.jpg",
+            "title": "Jónás és a cethal",
+            "creator": "Pieter Lastman",
+            "date": "1621",
+            "holder": "Museum Kunstpalast, Düsseldorf",
+            "alt": "Festmény: hatalmas hal mellett vörös leples férfi kitárt karral a sziklás partra zuhan.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Lastman_-_Jonah_and_the_Whale_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "rosa-jonas": {
+            "file": "rosa-jonas.jpg",
+            "title": "Jónás prédikál a ninivei népnek",
+            "creator": "Salvator Rosa",
+            "date": "17. század közepe",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény: sötét ég alatt a próféta kitárt karral szól, előtte térdelő, könyörgő emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Salvator_Rosa_-_Jonah_Preaching_to_the_People_of_Niniveh_-_KMSsp57_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                55,
+                35
+            ]
+        },
+        "cleveland-jonas": {
+            "file": "cleveland-jonas.jpg",
+            "title": "Jónás a tök indái alatt",
+            "creator": "Ismeretlen kis-ázsiai szobrász",
+            "date": "280–290 körül",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Kora keresztény márványszobor: pihenő, szakállas férfi indák alatt.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Late_Roman,_Asia_Minor,_early_Christian_period,_3rd_century_-_Jonah_Under_the_Gourd_Vine_-_1965.239_-_Cleveland_Museum_of_Art.tif",
+            "focus": [
+                55,
+                45
+            ]
+        }
+    }
+}

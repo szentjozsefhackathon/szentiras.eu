@@ -1,0 +1,67 @@
+{
+    "chapters": {
+        "1": "romai-tukor",
+        "2": "david-belizar",
+        "3": "ruisdael-hajok",
+        "4": "steen-veszekedes",
+        "5": "el-greco-jakab"
+    },
+    "pictures": {
+        "david-belizar": {
+            "file": "david-belizar.jpg",
+            "title": "Belizár alamizsnát kér",
+            "creator": "Jacques-Louis David",
+            "date": "1781",
+            "holder": "Palais des Beaux-Arts, Lille",
+            "alt": "Festmény: kőoszlopok tövében ülő vak öregember és gyermek, egy asszony adományt ad nekik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_-_Belisarius.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "el-greco-jakab": {
+            "file": "el-greco-jakab.jpg",
+            "title": "Ifjabb Szent Jakab apostol",
+            "creator": "El Greco",
+            "date": "1609 körül",
+            "holder": "Toledói székesegyház",
+            "alt": "Festmény: sárga ruhás, szürke köpenyes apostol nagy, bekötött könyvvel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_St._James_the_Lesser_-_Cathedral_of_Toledo_-_1.jpg",
+            "focus": [
+                50,
+                20
+            ]
+        },
+        "ruisdael-hajok": {
+            "file": "ruisdael-hajok.jpg",
+            "title": "Hajók viharos tengeren",
+            "creator": "Jacob van Ruisdael",
+            "date": "1670-es évek",
+            "holder": null,
+            "alt": "Festmény: megdőlt vitorlások a tajtékzó hullámokon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_van_Ruisdael_-_Boats_on_a_Stormy_Sea.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "steen-veszekedes": {
+            "file": "steen-veszekedes.jpg",
+            "title": "Veszekedés kártyázás közben",
+            "creator": "Jan Steen",
+            "date": "17. század második fele",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: felugró, kardjához kapó férfit asszony és gyerek tart vissza a kártyaasztalnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_Argument_over_a_Card_Game_-_WGA21735.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        }
+    }
+}

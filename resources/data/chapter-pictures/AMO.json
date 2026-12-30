@@ -1,0 +1,141 @@
+{
+    "chapters": {
+        "1": "dore-amosz",
+        "2": "le-nain-szeker",
+        "3": "gerome-oroszlan",
+        "4": "bruegel-csorda",
+        "5": "pellizza-negyedik-rend",
+        "6": "steen-jolet",
+        "7": "fenykep-saskajaras",
+        "8": "caravaggio-kosar",
+        "9": "polenov-romok"
+    },
+    "pictures": {
+        "dore-amosz": {
+            "file": "dore-amosz.jpg",
+            "title": "Ámosz próféta",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: botra támaszkodó, gondolkodó, köpenyes férfi egy magaslaton.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:136.The_Prophet_Amos.jpg",
+            "focus": [
+                48,
+                40
+            ]
+        },
+        "caravaggio-kosar": {
+            "file": "caravaggio-kosar.jpg",
+            "title": "Gyümölcskosár",
+            "creator": "Caravaggio",
+            "date": "1597–1600 körül",
+            "holder": "Pinacoteca Ambrosiana, Milánó",
+            "alt": "Festmény: fonott kosárban szőlő, alma, körte, füge, hervadó levelekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Canestra_di_frutta_(Caravaggio).jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "steen-jolet": {
+            "file": "steen-jolet.jpg",
+            "title": "Jólétben vigyázz!",
+            "creator": "Jan Steen",
+            "date": "1663 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: felfordult szobában borozó, elbóbiskoló társaság, a földön kártyák és kiömlött hordó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_004b.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "le-nain-szeker": {
+            "file": "le-nain-szeker.jpg",
+            "title": "A szekér",
+            "creator": "Louis Le Nain",
+            "date": "1641",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: gabonával megrakott szekér tetején és mellette álló parasztgyerekek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Louis_Le_Nain_003.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "pellizza-negyedik-rend": {
+            "file": "pellizza-negyedik-rend.jpg",
+            "title": "A negyedik rend",
+            "creator": "Giuseppe Pellizza da Volpedo",
+            "date": "1901",
+            "holder": "Milánó, városi múzeumok",
+            "alt": "Festmény: munkások tömege vonul szembe, élükön két férfi és egy karonülőt tartó asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Quarto_Stato.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "gerome-oroszlan": {
+            "file": "gerome-oroszlan.jpg",
+            "title": "Magány",
+            "creator": "Jean-Léon Gérôme",
+            "date": "1890",
+            "holder": null,
+            "alt": "Festmény: tengerparton fekvő oroszlán néz a víz felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Solitude.jpg",
+            "focus": [
+                65,
+                60
+            ]
+        },
+        "polenov-romok": {
+            "file": "polenov-romok.jpg",
+            "title": "Palota romjai Palesztinában",
+            "creator": "Vaszilij Polenov",
+            "date": "1882",
+            "holder": null,
+            "alt": "Festmény: beomlott falú, oszlopos udvar, a repedésekben növények nőnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Polenov_ruins_of_palace_palestine_1882.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "bruegel-csorda": {
+            "file": "bruegel-csorda.jpg",
+            "title": "A csorda hazatérése",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1565",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: pásztorok marhacsordát hajtanak a folyóvölgy fölött, sötétedő ég alatt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Return_of_the_Herd_(November)_-_WGA3456.jpg",
+            "focus": [
+                40,
+                75
+            ]
+        },
+        "fenykep-saskajaras": {
+            "file": "fenykep-saskajaras.jpg",
+            "title": "Sáskajárás Palesztinában",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: sáskaraj a felhős égen a dombok fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Locust_in_the_sky_LOC_matpc.10285.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

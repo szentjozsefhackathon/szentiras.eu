@@ -1,0 +1,66 @@
+{
+    "chapters": {
+        "1": "rembrandt-pal",
+        "2": "velazquez-megfeszitett",
+        "3": "steen-bibliaolvasok",
+        "4": "rembrandt-pal-iroasztal"
+    },
+    "pictures": {
+        "rembrandt-pal": {
+            "file": "rembrandt-pal.jpg",
+            "title": "Önarckép Pál apostolként",
+            "creator": "Rembrandt",
+            "date": "1661",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: fehér turbános, idős férfi iratot tart, köpenye alól kard markolata látszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Zelfportret_als_de_apostel_Paulus_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "steen-bibliaolvasok": {
+            "file": "steen-bibliaolvasok.jpg",
+            "title": "Melegedő pár a Bibliát olvassa",
+            "creator": "Jan Steen",
+            "date": "1656–1660",
+            "holder": "Museum De Lakenhal, Leiden",
+            "alt": "Festmény: lábmelegítő fölé hajoló, közös könyvből olvasó asszony és férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:A_Couple_Warming_Themselves_and_Reading_the_Bible_by_Jan_Steen.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "rembrandt-pal-iroasztal": {
+            "file": "rembrandt-pal-iroasztal.jpg",
+            "title": "Pál apostol",
+            "creator": "Rembrandt és műhelye",
+            "date": "1657 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: íróasztalánál homlokát kezére támasztó, tollat tartó öregember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "velazquez-megfeszitett": {
+            "file": "velazquez-megfeszitett.jpg",
+            "title": "A megfeszített Krisztus",
+            "creator": "Diego Velázquez",
+            "date": "1632 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: a megfeszített Jézus sötét háttér előtt, lehajtott fejjel, fölötte a háromnyelvű felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg",
+            "focus": [
+                50,
+                6
+            ]
+        }
+    }
+}

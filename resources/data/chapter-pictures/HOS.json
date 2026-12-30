@@ -1,0 +1,216 @@
+{
+    "chapters": {
+        "1": "tissot-ozeas",
+        "2": "millet-lentoro",
+        "3": "kizsi-ozeas",
+        "4": "marc-allatok",
+        "5": "gierymski-trombitak",
+        "6": "friedrich-felhok",
+        "7": "fenykep-kenyerarus",
+        "8": "lairesse-jeroboam",
+        "9": "breton-fugeszedo",
+        "10": "van-gogh-szanto",
+        "11": "van-gogh-elso-lepesek",
+        "12": "delacroix-jakob-angyal",
+        "13": "fromentin-szamum",
+        "14": "van-gogh-irisz"
+    },
+    "pictures": {
+        "kizsi-ozeas": {
+            "file": "kizsi-ozeas.jpg",
+            "title": "Ózeás próféta",
+            "creator": "18. századi ikonfestő",
+            "date": "18. század eleje",
+            "holder": "A Színeváltozás temploma, Kizsi",
+            "alt": "Ikon: kék köntösű, arany köpenyes próféta feliratos irattekerccsel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hosea.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "van-gogh-elso-lepesek": {
+            "file": "van-gogh-elso-lepesek.jpg",
+            "title": "Első lépések (Millet nyomán)",
+            "creator": "Vincent van Gogh",
+            "date": "1890",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: kertben guggoló apa kitárt karral várja az anyjától elinduló kisgyermeket.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_First_Steps,_after_Millet.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "van-gogh-irisz": {
+            "file": "van-gogh-irisz.jpg",
+            "title": "Íriszek",
+            "creator": "Vincent van Gogh",
+            "date": "1890",
+            "holder": "Van Gogh Museum, Amszterdam",
+            "alt": "Festmény: sárga háttér előtt vázában álló kék íriszek nagy csokra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Irises_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "marc-allatok": {
+            "file": "marc-allatok.jpg",
+            "title": "Az állatok sorsa",
+            "creator": "Franz Marc",
+            "date": "1913",
+            "holder": "Kunstmuseum, Bázel",
+            "alt": "Festmény: zuhanó fatörzsek és lángszerű formák közt felágaskodó kék őz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Franz_Marc-The_fate_of_the_animals-1913.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "delacroix-jakob-angyal": {
+            "file": "delacroix-jakob-angyal.jpg",
+            "title": "Jákob küzdelme az angyallal",
+            "creator": "Eugène Delacroix",
+            "date": "1861",
+            "holder": "Saint-Sulpice-templom, Párizs",
+            "alt": "Falfestmény: hatalmas tölgyek alatt Jákob fejét leszegve birkózik a szárnyas angyallal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_%E2%80%94_Jacob_Wrestling_with_the_Angel.jpg",
+            "focus": [
+                35,
+                82
+            ]
+        },
+        "lairesse-jeroboam": {
+            "file": "lairesse-jeroboam.jpg",
+            "title": "Jeroboám áldozatot mutat be az aranyborjúnak",
+            "creator": "Gerard de Lairesse",
+            "date": "17. század második fele",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény (fekete-fehér felvétel): oszlop tetején álló borjú körül hódoló tömeg, az oltárnál a király.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_de_Lairesse_-_King_Jeroboam_Making_Sacrifice_to_the_Golden_Calf_(Jeroboam%27s_Sin)_-_KMSsp308_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "fromentin-szamum": {
+            "file": "fromentin-szamum.jpg",
+            "title": "A számum",
+            "creator": "Eugène Fromentin",
+            "date": "1876 előtt",
+            "holder": null,
+            "alt": "Festmény: homokvihar tépi három lovas köpenyét a sötét ég alatt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Fromentin_-_Le_Simoun_01.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "breton-fugeszedo": {
+            "file": "breton-fugeszedo.jpg",
+            "title": "Fügeszedő lány",
+            "creator": "Jules Breton",
+            "date": "1873",
+            "holder": null,
+            "alt": "Festmény: mezítlábas fiatal nő a feje fölötti ágról szed gyümölcsöt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jules_Breton_-_Cueilleuse_de_figues.jpg",
+            "focus": [
+                45,
+                25
+            ]
+        },
+        "friedrich-felhok": {
+            "file": "friedrich-felhok.jpg",
+            "title": "Hegycsúcs vonuló felhőkkel",
+            "creator": "Caspar David Friedrich",
+            "date": "1835 körül",
+            "holder": "Kimbell Art Museum, Fort Worth",
+            "alt": "Festmény: felhőfoszlányokba burkolózó csúcs, előtte fenyők és kidőlt fatörzs.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Mountain_Peak_with_Drifting_Clouds_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                35
+            ]
+        },
+        "millet-lentoro": {
+            "file": "millet-lentoro.jpg",
+            "title": "Lentörő asszony",
+            "creator": "Jean-François Millet",
+            "date": "1850–1851",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: sárga blúzos asszony fatörő fölé hajolva dolgozik, lábánál lenköteg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Breaking_Flax_-_Walters_3787.jpg",
+            "focus": [
+                55,
+                35
+            ]
+        },
+        "van-gogh-szanto": {
+            "file": "van-gogh-szanto.jpg",
+            "title": "Bekerített mező szántóvetővel",
+            "creator": "Vincent van Gogh",
+            "date": "1889",
+            "holder": null,
+            "alt": "Festmény: kis alak két lóval szánt a hullámzó, sárga mezőn, a dombon malom.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Afgesloten_veld_met_Ploeger.jpg",
+            "focus": [
+                65,
+                45
+            ]
+        },
+        "gierymski-trombitak": {
+            "file": "gierymski-trombitak.jpg",
+            "title": "A trombiták ünnepe",
+            "creator": "Aleksander Gierymski",
+            "date": "1884",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: alkonyi folyóparton fekete ruhás férfiak imádkoznak a víznél, mögöttük kikötött hajók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aleksander_Gierymski,_%C5%9Awi%C4%99to_Tr%C4%85bek_I.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "fenykep-kenyerarus": {
+            "file": "fenykep-kenyerarus.jpg",
+            "title": "Kenyérárus",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1934–1939",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: férfi kerek kenyereket vesz egy fiútól egy szabadtéri pultnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bread_vendor_LOC_matpc.19008.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "tissot-ozeas": {
+            "file": "tissot-ozeas.jpg",
+            "title": "Ózeás",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "Jewish Museum, New York",
+            "alt": "Akvarell: piros turbános férfi felemelt karral áll a város előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hosea_by_James_Tissot.jpg",
+            "focus": [
+                50,
+                3
+            ]
+        }
+    }
+}

@@ -1,5 +1,7 @@
 {% extends 'layout' %}
 
+{% import 'pictureCredit.twig' as pictures %}
+
 {% set loadCommentaryPolling = true %}
 
 {% block canonical %}<link rel="canonical" href="{{ url('/' ~ seoUrl ) }}" />{% endblock %}
@@ -83,6 +85,11 @@
     {% set hasPassageHeaders = readingPlanDay or verseContainers|length != 1 %}
     <div class="reading">
     <header class="reading-header{{ hasPassageHeaders ? ' reading-header-multiple' }}">
+        {% if backgroundPicture %}
+            <div class="reading-background" aria-hidden="true">
+                <img src="{{ backgroundPicture.url('large') }}" srcset="{{ backgroundPicture.url('small') }} 900w, {{ backgroundPicture.url('large') }} 2000w" sizes="(min-width: 768px) 62rem, 100vw" width="{{ backgroundPicture.width }}" height="{{ backgroundPicture.height }}" alt="" decoding="async" style="object-position: {{ backgroundPicture.focus_x }}% {{ backgroundPicture.focus_y }}%">
+            </div>
+        {% endif %}
         {% if not hasPassageHeaders %}
             {% include 'textDisplay.breadcrumb' with { 'book': verseContainers[0].book, 'bookRef': verseContainers[0].bookRef, 'isAboveTitle': true } %}
         {% endif %}
@@ -184,6 +191,9 @@
         </nav>
         {{ include('textDisplay.share') }}
         {% include 'textDisplay.relatedLinks' with { 'extraClass': 'd-md-none' } %}
+        {% if backgroundPicture %}
+            <p class="reading-background-credit">A fejléc képe: {{ pictures.credit(backgroundPicture) }}</p>
+        {% endif %}
     </footer>
     </div>
 {% endblock %}

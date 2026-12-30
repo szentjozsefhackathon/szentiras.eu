@@ -1,0 +1,246 @@
+{
+    "chapters": {
+        "1": "gottlieb-kafarnaum",
+        "2": "van-dyck-bena",
+        "3": "tissot-szaradt-kezu",
+        "4": "delacroix-vihar",
+        "5": "max-jairus",
+        "6": "tiziano-szalome",
+        "7": "juan-de-flandes-kanaani",
+        "8": "cranach-kenyerek",
+        "9": "bellini-szinevaltozas",
+        "10": "bourdon-gyermekek",
+        "11": "el-greco-templom",
+        "12": "rubens-adogaras",
+        "13": "kaulbach-jeruzsalem",
+        "14": "caravaggio-elfogatas",
+        "15": "raffaello-keresztut",
+        "16": "carracci-szent-asszonyok"
+    },
+    "pictures": {
+        "gottlieb-kafarnaum": {
+            "file": "gottlieb-kafarnaum.jpg",
+            "title": "Krisztus tanít Kafarnaumban",
+            "creator": "Maurycy Gottlieb",
+            "date": "1878–1879",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: oszlopos zsinagógában Jézus felemelt kézzel beszél az emelvényen, körülötte férfiak és asszonyok hallgatják.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Christ_teaching_in_Capernaum_-_MP_431_-_National_Museum_in_Warsaw.jpg",
+            "focus": [
+                40,
+                35
+            ]
+        },
+        "van-dyck-bena": {
+            "file": "van-dyck-bena.jpg",
+            "title": "Krisztus meggyógyítja a bénát",
+            "creator": "Anthony van Dyck",
+            "date": "1619 körül",
+            "holder": "Royal Collection",
+            "alt": "Festmény: vörös ruhás Jézus kinyújtott kézzel áll, egy fehér inges, sovány férfi meghajol előtte.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Christ_healing_the_paralytic.jpg",
+            "focus": [
+                45,
+                25
+            ]
+        },
+        "delacroix-vihar": {
+            "file": "delacroix-vihar.jpg",
+            "title": "Krisztus a Galileai-tengeren",
+            "creator": "Eugène Delacroix",
+            "date": "1841",
+            "holder": "Nelson-Atkins Museum of Art, Kansas City",
+            "alt": "Festmény: sötét hullámokon evezős csónak dülöngél, a tanítványok kiáltoznak, Jézus a csónak elején alszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Christ_on_the_Sea_of_Galilee_-_Google_Art_Project.jpg",
+            "focus": [
+                40,
+                40
+            ]
+        },
+        "max-jairus": {
+            "file": "max-jairus.jpg",
+            "title": "Jairus lányának feltámasztása",
+            "creator": "Gabriel von Max",
+            "date": "1881",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: félhomályos szobában Jézus az ágyon felülő, fehér ruhás lány kezét fogja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gabriel_Max_-_The_Raising_of_the_Daughter_of_Jairus_-_Walters_37170.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "tiziano-szalome": {
+            "file": "tiziano-szalome.jpg",
+            "title": "Szalóme Keresztelő Szent János fejével",
+            "creator": "Tiziano",
+            "date": "1550 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: szőke fiatal nő magasra emelt ezüsttálon levágott fejet visz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Salome_with_the_head_of_John_the_Baptist_(Titian).jpg",
+            "focus": [
+                50,
+                15
+            ]
+        },
+        "juan-de-flandes-kanaani": {
+            "file": "juan-de-flandes-kanaani.jpg",
+            "title": "Krisztus és a kánaáni asszony",
+            "creator": "Juan de Flandes",
+            "date": "1500 körül",
+            "holder": "Királyi Palota, Madrid",
+            "alt": "Festmény: sötét ruhás Jézus előtt zöld szoknyás asszony térdel, mögötte Péter és a tanítványok, a háttérben sziklák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Juan_de_Flandes_-_Christ_and_the_Canaanite_Woman_-_WGA12050.jpg",
+            "focus": [
+                60,
+                52
+            ]
+        },
+        "cranach-kenyerek": {
+            "file": "cranach-kenyerek.jpg",
+            "title": "Az öt kenyér és két hal csodája",
+            "creator": "Idősebb Lucas Cranach",
+            "date": "1520-as évek",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Festmény: Jézus és a tanítványok egy gyermek kenyereit nézik, jobbra nagy tömeg ül a fűben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_miracle_of_the_five_loaves_and_two_fish_(Lucas_Cranach_d.%C3%A4.)_-_Nationalmuseum_-_34936.tif",
+            "focus": [
+                22,
+                30
+            ]
+        },
+        "bellini-szinevaltozas": {
+            "file": "bellini-szinevaltozas.jpg",
+            "title": "Krisztus színeváltozása",
+            "creator": "Giovanni Bellini",
+            "date": "1478 körül",
+            "holder": "Museo di Capodimonte, Nápoly",
+            "alt": "Festmény: tágas tájban fehér ruhás Jézus áll két próféta között, előttük a földön három tanítvány.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paris_1er_-_Mus%C3%A9e_du_Louvre_-_Exposition_Naples_%C3%A0_Paris_-_La_Transfiguration_(Giovanni_Bellini).jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "bourdon-gyermekek": {
+            "file": "bourdon-gyermekek.jpg",
+            "title": "Krisztus fogadja a gyermekeket",
+            "creator": "Sébastien Bourdon",
+            "date": "1655",
+            "holder": "Art Institute of Chicago",
+            "alt": "Festmény: klasszikus épületek előtt fehér ruhás Jézus, akihez anyák viszik gyermekeiket, mellette vörös ruhás tanítvány.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Bourdon_-_Christ_Receiving_the_Children_-_1959.57_-_Art_Institute_of_Chicago.jpg",
+            "focus": [
+                68,
+                55
+            ]
+        },
+        "el-greco-templom": {
+            "file": "el-greco-templom.jpg",
+            "title": "Krisztus kiűzi a kufárokat a templomból",
+            "creator": "El Greco",
+            "date": "1570 körül",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Festmény: oszlopos csarnokban vörös ruhás Jézus ostort emel, körülötte árusok hátrálnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_Christ_Driving_the_Money_Changers_from_the_Temple.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "rubens-adogaras": {
+            "file": "rubens-adogaras.jpg",
+            "title": "Az adógaras",
+            "creator": "Peter Paul Rubens",
+            "date": "1612 körül",
+            "holder": "Fine Arts Museums of San Francisco",
+            "alt": "Festmény: vörös köpenyes Jézus felfelé mutat, kezében pénzérme, előtte szakállas férfiak tolonganak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rubens_tribute_money.jpg",
+            "focus": [
+                75,
+                30
+            ]
+        },
+        "kaulbach-jeruzsalem": {
+            "file": "kaulbach-jeruzsalem.jpg",
+            "title": "Jeruzsálem pusztulása Titus által",
+            "creator": "Wilhelm von Kaulbach",
+            "date": "1846",
+            "holder": "Neue Pinakothek, München",
+            "alt": "Festmény: égő város előtt menekülő és elesett emberek tömege, fölöttük angyalok és próféták a felhőkben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kaulbach_Zerstoerung_Jerusalems_durch_Titus.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "caravaggio-elfogatas": {
+            "file": "caravaggio-elfogatas.jpg",
+            "title": "Krisztus elfogatása",
+            "creator": "Caravaggio",
+            "date": "1602",
+            "holder": "National Gallery of Ireland, Dublin",
+            "alt": "Festmény: éjszaka páncélos katonák ragadják meg Jézust, akit Júdás átölel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_The_Taking_of_Christ_restored.jpg",
+            "focus": [
+                35,
+                30
+            ]
+        },
+        "raffaello-keresztut": {
+            "file": "raffaello-keresztut.jpg",
+            "title": "Krisztus elesik a Kálvária útján",
+            "creator": "Raffaello",
+            "date": "1516 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: Jézus térdre esett a kereszt alatt, vele szemben anyja kinyújtott karral, körülöttük katonák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Falling_on_the_Way_to_Calvary_-_Raphael.jpg",
+            "focus": [
+                50,
+                62
+            ]
+        },
+        "carracci-szent-asszonyok": {
+            "file": "carracci-szent-asszonyok.jpg",
+            "title": "A szent asszonyok Krisztus sírjánál",
+            "creator": "Annibale Carracci",
+            "date": "1590-es évek",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: három asszony áll a nyitott sírnál, amelynek szélén fehér ruhás angyal ül, és a sírba mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_Holy_Women_at_Christ%27_s_Tomb_-_WGA4454.jpg",
+            "focus": [
+                65,
+                30
+            ]
+        },
+        "tissot-szaradt-kezu": {
+            "file": "tissot-szaradt-kezu.jpg",
+            "title": "A száradt kezű ember",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: Jézus csíkos ruhás férfi előtt áll a zsinagógában, körülöttük figyelő férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Man_with_the_Withered_Hand_(L%27homme_%C3%A0_la_main_dess%C3%A9ch%C3%A9e)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                35,
+                50
+            ]
+        }
+    }
+}

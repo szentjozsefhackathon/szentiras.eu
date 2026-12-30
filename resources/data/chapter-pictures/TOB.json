@@ -1,0 +1,216 @@
+{
+    "chapters": {
+        "1": "teniers-tobit",
+        "2": "rembrandt-tobit",
+        "3": "rembrandt-tobit-anna",
+        "4": "van-dyck-marton",
+        "5": "bouguereau-tobias",
+        "6": "vaccaro-hal",
+        "7": "steen-tobias-hazassag",
+        "8": "steen-tobias-ima",
+        "9": "fenykep-karavan",
+        "10": "vaccaro-raguel",
+        "11": "fetti-tobias",
+        "12": "rembrandt-rafael",
+        "13": "church-jeruzsalem",
+        "14": "luyken-tobit"
+    },
+    "pictures": {
+        "teniers-tobit": {
+            "file": "teniers-tobit.jpg",
+            "title": "Tobit és Tóbiás eltemetik a halottat",
+            "creator": "Ifjabb David Teniers",
+            "date": "1655–1656 körül",
+            "holder": "",
+            "alt": "Festmény: oszlopos épület előtt férfiak egy élettelen testet emelnek, köpenyes ember nézi őket.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Teniers_the_Younger_-_Tobit_and_Tobias_burying_the_dead_Israelite.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "rembrandt-tobit": {
+            "file": "rembrandt-tobit.jpg",
+            "title": "Tobit felesége a kecskével",
+            "creator": "Rembrandt",
+            "date": "1645",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: félhomályos szobában, tűz mellett vak öregember és felesége, az ablakon halvány fény.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_(1606-1669)_-_The_Wife_of_Tobias_with_a_Goat_-_805_-_Gem%C3%A4ldegalerie.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "bouguereau-tobias": {
+            "file": "bouguereau-tobias.jpg",
+            "title": "Tóbiás búcsúja az apjától",
+            "creator": "William-Adolphe Bouguereau",
+            "date": "1860",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: az útra kész, sárga ruhás fiú apja mellére hajol, aki megáldja, balra az angyal vár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_-_Tobias_Saying_Farewell_to_his_Father_-_WGA2929.jpg",
+            "focus": [
+                45,
+                22
+            ]
+        },
+        "vaccaro-hal": {
+            "file": "vaccaro-hal.jpg",
+            "title": "Tóbiás és a hal",
+            "creator": "Andrea Vaccaro",
+            "date": "1640 körül",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Festmény: a kék ruhás angyal a halra mutat, amelyet Tóbiás kihúz a vízből.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Andrea_Vaccaro_-_Tobias_and_the_Fish_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "steen-tobias-hazassag": {
+            "file": "steen-tobias-hazassag.jpg",
+            "title": "Tóbiás és Sára házassága",
+            "creator": "Jan Steen",
+            "date": "1670 körül",
+            "holder": "magángyűjtemény",
+            "alt": "Festmény: vörös baldachin alatt asztalnál írják a házassági szerződést, mellettük áll az ifjú pár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_Het_huwelijk_van_Tobias_en_Sara.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "steen-tobias-ima": {
+            "file": "steen-tobias-ima.jpg",
+            "title": "Tóbiás és Sára imádkozik, Ráfael megkötözi a démont",
+            "creator": "Jan Steen",
+            "date": "1668 körül",
+            "holder": "Museum Bredius, Hága",
+            "alt": "Festmény: az ágy előtt térdelő fiatal pár, jobbra a szárnyas angyal a sárkányszerű démont fogja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_Tobias_en_Sarah_bidden_terwijl_Rafael_bindt_de_demon.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "vaccaro-raguel": {
+            "file": "vaccaro-raguel.jpg",
+            "title": "Ráguel megáldja lányát, Sárát",
+            "creator": "Andrea Vaccaro",
+            "date": "1640 körül",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Festmény: az idős Ráguel áldásra emeli a kezét az előtte térdelő Sára fölött, balra az angyal vár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Andrea_Vaccaro_-_Raguel%27s_Blessing_of_her_Daughter_Sarah_before_Leaving_Ecbatana_with_Tobias_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "fetti-tobias": {
+            "file": "fetti-tobias.jpg",
+            "title": "Tóbiás meggyógyítja apját",
+            "creator": "Domenico Fetti",
+            "date": "1620–1623",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: oszlopos ház lépcsője előtt Tóbiás a vak apja szeméhez hajol, mellettük a vörös ruhás angyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Tobias_Healing_his_Father_-_WGA7864.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "rembrandt-rafael": {
+            "file": "rembrandt-rafael.jpg",
+            "title": "Az angyal elhagyja Tóbiás családját",
+            "creator": "Rembrandt",
+            "date": "1637",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: a szárnyas angyal fényben felemelkedik, lent a család ámulva és térdre hullva nézi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_De_aartsengel_verlaat_Tobias_en_zijn_gezin._1637.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "van-dyck-marton": {
+            "file": "van-dyck-marton.jpg",
+            "title": "Szent Márton megosztja köpenyét",
+            "creator": "Anthonis van Dyck",
+            "date": "1621 körül",
+            "holder": "Szent Márton-templom, Zaventem",
+            "alt": "Festmény: fehér lovon ülő katona kardjával kettévágja vörös köpenyét egy meztelen hátú koldusnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Saint_Martin_sharing_his_cloak_with_a_beggar.jpg",
+            "focus": [
+                45,
+                35
+            ]
+        },
+        "luyken-tobit": {
+            "file": "luyken-tobit.jpg",
+            "title": "Az idős Tobit inti fiát",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: két idős ülő alak előtt áll az ifjú Tóbiás, lábuknál kutya.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:De_oude_Tobias_vermaant_zijn_zoon,_RP-P-OB-45.931.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "rembrandt-tobit-anna": {
+            "file": "rembrandt-tobit-anna.jpg",
+            "title": "Tobit és felesége",
+            "creator": "Rembrandt (tulajdonított)",
+            "date": "1659",
+            "holder": "Museum Boijmans Van Beuningen, Rotterdam",
+            "alt": "Festmény: aranybarna, félhomályos szobában a tűznél ülő vak öregember, az ablaknál fonó felesége.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Tobit_en_zijn_vrouw_(1659).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "fenykep-karavan": {
+            "file": "fenykep-karavan.jpg",
+            "title": "Karaván a Sínai-sivatagban",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1914",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: tevék és emberek egy magányos fa alatt a sivatagban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sinai._Caravan_in_the_heart_of_the_desert_of_el-Ka%27a_(Wilderness_of_Sin)_LOC_matpc.07275.jpg",
+            "focus": [
+                45,
+                70
+            ]
+        },
+        "church-jeruzsalem": {
+            "file": "church-jeruzsalem.jpg",
+            "title": "Jeruzsálem az Olajfák hegyéről",
+            "creator": "Frederic Edwin Church",
+            "date": "1870",
+            "holder": "Nelson-Atkins Museum of Art, Kansas City",
+            "alt": "Festmény: olajfák alatt pihenő tevés vándorok, a völgyön túl a fallal kerített Jeruzsálem.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Jerusalem_from_the_Mount_of_Olives_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

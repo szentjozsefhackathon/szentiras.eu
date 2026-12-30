@@ -1,0 +1,21 @@
+{
+    "chapters": {
+        "1": "valentin-pal"
+    },
+    "pictures": {
+        "valentin-pal": {
+            "file": "valentin-pal.jpg",
+            "title": "Pál levelet ír",
+            "creator": "Valentin de Boulogne",
+            "date": "1618–1620 körül",
+            "holder": "Museum of Fine Arts, Houston",
+            "alt": "Festmény: vörös köpenyes, szakállas férfi asztalnál ír, előtte könyvek és papírlapok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Probably_Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

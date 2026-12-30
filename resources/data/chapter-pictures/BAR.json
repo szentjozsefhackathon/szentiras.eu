@@ -1,0 +1,96 @@
+{
+    "chapters": {
+        "1": "dore-baruk",
+        "2": "delacroix-fogsag",
+        "3": "calderon-babilon",
+        "4": "gerome-siratofal",
+        "5": "church-jeruzsalem",
+        "6": "bourdon-balvanyok"
+    },
+    "pictures": {
+        "dore-baruk": {
+            "file": "dore-baruk.jpg",
+            "title": "Báruk",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: romos falnál ülő, köpenyébe burkolózó, gondolataiba merült férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:125.Baruch.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "calderon-babilon": {
+            "file": "calderon-babilon.jpg",
+            "title": "Babilon folyói mellett",
+            "creator": "Philip Hermogenes Calderon",
+            "date": "1852",
+            "holder": "Tate, London",
+            "alt": "Festmény: fák alatt búslakodó öregember, térdére boruló és hozzá simuló asszonyokkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Philip_Hermogenes_Calderon_(1833-1898)_-_By_the_Waters_of_Babylon_-_N03677_-_National_Gallery.jpg",
+            "focus": [
+                45,
+                35
+            ]
+        },
+        "church-jeruzsalem": {
+            "file": "church-jeruzsalem.jpg",
+            "title": "Jeruzsálem az Olajfák hegyéről",
+            "creator": "Frederic Edwin Church",
+            "date": "1870",
+            "holder": "Nelson-Atkins Museum of Art, Kansas City",
+            "alt": "Festmény: olajfák alatt pihenő tevés vándorok, a völgyön túl a fallal kerített Jeruzsálem.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Jerusalem_from_the_Mount_of_Olives_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bourdon-balvanyok": {
+            "file": "bourdon-balvanyok.jpg",
+            "title": "Salamon áldozatot mutat be a bálványoknak",
+            "creator": "Sébastien Bourdon",
+            "date": "1646–1647",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: szobor előtt kék köpenyes Salamon imára kulcsolt kézzel, mellette nők az áldozati oltárnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Bourdon_-_Solomon_making_a_sacrifice_to_the_idols.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "delacroix-fogsag": {
+            "file": "delacroix-fogsag.jpg",
+            "title": "A babiloni fogság",
+            "creator": "Eugène Delacroix",
+            "date": "1838–1847",
+            "holder": "Palais Bourbon, Párizs",
+            "alt": "Mennyezetkép: fűzfa alatt, folyóparton egymáshoz bújva pihenő család, a fán hárfa.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon,_Malerei_in_der_Kuppel_der_Theologie,_Szene-_Babylonische_Gefangenschaft_(Eug%C3%A8ne_Delacroix).jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "gerome-siratofal": {
+            "file": "gerome-siratofal.jpg",
+            "title": "Salamon fala, Jeruzsálem",
+            "creator": "Jean-Léon Gérôme",
+            "date": "1867",
+            "holder": null,
+            "alt": "Festmény: napsütötte óriási kövekből álló fal, előtte néhány álló, imádkozó alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Le_Mur_de_Salomon,_1867.jpg",
+            "focus": [
+                50,
+                80
+            ]
+        }
+    }
+}

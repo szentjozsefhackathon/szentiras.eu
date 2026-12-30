@@ -1,0 +1,324 @@
+{
+    "chapters": {
+        "1": "leonardo-angyali-udvozlet",
+        "2": "la-tour-pasztorok",
+        "3": "bruegel-janos-predikal",
+        "4": "tiziano-megkisertes",
+        "5": "raffaello-halfogas",
+        "6": "bruegel-vakok",
+        "7": "rubens-simon-farizeus",
+        "8": "long-jairus",
+        "9": "bloemaert-kenyerek",
+        "10": "van-gogh-szamaritanus",
+        "11": "hunt-kitarto-barat",
+        "12": "rembrandt-gazdag-bolond",
+        "13": "tissot-gornyedt-asszony",
+        "14": "braunschweigi-lakoma",
+        "15": "rembrandt-tekozlo-fiu",
+        "16": "ter-brugghen-lazar",
+        "17": "tissot-tiz-lepras",
+        "18": "jordaens-gyermekek",
+        "19": "simonet-megsiratta",
+        "20": "strozzi-adogaras",
+        "21": "zeferino-ozvegy",
+        "22": "caravaggio-peter-tagadasa",
+        "23": "rubens-keresztlevetel",
+        "24": "caravaggio-emmausz"
+    },
+    "pictures": {
+        "leonardo-angyali-udvozlet": {
+            "file": "leonardo-angyali-udvozlet.jpg",
+            "title": "Angyali üdvözlet",
+            "creator": "Leonardo da Vinci",
+            "date": "1472 körül",
+            "holder": "Uffizi Képtár, Firenze",
+            "alt": "Festmény: kertben térdelő szárnyas angyal felemelt kézzel köszönti az olvasóállványnál ülő Máriát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annunciation_(Leonardo)_(cropped).jpg",
+            "focus": [
+                18,
+                50
+            ]
+        },
+        "bruegel-janos-predikal": {
+            "file": "bruegel-janos-predikal.jpg",
+            "title": "Keresztelő Szent János prédikációja",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1566",
+            "holder": "Szépművészeti Múzeum, Budapest",
+            "alt": "Festmény: erdő szélén nagy, tarka tömeg hallgatja a háttérben prédikáló Jánost.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "tiziano-megkisertes": {
+            "file": "tiziano-megkisertes.jpg",
+            "title": "Krisztus megkísértése",
+            "creator": "Tiziano",
+            "date": "1516–1525 körül",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Festmény: fénylő arcú Jézus kezét a mellére teszi, balról egy fiú követ nyújt felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_(Tiziano_Vecelli)_-_The_Temptation_of_Christ_-_25.30_-_Minneapolis_Institute_of_Arts.jpg",
+            "focus": [
+                50,
+                18
+            ]
+        },
+        "raffaello-halfogas": {
+            "file": "raffaello-halfogas.jpg",
+            "title": "A csodálatos halfogás",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: két csónakban halászok hálót húznak, Péter a bal szélen ülő Jézus előtt térdel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raphael_-_The_Miraculous_Draft_of_Fishes_-_Google_Art_Project.jpg",
+            "focus": [
+                8,
+                60
+            ]
+        },
+        "bruegel-vakok": {
+            "file": "bruegel-vakok.jpg",
+            "title": "Vak vezet világtalant",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1568",
+            "holder": "Museo di Capodimonte, Nápoly",
+            "alt": "Festmény: hat egymásba kapaszkodó vak férfi megy sorban, az első már az árokba esett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bruegel,_Pieter_(I)_-_Blind_leading_the_blind_Google_Art_Project.jpeg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "rubens-simon-farizeus": {
+            "file": "rubens-simon-farizeus.jpg",
+            "title": "Lakoma Simon farizeus házában",
+            "creator": "Peter Paul Rubens",
+            "date": "1618–1620",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: megrakott asztalnál vendégek, jobbra vörös ruhás Jézus ül, egy nő a lábát a hajával törli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rubens-Feast_of_Simon_the_Pharisee.jpg",
+            "focus": [
+                85,
+                60
+            ]
+        },
+        "long-jairus": {
+            "file": "long-jairus.jpg",
+            "title": "Jairus lányának feltámasztása",
+            "creator": "Edwin Long",
+            "date": "1889",
+            "holder": "Victoria Art Gallery, Bath",
+            "alt": "Festmény: homályos szobában Jézus az ágyon fekvő fehér ruhás lány fölé hajol, és megfogja a kezét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Edwin_Long_(1829-1891)_-_The_Raising_of_Jairus%27_Daughter_-_BATVG_,_P_,_1900.6_-_Victoria_Art_Gallery.jpg",
+            "focus": [
+                68,
+                50
+            ]
+        },
+        "bloemaert-kenyerek": {
+            "file": "bloemaert-kenyerek.jpg",
+            "title": "A kenyérszaporítás csodája",
+            "creator": "Abraham Bloemaert",
+            "date": "1593",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Festmény: nagy fa körül heverő emberek, a háttérben Jézus az ötezer ember között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abraham_Bloemaert_-_The_Miracle_of_the_loaves_(Jesus_feeds_the_five_thousand)_-_NG_2824_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "hunt-kitarto-barat": {
+            "file": "hunt-kitarto-barat.jpg",
+            "title": "A kitartó barát (The Importunate Neighbour)",
+            "creator": "William Holman Hunt",
+            "date": "1895",
+            "holder": "National Gallery of Victoria, Melbourne",
+            "alt": "Festmény: éjszaka egy férfi meggörnyedve kopogtat egy ház ajtaján, mellette kutya iszik egy tálból.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Importunate_neighbour.jpg",
+            "focus": [
+                82,
+                40
+            ]
+        },
+        "rembrandt-gazdag-bolond": {
+            "file": "rembrandt-gazdag-bolond.jpg",
+            "title": "A gazdag ember példázata",
+            "creator": "Rembrandt",
+            "date": "1627",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: gyertyafénynél idős, szemüveges férfi pénzérmét vizsgál könyvek és iratok halmai között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Parable_of_the_Rich_Fool.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "braunschweigi-lakoma": {
+            "file": "braunschweigi-lakoma.jpg",
+            "title": "A nagy lakoma",
+            "creator": "A braunschweigi monogramista",
+            "date": "1525 körül",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: palota oszlopcsarnokában megterített asztal, a téren szegények és bénák érkeznek a lakomára.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brunswick_Monogrammist_Great_Banquet.jpg",
+            "focus": [
+                85,
+                50
+            ]
+        },
+        "ter-brugghen-lazar": {
+            "file": "ter-brugghen-lazar.jpg",
+            "title": "A gazdag és a szegény Lázár",
+            "creator": "Hendrick ter Brugghen",
+            "date": "1625",
+            "holder": "Centraal Museum, Utrecht",
+            "alt": "Festmény: félmeztelen koldus ül a földön, sebeit kutyák nyalják, mögötte lakomázó asztaltársaság.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hendrick_ter_Brugghen_-_The_Rich_Man_and_the_Poor_Lazarus_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "jordaens-gyermekek": {
+            "file": "jordaens-gyermekek.jpg",
+            "title": "Engedjétek hozzám a gyermekeket",
+            "creator": "Jacob Jordaens",
+            "date": "1660-as évek",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény: magas trónon ülő Jézushoz anyák viszik kisgyermekeiket, körben nézők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Christ_blessing_little_Children._Suffer_Little_Children_to_Come_unto_me_-_KMSsp234_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "simonet-megsiratta": {
+            "file": "simonet-megsiratta.jpg",
+            "title": "Megsiratta (Flevit super illam)",
+            "creator": "Enrique Simonet",
+            "date": "1892",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: alkonyatkor Jézus az Olajfák hegyéről Jeruzsálem felé nyújtja a karját, körülötte tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Enrique_Simonet_-_Flevit_super_illam_1892.jpg",
+            "focus": [
+                42,
+                50
+            ]
+        },
+        "strozzi-adogaras": {
+            "file": "strozzi-adogaras.jpg",
+            "title": "Az adógaras",
+            "creator": "Bernardo Strozzi",
+            "date": "17. század első fele",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Festmény: vörös ruhás Jézus egy érmét mutató szakállas férfira néz, balra kíváncsiskodók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Tribute_Money_(Bernardo_Strozzi)_-_Nationalmuseum_-_17134.tif",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "zeferino-ozvegy": {
+            "file": "zeferino-ozvegy.jpg",
+            "title": "Az özvegyasszony fillérje",
+            "creator": "João Zeferino da Costa",
+            "date": "1876",
+            "holder": "Museu Nacional de Belas Artes, Rio de Janeiro",
+            "alt": "Festmény: templom lépcsőjén kendős asszony kisgyermekével pénzt dob a perselybe, Jézus a háttérből rámutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Zeferino_da_Costa_-_O_%C3%B3bolo_da_vi%C3%BAva,_1876.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "caravaggio-peter-tagadasa": {
+            "file": "caravaggio-peter-tagadasa.jpg",
+            "title": "Szent Péter tagadása",
+            "creator": "Caravaggio",
+            "date": "1610 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: félhomályban sisakos katona és egy nő mutat az idős Péterre, aki magára mutatva tiltakozik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Denial_of_Saint_Peter-Caravaggio_(1610).jpg",
+            "focus": [
+                75,
+                25
+            ]
+        },
+        "rubens-keresztlevetel": {
+            "file": "rubens-keresztlevetel.jpg",
+            "title": "Levétel a keresztről, a szárnyas oltár középső táblája",
+            "creator": "Peter Paul Rubens",
+            "date": "1612–1614",
+            "holder": "Miasszonyunk-székesegyház, Antwerpen",
+            "alt": "Festmény: a halott Jézust fehér lepelben engedik le a keresztről, alul vörös ruhás férfi és asszonyok fogják fel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Descent_from_the_Cross_-_WGA20212.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "caravaggio-emmausz": {
+            "file": "caravaggio-emmausz.jpg",
+            "title": "Vacsora Emmauszban",
+            "creator": "Caravaggio",
+            "date": "1606",
+            "holder": "Pinacoteca di Brera, Milánó",
+            "alt": "Festmény: sötét szobában Jézus az asztalnál megáldja a kenyeret, két tanítványa és a fogadós figyeli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_Supper_at_Emmaus.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "tissot-gornyedt-asszony": {
+            "file": "tissot-gornyedt-asszony.jpg",
+            "title": "A tizennyolc éve beteg asszony",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: Jézus a zsinagógában egy meggörnyedt asszonyhoz hajol, körülöttük ülő férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Woman_with_an_Infirmity_of_Eighteen_Years_(La_femme_malade_depuis_dix-huit_ans)_-_James_Tissot.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "tissot-tiz-lepras": {
+            "file": "tissot-tiz-lepras.jpg",
+            "title": "A tíz leprás meggyógyítása",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: földön ülő és térdelő leprások kiáltanak a dombon álló Jézus felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Healing_of_Ten_Lepers_(Gu%C3%A9rison_de_dix_l%C3%A9preux)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                20,
+                50
+            ]
+        }
+    }
+}

@@ -23,7 +23,11 @@
                     <i class="bi-arrow-right"></i> Ugrás
                 </button>
             </div>
-            {% include 'quickChapterSelector' %}
+            <div class="card mb-2 mt-2">
+                <div class="card-body">
+                    {% include 'quickChapterSelector' %}
+                </div>
+            </div>
         </div>
         {% if todayPicturePages is empty %}
             <p class="home-card-credit">Vincent van Gogh: Csendélet Bibliával, 1885</p>

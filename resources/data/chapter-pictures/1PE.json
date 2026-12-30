@@ -1,0 +1,67 @@
+{
+    "chapters": {
+        "1": "guercino-peter",
+        "2": "murillo-pasztor",
+        "3": "brueghel-barka",
+        "4": "dore-vertanuk",
+        "5": "ravenna-jo-pasztor"
+    },
+    "pictures": {
+        "brueghel-barka": {
+            "file": "brueghel-barka.jpg",
+            "title": "Az állatok bemennek Noé bárkájába",
+            "creator": "Idősebb Jan Brueghel",
+            "date": "1613",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: erdei tisztáson fehér ló, oroszlánok, párducok és madarak sokasága vonul.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Elder_-_The_Entry_of_the_Animals_into_Noah%27s_Ark_-_Google_Art_Project.jpg",
+            "focus": [
+                52,
+                60
+            ]
+        },
+        "guercino-peter": {
+            "file": "guercino-peter.jpg",
+            "title": "A bűnbánó Szent Péter",
+            "creator": "Guercino",
+            "date": "1639",
+            "holder": "Scottish National Gallery, Edinburgh",
+            "alt": "Festmény: ősz szakállú apostol összekulcsolt kézzel az égre tekint.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Guercino_(Giovanni_Francesco_Barbieri)_-_St_Peter_Penitent_-_NG_39_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "dore-vertanuk": {
+            "file": "dore-vertanuk.jpg",
+            "title": "Keresztény vértanúk",
+            "creator": "Gustave Doré",
+            "date": "1871",
+            "holder": null,
+            "alt": "Festmény: éjszakai arénában fekvő vértanúk között oroszlánok, fölöttük fénylő angyalok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_Les_Martyrs_chretiens.JPG",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "murillo-pasztor": {
+            "file": "murillo-pasztor.jpg",
+            "title": "A jó pásztor",
+            "creator": "Bartolomé Esteban Murillo",
+            "date": "1675–1682 körül",
+            "holder": "Städel Museum, Frankfurt",
+            "alt": "Festmény: pásztorbotot tartó gyermek Jézus juhok között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Murillo_-_The_Good_Shepherd,_ca._1675_%E2%80%93_1682.jpg",
+            "focus": [
+                50,
+                8
+            ]
+        }
+    }
+}

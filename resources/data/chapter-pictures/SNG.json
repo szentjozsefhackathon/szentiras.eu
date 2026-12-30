@@ -1,0 +1,126 @@
+{
+    "chapters": {
+        "1": "moreau-enekek",
+        "2": "van-gogh-mandulafa",
+        "3": "fenykep-menyasszonykiseret",
+        "4": "koboshvili-eljegyzes",
+        "5": "rossetti-kedves",
+        "6": "monet-tavirozsak",
+        "7": "lear-feiran",
+        "8": "rembrandt-zsido-menyasszony"
+    },
+    "pictures": {
+        "moreau-enekek": {
+            "file": "moreau-enekek.jpg",
+            "title": "Énekek éneke",
+            "creator": "Gustave Moreau",
+            "date": "1893",
+            "holder": "Ohara Múzeum, Kurasiki",
+            "alt": "Akvarell: ékszeres, fátylas nő liliomot tart alkonyi ég és palotafal előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_-_Song_of_Songs_(Cantique_des_Cantiques)_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "koboshvili-eljegyzes": {
+            "file": "koboshvili-eljegyzes.jpg",
+            "title": "Cukor és kenyér – eljegyzés",
+            "creator": "Shalom Koboshvili",
+            "date": "1937–1941",
+            "holder": null,
+            "alt": "Gouache: szőnyeges szobában kerek asztal, körülötte díszes ruhás menyasszony, vőlegény és rokonok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Shalom_Koboshvili._Sugar_and_bread_Engagement._gouache_on_paper._30.5_%C3%97_40cm.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "van-gogh-mandulafa": {
+            "file": "van-gogh-mandulafa.jpg",
+            "title": "Virágzó mandulafa",
+            "creator": "Vincent van Gogh",
+            "date": "1890",
+            "holder": "Van Gogh Museum, Amszterdam",
+            "alt": "Festmény: kék ég előtt fehér virágokkal teli mandulaágak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "rembrandt-zsido-menyasszony": {
+            "file": "rembrandt-zsido-menyasszony.jpg",
+            "title": "A zsidó menyasszony",
+            "creator": "Rembrandt",
+            "date": "1665–1669 körül",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: aranyló ruhás férfi gyengéden a piros ruhás asszony szívére teszi kezét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Portret_van_een_paar_als_oudtestamentische_figuren,_genaamd_%27Het_Joodse_bruidje%27_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                35
+            ]
+        },
+        "monet-tavirozsak": {
+            "file": "monet-tavirozsak.jpg",
+            "title": "Tavirózsák",
+            "creator": "Claude Monet",
+            "date": "1906",
+            "holder": "Art Institute of Chicago",
+            "alt": "Festmény: kékeszöld víztükrön úszó levelek, fehér és rózsaszín virágok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "rossetti-kedves": {
+            "file": "rossetti-kedves.jpg",
+            "title": "A kedves",
+            "creator": "Dante Gabriel Rossetti",
+            "date": "1865–1866",
+            "holder": "Tate Britain, London",
+            "alt": "Festmény: vörös hajú menyasszony zöld ruhában, körülötte lányok, előtte gyermek rózsákkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Beloved_by_Dante_Gabriel_Rossetti.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "fenykep-menyasszonykiseret": {
+            "file": "fenykep-menyasszonykiseret.jpg",
+            "title": "A menyasszony kísérete",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: lovon ülő menyasszonyt kísérő menet egy falusi úton.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Costumes,_characters,_etc._Bringing_in_the_bride_LOC_matpc.05633.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "lear-feiran": {
+            "file": "lear-feiran.jpg",
+            "title": "A Feirán-völgy a Sínai-félszigeten",
+            "creator": "Edward Lear",
+            "date": "1880 körül",
+            "holder": null,
+            "alt": "Festmény: magas pálmafák ligete víz partján, a háttérben hegyek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Wady_Feiran,_Peninsula_of_Mt._Sinai_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        }
+    }
+}

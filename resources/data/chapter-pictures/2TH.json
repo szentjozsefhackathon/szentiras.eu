@@ -1,0 +1,51 @@
+{
+    "chapters": {
+        "1": "siemiradzki-faklyak",
+        "2": "lievens-tesszaloniki",
+        "3": "millet-kapas"
+    },
+    "pictures": {
+        "millet-kapas": {
+            "file": "millet-kapas.jpg",
+            "title": "Ember kapával",
+            "creator": "Jean-François Millet",
+            "date": "1860–1862",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: göröngyös földön kapájára támaszkodó, fáradt földműves.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_L%27Homme_%C3%A0_la_houe_(1860-62).jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "siemiradzki-faklyak": {
+            "file": "siemiradzki-faklyak.jpg",
+            "title": "A kereszténység fáklyái (Néró fáklyái)",
+            "creator": "Henryk Siemiradzki",
+            "date": "1876",
+            "holder": "Muzeum Narodowe, Krakkó",
+            "alt": "Festmény: palota lépcsőin mulatozó udvar nézi az oszlopokhoz kötözött keresztényeket.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Siemiradski_Fackeln.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "lievens-tesszaloniki": {
+            "file": "lievens-tesszaloniki.jpg",
+            "title": "Pál levelet ír a tesszalonikieknek",
+            "creator": "Jan Lievens",
+            "date": "1629 körül",
+            "holder": "Kunsthalle, Bréma",
+            "alt": "Festmény: hosszú szakállú, fáradt tekintetű férfi tollal a kezében, mellette papírlapok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Lievens_-_St._Paul_writing_to_the_Thessalonians.jpg",
+            "focus": [
+                55,
+                35
+            ]
+        }
+    }
+}

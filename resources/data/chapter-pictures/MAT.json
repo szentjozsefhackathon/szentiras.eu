@@ -1,0 +1,370 @@
+{
+    "chapters": {
+        "1": "mengs-jozsef-alma",
+        "2": "murillo-kiralyok",
+        "3": "patinir-keresztseg",
+        "4": "kramszkoj-pusztaban",
+        "5": "bloch-hegyi-beszed",
+        "6": "durer-kezek",
+        "7": "fetti-szalka-gerenda",
+        "8": "rembrandt-vihar",
+        "9": "caravaggio-mate-elhivasa",
+        "10": "tissot-apostolok-buzditasa",
+        "11": "navarrete-janos-bortonben",
+        "12": "valckenborch-kalaszszedes",
+        "13": "bloemaert-konkoly",
+        "14": "tanner-vizen-jaro",
+        "15": "carracci-kanaani-asszony",
+        "16": "ingres-kulcsok",
+        "17": "raffaello-szinevaltozas",
+        "18": "hemessen-konyortelen-szolga",
+        "19": "cranach-gyermekek",
+        "20": "rembrandt-szolomunkasok",
+        "21": "van-dyck-bevonulas",
+        "22": "tiziano-adogaras",
+        "23": "jordaens-farizeusok",
+        "24": "hayez-templom",
+        "25": "cornelius-okos-szuzek",
+        "26": "leonardo-utolso-vacsora",
+        "27": "velazquez-megfeszitett",
+        "28": "bouguereau-szent-asszonyok"
+    },
+    "pictures": {
+        "mengs-jozsef-alma": {
+            "file": "mengs-jozsef-alma.jpg",
+            "title": "Szent József álma",
+            "creator": "Anton Raphael Mengs",
+            "date": "1773–1774 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: vörös köpenyes, szakállas férfi a kezére támasztott fejjel alszik, mögötte szőke angyal előremutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anton_Raphael_Mengs_-_The_Dream_of_St._Joseph_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                8
+            ]
+        },
+        "kramszkoj-pusztaban": {
+            "file": "kramszkoj-pusztaban.jpg",
+            "title": "Krisztus a pusztában",
+            "creator": "Ivan Kramszkoj",
+            "date": "1872",
+            "holder": "Tretyakov Képtár, Moszkva",
+            "alt": "Festmény: sötét köpenyes Jézus összekulcsolt kézzel ül egy sziklán a kopár, köves pusztában, mögötte hajnali ég.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Kramskoy_-_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%81_%D0%B2_%D0%BF%D1%83%D1%81%D1%82%D1%8B%D0%BD%D0%B5_-_Google_Art_Project.jpg",
+            "focus": [
+                56,
+                30
+            ]
+        },
+        "fetti-szalka-gerenda": {
+            "file": "fetti-szalka-gerenda.jpg",
+            "title": "Példabeszéd a szálkáról és a gerendáról",
+            "creator": "Domenico Fetti",
+            "date": "1619 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: két férfi beszélget egy romos falnál, egyikük a másikra mutat, a fejük fölött vaskos gerenda.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_The_Parable_of_the_Mote_and_the_Beam.jpg",
+            "focus": [
+                50,
+                95
+            ]
+        },
+        "rembrandt-vihar": {
+            "file": "rembrandt-vihar.jpg",
+            "title": "Vihar a Galileai-tengeren",
+            "creator": "Rembrandt",
+            "date": "1633",
+            "holder": "Isabella Stewart Gardner Museum, Boston (1990-ben ellopták)",
+            "alt": "Festmény: hullámok dobálják a megdőlő vitorlás bárkát, a tanítványok a vitorlával küzdenek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+            "focus": [
+                50,
+                85
+            ]
+        },
+        "caravaggio-mate-elhivasa": {
+            "file": "caravaggio-mate-elhivasa.jpg",
+            "title": "Szent Máté elhívása",
+            "creator": "Caravaggio",
+            "date": "1599–1600",
+            "holder": "San Luigi dei Francesi, Róma",
+            "alt": "Festmény: félhomályos szobában öt férfi ül az asztalnál, jobbról Jézus rájuk mutat, fölötte fénysáv esik a falra.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+            "focus": [
+                55,
+                85
+            ]
+        },
+        "navarrete-janos-bortonben": {
+            "file": "navarrete-janos-bortonben.jpg",
+            "title": "Keresztelő Szent János a börtönben",
+            "creator": "Juan Fernández de Navarrete",
+            "date": "1565–1570",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: félmeztelen, megkötött kezű férfi lehajtott fejjel ül a sötét cellában, balról rácsos ablakon jön a fény.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Juan_Fern%C3%A1ndez_de_Navarrete_-_St_John_the_Baptist_in_the_Prison_-_WGA16467.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "tanner-vizen-jaro": {
+            "file": "tanner-vizen-jaro.jpg",
+            "title": "A tanítványok meglátják a vízen járó Krisztust",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1907 körül",
+            "holder": "Des Moines Art Center",
+            "alt": "Festmény: kék, holdfényes vízen bárka áll, benne a tanítványok, balra a távolban halvány alak a vízen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Disciples_See_Christ_Walking_on_the_Water,_by_Henry_Ossawa_Tanner.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "carracci-kanaani-asszony": {
+            "file": "carracci-kanaani-asszony.jpg",
+            "title": "Krisztus és a kánaáni asszony",
+            "creator": "Annibale Carracci",
+            "date": "1595 körül",
+            "holder": "Palazzo del Comune, Parma",
+            "alt": "Festmény: sárga ruhás asszony térdel a kék köpenyes Jézus előtt, mellettük egy kiskutya.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci,_Cristo_e_la_Cananea,_1595,_Parma.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "ingres-kulcsok": {
+            "file": "ingres-kulcsok.jpg",
+            "title": "Jézus átadja a kulcsokat Szent Péternek",
+            "creator": "Jean-Auguste-Dominique Ingres",
+            "date": "1820",
+            "holder": "Musée Ingres Bourdelle, Montauban",
+            "alt": "Festmény: kék köpenyes Jézus az égre mutat, a sárga köpenyes Péter előtte térdel, mögöttük a többi apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ingres,_Jean_-_Jesus_Returning_the_Keys_to_St._Peter_-_1820.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "raffaello-szinevaltozas": {
+            "file": "raffaello-szinevaltozas.jpg",
+            "title": "Krisztus színeváltozása",
+            "creator": "Raffaello",
+            "date": "1516–1520",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Festmény: fehér ruhás Jézus lebeg a fényes felhők előtt két alak között, a hegyen három tanítvány a földön, alattuk izgatott tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+            "focus": [
+                50,
+                0
+            ]
+        },
+        "hemessen-konyortelen-szolga": {
+            "file": "hemessen-konyortelen-szolga.jpg",
+            "title": "Példabeszéd a könyörtelen szolgáról",
+            "creator": "Jan van Hemessen",
+            "date": "1556 körül",
+            "holder": "University of Michigan Museum of Art",
+            "alt": "Festmény: asztal körül négy férfi, középen kettő iratok fölé hajol, jobbra vörös ruhás, szakállas férfi könyököl.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_van_Hemessen_-_The_Parable_of_the_Unmerciful_Servant.jpg",
+            "focus": [
+                30,
+                40
+            ]
+        },
+        "cranach-gyermekek": {
+            "file": "cranach-gyermekek.jpg",
+            "title": "Krisztus megáldja a gyermekeket",
+            "creator": "Idősebb Lucas Cranach",
+            "date": "1537 után",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény: Jézus kisgyermeket tart az arcához, körülötte anyák csecsemőkkel és kisgyermekekkel tolonganak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Christ_Blessing_the_Children_-_KMS2087_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                48,
+                30
+            ]
+        },
+        "rembrandt-szolomunkasok": {
+            "file": "rembrandt-szolomunkasok.jpg",
+            "title": "Példabeszéd a szőlőmunkásokról",
+            "creator": "Rembrandt",
+            "date": "1637",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: sötét, magas teremben az ablak fényénél a gazda az asztalnál ül, előtte a bérüket kérő munkások.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Parable_of_the_Laborers_in_the_Vineyard.jpg",
+            "focus": [
+                28,
+                50
+            ]
+        },
+        "van-dyck-bevonulas": {
+            "file": "van-dyck-bevonulas.jpg",
+            "title": "Krisztus bevonulása Jeruzsálembe",
+            "creator": "Anthony van Dyck",
+            "date": "1617",
+            "holder": "Indianapolis Museum of Art",
+            "alt": "Festmény: vörös köpenyes Jézus szamáron ül, előtte egy férfi ágat terít az útra, mögötte a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Entry_of_Christ_into_Jerusalem_by_Anthony_van_Dyck.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "tiziano-adogaras": {
+            "file": "tiziano-adogaras.jpg",
+            "title": "Az adógaras",
+            "creator": "Tiziano",
+            "date": "1516",
+            "holder": "Gemäldegalerie Alte Meister, Drezda",
+            "alt": "Festmény: vörös ruhás Jézus és egy idősebb férfi arca közelről, a férfi pénzérmét nyújt felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_-_The_Tribute_Money_-_Google_Art_Project_(715452).jpg",
+            "focus": [
+                50,
+                20
+            ]
+        },
+        "cornelius-okos-szuzek": {
+            "file": "cornelius-okos-szuzek.jpg",
+            "title": "Az okos és a balga szüzek (befejezetlen)",
+            "creator": "Peter von Cornelius",
+            "date": "1813–1816",
+            "holder": "Museum Kunstpalast, Düsseldorf",
+            "alt": "Festmény: kapu előtt fényes ruhájú alak lámpást tartó nőket fogad, jobbra a többi nő tanácstalanul áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_von_Cornelius_-_The_Parable_of_Wise_and_Foolish_Virgins_(unfinished)_-_Google_Art_Project.jpg",
+            "focus": [
+                22,
+                40
+            ]
+        },
+        "leonardo-utolso-vacsora": {
+            "file": "leonardo-utolso-vacsora.jpg",
+            "title": "Az utolsó vacsora",
+            "creator": "Leonardo da Vinci",
+            "date": "1495–1498",
+            "holder": "Santa Maria delle Grazie, Milánó",
+            "alt": "Falfestmény: hosszú asztal közepén Jézus ül széttárt karral, két oldalán hármas csoportokban a tizenkét apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "velazquez-megfeszitett": {
+            "file": "velazquez-megfeszitett.jpg",
+            "title": "A megfeszített Krisztus",
+            "creator": "Diego Velázquez",
+            "date": "1632 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: a megfeszített Jézus sötét háttér előtt, lehajtott fejjel, fölötte a háromnyelvű felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cristo_crucificado.jpg",
+            "focus": [
+                50,
+                6
+            ]
+        },
+        "bouguereau-szent-asszonyok": {
+            "file": "bouguereau-szent-asszonyok.jpg",
+            "title": "A szent asszonyok a sírnál",
+            "creator": "William-Adolphe Bouguereau",
+            "date": "1890",
+            "holder": "Koninklijk Museum voor Schone Kunsten, Antwerpen",
+            "alt": "Festmény: három fátylas asszony a sír kőkapuja előtt, bentről fény árad, és egy angyal látszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_Le_saintes_femmes_au_tombeau_(1890)_img_2.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "valckenborch-kalaszszedes": {
+            "file": "valckenborch-kalaszszedes.jpg",
+            "title": "Krisztus megvédi a szombati kalászszedést (Augusztus)",
+            "creator": "Marten van Valckenborch",
+            "date": "1580–1590",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: mezei úton Jézus és tanítványai vitatkoznak a farizeusokkal, mögöttük aratók és falu.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marten_van_Valckenborch_-_Christ_defends_the_plucking_of_the_ears_of_grain_on_the_Sabbath_(August).jpg",
+            "focus": [
+                25,
+                60
+            ]
+        },
+        "bloemaert-konkoly": {
+            "file": "bloemaert-konkoly.jpg",
+            "title": "Példabeszéd a búzáról és a konkolyról",
+            "creator": "Abraham Bloemaert",
+            "date": "1624",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: galambdúcos tanya mellett alvó parasztok, a háttérben az ellenség konkolyt vet a szántóföldre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abraham_Bloemaert_-_Parable_of_the_Wheat_and_the_Tares_-_Walters_372505.jpg",
+            "focus": [
+                35,
+                20
+            ]
+        },
+        "jordaens-farizeusok": {
+            "file": "jordaens-farizeusok.jpg",
+            "title": "Krisztus és a farizeusok",
+            "creator": "Jacob Jordaens",
+            "date": "1660 körül",
+            "holder": "Palais des Beaux-Arts, Lille",
+            "alt": "Festmény: vörös köpenyes Jézus felemelt kézzel beszél, körülötte tekercseket tartó, vitatkozó férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_-_Christ_and_the_Pharisees.jpg",
+            "focus": [
+                58,
+                35
+            ]
+        },
+        "hayez-templom": {
+            "file": "hayez-templom.jpg",
+            "title": "A jeruzsálemi templom lerombolása",
+            "creator": "Francesco Hayez",
+            "date": "1867",
+            "holder": "Gallerie dell’Accademia, Velence",
+            "alt": "Festmény: füstbe borult templomudvaron katonák küzdenek, az oltár tetejéről emberek zuhannak le.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:(Venice)_La_distruzione_del_tempio_di_Gerusalemme_-Francesco_Hayez_-_gallerie_Accademia_Venice.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "tissot-apostolok-buzditasa": {
+            "file": "tissot-apostolok-buzditasa.jpg",
+            "title": "Jézus buzdítja az apostolokat",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: Jézus a tizenkét apostollal kört alkotva ül egy fa alatt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Exhortation_to_the_Apostles_(Recommandation_aux_ap%C3%B4tres)_-_James_Tissot.jpg",
+            "focus": [
+                35,
+                55
+            ]
+        }
+    }
+}

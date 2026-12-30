@@ -1,0 +1,16 @@
+{# Needs: books, translationAbbrev; currentBook is optional. The testaments come from BookNavigationComposer. #}
+{% if testaments is not empty %}
+<nav class="book-navigation" aria-label="A Biblia könyvei rövidítésekkel">
+    {% for testament in testaments %}
+        <div>
+            {% for part in testament.groups %}
+                <ul class="book-group-{{ part.group.value }}" aria-label="{{ part.group.label() }}">
+                    {% for item in part.books %}
+                        <li><a href="/{{ translationAbbrev }}/{{ item.abbrev }}" title="{{ item.name }}"{% if currentBook is defined and currentBook and item.usx_code == currentBook.usx_code %} aria-current="true"{% endif %}>{{ item.abbrev }}</a></li>
+                    {% endfor %}
+                </ul>
+            {% endfor %}
+        </div>
+    {% endfor %}
+</nav>
+{% endif %}

@@ -1,0 +1,231 @@
+{
+    "chapters": {
+        "1": "hanuka-mecses",
+        "2": "starnina-jeremias",
+        "3": "delacroix-heliodorosz",
+        "4": "fenykep-dafne",
+        "5": "dore-egi-sereg",
+        "6": "gros-eleazar",
+        "7": "dore-makkabeus-anya",
+        "8": "heim-makkabeus",
+        "9": "dore-antiokhosz",
+        "10": "pilichowski-lulav",
+        "11": "dore-angyal-lovas",
+        "12": "rubens-makkabeus",
+        "13": "dore-eleazar",
+        "14": "demetriosz-koronaja",
+        "15": "dore-nikanor"
+    },
+    "pictures": {
+        "delacroix-heliodorosz": {
+            "file": "delacroix-heliodorosz.jpg",
+            "title": "Heliodórosz kiűzése a templomból",
+            "creator": "Eugène Delacroix",
+            "date": "1854–1861",
+            "holder": "Saint-Sulpice-templom, Párizs",
+            "alt": "Falfestmény: fehér lovon ülő égi lovas és ostorozó ifjak a földre terítik Heliodóroszt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Heliodoros_Driven_from_the_Temple_-_WGA06222.jpg",
+            "focus": [
+                50,
+                68
+            ]
+        },
+        "gros-eleazar": {
+            "file": "gros-eleazar.jpg",
+            "title": "Eleazár inkább a halált választja",
+            "creator": "Antoine-Jean Gros",
+            "date": "18–19. század fordulója",
+            "holder": "Musée Magnin, Dijon",
+            "alt": "Festmény: fehér ruhás öreg katonák gyűrűjében elfordul az eléje tett ételtől.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eleazar_pr%C3%A9f%C3%A8re_la_mort_-_Antoine-Jean_Gros_-_MM_1938F478.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "rubens-makkabeus": {
+            "file": "rubens-makkabeus.jpg",
+            "title": "Júdás Makkabeus diadala",
+            "creator": "Peter Paul Rubens és műhelye",
+            "date": "1634–1636",
+            "holder": "Musée d’Arts, Nantes",
+            "alt": "Festmény: csatatéren páncélos, vörös köpenyes vezér a halottakra mutat, körülötte katonák és egy főpap.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_and_workshop_-_The_Triumph_of_Judas_Maccabeus.jpg",
+            "focus": [
+                55,
+                28
+            ]
+        },
+        "dore-egi-sereg": {
+            "file": "dore-egi-sereg.jpg",
+            "title": "Sereg jelenik meg az égen",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: éjszakai városban az égen vonuló lovasokra mutató tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:148.The_Army_Appears_in_the_Heavens.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-makkabeus-anya": {
+            "file": "dore-makkabeus-anya.jpg",
+            "title": "Egy anya bátorsága",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: lépcsőn fehér ruhás asszony kisfiával a katonákkal körülvett király előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:150.The_Courage_of_a_Mother.jpg",
+            "focus": [
+                40,
+                55
+            ]
+        },
+        "dore-antiokhosz": {
+            "file": "dore-antiokhosz.jpg",
+            "title": "Antiokhosz bűnhődése",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: megvadult lovak között harci szekeréről lezuhanó király.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:151.The_Punishment_of_Antiochus.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "dore-angyal-lovas": {
+            "file": "dore-angyal-lovas.jpg",
+            "title": "Angyal érkezik Izrael megszabadítására",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: fegyveres angyal lovon rohan az ellenséges seregre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:152.The_Angel_Is_Sent_to_Deliver_Israel.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "pilichowski-lulav": {
+            "file": "pilichowski-lulav.jpg",
+            "title": "A lulav vizsgálata",
+            "creator": "Leopold Pilichowski",
+            "date": "1890-es évek",
+            "holder": null,
+            "alt": "Festmény: fehér szakállú férfi mirtuszból és pálmából kötött ünnepi csokrot néz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leopold_Pilichowski_-_Examining_the_Lulav_(II).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "dore-nikanor": {
+            "file": "dore-nikanor.jpg",
+            "title": "Makkabeus Júdás Nikanor serege előtt",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: két hatalmas, felsorakozott sereg közt pajzsát emelő lovas.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:145.Judas_Maccabeus_before_the_Army_of_Nicanor.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "fenykep-dafne": {
+            "file": "fenykep-dafne.jpg",
+            "title": "A dafnéi vízesések Antióchia mellett",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900 körül",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: vízesések a sűrű növényzet közt, háttérben hegy.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antioch_(Antakiyeh)_and_environs._Water-falls_at_site_of_Daphne_LOC_matpc.02196.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "starnina-jeremias": {
+            "file": "starnina-jeremias.jpg",
+            "title": "Jeremiás két angyallal",
+            "creator": "Gherardo Starnina",
+            "date": "1410 körül",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: arany háttér előtt ülő próféta irattekerccsel, két oldalán térdelő angyalok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gherardo_di_Jacopo_Starnina_-_Jeremiah_with_Two_Angels_-_20.1857_-_Museum_of_Fine_Arts.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-eleazar": {
+            "file": "dore-eleazar.jpg",
+            "title": "Eleazár halála",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: harci elefánt a csata közepén, alatta elesett harcos.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:144.The_Death_of_Eleazar.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "hanuka-mecses": {
+            "file": "hanuka-mecses.jpg",
+            "title": "Hanuka-mécses",
+            "creator": "",
+            "date": "17. század",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Ezüst: ezüst mécses virágmintás háttérlappal, alul nyolc olajtartóval.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hanukkah_lamp_MET_DP236471.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "heim-makkabeus": {
+            "file": "heim-makkabeus.jpg",
+            "title": "Makkabeus Júdás győzelme",
+            "creator": "François Joseph Heim",
+            "date": "1855 körül",
+            "holder": null,
+            "alt": "Festmény: fehér lovon küzdő vezér a lovasok és elesettek forgatagában, fent kardos alakok az égen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:La_victoire_de_Judas_Macchab%C3%A9e_-_Fran%C3%A7ois_Joseph_Heim_-_MM_1938F501.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "demetriosz-koronaja": {
+            "file": "demetriosz-koronaja.jpg",
+            "title": "I. Démétriosznak átnyújtják a koronát",
+            "creator": "",
+            "date": "1690",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézmetszet: trónján ülő király előtt térdelő férfi tálcán koronát nyújt át, körülöttük katonák.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Demetrius_I_Soter_wordt_de_kroon_van_Judea_aangeboden,_RP-P-1896-A-19368-823.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        }
+    }
+}

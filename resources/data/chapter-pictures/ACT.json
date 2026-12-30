@@ -1,0 +1,412 @@
+{
+    "chapters": {
+        "1": "tintoretto-mennybemenetel",
+        "2": "el-greco-punkosd",
+        "3": "poussin-peter-janos",
+        "4": "masaccio-alamizsna",
+        "5": "masaccio-peter-arnyeka",
+        "6": "carpaccio-istvan-szentelese",
+        "7": "carracci-istvan-megkovezese",
+        "8": "rembrandt-etiop",
+        "9": "caravaggio-saul-odescalchi",
+        "10": "eeckhout-kornelius",
+        "11": "fetti-peter-latomasa",
+        "12": "raffaello-peter-szabadulasa",
+        "13": "raffaello-elimasz",
+        "14": "raffaello-lisztra",
+        "15": "el-greco-peter-pal",
+        "16": "ellenrieder-lidia",
+        "17": "raffaello-athen",
+        "18": "korintus-apollon",
+        "19": "le-sueur-efezus",
+        "20": "pannini-pal-romok",
+        "21": "cheron-agabosz",
+        "22": "caravaggio-damaszkusz",
+        "23": "lievens-pal",
+        "24": "van-veen-felix",
+        "25": "thornhill-agrippa",
+        "26": "bodarevszkij-agrippa",
+        "27": "brueghel-cezarea",
+        "28": "la-hyre-hajotores"
+    },
+    "pictures": {
+        "tintoretto-mennybemenetel": {
+            "file": "tintoretto-mennybemenetel.jpg",
+            "title": "Krisztus mennybemenetele",
+            "creator": "Jacopo Tintoretto",
+            "date": "1579–1581",
+            "holder": "Scuola Grande di San Rocco, Velence",
+            "alt": "Festmény: Jézus kitárt szárnyú angyalok között emelkedik a felhőkbe, lent tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tintoretto_-_The_Ascension.jpg",
+            "focus": [
+                60,
+                2
+            ]
+        },
+        "el-greco-punkosd": {
+            "file": "el-greco-punkosd.jpg",
+            "title": "Pünkösd",
+            "creator": "El Greco",
+            "date": "1600 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: Mária és az apostolok fölött lángnyelvek, legfelül fényben galamb.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pentecost%C3%A9s_(El_Greco,_c._1600)_Prado.jpg",
+            "focus": [
+                50,
+                22
+            ]
+        },
+        "poussin-peter-janos": {
+            "file": "poussin-peter-janos.jpg",
+            "title": "Szent Péter és Szent János meggyógyítja a bénát",
+            "creator": "Nicolas Poussin",
+            "date": "1655",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: a templom lépcsőjén két apostol egy ülő béna férfi fölé hajol, körülöttük járókelők.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saints_Peter_and_John_Healing_the_Lame_Man_MET_DP340180.jpg",
+            "focus": [
+                48,
+                45
+            ]
+        },
+        "masaccio-alamizsna": {
+            "file": "masaccio-alamizsna.jpg",
+            "title": "Az adományok szétosztása és Ananiás halála",
+            "creator": "Masaccio",
+            "date": "1425–1427",
+            "holder": "Santa Maria del Carmine, Brancacci-kápolna, Firenze",
+            "alt": "Freskó: Péter pénzt ad egy gyermekét tartó asszonynak, a lábuknál halott férfi fekszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Distribution_of_Alms_and_Death_of_Ananias.jpg",
+            "focus": [
+                50,
+                68
+            ]
+        },
+        "masaccio-peter-arnyeka": {
+            "file": "masaccio-peter-arnyeka.jpg",
+            "title": "Szent Péter az árnyékával gyógyítja a betegeket",
+            "creator": "Masaccio",
+            "date": "1425 körül",
+            "holder": "Santa Maria del Carmine, Brancacci-kápolna, Firenze",
+            "alt": "Freskó: sárga köpenyes Péter városi utcán halad, mellette a fal tövében beteg és béna férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:St._Peter_Healing_the_Sick_with_His_Shadow_00.jpg",
+            "focus": [
+                70,
+                75
+            ]
+        },
+        "carpaccio-istvan-szentelese": {
+            "file": "carpaccio-istvan-szentelese.jpg",
+            "title": "Szent István diakónussá szentelése",
+            "creator": "Vittore Carpaccio",
+            "date": "1511",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: lépcső tetején Péter a térdelő fiatal férfiak fölé tartja a kezét, balra turbános nézők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vittore_Carpaccio_(um_1460-65_-_1525-26)_-_The_Ordination_of_St._Stephen_-_23_-_Gem%C3%A4ldegalerie.jpg",
+            "focus": [
+                88,
+                60
+            ]
+        },
+        "carracci-istvan-megkovezese": {
+            "file": "carracci-istvan-megkovezese.jpg",
+            "title": "Szent István megkövezése",
+            "creator": "Annibale Carracci",
+            "date": "1603–1604",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: városfal előtt a térdelő Istvánt kövekkel dobálják, fölötte angyal repül koronával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Carracci_-_La_Lapidation_de_saint_%C3%89tienne,_1600_-_1605,_INV_203_;_MR_121.jpg",
+            "focus": [
+                65,
+                70
+            ]
+        },
+        "rembrandt-etiop": {
+            "file": "rembrandt-etiop.jpg",
+            "title": "Az etióp udvari tiszt megkeresztelése",
+            "creator": "Rembrandt",
+            "date": "1626",
+            "holder": "Museum Catharijneconvent, Utrecht",
+            "alt": "Festmény: díszes köpenyű fekete férfi térdel, Fülöp a feje fölé tartja a kezét, mögöttük kocsi és kísérők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt,_The_Baptism_of_the_Eunuch,_1626,_Museum_Catharijneconvent,_Utrecht.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "caravaggio-saul-odescalchi": {
+            "file": "caravaggio-saul-odescalchi.jpg",
+            "title": "Szent Pál megtérése (első változat)",
+            "creator": "Caravaggio",
+            "date": "1600–1601",
+            "holder": "Odescalchi Balbi-gyűjtemény, Róma",
+            "alt": "Festmény: félmeztelen férfi a földön az arcát eltakarja, mögötte megriadt ló és katona, fent Jézus hajol felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Conversion_of_Saint_Paul-Caravaggio_(c._1600-1).jpg",
+            "focus": [
+                55,
+                75
+            ]
+        },
+        "eeckhout-kornelius": {
+            "file": "eeckhout-kornelius.jpg",
+            "title": "Kornéliusz százados látomása",
+            "creator": "Gerbrand van den Eeckhout",
+            "date": "1664",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: sötét szobában fényes, szárnyas angyal jelenik meg a térdelő, sisakos katona előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Vision_of_Cornelius_the_Centurion_-_Walters_372492.jpg",
+            "focus": [
+                35,
+                30
+            ]
+        },
+        "fetti-peter-latomasa": {
+            "file": "fetti-peter-latomasa.jpg",
+            "title": "Péter látomása a lepellel és az állatokkal",
+            "creator": "Domenico Fetti",
+            "date": "1619 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: Péter fejét a kezére hajtva alszik, fölötte angyalok fehér leplet eresztenek le.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Peter%27s_vision_of_a_sheet_with_animals_-_Kunsthistorisches_Museum_Wien.jpg",
+            "focus": [
+                25,
+                15
+            ]
+        },
+        "raffaello-peter-szabadulasa": {
+            "file": "raffaello-peter-szabadulasa.jpg",
+            "title": "Szent Péter kiszabadítása a börtönből",
+            "creator": "Raffaello",
+            "date": "1514",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Freskó: rácsos börtönben fényben álló angyal ébreszti a megláncolt Pétert, jobbra kivezeti.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Deliveranceofstpeter.jpg",
+            "focus": [
+                52,
+                40
+            ]
+        },
+        "raffaello-elimasz": {
+            "file": "raffaello-elimasz.jpg",
+            "title": "A prokonzul megtérése (Elimász megvakítása)",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: trónon ülő római tiszt előtt Pál kinyújtja a kezét, vele szemben a megvakult férfi tapogatózik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raphael_(1483-1520)_-_The_Conversion_of_the_Proconsul_-_Royal_Loans.8_-_Victoria_and_Albert_Museum.jpg",
+            "focus": [
+                75,
+                45
+            ]
+        },
+        "raffaello-lisztra": {
+            "file": "raffaello-lisztra.jpg",
+            "title": "A lisztrai áldozat",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: tömeg bikát vezet áldozatra az oltárhoz, balra Pál a ruháját szaggatja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:V%26A_-_Raphael,_The_Sacrifice_at_Lystra_(1515).jpg",
+            "focus": [
+                12,
+                50
+            ]
+        },
+        "el-greco-peter-pal": {
+            "file": "el-greco-peter-pal.jpg",
+            "title": "Szent Péter és Szent Pál",
+            "creator": "El Greco",
+            "date": "1590–1600",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Festmény: két szakállas férfi áll egymás mellett, az egyik barna, a másik vörös köpenyben, karddal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_Saint_Peter_and_Saint_Paul_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                15
+            ]
+        },
+        "ellenrieder-lidia": {
+            "file": "ellenrieder-lidia.jpg",
+            "title": "Lídia megkeresztelése",
+            "creator": "Marie Ellenrieder",
+            "date": "1861",
+            "holder": "Alte Nationalgalerie, Berlin",
+            "alt": "Festmény: folyóparton Pál vörös ruhás térdelő asszonyt keresztel, mellettük családtagok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1861_Ellenrieder_Die_Taufe_der_Lydia_anagoria.JPG",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "raffaello-athen": {
+            "file": "raffaello-athen.jpg",
+            "title": "Szent Pál prédikál Athénban",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: Pál felemelt karokkal beszél a lépcsőn, körben hallgatóság, mögöttük kerek templom.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raphael_-_St_Paul_Preaching_at_Athens_c.1515-6.jpg",
+            "focus": [
+                25,
+                40
+            ]
+        },
+        "le-sueur-efezus": {
+            "file": "le-sueur-efezus.jpg",
+            "title": "Szent Pál prédikál Efezusban",
+            "creator": "Eustache Le Sueur",
+            "date": "1649",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: vörös köpenyes Pál a lépcsőn beszél, előtte könyveket hordanak halomba és égetnek el.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eustache_Le_Sueur_-_The_Preaching_of_St_Paul_at_Ephesus_-_WGA12613.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "pannini-pal-romok": {
+            "file": "pannini-pal-romok.jpg",
+            "title": "Pál apostol prédikál a romok között",
+            "creator": "Giovanni Paolo Pannini",
+            "date": "1744",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: antik oszlopok és boltív romjai között Pál apostol beszél néhány emberhez.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Pannini_-_Apostle_Paul_Preaching_on_the_Ruins_-_WGA16977.jpg",
+            "focus": [
+                48,
+                70
+            ]
+        },
+        "cheron-agabosz": {
+            "file": "cheron-agabosz.jpg",
+            "title": "Agabosz próféta megjövendöli Pál szenvedését",
+            "creator": "Louis Chéron",
+            "date": "1687",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: templom előtt Agabosz próféta a földön ülve felemeli a karját, körülötte Pál és megrendült hívők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Agabus.JPG",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "caravaggio-damaszkusz": {
+            "file": "caravaggio-damaszkusz.jpg",
+            "title": "Megtérés a damaszkuszi úton",
+            "creator": "Caravaggio",
+            "date": "1600–1601",
+            "holder": "Santa Maria del Popolo, Róma",
+            "alt": "Festmény: a földön fekvő férfi kitárja a karját egy hatalmas foltos ló alatt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Conversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "lievens-pal": {
+            "file": "lievens-pal.jpg",
+            "title": "Pál apostol",
+            "creator": "Jan Lievens",
+            "date": "1627 körül",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Festmény: hosszú szakállú idős férfi nyitott könyv fölött ír, mögötte kard.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Apostle_Paul_(Jan_Lievens)_-_Nationalmuseum_-_132629.tif",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "van-veen-felix": {
+            "file": "van-veen-felix.jpg",
+            "title": "Szent Pál Félix helytartó előtt",
+            "creator": "Otto van Veen",
+            "date": "1602",
+            "holder": "Koninklijk Museum voor Schone Kunsten, Antwerpen",
+            "alt": "Festmény: zöld baldachin alatt trónon ülő helytartó, előtte a lépcsőn Pál és kísérői.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Otto_van_Veen_-_Heilige_Paulus_voor_proconsul_Felix_van_Caesarea_-_484_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+            "focus": [
+                60,
+                20
+            ]
+        },
+        "thornhill-agrippa": {
+            "file": "thornhill-agrippa.jpg",
+            "title": "Szent Pál Agrippa király előtt",
+            "creator": "James Thornhill",
+            "date": "1710 körül",
+            "holder": "Yale Center for British Art, New Haven",
+            "alt": "Festmény kupolához készült vázlaton: oszlopok között ülő király és kísérete, előttük Pál felemelt kézzel beszél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:James_Thornhill_-_St._Paul_before_Agrippa_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "bodarevszkij-agrippa": {
+            "file": "bodarevszkij-agrippa.jpg",
+            "title": "Pál apostol tárgyalása",
+            "creator": "Nyikolaj Bodarevszkij",
+            "date": "1875",
+            "holder": "Kárpátaljai Boksay József Megyei Szépművészeti Múzeum, Ungvár",
+            "alt": "Festmény: magas csarnokban emelvényen Agrippa király és Bereniké ül, előttük a lépcsőnél Pál beszél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nikolai_Bodarevsky_001.jpg",
+            "focus": [
+                62,
+                55
+            ]
+        },
+        "la-hyre-hajotores": {
+            "file": "la-hyre-hajotores.jpg",
+            "title": "A hajótörött Szent Pál Máltán",
+            "creator": "Laurent de La Hyre",
+            "date": "1630 körül",
+            "holder": "Birmingham Museum of Art, Alabama",
+            "alt": "Festmény: viharos parton tüzet raknak a hajótöröttek, a szakállas Pál a tűz fölé hajol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Laurent_de_La_Hyre%27s_Saint_Paul_Shipwrecked_on_Malta.jpg",
+            "focus": [
+                75,
+                35
+            ]
+        },
+        "brueghel-cezarea": {
+            "file": "brueghel-cezarea.jpg",
+            "title": "Kikötő Szent Pál elindulásával Cézáreából",
+            "creator": "Idősebb Jan Brueghel",
+            "date": "1596",
+            "holder": "North Carolina Museum of Art, Raleigh",
+            "alt": "Festmény: nyüzsgő kikötő halárusokkal és nagy tömeggel, a vízen vitorlás hajók, a távolban kék hegyek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Harbor_Scene_with_St._Paul%27s_Departure_from_Caesarea_-_Jan_Brueghel_the_Elder_-_Google_Cultural_Institute.jpg",
+            "focus": [
+                35,
+                45
+            ]
+        }
+    }
+}

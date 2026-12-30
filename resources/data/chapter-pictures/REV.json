@@ -1,0 +1,336 @@
+{
+    "chapters": {
+        "1": "tiziano-janos-patmosz",
+        "2": "durer-gyertyatartok",
+        "3": "hunt-vilag",
+        "4": "durer-huszonnegy-ven",
+        "5": "van-eyck-barany",
+        "6": "vasznyecov-lovasok",
+        "7": "durer-negy-szel",
+        "8": "durer-harsonak",
+        "9": "durer-negy-angyal",
+        "10": "durer-konyvecske",
+        "11": "bambergi-ket-tanu",
+        "12": "durer-napba-oltozott",
+        "13": "durer-fenevad",
+        "14": "durer-barany-imadasa",
+        "15": "beatus-het-csapas",
+        "16": "martin-harag",
+        "17": "durer-babilon",
+        "18": "dore-babilon-romjai",
+        "19": "bambergi-feher-lovas",
+        "20": "memling-itelet",
+        "21": "durer-uj-jeruzsalem",
+        "22": "martin-menny"
+    },
+    "pictures": {
+        "vasznyecov-lovasok": {
+            "file": "vasznyecov-lovasok.jpg",
+            "title": "Az Apokalipszis lovasai",
+            "creator": "Viktor Vasznyecov",
+            "date": "1887",
+            "holder": null,
+            "alt": "Festmény: négy lovas vágtat: íjas fehér, kardos vörös, mérleges fekete és sápadt lovon a halál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Apocalypse_vasnetsov.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "durer-gyertyatartok": {
+            "file": "durer-gyertyatartok.jpg",
+            "title": "A hét gyertyatartó látomása",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: hét magas gyertyatartó közt felhőkön trónoló alak, előtte János térdel.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Vision_of_the_Seven_Candlesticks,_probably_c._1496-1498,_NGA_848.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "durer-huszonnegy-ven": {
+            "file": "durer-huszonnegy-ven.jpg",
+            "title": "János Isten és a vének előtt",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: nyitott kapun át látszó mennyei trón, körülötte koronás vének, lent nyugodt táj.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Saint_John_before_God_and_the_Elders,_probably_c._1496-1498,_NGA_52557.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "durer-negy-szel": {
+            "file": "durer-negy-szel.jpg",
+            "title": "Négy angyal feltartóztatja a szeleket",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: kardos, pajzsos angyalok és megjelölt emberek egy gyümölcsfa körül.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Four_Angels_Holding_the_Winds,_1498,_NGA_142354.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "durer-harsonak": {
+            "file": "durer-harsonak.jpg",
+            "title": "A hét harsonás angyal",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: az oltár körül harsonákat kapó angyalok, alattuk csapások a földön és a tengeren.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Seven_Angels_with_the_Trumpets,_probably_c._1496-1498,_NGA_850.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "durer-negy-angyal": {
+            "file": "durer-negy-angyal.jpg",
+            "title": "A négy büntető angyal",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: karddal lesújtó angyalok, fölöttük oroszlánfejű lovakon érkező sereg.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Four_Avenging_Angels,_probably_c._1496-1498,_NGA_52560.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "durer-konyvecske": {
+            "file": "durer-konyvecske.jpg",
+            "title": "János megeszi a könyvet",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: napsugaras arcú, oszloplábú angyal könyvet nyújt a térdelő Jánosnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Saint_John_Devouring_the_Book,_probably_c._1496-1498,_NGA_851.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "durer-napba-oltozott": {
+            "file": "durer-napba-oltozott.jpg",
+            "title": "A napba öltözött asszony és a sárkány",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: szárnyas, csillagkoszorús asszony és a hétfejű sárkány.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Apocalyptic_Woman,_1498,_NGA_142358.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "durer-fenevad": {
+            "file": "durer-fenevad.jpg",
+            "title": "A bárányszarvú fenevad",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: hétfejű szörny és bárányszarvú állat, előttük hódoló emberek, fölöttük trónoló alak.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Beast_with_Two_Horns_like_a_Lamb,_probably_c._1496-1498,_NGA_6683.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "durer-barany-imadasa": {
+            "file": "durer-barany-imadasa.jpg",
+            "title": "A Bárány imádása",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: fénykörben álló bárány, alatta pálmaágas sokaság.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Adoration_of_the_Lamb,_probably_c._1496-1498,_NGA_849.jpg",
+            "focus": [
+                50,
+                18
+            ]
+        },
+        "durer-babilon": {
+            "file": "durer-babilon.jpg",
+            "title": "A babiloni parázna",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: hétfejű állaton ülő, díszes ruhájú asszony serleggel, előtte bámészkodó emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Babylonian_Whore,_probably_c._1496-1498,_NGA_6684.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "durer-uj-jeruzsalem": {
+            "file": "durer-uj-jeruzsalem.jpg",
+            "title": "Az angyal a mélység kulcsával",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: angyal a megláncolt sárkánnyal, a hegyen másik angyal a várost mutatja Jánosnak.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Angel_with_the_Key_to_the_Bottomless_Pit,_probably_c._1496-1498,_NGA_6685.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "hunt-vilag": {
+            "file": "hunt-vilag.jpg",
+            "title": "A világ világossága",
+            "creator": "William Holman Hunt",
+            "date": "1853–1854",
+            "holder": "Keble College, Oxford",
+            "alt": "Festmény: töviskoronás, lámpást tartó Krisztus benőtt ajtón kopogtat éjszaka.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hunt,_William_Homan_-_The_Light_of_the_World_-_1853-54.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "van-eyck-barany": {
+            "file": "van-eyck-barany.jpg",
+            "title": "A Bárány imádása (a genti oltár középső táblája)",
+            "creator": "Hubert és Jan van Eyck",
+            "date": "1432",
+            "holder": "Szent Bavo-székesegyház, Gent",
+            "alt": "Festmény: réten álló oltáron a bárány, körülötte angyalok és hódoló sokaság.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hubert_van_Eyck_004.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "martin-harag": {
+            "file": "martin-harag.jpg",
+            "title": "Az ő haragjának nagy napja",
+            "creator": "John Martin",
+            "date": "1851 körül",
+            "holder": "Tate, London",
+            "alt": "Festmény: vörösen izzó ég alatt leomló hegyek, alattuk a mélybe hulló emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "memling-itelet": {
+            "file": "memling-itelet.jpg",
+            "title": "Az utolsó ítélet",
+            "creator": "Hans Memling",
+            "date": "1467–1473 körül",
+            "holder": "Nemzeti Múzeum, Gdańsk",
+            "alt": "Festmény: szárnyas oltár: szivárványon ülő Krisztus, alatta a feltámadókat mérlegelő Mihály arkangyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Das_J%C3%BCngste_Gericht_(Memling).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "martin-menny": {
+            "file": "martin-menny.jpg",
+            "title": "A menny mezői",
+            "creator": "John Martin",
+            "date": "1851–1853 körül",
+            "holder": "Tate, London",
+            "alt": "Festmény: kék tó körül virágos dombok és ködbe vesző hegyek, a parton fehér ruhás alakok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Plains_of_Heaven_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "dore-babilon-romjai": {
+            "file": "dore-babilon-romjai.jpg",
+            "title": "Izajás látomása Babilon pusztulásáról",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: romba dőlt, elhagyott város oszlopcsonkokkal és ülő vadállatokkal a holdfényben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:121.Isaiah%27s_Vision_of_the_Destruction_of_Babylon.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "beatus-het-csapas": {
+            "file": "beatus-het-csapas.jpg",
+            "title": "Hét angyal a hét utolsó csapás csészéivel",
+            "creator": "Ismeretlen spanyol könyvfestő",
+            "date": "1180 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Kódexfestmény: sorban álló angyalok fölül, alattuk az oltár, rajta a kereszt és körben újabb angyalok.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leaf_from_a_Beatus_Manuscript-_Seven_Angels_Hold_the_Cups_of_the_Seven_Last_Plagues;_The_Hymn_of_the_Lamb_MET_DT6710.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bambergi-ket-tanu": {
+            "file": "bambergi-ket-tanu.jpg",
+            "title": "A két tanú és a mélységből feljövő vadállat",
+            "creator": "",
+            "date": "1000 körül",
+            "holder": "Staatsbibliothek, Bamberg",
+            "alt": "Miniatúra a Bambergi Apokalipszisből: két-két próféta arany háttér előtt, köztük kígyótestű állat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:BambergApocalypseFolio027v2ProphetsAndBeastFromAbyss.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bambergi-feher-lovas": {
+            "file": "bambergi-feher-lovas.jpg",
+            "title": "A fehér ló lovasa",
+            "creator": "",
+            "date": "1000 körül",
+            "holder": "Staatsbibliothek, Bamberg",
+            "alt": "Miniatúra a Bambergi Apokalipszisből: fent három lovas, lent kürtöt fújó angyal és nagy madarak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:BambergApocalypseFolio048vRiderOnWhiteHorseAndBirdsOfPrey.JPG",
+            "focus": [
+                60,
+                30
+            ]
+        },
+        "tiziano-janos-patmosz": {
+            "file": "tiziano-janos-patmosz.jpg",
+            "title": "Szent János evangélista Patmosz szigetén",
+            "creator": "Tiziano és műhelye",
+            "date": "1553–1555 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: égi fény felé kitárt karral hátradőlő szakállas férfi, mellette sas.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_and_Workshop,_Saint_John_the_Evangelist_on_Patmos,_c._1553-1555,_NGA_43725.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        }
+    }
+}

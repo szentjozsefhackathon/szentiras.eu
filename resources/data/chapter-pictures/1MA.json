@@ -1,0 +1,246 @@
+{
+    "chapters": {
+        "1": "courtois-sandor-sirja",
+        "2": "dore-mattatias",
+        "3": "rubens-makkabeus",
+        "4": "titus-menora",
+        "5": "dore-timoteus",
+        "6": "dore-eleazar",
+        "7": "dore-nikanor",
+        "8": "lorrain-forum-romanum",
+        "9": "chasseriau-halottak",
+        "10": "dore-dagon-temploma",
+        "11": "chasseriau-utkozet",
+        "12": "vernet-tanacs",
+        "13": "de-bruijn-modin",
+        "14": "ruisdael-gabonafold",
+        "15": "fenykep-dor",
+        "16": "fenykep-dok"
+    },
+    "pictures": {
+        "dore-mattatias": {
+            "file": "dore-mattatias.jpg",
+            "title": "Mattatiás és a hitehagyott",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: karddal álló öreg férfi az oltár előtt, a lépcsőn elzuhant ember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:141.Mattathias_and_the_Apostate.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "dore-timoteus": {
+            "file": "dore-timoteus.jpg",
+            "title": "Makkabeus Júdás üldözi Timóteust",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: folyóparton vágtató lovas vezér, mögötte serege.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:143.Judas_Maccabeus_Pursues_Timotheus.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "dore-eleazar": {
+            "file": "dore-eleazar.jpg",
+            "title": "Eleazár halála",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: harci elefánt a csata közepén, alatta elesett harcos.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:144.The_Death_of_Eleazar.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "dore-nikanor": {
+            "file": "dore-nikanor.jpg",
+            "title": "Makkabeus Júdás Nikanor serege előtt",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: két hatalmas, felsorakozott sereg közt pajzsát emelő lovas.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:145.Judas_Maccabeus_before_the_Army_of_Nicanor.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "dore-dagon-temploma": {
+            "file": "dore-dagon-temploma.jpg",
+            "title": "Jonatán lerombolja Dágon templomát",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: halfarkú bálványszobor talapzatánál összecsapó harcosok és füst.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:146.Jonathan_Destroys_the_Temple_of_Dagon.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "courtois-sandor-sirja": {
+            "file": "courtois-sandor-sirja.jpg",
+            "title": "Augustus Nagy Sándor sírjánál",
+            "creator": "Gustave Courtois",
+            "date": "1878",
+            "holder": "Musée Georges-Garret, Vesoul",
+            "alt": "Festmény: bíborköpenyes férfi virágot szór a felravatalozott, koszorús halottra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Augustus_at_the_Tomb_of_Alexander_-_Courtois_1878.jpg",
+            "focus": [
+                60,
+                40
+            ]
+        },
+        "rubens-makkabeus": {
+            "file": "rubens-makkabeus.jpg",
+            "title": "Júdás Makkabeus diadala",
+            "creator": "Peter Paul Rubens és műhelye",
+            "date": "1634–1636",
+            "holder": "Musée d’Arts, Nantes",
+            "alt": "Festmény: csatatéren páncélos, vörös köpenyes vezér a halottakra mutat, körülötte katonák és egy főpap.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_and_workshop_-_The_Triumph_of_Judas_Maccabeus.jpg",
+            "focus": [
+                55,
+                28
+            ]
+        },
+        "chasseriau-utkozet": {
+            "file": "chasseriau-utkozet.jpg",
+            "title": "Arab lovasok ütközete",
+            "creator": "Théodore Chassériau",
+            "date": "1855",
+            "holder": "Fogg Museum, Cambridge (Massachusetts)",
+            "alt": "Festmény: egymásnak rontó lovasok kavargó tömege, a földön elesettek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_Chass%C3%A9riau_-_Battle_of_Arab_Horsemen_-_1942.190_-_Fogg_Museum.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "chasseriau-halottak": {
+            "file": "chasseriau-halottak.jpg",
+            "title": "Arab lovasok elviszik halottaikat",
+            "creator": "Théodore Chassériau",
+            "date": "1850",
+            "holder": "Fogg Museum, Cambridge (Massachusetts)",
+            "alt": "Festmény: csata után a harcosok lóra emelik elesett társaikat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_Chass%C3%A9riau_-_Arab_Horsemen_Carrying_Away_Their_Dead_-_1943.219_-_Fogg_Museum.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "vernet-tanacs": {
+            "file": "vernet-tanacs.jpg",
+            "title": "Arab törzsfők tanácskozása",
+            "creator": "Horace Vernet",
+            "date": "1834",
+            "holder": null,
+            "alt": "Festmény: fa alatt körben ülő, fehér köpenyes férfiak, mögöttük tábor.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Horace_Vernet_-_Arab_Chieftains_in_Council_(The_Negotiator)_-_WGA24751.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "titus-menora": {
+            "file": "titus-menora.jpg",
+            "title": "A jeruzsálemi templom hétágú lámpatartója Titus diadalívén",
+            "creator": "Ismeretlen római szobrász",
+            "date": "81 körül",
+            "holder": "Titus diadalíve, Róma",
+            "alt": "Dombormű: babérkoszorús katonák vállukon viszik a hétágú lámpatartót.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png",
+            "focus": [
+                35,
+                40
+            ]
+        },
+        "fenykep-dok": {
+            "file": "fenykep-dok.jpg",
+            "title": "A Quarantana-hegy Jerikó mellett",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1914",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: kopár, réteges sziklahegy.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mount_of_Temptation_LOC_matpc.07526.jpg",
+            "focus": [
+                60,
+                40
+            ]
+        },
+        "de-bruijn-modin": {
+            "file": "de-bruijn-modin.jpg",
+            "title": "Modin",
+            "creator": "Cornelis de Bruijn",
+            "date": "1714",
+            "holder": null,
+            "alt": "Rézmetszet: épületek egy domb tetején, körülötte olajfák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Modin_-_Bruyn_Cornelis_De_-_1714.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "ruisdael-gabonafold": {
+            "file": "ruisdael-gabonafold.jpg",
+            "title": "Gabonaföldek",
+            "creator": "Jacob van Ruisdael",
+            "date": "1670 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: kanyargó homokos út gabonatáblák között, fölötte nagy felhők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_van_Ruisdael_-_Grainfields.jpg",
+            "focus": [
+                55,
+                65
+            ]
+        },
+        "lorrain-forum-romanum": {
+            "file": "lorrain-forum-romanum.jpg",
+            "title": "A Forum Romanum",
+            "creator": "Claude Lorrain",
+            "date": "1636",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: oszlopok, diadalív és állatok a római romok között, elöl beszélgető emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Forum_Romanum_te_Rome_Le_Campo_Vaccino,_RP-P-1951-589.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "fenykep-dor": {
+            "file": "fenykep-dor.jpg",
+            "title": "Tantúra, az ókori Dór",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1920",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: kőházak a tengerparton, a víznél csónakok és lovak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Northern_views._Tantoura._Ancient_Dor._The_village_from_the_sea_LOC_matpc.15365.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        }
+    }
+}

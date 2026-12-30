@@ -1,0 +1,66 @@
+{
+    "chapters": {
+        "1": "dore-noemi",
+        "2": "millet-rut",
+        "3": "camerarius-rut",
+        "4": "hoet-boaz-kapu"
+    },
+    "pictures": {
+        "millet-rut": {
+            "file": "millet-rut.jpg",
+            "title": "Pihenő aratók (Rút és Boáz)",
+            "creator": "Jean-François Millet",
+            "date": "1850–1853",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: hatalmas szalmakazlak tövében falatozó aratók, balra Boáz kézen fogva vezeti hozzájuk Rútot.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Harvesters_Resting_(Ruth_and_Boaz),_Jean-Fran%C3%A7ois_Millet.jpg",
+            "focus": [
+                25,
+                60
+            ]
+        },
+        "camerarius-rut": {
+            "file": "camerarius-rut.jpg",
+            "title": "Boáz és Rút",
+            "creator": "Adam Camerarius",
+            "date": "17. század első fele",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Fekete-fehér felvétel a festményről: prémgalléros Boáz előtt fehér ruhás Rút meghajol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Adam_Camerarius_-_Boas_and_Ruth_-_KMSsp356_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "dore-noemi": {
+            "file": "dore-noemi.jpg",
+            "title": "Noémi és menyei",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: kopár dombtetőn két összeölelkező asszony, a harmadik lehajtott fejjel elfordul.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:068.Naomi_and_Her_Daughters-in-Law.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "hoet-boaz-kapu": {
+            "file": "hoet-boaz-kapu.jpg",
+            "title": "Boáz a vének előtt",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: két férfi áll egymással szemben, az egyik saruját tartja a kezében, mögöttük a vének ülnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753466).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}

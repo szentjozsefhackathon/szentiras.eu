@@ -1,0 +1,66 @@
+{
+    "chapters": {
+        "1": "velazquez-pal",
+        "2": "bellini-krisztus",
+        "3": "amfora-futok",
+        "4": "maes-asztali-ima"
+    },
+    "pictures": {
+        "velazquez-pal": {
+            "file": "velazquez-pal.jpg",
+            "title": "Szent Pál",
+            "creator": "Diego Velázquez",
+            "date": "1619 körül",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Festmény: nehéz köpenybe burkolózó, szakállas férfi, ölében könyv.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:San_Pablo,_by_Diego_Vel%C3%A1zquez.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "bellini-krisztus": {
+            "file": "bellini-krisztus.jpg",
+            "title": "Az áldást osztó Krisztus",
+            "creator": "Giovanni Bellini",
+            "date": "1500 körül",
+            "holder": "Kimbell Art Museum, Fort Worth",
+            "alt": "Festmény: hajnali táj előtt álló, sebeit mutató feltámadt Krisztus zászlórúddal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%27Christ_Blessing%27,_tempera,_oil,_and_gold_on_panel_by_Giovanni_Bellini,_c._1500,_Kimbell_Art_Museum.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "maes-asztali-ima": {
+            "file": "maes-asztali-ima.jpg",
+            "title": "Asztali imát mondó öregasszony",
+            "creator": "Nicolaes Maes",
+            "date": "1656 körül",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: szerény teríték mellett összekulcsolt kézzel imádkozó idős asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolaes_Maes_-_Old_Woman_Saying_Grace_-_WGA13820.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "amfora-futok": {
+            "file": "amfora-futok.jpg",
+            "title": "Futókat ábrázoló győzelmi amfora",
+            "creator": "Euphilétosz festő",
+            "date": "Kr. e. 530 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festett görög agyagedény: öt versenyző fut egymás nyomában a panathénaiai játékok díjedényén.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Terracotta_Panathenaic_prize_amphora_MET_DP245711.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

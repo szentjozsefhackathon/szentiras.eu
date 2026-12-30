@@ -1,0 +1,758 @@
+{
+    "chapters": {
+        "1": "michelangelo-jeremias",
+        "2": "guillaumet-szahara",
+        "3": "teniers-pasztor",
+        "4": "babiloni-oroszlan",
+        "5": "van-gogh-varjak",
+        "6": "gerome-lovasok",
+        "7": "dore-jeremias",
+        "8": "breton-kalaszszedok",
+        "9": "caravaggio-kartyasok",
+        "10": "hodler-favago",
+        "11": "zurbaran-barany",
+        "12": "homer-arato",
+        "13": "steen-borozo",
+        "14": "judeai-sivatag",
+        "15": "millet-szoro",
+        "16": "homer-heringhalo",
+        "17": "heil-tuzvesz",
+        "18": "alma-tadema-fazekas",
+        "19": "luyken-korso",
+        "20": "bramer-jeremias",
+        "21": "corte-jeruzsalem",
+        "22": "dore-cedrusok",
+        "23": "starnina-jeremias",
+        "24": "melendez-fugek",
+        "25": "barabas-menyasszony",
+        "26": "fenykep-silo",
+        "27": "bonheur-szantas",
+        "28": "fenykep-jarom",
+        "29": "lorenzetti-varos",
+        "30": "bendemann-szamuzetes",
+        "31": "rahel-sirja",
+        "32": "hooch-merleg",
+        "33": "smokowski-eskuvo",
+        "34": "lakisi-level",
+        "35": "fromentin-tabor",
+        "36": "allston-jeremias",
+        "37": "mostaert-jeremias",
+        "38": "rosa-jeremias",
+        "39": "tissot-foglyok-elvonulasa",
+        "40": "fenykep-micpa",
+        "41": "fenykep-gibeon",
+        "42": "muller-piac",
+        "43": "roberts-szfinx",
+        "44": "roberts-philae",
+        "45": "dore-baruk-ir",
+        "46": "lear-karnak",
+        "47": "roberts-gaza",
+        "48": "fenykep-arnon",
+        "49": "church-petra",
+        "50": "hunt-juhok",
+        "51": "dore-babilon-romjai",
+        "52": "tissot-rezmedence-lerombolasa"
+    },
+    "pictures": {
+        "michelangelo-jeremias": {
+            "file": "michelangelo-jeremias.jpg",
+            "title": "Jeremiás próféta",
+            "creator": "Michelangelo",
+            "date": "1511 körül",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Freskó: szakállas próféta a kezébe támasztja a fejét, és mély gondolatokba merül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_profeti,_Jeremiah_01.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "bramer-jeremias": {
+            "file": "bramer-jeremias.jpg",
+            "title": "Pashúr megüti Jeremiást a templomban",
+            "creator": "Leonaert Bramer",
+            "date": "1648",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: nagyon sötét templombelsőben fényben álló alakok csoportja lökdösődik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pashur_slaat_Jeremia_in_de_tempel_Rijksmuseum_SK-A-845.jpeg",
+            "focus": [
+                55,
+                62
+            ]
+        },
+        "allston-jeremias": {
+            "file": "allston-jeremias.jpg",
+            "title": "Jeremiás lediktálja jövendölését Báruknak",
+            "creator": "Washington Allston",
+            "date": "1820",
+            "holder": "Yale University Art Gallery, New Haven",
+            "alt": "Festmény: trónszerű széken ülő próféta felemelt kézzel hallgat, lábánál Báruk ír.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Washington_Allston_-_Jeremiah_Dictating_His_Prophecy_of_the_Destruction_of_Jerusalem_to_Baruch_the_Scribe_-_1866.1_-_Yale_University_Art_Gallery.jpg",
+            "focus": [
+                40,
+                28
+            ]
+        },
+        "smokowski-eskuvo": {
+            "file": "smokowski-eskuvo.jpg",
+            "title": "Zsidó esküvő",
+            "creator": "Wincenty Smokowski",
+            "date": "1858",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: falusi utcán zenészek vezetik a színes ruhás esküvői menetet.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Wincenty_Smokowski_-_Jewish_wedding_-_MP_129_-_National_Museum_in_Warsaw.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "alma-tadema-fazekas": {
+            "file": "alma-tadema-fazekas.jpg",
+            "title": "Római fazekas",
+            "creator": "Lawrence Alma-Tadema",
+            "date": "1884",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: háttal álló fazekas lépcsőn viszi az edényekkel megrakott tálcát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Roman_Potter_by_Lawrence_Alma-Tadema_(1).jpg",
+            "focus": [
+                50,
+                2
+            ]
+        },
+        "dore-jeremias": {
+            "file": "dore-jeremias.jpg",
+            "title": "Jeremiás próféta",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: lépcső tetejéről karját kinyújtva beszélő próféta, körülötte hallgatók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:123.The_Prophet_Jeremiah.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "dore-baruk-ir": {
+            "file": "dore-baruk-ir.jpg",
+            "title": "Báruk leírja Jeremiás próféciáit",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: barlangban álló öreg próféta fénysugárban, mellette ülő írnok jegyzetel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:123.Baruch_Writes_Jeremiah%27s_Prophecies.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "rosa-jeremias": {
+            "file": "rosa-jeremias.jpg",
+            "title": "Jeremiást kihúzzák a ciszternából",
+            "creator": "Salvator Rosa",
+            "date": "17. század",
+            "holder": "Musée Condé, Chantilly",
+            "alt": "Festmény: férfiak kötéllel húzzák ki a prófétát a földbe vájt ciszternából.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rosa_-_J%C3%A9r%C3%A9mie_tir%C3%A9_de_la_citerne,_PE_84.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "starnina-jeremias": {
+            "file": "starnina-jeremias.jpg",
+            "title": "Jeremiás két angyallal",
+            "creator": "Gherardo Starnina",
+            "date": "1410 körül",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: arany háttér előtt ülő próféta irattekerccsel, két oldalán térdelő angyalok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gherardo_di_Jacopo_Starnina_-_Jeremiah_with_Two_Angels_-_20.1857_-_Museum_of_Fine_Arts.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "corte-jeruzsalem": {
+            "file": "corte-jeruzsalem.jpg",
+            "title": "Nebukadnezár serege felgyújtja Jeruzsálemet",
+            "creator": "Juan de la Corte köre",
+            "date": "1630–1660",
+            "holder": "Fundación Banco Santander, Madrid",
+            "alt": "Festmény: lángoló város falai előtt harci szekerek és lovasok serege vonul.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Circle_of_Juan_de_la_Corte_-_The_Burning_of_Jerusalem_by_Nebuchadnezzar%E2%80%99s_Army_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "hunt-juhok": {
+            "file": "hunt-juhok.jpg",
+            "title": "Angol partok (Elkóborolt juhok)",
+            "creator": "William Holman Hunt",
+            "date": "1852",
+            "holder": "Tate, London",
+            "alt": "Festmény: tengerparti szirt szélén, bozótban elszórt juhok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_Our_English_Coasts,_1852_(%60Strayed_Sheep%27)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "melendez-fugek": {
+            "file": "melendez-fugek.jpg",
+            "title": "Csendélet fügékkel",
+            "creator": "Luis Meléndez",
+            "date": "1760 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: tányéron zöld fügék, mellettük kerek kenyér és fonott kosár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nature_morte_aux_figues,_par_Luis_Mel%C3%A9ndez.jpg",
+            "focus": [
+                45,
+                65
+            ]
+        },
+        "lorenzetti-varos": {
+            "file": "lorenzetti-varos.jpg",
+            "title": "A jó kormányzás hatása a városban",
+            "creator": "Ambrogio Lorenzetti",
+            "date": "1338–1339",
+            "holder": "Palazzo Pubblico, Siena",
+            "alt": "Falfestmény: élettel teli középkori város: kereskedők, táncolók, építők a házak közt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Effects_of_Good_Government_in_the_city_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "breton-kalaszszedok": {
+            "file": "breton-kalaszszedok.jpg",
+            "title": "A kalászszedők hazahívása",
+            "creator": "Jules Breton",
+            "date": "1859",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: alkonyi mezőn kévéket cipelő mezítlábas asszonyok és gyermekek indulnak haza.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jules_Breton_-_Calling_in_the_Gleaners_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "dore-babilon-romjai": {
+            "file": "dore-babilon-romjai.jpg",
+            "title": "Izajás látomása Babilon pusztulásáról",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: romba dőlt, elhagyott város oszlopcsonkokkal és ülő vadállatokkal a holdfényben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:121.Isaiah%27s_Vision_of_the_Destruction_of_Babylon.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "church-petra": {
+            "file": "church-petra.jpg",
+            "title": "El-Kazne, Petra",
+            "creator": "Frederic Edwin Church",
+            "date": "1874",
+            "holder": "Olana, New York állam",
+            "alt": "Festmény: sötét sziklahasadékon át napfényben ragyogó, sziklába vájt oszlopos homlokzat az egykori Edom földjén.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Khasne,_Petra_Frederic_Edwin_Church.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "caravaggio-kartyasok": {
+            "file": "caravaggio-kartyasok.jpg",
+            "title": "Hamiskártyások",
+            "creator": "Caravaggio",
+            "date": "1594 körül",
+            "holder": "Kimbell Art Museum, Fort Worth",
+            "alt": "Festmény: két csaló összejátszik a kártyázó fiatalember ellen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_I_bari.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "heil-tuzvesz": {
+            "file": "heil-tuzvesz.jpg",
+            "title": "Égő város",
+            "creator": "Daniel van Heil (?)",
+            "date": "17. század",
+            "holder": null,
+            "alt": "Festmény: éjszakai város házai és tornyai lángokban állnak a víz partján.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Daniel_van_Heil_(attr)_Brennende_Stadt.jpg",
+            "focus": [
+                65,
+                45
+            ]
+        },
+        "lakisi-level": {
+            "file": "lakisi-level.jpg",
+            "title": "Lákisból való levél",
+            "creator": "Ismeretlen írnok",
+            "date": "Kr. e. 588 körül",
+            "holder": "British Museum, London",
+            "alt": "Régészeti emlék: agyagedény cserepére tintával írt héber levél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lachish_III_obv.JPG",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "babiloni-oroszlan": {
+            "file": "babiloni-oroszlan.jpg",
+            "title": "Lépdelő oroszlán a babiloni felvonulási útról",
+            "creator": "Babiloni mesterek",
+            "date": "Kr. e. 6. század",
+            "holder": "Louvre, Párizs",
+            "alt": "Mázas tégladombormű: kék mázas téglafalon aranyszínű, tátott szájú oroszlán.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lion_passant_-_Babylone_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AO_21118.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "fromentin-tabor": {
+            "file": "fromentin-tabor.jpg",
+            "title": "Táborozás az Atlasz-hegységben",
+            "creator": "Eugène Fromentin",
+            "date": "1865 körül",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: füves völgyben megpihenő lovasok és pásztorok, mögöttük hegylánc.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Fromentin_-_An_Encampment_in_the_Atlas_Mountains_-_Walters_37195.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "gerome-lovasok": {
+            "file": "gerome-lovasok.jpg",
+            "title": "Lovasok a sivatagban",
+            "creator": "Jean-Léon Gérôme",
+            "date": "19. század második fele",
+            "holder": null,
+            "alt": "Festmény: három színes köpenyes, lándzsás lovas halad a homokon, mögöttük gyalogosok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Riders_Crossing_the_Desert.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "guillaumet-szahara": {
+            "file": "guillaumet-szahara.jpg",
+            "title": "A Szahara",
+            "creator": "Gustave Guillaumet",
+            "date": "1867",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: üres sivatag alkonyatkor, az előtérben teve csontváza.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Guillaumet_le_sahara_1867.jpg",
+            "focus": [
+                45,
+                65
+            ]
+        },
+        "lear-karnak": {
+            "file": "lear-karnak.jpg",
+            "title": "Karnak",
+            "creator": "Edward Lear",
+            "date": "1867",
+            "holder": null,
+            "alt": "Színezett rajz: kapu és kosfejű szfinxek sora Théba templomvárosában, a lap szélén jegyzetekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Karnak,_9-30_am,_24_February_1867_(546)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "roberts-gaza": {
+            "file": "roberts-gaza.jpg",
+            "title": "Gáza",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: ledőlt oszlopfők a domboldalon, távolabb a város házai.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Gaza_-_1927.138_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "roberts-szfinx": {
+            "file": "roberts-szfinx.jpg",
+            "title": "A gízai szfinx",
+            "creator": "David Roberts",
+            "date": "1838",
+            "holder": null,
+            "alt": "Litográfia: homokba temetett szfinx a piramisok között, tövében pihenő karaván.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_Sphinx_Head.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "millet-szoro": {
+            "file": "millet-szoro.jpg",
+            "title": "A szóró",
+            "creator": "Jean-François Millet",
+            "date": "1846–1847",
+            "holder": null,
+            "alt": "Festmény: gabonát rostáló férfi, kosarából száll a pelyva.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Le_vanneur_(1846-47).jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "homer-heringhalo": {
+            "file": "homer-heringhalo.jpg",
+            "title": "A heringháló",
+            "creator": "Winslow Homer",
+            "date": "1885",
+            "holder": "Art Institute of Chicago",
+            "alt": "Festmény: viharos tengeren két halász csónakba húzza a hallal teli hálót.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Herring_Net_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "homer-arato": {
+            "file": "homer-arato.jpg",
+            "title": "A veterán új mezőn",
+            "creator": "Winslow Homer",
+            "date": "1865",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: háttal álló férfi kaszálja a magas, érett búzát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Veteran_in_a_New_Field.jpg",
+            "focus": [
+                52,
+                40
+            ]
+        },
+        "van-gogh-varjak": {
+            "file": "van-gogh-varjak.jpg",
+            "title": "Búzamező varjakkal",
+            "creator": "Vincent van Gogh",
+            "date": "1890",
+            "holder": "Van Gogh Museum, Amszterdam",
+            "alt": "Festmény: sötétkék ég alatt sárga búzatábla, fölötte varjak raja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Wheatfield_with_crows_-_Google_Art_Project.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "steen-borozo": {
+            "file": "steen-borozo.jpg",
+            "title": "Részeg nő",
+            "creator": "Jan Steen",
+            "date": "1666",
+            "holder": null,
+            "alt": "Festmény: díszes ruhában székén hátradőlő, poharat tartó asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_Drunken_Woman_7579.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "barabas-menyasszony": {
+            "file": "barabas-menyasszony.jpg",
+            "title": "A menyasszony érkezése",
+            "creator": "Barabás Miklós",
+            "date": "1856",
+            "holder": "Magyar Nemzeti Galéria, Budapest",
+            "alt": "Festmény: magyar falu utcáján ünneplő násznép fogadja a menyasszonyt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Barab%C3%A1s,_Mikl%C3%B3s_-_The_Arrival_of_the_Bride_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "hodler-favago": {
+            "file": "hodler-favago.jpg",
+            "title": "A favágó",
+            "creator": "Ferdinand Hodler",
+            "date": "1910",
+            "holder": null,
+            "alt": "Festmény: terpeszben álló férfi feje fölé emelt fejszével sújtani készül a fára.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ferdinand_Hodler_-_Der_Holzf%C3%A4ller,_1910.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "teniers-pasztor": {
+            "file": "teniers-pasztor.jpg",
+            "title": "Pásztor furulyázik a nyájának",
+            "creator": "Ifjabb David Teniers",
+            "date": "17. század",
+            "holder": null,
+            "alt": "Festmény: fa tövében ülő pásztor hangszeren játszik, előtte juhok és egy tehén.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Teniers_(II)_-_A_shepherd_playing_the_flute_to_his_flock.jpg",
+            "focus": [
+                65,
+                60
+            ]
+        },
+        "zurbaran-barany": {
+            "file": "zurbaran-barany.jpg",
+            "title": "Agnus Dei (Isten Báránya)",
+            "creator": "Francisco de Zurbarán",
+            "date": "1635–1640",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: szürke asztalon összekötött lábú, élő bárány fekszik a sötét háttér előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_006.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "dore-cedrusok": {
+            "file": "dore-cedrusok.jpg",
+            "title": "Cédrusokat vágnak ki a jeruzsálemi templomhoz",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: meredek erdőben hatalmas gerendákat vontató lovak és munkások.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:085.Cedars_Are_Cut_Down_for_the_Jerusalem_Temple.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "bonheur-szantas": {
+            "file": "bonheur-szantas.jpg",
+            "title": "Szántás a Nivernais-ban",
+            "creator": "Rosa Bonheur",
+            "date": "1849",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: két ökörfogat húzza az ekét a frissen feltört földön.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Ploughing_in_Nevers_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "bendemann-szamuzetes": {
+            "file": "bendemann-szamuzetes.jpg",
+            "title": "Gyászoló zsidók a száműzetésben",
+            "creator": "Eduard Bendemann",
+            "date": "1832",
+            "holder": "Wallraf-Richartz-Museum, Köln",
+            "alt": "Festmény: szőlővel befutott fa alatt ülő öregember hárfával, körülötte lehajtott fejű asszonyok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jews_Mourning_in_Exile_-_Eduard_Bendemann_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-6071_(without_frame).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "hooch-merleg": {
+            "file": "hooch-merleg.jpg",
+            "title": "Mérleggel dolgozó asszony",
+            "creator": "Pieter de Hooch",
+            "date": "1664 körül",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: kék kabátos asszony kis mérleget tart az ablak mellett.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_de_Hooch_-_Die_Goldw%C3%A4gerin_-_001.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "muller-piac": {
+            "file": "muller-piac.jpg",
+            "title": "Piac Alsó-Egyiptomban",
+            "creator": "Leopold Carl Müller",
+            "date": "19. század második fele",
+            "holder": null,
+            "alt": "Festmény: földre rakott zöldségek, cukornád és alkudozó árusok sokasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leopold_Carl_M%C3%BCller_-_Market_in_Lower_Egypt.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fenykep-arnon": {
+            "file": "fenykep-arnon.jpg",
+            "title": "Az Arnon folyó torkolata",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1950–1977",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: sziklafalak közt folyó víz, csónak és egy ember a parton.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jericho_and_Dead_Sea_area_and_River_Jordan._River_Arnon_flowing_into_the_Dead_Sea._Num._21-13_LOC_matpc.22901.jpg",
+            "focus": [
+                55,
+                70
+            ]
+        },
+        "fenykep-silo": {
+            "file": "fenykep-silo.jpg",
+            "title": "Siló",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1914",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: romok és egy nagy fa a mezőn, előtérben ülő és álló emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Shiloh_LOC_matpc.11381.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "fenykep-micpa": {
+            "file": "fenykep-micpa.jpg",
+            "title": "Micpa (Nebi Szamvil)",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: falu mecsettel egy sziklás domb tetején.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mizpah_(where_Samuel_judged)_LOC_matpc.08772.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "luyken-korso": {
+            "file": "luyken-korso.jpg",
+            "title": "Jeremiás összetöri a korsót",
+            "creator": "Jan vagy Caspar Luyken",
+            "date": "1708",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: a próféta a vének előtt magasba emeli a korsót.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jeremia_breekt_de_kruik,_RP-P-OB-45.381.jpg",
+            "focus": [
+                60,
+                65
+            ]
+        },
+        "fenykep-jarom": {
+            "file": "fenykep-jarom.jpg",
+            "title": "Szántás igás marhákkal",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: járomba fogott ökrök húzzák az ekét, mögöttük földműves.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peasant_types._Plowing._(With_yoke_of_cattle._Cows_and_oxen_are_both_used)_LOC_matpc.05921.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "tissot-rezmedence-lerombolasa": {
+            "file": "tissot-rezmedence-lerombolasa.jpg",
+            "title": "A káldeusok összetörik a réztengert",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "Jewish Museum, New York",
+            "alt": "Akvarell: munkások fejszékkel verik szét a templom óriás medencéjét és oszlopait.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot,_James_%E2%80%94_The_Chaldees_Destroy_the_Brazen_Sea_%E2%80%94_c._1896-1902_%E2%80%94_Jewish_Museum,_New_York_(official_online_image)_uploaded_by_Mattes.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "tissot-foglyok-elvonulasa": {
+            "file": "tissot-foglyok-elvonulasa.jpg",
+            "title": "A foglyok elvonulása",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: hosszú menet hagyja el az égő, fallal körülvett várost.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_356_The_flight_of_the_prisoners_2_Kings_25_9_for_Brunoff_328_Exode_des_prisonniers.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "roberts-philae": {
+            "file": "roberts-philae.jpg",
+            "title": "Philae szigete",
+            "creator": "David Roberts",
+            "date": "1838",
+            "holder": null,
+            "alt": "Litográfia: templomépületek a folyó közepén fekvő szigeten, az előtérben pálmák és romok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_Temple_Island_Philae.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "mostaert-jeremias": {
+            "file": "mostaert-jeremias.jpg",
+            "title": "Jeremiás próféta",
+            "creator": "Jan Mostaert",
+            "date": "1500 körül",
+            "holder": "Museum Boijmans Van Beuningen, Rotterdam",
+            "alt": "Festmény: vörös süveges, hosszú szakállú férfi tollal a kezében, mellette nyitott könyv.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Mostaert_-_De_profeet_Jeremia_-_St_14_-_Museum_Boijmans_Van_Beuningen.jpg",
+            "focus": [
+                50,
+                17
+            ]
+        },
+        "fenykep-gibeon": {
+            "file": "fenykep-gibeon.jpg",
+            "title": "El-Dzsíb, az ókori Gibeon",
+            "creator": "Matson-gyűjtemény",
+            "date": "1934–1939",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: dombtetőn álló kőházas falu, alatta fák és három gyalogló asszony.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

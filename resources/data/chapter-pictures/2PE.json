@@ -1,0 +1,51 @@
+{
+    "chapters": {
+        "1": "raffaello-szinevaltozas",
+        "2": "tanner-szodoma",
+        "3": "durer-negy-apostol"
+    },
+    "pictures": {
+        "tanner-szodoma": {
+            "file": "tanner-szodoma.jpg",
+            "title": "Szodoma és Gomorra pusztulása",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1929–1930",
+            "holder": "High Museum of Art, Atlanta",
+            "alt": "Festmény: kék, füstös égbolt gomolyog a vöröses, kopár dombok fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Destruction_of_Sodom_and_Gomorrah_by_Henry_Ossawa_Tanner,_1929-30,_High_Museum_of_Art.jpg",
+            "focus": [
+                75,
+                50
+            ]
+        },
+        "raffaello-szinevaltozas": {
+            "file": "raffaello-szinevaltozas.jpg",
+            "title": "Krisztus színeváltozása",
+            "creator": "Raffaello",
+            "date": "1516–1520",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Festmény: fehér ruhás Jézus lebeg a fényes felhők előtt két alak között, a hegyen három tanítvány a földön, alattuk izgatott tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+            "focus": [
+                50,
+                0
+            ]
+        },
+        "durer-negy-apostol": {
+            "file": "durer-negy-apostol.jpg",
+            "title": "A négy apostol: János, Péter, Márk és Pál",
+            "creator": "Albrecht Dürer",
+            "date": "1526",
+            "holder": "Alte Pinakothek, München",
+            "alt": "Festmény: két keskeny táblán két-két álló alak, János és Pál nyitott, illetve csukott könyvvel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_The_Four_Apostles,_Saints_John,_Peter,_Mark_and_Paul.jpg",
+            "focus": [
+                50,
+                20
+            ]
+        }
+    }
+}

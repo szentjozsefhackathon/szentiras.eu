@@ -1,0 +1,756 @@
+{
+    "chapters": {
+        "1": "michelangelo-nap-hold",
+        "2": "cole-edenkert",
+        "3": "cole-kiuzetes",
+        "4": "tiziano-kain-abel",
+        "5": "hoet-henoch",
+        "6": "brueghel-barka",
+        "7": "carracci-vizozon",
+        "8": "cole-vizozon-apadasa",
+        "9": "bellini-noe",
+        "10": "van-cleve-nimrod",
+        "11": "bruegel-babel",
+        "12": "lastman-abraham-utja",
+        "13": "verhaecht-abraham-lot",
+        "14": "rubens-melkizedek",
+        "15": "hoet-abram-alma",
+        "16": "fabritius-hagar",
+        "17": "tissot-isten-igerete",
+        "18": "rembrandt-abraham-angyalok",
+        "19": "tanner-szodoma",
+        "20": "gasco-abraham",
+        "21": "mostaert-hagar",
+        "22": "caravaggio-izsak",
+        "23": "tanner-abraham-tolgye",
+        "24": "veronese-rebeka",
+        "25": "ter-brugghen-ezsau",
+        "26": "eeckhout-izsak-rebeka",
+        "27": "ribera-izsak-jakob",
+        "28": "eeckhout-jakob-alma",
+        "29": "dyce-jakob-rahel",
+        "30": "gauffier-jakob-laban",
+        "31": "steen-laban",
+        "32": "delacroix-jakob-angyal",
+        "33": "rubens-jakob-ezsau",
+        "34": "bugiardini-dina",
+        "35": "cignaroli-rahel",
+        "36": "watts-ezsau-jakob",
+        "37": "bottalla-jozsef",
+        "38": "tintoretto-tamar-juda",
+        "39": "reni-putifar",
+        "40": "mostaert-jozsef",
+        "41": "tiepolo-gyuru",
+        "42": "beschey-gabona",
+        "43": "van-dijck-benjamin",
+        "44": "hoet-serleg",
+        "45": "cornelius-jozsef",
+        "46": "parme-jozsef-jakob",
+        "47": "stockade-gabona",
+        "48": "rembrandt-jakob-aldasa",
+        "49": "zurbaran-juda",
+        "50": "hoet-jakob-temetese"
+    },
+    "pictures": {
+        "michelangelo-nap-hold": {
+            "file": "michelangelo-nap-hold.jpg",
+            "title": "A Nap, a Hold és a növények teremtése",
+            "creator": "Michelangelo",
+            "date": "1511",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Freskó: rózsaszín köpenyes, szakállas Teremtő kitárt karral repül, mögötte a Nap korongja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_Creation_of_the_Sun,_Moon,_and_Plants_01.jpg",
+            "focus": [
+                70,
+                40
+            ]
+        },
+        "cole-edenkert": {
+            "file": "cole-edenkert.jpg",
+            "title": "Az Édenkert",
+            "creator": "Thomas Cole",
+            "date": "1828",
+            "holder": "Amon Carter Museum of American Art, Fort Worth",
+            "alt": "Festmény: buja fák és pálmák között tó, mögötte ködös hegyek, a tisztáson apró emberalakok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_The_Garden_of_Eden_(1828).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "cole-kiuzetes": {
+            "file": "cole-kiuzetes.jpg",
+            "title": "Kiűzetés az Édenkertből",
+            "creator": "Thomas Cole",
+            "date": "1828",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: sziklakapun át fény árad, előtte két apró alak menekül a kopár, viharos tájra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_Expulsion_from_the_Garden_of_Eden_1828.jpg",
+            "focus": [
+                48,
+                45
+            ]
+        },
+        "tiziano-kain-abel": {
+            "file": "tiziano-kain-abel.jpg",
+            "title": "Káin és Ábel",
+            "creator": "Tiziano",
+            "date": "1542–1544",
+            "holder": "Santa Maria della Salute, Velence",
+            "alt": "Festmény: füstös ég alatt Káin a lábával a földre taszítja Ábelt, és lesújt rá.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_-_Cain_and_Abel_-_WGA22778.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "brueghel-barka": {
+            "file": "brueghel-barka.jpg",
+            "title": "Az állatok bemennek Noé bárkájába",
+            "creator": "Idősebb Jan Brueghel",
+            "date": "1613",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: erdei tisztáson fehér ló, oroszlánok, párducok és madarak sokasága vonul.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Elder_-_The_Entry_of_the_Animals_into_Noah%27s_Ark_-_Google_Art_Project.jpg",
+            "focus": [
+                52,
+                60
+            ]
+        },
+        "carracci-vizozon": {
+            "file": "carracci-vizozon.jpg",
+            "title": "A vízözön",
+            "creator": "Antonio Carracci",
+            "date": "1616–1618",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: sötét ég alatt emberek kapaszkodnak a vízből kiálló sziklára, a háttérben úszik a bárka.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Carracci_-_The_Flood_-_1616-1618.jpg",
+            "focus": [
+                78,
+                50
+            ]
+        },
+        "cole-vizozon-apadasa": {
+            "file": "cole-vizozon-apadasa.jpg",
+            "title": "A vízözön vizeinek apadása",
+            "creator": "Thomas Cole",
+            "date": "1829",
+            "holder": "Smithsonian American Art Museum, Washington",
+            "alt": "Festmény: sötét sziklák között derengő aranyos ég, a távolban a bárka a csendes vízen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_Subsiding_of_the_Waters_of_the_Deluge_-_Smithsonian.jpg",
+            "focus": [
+                55,
+                30
+            ]
+        },
+        "bellini-noe": {
+            "file": "bellini-noe.jpg",
+            "title": "Noé részegsége",
+            "creator": "Giovanni Bellini",
+            "date": "1515 körül",
+            "holder": "Musée des Beaux-Arts et d’Archéologie, Besançon",
+            "alt": "Festmény: idős Noé meztelenül alszik a földön, három fia vörös lepellel takarja be.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Drunkenness_of_Noah_bellini.jpg",
+            "focus": [
+                45,
+                20
+            ]
+        },
+        "van-cleve-nimrod": {
+            "file": "van-cleve-nimrod.jpg",
+            "title": "Nimród az építmények között",
+            "creator": "Hendrick van Cleve III",
+            "date": "16. század",
+            "holder": "",
+            "alt": "Festmény: kék ég alatt hatalmas obeliszkek és tornyok épülnek, jobbra fegyveres vadászok és kutyák között Nimród.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hendrik_van_Cleve_III_-_Nimrod_amongst_the_monuments.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bruegel-babel": {
+            "file": "bruegel-babel.jpg",
+            "title": "Bábel tornya",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1563",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: óriási, félkész, emeletes kerek torony a tengerparti város fölött, körülötte munkások.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84.,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_Turmbau_zu_Babel_-_GG_1026_-_Kunsthistorisches_Museum.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "lastman-abraham-utja": {
+            "file": "lastman-abraham-utja.jpg",
+            "title": "Ábrahám útja Kánaánba",
+            "creator": "Pieter Lastman",
+            "date": "1614",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: dombos tájban karaván: szamáron ülő asszony, málhás állatok, kecske, elöl az ülő Ábrahám.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lastman,_Pieter_-_Abraham%27s_Journey_to_Canaan_-_1614.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "verhaecht-abraham-lot": {
+            "file": "verhaecht-abraham-lot.jpg",
+            "title": "Hegyvidék Ábrahám és Lót elválásával",
+            "creator": "Tobias Verhaecht",
+            "date": "1609",
+            "holder": "Herzog Anton Ulrich Museum, Braunschweig",
+            "alt": "Festmény: vad sziklás hegyek között hidakon nyájakkal vonuló embercsoportok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tobias_Verhaecht_-_Mountain_landscape_with_Abraham_and_Lot_separating.jpg",
+            "focus": [
+                60,
+                40
+            ]
+        },
+        "rubens-melkizedek": {
+            "file": "rubens-melkizedek.jpg",
+            "title": "Ábrahám és Melkizedek találkozása",
+            "creator": "Peter Paul Rubens",
+            "date": "1620–1621",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: lépcsőn páncélos harcosok és egy papi ruhás király hajol egymáshoz, kenyeret adnak át.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Meeting_of_Abraham_and_Melchisedek_-_WGA20438.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "fabritius-hagar": {
+            "file": "fabritius-hagar.jpg",
+            "title": "Hágár és az angyal",
+            "creator": "Carel Fabritius",
+            "date": "1645 körül",
+            "holder": "The Leiden Collection, New York",
+            "alt": "Festmény: sötét erdőben fénylő, fehér ruhás angyal teszi a kezét a térdelő, síró asszonyra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hagar_and_the_Angel,_Carel_Fabritius,_1645,_oil_on_canvas,_157.5_by_136_cm,_The_Leiden_Collection.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "tissot-isten-igerete": {
+            "file": "tissot-isten-igerete.jpg",
+            "title": "Isten megújítja ígéretét Ábrahámnak",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "The Jewish Museum, New York",
+            "alt": "Akvarell: sátor alatt a földön ülő, köpenybe burkolózó öreg férfi a kezébe temeti az arcát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_God_Renews_His_Promises_to_Abraham.jpg",
+            "focus": [
+                50,
+                62
+            ]
+        },
+        "rembrandt-abraham-angyalok": {
+            "file": "rembrandt-abraham-angyalok.jpg",
+            "title": "Ábrahám megvendégeli a három angyalt",
+            "creator": "Rembrandt",
+            "date": "1646",
+            "holder": "magángyűjtemény",
+            "alt": "Festmény: nagy fa alatt fénylő, szárnyas vendégek ülnek, Ábrahám mellettük, Sára az ajtóból figyel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Abraham_Serving_the_Three_Angels.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tanner-szodoma": {
+            "file": "tanner-szodoma.jpg",
+            "title": "Szodoma és Gomorra pusztulása",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1929–1930",
+            "holder": "High Museum of Art, Atlanta",
+            "alt": "Festmény: kék, füstös égbolt gomolyog a vöröses, kopár dombok fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Destruction_of_Sodom_and_Gomorrah_by_Henry_Ossawa_Tanner,_1929-30,_High_Museum_of_Art.jpg",
+            "focus": [
+                75,
+                50
+            ]
+        },
+        "gasco-abraham": {
+            "file": "gasco-abraham.jpg",
+            "title": "Ábrahám",
+            "creator": "Joan Gascó",
+            "date": "1500 körül",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Festmény: aranyozott háttér előtt vörös kalapos, hosszú szakállú, gazdagon öltözött férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Joan_Gasc%C3%B3_-_Abraham_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                42
+            ]
+        },
+        "mostaert-hagar": {
+            "file": "mostaert-hagar.jpg",
+            "title": "Hágár elűzése",
+            "creator": "Jan Mostaert",
+            "date": "1520-as évek",
+            "holder": "Museo Nacional Thyssen-Bornemisza, Madrid",
+            "alt": "Festmény: vörös ruhás Ábrahám az udvaron elküldi a batyut vivő Hágárt és kisfiát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Mostaert_-_The_Banishment_of_Hagar.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "caravaggio-izsak": {
+            "file": "caravaggio-izsak.jpg",
+            "title": "Izsák feláldozása",
+            "creator": "Caravaggio",
+            "date": "1603 körül",
+            "holder": "Uffizi Képtár, Firenze",
+            "alt": "Festmény: Ábrahám kést tart a földre szorított fiú fölött, egy angyal megfogja a karját, és a kosra mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sacrifice_of_Isaac-Caravaggio_(Uffizi).jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "tanner-abraham-tolgye": {
+            "file": "tanner-abraham-tolgye.jpg",
+            "title": "Ábrahám tölgye",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1905",
+            "holder": "Smithsonian American Art Museum, Washington",
+            "alt": "Festmény: öreg, szétágazó tölgy holdfényes, kékesszürke tájban, mellette két alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_Abraham%27s_Oak_-_Google_Art_Project.jpg",
+            "focus": [
+                42,
+                40
+            ]
+        },
+        "veronese-rebeka": {
+            "file": "veronese-rebeka.jpg",
+            "title": "Rebeka a kútnál",
+            "creator": "Paolo Veronese",
+            "date": "1580–1585",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: a kút mellett rózsaszín ruhás Rebeka, előtte Ábrahám szolgája ékszereket kínál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Veronese,_Paolo_-_Rebecca_at_the_Well_-_c._1580.jpg",
+            "focus": [
+                35,
+                40
+            ]
+        },
+        "ter-brugghen-ezsau": {
+            "file": "ter-brugghen-ezsau.jpg",
+            "title": "Ézsau eladja elsőszülötti jogát",
+            "creator": "Hendrick ter Brugghen",
+            "date": "1627 körül",
+            "holder": "Museo Nacional Thyssen-Bornemisza, Madrid",
+            "alt": "Festmény: gyertyafénynél az asztal fölött Jákob tálat nyújt a vadászfegyveres Ézsaunak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brugghen,_Hendrick_ter_-_Esau_Selling_His_Birthright_-_c._1627.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "eeckhout-izsak-rebeka": {
+            "file": "eeckhout-izsak-rebeka.jpg",
+            "title": "Izsák és Rebeka",
+            "creator": "Gerbrand van den Eeckhout",
+            "date": "1665",
+            "holder": "Mauritshuis, Hága",
+            "alt": "Festmény: erdős tájban díszes ruhájú férfi vezeti kézen fogva Rebekát, mellettük kísérők és állatok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Isaac_and_Rebecca_by_Gerbrand_van_den_Eeckhout_London,_Johnny_Van_Haeften_(2007-03).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "ribera-izsak-jakob": {
+            "file": "ribera-izsak-jakob.jpg",
+            "title": "Izsák és Jákob",
+            "creator": "Jusepe de Ribera",
+            "date": "1637",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: az ágyban ülő vak Izsák megtapogatja Jákob prémmel borított karját, Rebeka hátulról biztatja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ribera_-_Isaac_y_Jacob,_P001118.jpg",
+            "focus": [
+                48,
+                50
+            ]
+        },
+        "eeckhout-jakob-alma": {
+            "file": "eeckhout-jakob-alma.jpg",
+            "title": "Jákob álma",
+            "creator": "Gerbrand van den Eeckhout",
+            "date": "1642",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: éjszaka a földön alvó Jákob fölött aranyló fényben angyalok ereszkednek alá.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Jacob%E2%80%99s_dream_-_M.Ob.28_MNW_-_National_Museum_in_Warsaw.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "dyce-jakob-rahel": {
+            "file": "dyce-jakob-rahel.jpg",
+            "title": "Jákob és Ráhel találkozása",
+            "creator": "William Dyce",
+            "date": "1853 körül",
+            "holder": "Leicester Museum & Art Gallery",
+            "alt": "Festmény: napfényes legelőn a kútnál Jákob a szívéhez vonja a lesütött szemű Ráhel kezét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Dyce_-_The_meeting_of_Jacob_and_Rachel.jpg",
+            "focus": [
+                60,
+                25
+            ]
+        },
+        "gauffier-jakob-laban": {
+            "file": "gauffier-jakob-laban.jpg",
+            "title": "Jákob Lábán lányainál",
+            "creator": "Louis Gauffier",
+            "date": "1787",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: vörös köpenyes Jákob kinyújtott kézzel közeledik a kútnál álló két nőhöz, köztük juhok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gauffier_-_Jacob_venant_trouver_les_filles_de_Laban_01.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "steen-laban": {
+            "file": "steen-laban.jpg",
+            "title": "Lábán keresi a házibálványokat",
+            "creator": "Jan Steen",
+            "date": "1661 körül",
+            "holder": "Museum De Lakenhal, Leiden",
+            "alt": "Festmény: mezőn táborozó karaván, a földön ülő Ráhel fölé napernyőt tartanak, előtte Lábán áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Laban_zoekt_de_door_Rachel_gestolen_Terafim_door_Jan_Steen_Museum_De_Lakenhal_S_404.jpg",
+            "focus": [
+                82,
+                55
+            ]
+        },
+        "delacroix-jakob-angyal": {
+            "file": "delacroix-jakob-angyal.jpg",
+            "title": "Jákob küzdelme az angyallal",
+            "creator": "Eugène Delacroix",
+            "date": "1861",
+            "holder": "Saint-Sulpice-templom, Párizs",
+            "alt": "Falfestmény: hatalmas tölgyek alatt Jákob fejét leszegve birkózik a szárnyas angyallal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_%E2%80%94_Jacob_Wrestling_with_the_Angel.jpg",
+            "focus": [
+                35,
+                82
+            ]
+        },
+        "rubens-jakob-ezsau": {
+            "file": "rubens-jakob-ezsau.jpg",
+            "title": "Jákob és Ézsau kibékülése",
+            "creator": "Peter Paul Rubens",
+            "date": "1624",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Festmény: páncélos Ézsau kezet nyújt a meghajló Jákobnak, körülöttük asszonyok, gyermekek és juhok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens_-_The_Reconciliation_of_Jacob_and_Esau_-_NG_2397_-_National_Galleries_of_Scotland.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "bugiardini-dina": {
+            "file": "bugiardini-dina.jpg",
+            "title": "Dína elrablása",
+            "creator": "Giuliano Bugiardini",
+            "date": "1535 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: város terén férfiak ragadják magukkal a vörös ruhás Dínát, körülöttük ijedt nők és gyermekek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giuliano_Bugiardini_-_Entf%C3%BChrung_der_Dina_-_GG_1554_-_Kunsthistorisches_Museum.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "cignaroli-rahel": {
+            "file": "cignaroli-rahel.jpg",
+            "title": "Ráhel halála",
+            "creator": "Giambettino Cignaroli",
+            "date": "1769–1770",
+            "holder": "Gallerie dell’Accademia, Velence",
+            "alt": "Festmény: az ágyon haldokló Ráhel mellett Jákob kétségbeesve kitárja a karját, egy nő az újszülöttet tartja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:(Venice)_The_Death_of_Rachel_by_Giambettino_Cignaroli_-_Gallerie_Accademia.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "watts-ezsau-jakob": {
+            "file": "watts-ezsau-jakob.jpg",
+            "title": "Ézsau és Jákob találkozása",
+            "creator": "George Frederic Watts",
+            "date": "1865 körül",
+            "holder": "Salford Museum and Art Gallery",
+            "alt": "Festmény: a tegezt viselő, izmos Ézsau átöleli az idős, kendős Jákobot, mögöttük széles dombos táj.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:George_Frederic_Watts_(1817-1904)_-_Meeting_of_Esau_and_Jacob_-_1880-3_-_Salford_Museum_and_Art_Gallery.jpg",
+            "focus": [
+                50,
+                18
+            ]
+        },
+        "bottalla-jozsef": {
+            "file": "bottalla-jozsef.jpg",
+            "title": "Józsefet eladják a testvérei",
+            "creator": "Giovanni Maria Bottalla",
+            "date": "1640 körül",
+            "holder": "Capitoliumi Múzeumok, Róma",
+            "alt": "Festmény: férfiak sűrű csoportja közepén zöld ruhás fiú, jobbra kereskedő alkudozik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raffaellino_Bottalla_-_Joseph_sold_by_his_brothers_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "tintoretto-tamar-juda": {
+            "file": "tintoretto-tamar-juda.jpg",
+            "title": "Támár és Júda találkozása",
+            "creator": "Jacopo Tintoretto",
+            "date": "1555 körül",
+            "holder": "Museo Nacional Thyssen-Bornemisza, Madrid",
+            "alt": "Festmény: fa alatt heverő vörös ruhás asszonyhoz egy férfi hajol, mögöttük hegyes táj.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacopo_Tintoretto_-_The_Meeting_of_Tamar_and_Judah_-_WGA22659.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "reni-putifar": {
+            "file": "reni-putifar.jpg",
+            "title": "József és Potifár felesége",
+            "creator": "Guido Reni",
+            "date": "1630 körül",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: az asszony megragadja a menekülő József sárga köpenyét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Guido_Reni_-_Joseph_and_Potiphar%27s_Wife_-_93.PA.57_-_J._Paul_Getty_Museum.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "mostaert-jozsef": {
+            "file": "mostaert-jozsef.jpg",
+            "title": "József megfejti a pék és a pohárnok álmát",
+            "creator": "Jan Mostaert (?)",
+            "date": "1500 körül",
+            "holder": "Mauritshuis, Hága",
+            "alt": "Festmény: börtönszobában piros ruhás József az asztalnál ülő két férfinak magyaráz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Mogelijk_Jan_Mostaert_-_Joseph_Explaining_the_Dreams_of_the_Baker_and_the_Cupbearer_-_921_-_Mauritshuis.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "tiepolo-gyuru": {
+            "file": "tiepolo-gyuru.jpg",
+            "title": "József megkapja a fáraó gyűrűjét",
+            "creator": "Giovanni Battista Tiepolo",
+            "date": "1733–1735",
+            "holder": "Dulwich Picture Gallery, London",
+            "alt": "Festmény: turbános, szakállas fáraó gyűrűt húz a vörös köpenyes fiatal József ujjára, mögöttük harsonások.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_receiving_Pharaoh%27s_Ring_(2018_photo).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "beschey-gabona": {
+            "file": "beschey-gabona.jpg",
+            "title": "A testvérek gabonát akarnak venni Józseftől",
+            "creator": "Balthasar Beschey",
+            "date": "1744",
+            "holder": "Koninklijk Museum voor Schone Kunsten, Antwerpen",
+            "alt": "Festmény: vörös függöny alatt trónon ülő József, előtte megkötöznek egy térdelő férfit, a testvérek nézik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Balthasar_Beschey_-_The_brothers_try_to_buy_corn_from_Joseph,_the_Vice-Roy_of_Egypt.jpg",
+            "focus": [
+                65,
+                45
+            ]
+        },
+        "van-dijck-benjamin": {
+            "file": "van-dijck-benjamin.jpg",
+            "title": "Benjámin indulása",
+            "creator": "Abraham van Dijck (?)",
+            "date": "1650-es évek",
+            "holder": "Mauritshuis, Hága",
+            "alt": "Festmény: sötét kapualjban útra kész férfiak állnak egy idős ember előtt, mellettük a sárga ruhás fiatal Benjámin.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Toegeschreven_aan_Abraham_van_Dijck_-_The_Departure_of_Benjamin_-_798_-_Mauritshuis.jpg",
+            "focus": [
+                65,
+                45
+            ]
+        },
+        "cornelius-jozsef": {
+            "file": "cornelius-jozsef.jpg",
+            "title": "József fölfedi magát testvéreinek",
+            "creator": "Peter von Cornelius",
+            "date": "1816–1817",
+            "holder": "Alte Nationalgalerie, Berlin",
+            "alt": "Freskó: oszlopos csarnokban József átöleli Benjámint, testvérei térdre borulnak előtte.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_von_Cornelius_-_Joseph_gibt_sich_seinen_Br%C3%BCdern_zu_erkennen_-_Google_Art_Project.jpg",
+            "focus": [
+                35,
+                45
+            ]
+        },
+        "parme-jozsef-jakob": {
+            "file": "parme-jozsef-jakob.jpg",
+            "title": "József találkozik apjával, Jákobbal a pusztában",
+            "creator": "Jean-Antoine Julien de Parme",
+            "date": "18. század",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Festmény: barnás tónusú kép, a pusztában József átöleli idős apját, mellettük a kísérők és egy ló.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_meets_his_father_Jacob_in_the_desert_(Jean-Antoine_Julien_de_Parme)_-_Nationalmuseum_-_132587.tif",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "stockade-gabona": {
+            "file": "stockade-gabona.jpg",
+            "title": "József gabonát árul az egyiptomiaknak",
+            "creator": "Nicolaes van Helt Stockade",
+            "date": "1656",
+            "holder": "Királyi Palota, Amszterdam",
+            "alt": "Festmény: emelvényen, napernyő alatt fehér ruhás József, lent zsákokat cipelő és könyörgő tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolaes_van_Helt_Stockade_-_Joseph_sells_grain_to_the_Egyptians.jpeg",
+            "focus": [
+                55,
+                25
+            ]
+        },
+        "rembrandt-jakob-aldasa": {
+            "file": "rembrandt-jakob-aldasa.jpg",
+            "title": "Jákob megáldja Efraimot és Manasszét",
+            "creator": "Rembrandt",
+            "date": "1656",
+            "holder": "Gemäldegalerie Alte Meister, Kassel",
+            "alt": "Festmény: az ágyban ülő idős Jákob kezét unokái fejére teszi, József és felesége mellette áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Jacob_blessing_Ephraim_and_Manasseh_(Gem%C3%A4ldegalerie_Alte_Meister_Kassel).jpg",
+            "focus": [
+                48,
+                40
+            ]
+        },
+        "zurbaran-juda": {
+            "file": "zurbaran-juda.jpg",
+            "title": "Júda",
+            "creator": "Francisco de Zurbarán",
+            "date": "1640–1645",
+            "holder": "Auckland Castle, Bishop Auckland",
+            "alt": "Festmény: koronás, prémgalléros férfi jogarral áll a felhős ég előtt, mellette oroszlán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Judah_(Francisco_de_Zurbar%C3%A1n).jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "hoet-henoch": {
+            "file": "hoet-henoch.jpg",
+            "title": "Isten magához veszi Hénokot",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: Hénok felhők közt emelkedik a magasba, lent az emberek felnéznek rá.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5752456).jpg",
+            "focus": [
+                55,
+                30
+            ]
+        },
+        "hoet-abram-alma": {
+            "file": "hoet-abram-alma.jpg",
+            "title": "Ábrám álma",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: lángok és füst szállnak fel a kettévágott áldozati állatok mellett, jobbra Ábrám.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5752557).jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "hoet-serleg": {
+            "file": "hoet-serleg.jpg",
+            "title": "A serleg Benjámin zsákjában",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: a térdelő ember felmutatja a zsákból kivett serleget, a testvérek megrendülve állnak körülötte.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5752842).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "hoet-jakob-temetese": {
+            "file": "hoet-jakob-temetese.jpg",
+            "title": "Jákob holttestét Kánaánba viszik",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: fedett, lovas halottaskocsi hosszú kísérő menettel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5752886).jpg",
+            "focus": [
+                55,
+                60
+            ]
+        }
+    }
+}

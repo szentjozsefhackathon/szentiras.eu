@@ -1,0 +1,5 @@
+{%- macro credit(picture) -%}
+    {{- picture.caption() -}}
+    {%- if picture.attribution %} · Fotó: {{ picture.attribution }}{% endif -%}
+    {%- if not picture.isPublicDomain() %} · {% if picture.license_url %}<a href="{{ picture.license_url }}" rel="license noopener" target="_blank">{{ picture.license }}</a>{% else %}{{ picture.license }}{% endif %}{% endif -%}
+{%- endmacro -%}

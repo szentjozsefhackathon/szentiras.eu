@@ -1,0 +1,124 @@
+/* The light theme: a warm, dark wall for the paintings, and sheets of ivory paper for everything that
+   is read at length. The wall is not black and the paper is not white, so that the edge of a sheet does
+   not glare beside the text. The colours of the paper are those of :root in app.less, so whatever opens
+   outside the page (pop-ups, side panels) is paper without any rule here. Printing knows no wall. */
+.wall-colors() {
+    --background-color: #40372f;
+    --text-color: #efe6d8;
+    --muted-text-color: #c9bcaa;
+    --link-color: #e6c88f;
+    --link-hover-color: #f5dfb4;
+    --button-color: #dcb872;
+    --button-hover-color: #ecd19a;
+    --button-text-color: #2a1a04;
+    --bs-secondary-color: #c9bcaa;
+    --bs-border-color: #685b4e;
+    --bs-heading-color: inherit;
+    .derived-colors();
+    color: var(--text-color);
+}
+
+.paper-colors() {
+    --background-color: @paper-color;
+    --text-color: @paper-text-color;
+    --muted-text-color: @paper-muted-color;
+    --link-color: @paper-link-color;
+    --link-hover-color: @paper-link-hover-color;
+    --button-color: @paper-button-color;
+    --button-hover-color: @paper-button-hover-color;
+    --button-text-color: #fff;
+    --bs-secondary-color: @paper-muted-color;
+    --bs-border-color: @paper-border-color;
+    .derived-colors();
+    color: var(--text-color);
+}
+
+/* Mixed from the colours above, so they have to be mixed again wherever those change. */
+.derived-colors() {
+    --rule-color: color-mix(in srgb, var(--text-color) 14%, transparent);
+    --control-hover-color: color-mix(in srgb, var(--text-color) 7%, transparent);
+    --control-active-color: color-mix(in srgb, var(--link-color) 15%, transparent);
+}
+
+@media screen {
+    :root:not([data-theme="dark"]) {
+        --bs-light-rgb: 240, 232, 218;
+        --bs-tertiary-bg: #f0e8da;
+
+        body:not(:has(> .paper)) {
+            background-color: #40372f;
+        }
+
+        .site-layout,
+        .navbar,
+        .footer {
+            .wall-colors();
+        }
+
+        .site-sidebar,
+        .footer {
+            --background-color: #372f28;
+        }
+
+        .footer {
+            border-color: var(--rule-color);
+            background-color: var(--background-color);
+            color: var(--muted-text-color);
+        }
+
+        .navbar {
+            --bs-navbar-brand-color: var(--text-color);
+            --bs-navbar-brand-hover-color: var(--link-hover-color);
+            --bs-navbar-toggler-border-color: var(--bs-border-color);
+            --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23efe6d8' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+
+        .passage,
+        .pericope,
+        .book-introductions details[open],
+        .dropdown-menu,
+        .modal,
+        .offcanvas,
+        .popover,
+        .accordion-item,
+        .list-group,
+        .table,
+        .card:not(.home-card .card) {
+            .paper-colors();
+        }
+
+        /* Pages without paintings and without passages are one sheet as a whole. */
+        .site-layout .site-content:not(:has(.home, .book-directory, .chapter-directory, .reading)) {
+            .paper-colors();
+            padding: 1.25rem 1.75rem;
+            border-radius: 0.6rem;
+            background-color: var(--background-color);
+
+            @media (max-width: 767.98px) {
+                margin-inline: -0.75rem;
+                padding-inline: 0.75rem;
+                border-radius: 0;
+            }
+        }
+
+        .pericope,
+        .book-introductions details[open] {
+            background-color: var(--background-color);
+        }
+
+        .book-introductions details[open] {
+            padding: 0.6rem 1rem;
+            border-radius: 0.6rem;
+        }
+
+        /* In the fixed menu the submenus have no ground of their own. */
+        @media (min-width: 992px) {
+            .site-sidebar .navbar-nav .dropdown-menu {
+                .wall-colors();
+                --bs-dropdown-link-color: var(--text-color);
+                --bs-dropdown-link-hover-color: var(--text-color);
+                --bs-dropdown-link-hover-bg: var(--control-hover-color);
+            }
+        }
+    }
+}

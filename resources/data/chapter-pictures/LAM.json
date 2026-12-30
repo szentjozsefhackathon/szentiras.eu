@@ -1,0 +1,81 @@
+{
+    "chapters": {
+        "1": "rembrandt-jeremias",
+        "2": "tissot-rezmedence-lerombolasa",
+        "3": "vernet-jeremias",
+        "4": "repin-jeremias",
+        "5": "bida-siratofal"
+    },
+    "pictures": {
+        "rembrandt-jeremias": {
+            "file": "rembrandt-jeremias.jpg",
+            "title": "Jeremiás siratja Jeruzsálem pusztulását",
+            "creator": "Rembrandt",
+            "date": "1630",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: idős próféta könyökére dőlve ül, mellette aranyedények, a távolban ég a város.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_Rijksmuseum_SK-A-3276.jpeg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "bida-siratofal": {
+            "file": "bida-siratofal.jpg",
+            "title": "Zsidók a siratófalnál",
+            "creator": "Alexandre Bida",
+            "date": "1850 körül",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Kréta- és ceruzarajz: két köpenyes férfi háttal, a siratófalhoz simulva.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Alexandre_Bida_-_The_Jews_at_the_Wailing_Wall_-_Walters_371391.jpg",
+            "focus": [
+                45,
+                25
+            ]
+        },
+        "repin-jeremias": {
+            "file": "repin-jeremias.jpg",
+            "title": "Jeremiás próféta siralma Jeruzsálem romjain",
+            "creator": "Ilja Repin",
+            "date": "1870",
+            "holder": "Tretyjakov Képtár, Moszkva",
+            "alt": "Festmény: leomlott falhoz támaszkodó, kezét fejéhez emelő próféta.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jeremiah_by_Repin.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "vernet-jeremias": {
+            "file": "vernet-jeremias.jpg",
+            "title": "Jeremiás Jeruzsálem romjain",
+            "creator": "Horace Vernet",
+            "date": "1844",
+            "holder": "Amsterdam Museum",
+            "alt": "Festmény: leomlott oszlopokon ülő, irattekercset tartó próféta, mögötte romváros.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:SA_160-Jeremia_op_de_puinhopen_van_Jeruzalem.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "tissot-rezmedence-lerombolasa": {
+            "file": "tissot-rezmedence-lerombolasa.jpg",
+            "title": "A káldeusok összetörik a réztengert",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "Jewish Museum, New York",
+            "alt": "Akvarell: munkások fejszékkel verik szét a templom óriás medencéjét és oszlopait.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot,_James_%E2%80%94_The_Chaldees_Destroy_the_Brazen_Sea_%E2%80%94_c._1896-1902_%E2%80%94_Jewish_Museum,_New_York_(official_online_image)_uploaded_by_Mattes.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        }
+    }
+}

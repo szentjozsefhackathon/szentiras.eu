@@ -1,0 +1,66 @@
+{
+    "chapters": {
+        "1": "drost-timoteus",
+        "2": "millet-kapas",
+        "3": "van-gogh-biblia",
+        "4": "maulbertsch-bucsu"
+    },
+    "pictures": {
+        "van-gogh-biblia": {
+            "file": "van-gogh-biblia.jpg",
+            "title": "Csendélet Bibliával",
+            "creator": "Vincent van Gogh",
+            "date": "1885",
+            "holder": "Van Gogh Museum, Amszterdam",
+            "alt": "Festmény: asztalon nagy, nyitott Biblia, mellette kialudt gyertya és egy kis sárga könyv.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Bible_-_Stilleven_met_bijbel_-_Vincent_van_Gogh.png",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "drost-timoteus": {
+            "file": "drost-timoteus.jpg",
+            "title": "Timóteus és Loisz",
+            "creator": "Willem Drost",
+            "date": "1650-es évek",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: fehér kendős idős asszony ölében könyvvel, hozzá simul egy gyermek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Timothy-and-Lois.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "maulbertsch-bucsu": {
+            "file": "maulbertsch-bucsu.jpg",
+            "title": "Péter és Pál apostol búcsúja vértanúságuk előtt",
+            "creator": "Franz Anton Maulbertsch",
+            "date": "18. század",
+            "holder": "Belvedere, Bécs",
+            "alt": "Festmény: a két apostol összehajolva búcsúzik a katonák és kivégzők között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Franz_Anton_Maulbertsch_-_Abschied_der_Apostel_Petrus_und_Paulus_vor_ihrem_Martertod_-_2170_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "millet-kapas": {
+            "file": "millet-kapas.jpg",
+            "title": "Ember kapával",
+            "creator": "Jean-François Millet",
+            "date": "1860–1862",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: göröngyös földön kapájára támaszkodó, fáradt földműves.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_L%27Homme_%C3%A0_la_houe_(1860-62).jpg",
+            "focus": [
+                45,
+                30
+            ]
+        }
+    }
+}

@@ -1,0 +1,371 @@
+{
+    "chapters": {
+        "1": "beer-seva-oltar",
+        "2": "tomjen",
+        "3": "potter-bika",
+        "4": "holman-vetekaldozat",
+        "5": "galambos-mozaik",
+        "6": "holman-udvar",
+        "7": "dura-aron",
+        "8": "hoet-aron-felszentelese",
+        "9": "tissot-aron",
+        "10": "hoet-nadab",
+        "11": "brueghel-barka",
+        "12": "rembrandt-simeon",
+        "13": "tissot-mirjam-taboron-kivul",
+        "14": "tissot-leprasok-kafarnaumban",
+        "15": "koboshvili-mikve",
+        "16": "hunt-bunbak",
+        "17": "koboshvili-vagas",
+        "18": "israels-eskuvo",
+        "19": "millet-kalaszszedok",
+        "20": "lanfranco-kovetek",
+        "21": "fenykep-szamaritanus-fopap",
+        "22": "zurbaran-barany",
+        "23": "gottlieb-jom-kippur",
+        "24": "antik-mecsesek",
+        "25": "van-gogh-magveto",
+        "26": "roberts-sinai-kolostor",
+        "27": "roberts-raha"
+    },
+    "pictures": {
+        "hunt-bunbak": {
+            "file": "hunt-bunbak.jpg",
+            "title": "A bűnbak",
+            "creator": "William Holman Hunt",
+            "date": "1854–1856",
+            "holder": "Lady Lever Art Gallery, Port Sunlight",
+            "alt": "Festmény: hosszú szőrű kecske, szarvai között vörös szalaggal, a Holt-tenger sós partján, mögötte lila hegyek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_The_Scapegoat.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "gottlieb-jom-kippur": {
+            "file": "gottlieb-jom-kippur.jpg",
+            "title": "Zsidók imádkoznak a zsinagógában jom kippurkor",
+            "creator": "Maurycy Gottlieb",
+            "date": "1878",
+            "holder": "Tel Aviv Museum of Art",
+            "alt": "Festmény: imakendős férfiak a zsinagógában, középen egyikük díszes tóratekercset tart, fent az asszonyok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Jews_Praying_in_the_Synagogue_on_Yom_Kippur.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "dura-aron": {
+            "file": "dura-aron.jpg",
+            "title": "A szentsátor és papjai felszentelése",
+            "creator": "Ismeretlen művész",
+            "date": "3. század",
+            "holder": "Dura-Európosz zsinagógája",
+            "alt": "Falfestmény: középen a hétágú gyertyatartó és a szentély, mellette díszes ruhában Áron főpap, állatok és kürtösök.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Consecration_of_the_tabernacle.png",
+            "focus": [
+                55,
+                35
+            ]
+        },
+        "holman-vetekaldozat": {
+            "file": "holman-vetekaldozat.jpg",
+            "title": "A közösség bűnáldozata",
+            "creator": "Az 1890-es Holman Biblia illusztrátora",
+            "date": "1890",
+            "holder": null,
+            "alt": "Metszet: a vének kezüket egy bika fejére teszik a szentsátor előtt, papok nézik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holman_National_Sin_Offering.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "koboshvili-mikve": {
+            "file": "koboshvili-mikve.jpg",
+            "title": "A menyasszonyt a rituális fürdőbe kísérik",
+            "creator": "Shalom Koboshvili",
+            "date": "1939",
+            "holder": null,
+            "alt": "Akvarell: kövezett udvaron zenészek és kendős asszonyok hosszú menete.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Shalom_Koboshvili._Taking_the_bride_to_the_bath_house_(Mikveh)._watercolor_on_paper._31.5_%C3%97_41.5cm._1939.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "koboshvili-vagas": {
+            "file": "koboshvili-vagas.jpg",
+            "title": "Szárnyasok levágása a vallási előírás szerint",
+            "creator": "Shalom Koboshvili",
+            "date": "1940",
+            "holder": null,
+            "alt": "Festmény: falusi udvaron szakállas metsző szárnyast tart, körülötte férfiak, gyermekek és zsákok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Shalom_Koboshvili._Slaughtering_poultry_according_to_religious_rules._Oil_on_canvas._70.5%C3%97101_cm._1940.jpg",
+            "focus": [
+                48,
+                60
+            ]
+        },
+        "israels-eskuvo": {
+            "file": "israels-eskuvo.jpg",
+            "title": "Zsidó esküvő",
+            "creator": "Jozef Israëls",
+            "date": "1900 körül",
+            "holder": "Tel Aviv Museum of Art",
+            "alt": "Festmény: sötét teremben a vőlegény és a fehér ruhás menyasszony imakendő alatt áll a vendégek között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Israels_Jewish_wedding.jpg",
+            "focus": [
+                48,
+                55
+            ]
+        },
+        "millet-kalaszszedok": {
+            "file": "millet-kalaszszedok.jpg",
+            "title": "Kalászszedők",
+            "creator": "Jean-François Millet",
+            "date": "1857",
+            "holder": "Musée d’Orsay, Párizs",
+            "alt": "Festmény: három parasztasszony hajol a learatott mezőn, és összeszedi az elhagyott kalászokat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "rembrandt-simeon": {
+            "file": "rembrandt-simeon.jpg",
+            "title": "Simeon és Anna a templomban",
+            "creator": "Rembrandt",
+            "date": "1627",
+            "holder": "Kunsthalle, Hamburg",
+            "alt": "Festmény: Simeon térdén tartja a gyermek Jézust, mellettük Mária, József és a karját emelő Anna.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Simeon_and_Anna_in_the_Temple@Kunsthalle_Hamburg.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "roberts-sinai-kolostor": {
+            "file": "roberts-sinai-kolostor.jpg",
+            "title": "A Szent Katalin-kolostor és a Hóreb hegye",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: fallal körülvett kolostor meredek sziklacsúcsok alatt.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Convent_of_St._Catherine_with_Mount_Horeb_-_1927.90_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "roberts-raha": {
+            "file": "roberts-raha.jpg",
+            "title": "Az er-Rahá síkság és a Sínai-hegy",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Yale Center for British Art",
+            "alt": "Vízfestmény: tágas homokos síkság, mögötte csipkés sziklahegyek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_The_Plain_of_El_Raheh,_Mount_Sinai_-_B1975.3.1074_-_Yale_Center_for_British_Art.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "van-gogh-magveto": {
+            "file": "van-gogh-magveto.jpg",
+            "title": "A magvető",
+            "creator": "Vincent van Gogh",
+            "date": "1888",
+            "holder": "Kröller-Müller Museum, Otterlo",
+            "alt": "Festmény: nagy sárga nap előtt szántóföldön lépkedő, magot szóró férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Sower_-_painting_by_Van_Gogh.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "holman-udvar": {
+            "file": "holman-udvar.jpg",
+            "title": "A szentsátor és udvara",
+            "creator": "Az 1890-es Holman Biblia illusztrátora",
+            "date": "1890",
+            "holder": "",
+            "alt": "Metszet: hegyek előtt kerített udvar az égőáldozati oltárral és a sátorral.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holman_The_Tabernacle.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "brueghel-barka": {
+            "file": "brueghel-barka.jpg",
+            "title": "Az állatok bemennek Noé bárkájába",
+            "creator": "Idősebb Jan Brueghel",
+            "date": "1613",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: erdei tisztáson fehér ló, oroszlánok, párducok és madarak sokasága vonul.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Elder_-_The_Entry_of_the_Animals_into_Noah%27s_Ark_-_Google_Art_Project.jpg",
+            "focus": [
+                52,
+                60
+            ]
+        },
+        "fenykep-szamaritanus-fopap": {
+            "file": "fenykep-szamaritanus-fopap.jpg",
+            "title": "Szamaritánus főpap",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: idős, turbános, szakállas férfi mellképe.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Samaritan_high_priest_(bust)._LOC_matpc.05393.jpg",
+            "focus": [
+                40,
+                40
+            ]
+        },
+        "hoet-nadab": {
+            "file": "hoet-nadab.jpg",
+            "title": "Nádáb és Ábihú halála",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: tűz csap Áron két fiára, akik kezében füstölő van; mögöttük Mózes, Áron és a szent sátor.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753057).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "hoet-aron-felszentelese": {
+            "file": "hoet-aron-felszentelese.jpg",
+            "title": "Áron és fiainak felszentelése",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: Mózes az oltárnál áldozatot mutat be, előtte Áron főpapi öltözékben, körülöttük a papok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753044).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "lanfranco-kovetek": {
+            "file": "lanfranco-kovetek.jpg",
+            "title": "Mózes és a Kánaánból visszatérő kémek",
+            "creator": "Giovanni Lanfranco",
+            "date": "1621–1624",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: óriási szőlőfürtöt cipelő férfiak Mózes előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Lanfranco_-_Moses_and_the_Messengers_from_Canaan_-_69.PA.4_-_J._Paul_Getty_Museum.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "tissot-mirjam-taboron-kivul": {
+            "file": "tissot-mirjam-taboron-kivul.jpg",
+            "title": "Mirjam a táboron kívül",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "Jewish Museum, New York",
+            "alt": "Akvarell: fejét fogó, fehér kendős asszony ül egy kőfal tövében.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Miriam_Shut_Out_from_the_Camp.jpg",
+            "focus": [
+                35,
+                28
+            ]
+        },
+        "tissot-leprasok-kafarnaumban": {
+            "file": "tissot-leprasok-kafarnaumban.jpg",
+            "title": "A leprások meggyógyítása Kafarnaumban",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: földön térdelő, karját kitáró leprás az utcán, távolabb Jézus közeledik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Healing_of_the_Lepers_at_Capernaum_(Gu%C3%A9rison_des_l%C3%A9preux_%C3%A0_Capernaum)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "tissot-aron": {
+            "file": "tissot-aron.jpg",
+            "title": "Áron",
+            "creator": "James Tissot",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: fehér ruhás, szakállas férfi kezét a mellén tartja.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aaron_(Exodus_4_16)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_James_Tissot_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                45,
+                8
+            ]
+        },
+        "zurbaran-barany": {
+            "file": "zurbaran-barany.jpg",
+            "title": "Agnus Dei (Isten Báránya)",
+            "creator": "Francisco de Zurbarán",
+            "date": "1635–1640",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: szürke asztalon összekötött lábú, élő bárány fekszik a sötét háttér előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_006.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "potter-bika": {
+            "file": "potter-bika.jpg",
+            "title": "A bika",
+            "creator": "Paulus Potter",
+            "date": "1649",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: dombon lépdelő fekete bika, mögötte két tehén és felhős ég.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paulus_Potter_(1625_-_1654)_-_The_Bull_-_872B_-_Gem%C3%A4ldegalerie.jpg",
+            "focus": [
+                65,
+                60
+            ]
+        },
+        "galambos-mozaik": {
+            "file": "galambos-mozaik.jpg",
+            "title": "Galambok, mozaik Hadrianus tivoli villájából",
+            "creator": "",
+            "date": "1–2. század",
+            "holder": "Musei Capitolini, Róma",
+            "alt": "Mozaik: négy galamb ül egy vízzel teli bronztál peremén.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Doves,_S_402,_Roman,_Tivoli,_Hadian%27s_Villa,_1st_century_AD,_marble_mosaic,_after_a_work_from_the_2nd_century_BC_attributed_to_Sosus_of_Pergamon_-_Musei_Capitolini_-_Rome,_Italy_-_DSC06099.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

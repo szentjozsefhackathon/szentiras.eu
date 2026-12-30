@@ -1,0 +1,354 @@
+{
+    "chapters": {
+        "1": "de-poorter-korona",
+        "2": "dore-isboset",
+        "3": "cranach-joab",
+        "4": "luyken-isboset-gyilkosai",
+        "5": "abildgaard-david",
+        "6": "de-bray-david",
+        "7": "bramer-david",
+        "8": "bloemaert-david",
+        "9": "luyken-david-harfa",
+        "10": "dore-ammoniak",
+        "11": "lastman-uria",
+        "12": "palma-natan",
+        "13": "steen-amnon",
+        "14": "guercino-absalom",
+        "15": "absalom-baratok",
+        "16": "luyken-simi",
+        "17": "roberts-absalom",
+        "18": "tissot-absalom",
+        "19": "dore-absalom-siratasa",
+        "20": "luyken-amasza",
+        "21": "dore-abisai",
+        "22": "honthorst-david",
+        "23": "david-betlehem",
+        "24": "tissot-angyal-jeruzsalem-felett"
+    },
+    "pictures": {
+        "lastman-uria": {
+            "file": "lastman-uria.jpg",
+            "title": "Dávid átadja Uriásnak a Joábnak szóló levelet",
+            "creator": "Pieter Lastman",
+            "date": "1619",
+            "holder": "The Leiden Collection, New York",
+            "alt": "Festmény: trónon ülő, vörös köpenyes király előtt Uriás térdel, mellettük kutya és egy íródeák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Lastman_-_David_Gives_Uriah_a_Letter_for_Joab_-_PL-100_-_Leiden_Collection.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "steen-amnon": {
+            "file": "steen-amnon.jpg",
+            "title": "Amnon és Támár",
+            "creator": "Jan Steen",
+            "date": "1661–1670",
+            "holder": "Wallraf–Richartz-Museum, Köln",
+            "alt": "Festmény: vörös függönyös ágyban betegséget színlelő férfi, mellette díszes ruhás Támár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Amnon_and_Tamar_-_Jan_Steen_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-7520_(without_frame).jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "guercino-absalom": {
+            "file": "guercino-absalom.jpg",
+            "title": "Absalom és Támár",
+            "creator": "Guercino",
+            "date": "17. század közepe",
+            "holder": "Tatton Park, Cheshire",
+            "alt": "Festmény: tollas kalapos Absalom ujját az ajkához emeli, mellette kék köpenyes, lehajtott fejű Támár.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Guercino_-_Absalom_and_Tamar,_1298193.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "absalom-baratok": {
+            "file": "absalom-baratok.jpg",
+            "title": "Absalom megnyeri barátait",
+            "creator": "Németalföldi festő",
+            "date": "1595",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: városi téren páncélos férfi átölel egy meghajló embert, körülöttük színes ruhás tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nieznany_malarz_niderlandzki_-_Absalom_propitiating_friends_(2_Samuel_15-2-5)_-_184751_MNW_-_National_Museum_in_Warsaw.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "honthorst-david": {
+            "file": "honthorst-david.jpg",
+            "title": "Dávid király hárfázik",
+            "creator": "Gerard van Honthorst",
+            "date": "1622",
+            "holder": "Centraal Museum, Utrecht",
+            "alt": "Festmény: koronás, szakállas férfi hermelinpalástban az égre néz, és hárfát penget.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_King_David_Playing_the_Harp_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                18
+            ]
+        },
+        "david-betlehem": {
+            "file": "david-betlehem.jpg",
+            "title": "Dávid megkapja a betlehemi ciszterna vizét",
+            "creator": "Antwerpeni manierista mester",
+            "date": "1515–1520 körül",
+            "holder": "Art Institute of Chicago",
+            "alt": "Festmény: katonák edényben vizet nyújtanak a trónjáról felálló Dávidnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antwerp_Mannerist_-_King_David_Receiving_the_Cistern_Water_of_Bethlehem_-_1936.127_-_Art_Institute_of_Chicago.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "dore-isboset": {
+            "file": "dore-isboset.jpg",
+            "title": "Isbóset és Dávid harcosainak viadala",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: szurdokban párokban küzdő harcosok, a lejtőkön két sereg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:078.Combat_between_Soldiers_of_Ish-bosheth_and_David.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-ammoniak": {
+            "file": "dore-ammoniak.jpg",
+            "title": "Dávid megtámadja az ammonitákat",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: várfal előtt harci szekéren álló király és a csata sokasága.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:079.David_Attacks_the_Ammonites.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "dore-absalom-siratasa": {
+            "file": "dore-absalom-siratasa.jpg",
+            "title": "Dávid siratja Absalomot",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: lépcsős csarnokban arcát eltakaró király, körülötte katonák és gyászolók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:081.David_Mourns_the_Death_of_Absalom.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-abisai": {
+            "file": "dore-abisai.jpg",
+            "title": "Abisáj megmenti Dávid életét",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: ágaskodó lovakon küzdő harcosok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:083.Abishai_Saves_David%27s_Life.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "cranach-joab": {
+            "file": "cranach-joab.jpg",
+            "title": "Joáb megöli Ábnert",
+            "creator": "Idősebb Lucas Cranach",
+            "date": "1530 körül",
+            "holder": "Bob Jones University Museum, Greenville",
+            "alt": "Festmény: mezei úton két férfi átöleli egymást, háttérben vár a sziklán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_the_Elder_-_Joab_Slays_Abner,_US_bjumg_P-59-188.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "abildgaard-david": {
+            "file": "abildgaard-david.jpg",
+            "title": "Dávid bevonul Jeruzsálembe",
+            "creator": "Nicolai Abildgaard",
+            "date": "1765",
+            "holder": "Dán Királyi Művészeti Akadémia, Koppenhága",
+            "alt": "Festmény: vörös köpenyes, páncélos király a városfal előtt, katonák és nép között.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolai_Abidgaard_-_Davids_indtog_i_Jerusalem_-_1765_-_KS_1.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "de-bray-david": {
+            "file": "de-bray-david.jpg",
+            "title": "Dávid király a szövetség ládáját kíséri Jeruzsálembe",
+            "creator": "Jan de Bray",
+            "date": "1670",
+            "holder": "Staatliche Kunsthalle, Karlsruhe",
+            "alt": "Festmény: fehér ruhás, hárfázó király, mellette gyertyavivők és trombitás.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_de_Bray_-_K%C3%B6nig_David_geleitet_die_Bundeslade_nach_Jerusalem_-_2962_-_Staatliche_Kunsthalle_Karlsruhe.jpg",
+            "focus": [
+                55,
+                35
+            ]
+        },
+        "bramer-david": {
+            "file": "bramer-david.jpg",
+            "title": "Dávid imádkozik a szövetség ládája előtt",
+            "creator": "Leonaert Bramer",
+            "date": "17. század",
+            "holder": "Wallraf-Richartz-Museum, Köln",
+            "alt": "Festmény: félhomályban térdelő király a fénysugárban álló láda előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:King_David_in_prayer_before_the_Ark_of_the_Covenant,_Leonaert_Bramer.jpeg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "de-poorter-korona": {
+            "file": "de-poorter-korona.jpg",
+            "title": "Dávid Saul koronájával",
+            "creator": "Willem de Poorter",
+            "date": "1645 körül",
+            "holder": "Agnes Etherington Art Centre, Kingston",
+            "alt": "Festmény: vörös palástos férfi előtt katona térdel és átnyújtja a koronát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Willem_de_Poorter_-_David_and_the_Crown_of_Saul,_circa_1645.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "roberts-absalom": {
+            "file": "roberts-absalom.jpg",
+            "title": "Absalom síremléke, Jozafát völgye",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: kúpos tetejű, sziklából faragott sírépítmény a kopár völgyben.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Absalom%27s_Pillar,_Valley_of_Jehoshaphat_-_1927.110_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                35,
+                40
+            ]
+        },
+        "luyken-isboset-gyilkosai": {
+            "file": "luyken-isboset-gyilkosai.jpg",
+            "title": "Isbóset gyilkosai Dávid előtt",
+            "creator": "Jan vagy Caspar Luyken",
+            "date": "1708",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: két férfi meghajolva Dávid elé járul egy lépcsős téren, katonák állnak körülöttük.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ba%C3%A4na_en_Rechab_bieden_David_het_hoofd_van_Isboset_aan,_RP-P-OB-45.336.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "luyken-simi": {
+            "file": "luyken-simi.jpg",
+            "title": "Simi átkozza Dávidot",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: egy férfi követ emel Dávidra, akit katonái kísérnek a hegyi úton.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Simi_vervloekt_koning_David,_RP-P-OB-45.870.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "luyken-amasza": {
+            "file": "luyken-amasza.jpg",
+            "title": "Joáb megöli Amaszát",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: két sisakos férfi közelről egymással szemben, az egyik kezében tőr.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Joab_vermoordt_Amasa,_RP-P-OB-45.872.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "bloemaert-david": {
+            "file": "bloemaert-david.jpg",
+            "title": "A bűnbánó Dávid király",
+            "creator": "Hendrick Bloemaert",
+            "date": "1633",
+            "holder": "Nemzeti Galéria, Prága",
+            "alt": "Festmény: térdelő, díszes köpenyű király imádkozik, a földön hárfája.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hendrick_Bloemaert_-_Penitent_King_David_-_O_1647_-_National_Gallery_Prague.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "luyken-david-harfa": {
+            "file": "luyken-david-harfa.jpg",
+            "title": "Dávid az asztalnál hárfázik",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: a koronás király hárfán játszik, körülötte zenészek és írástudók.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_zit_aan_een_tafel_en_bespeelt_de_harp,_RP-P-OB-45.874.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "tissot-angyal-jeruzsalem-felett": {
+            "file": "tissot-angyal-jeruzsalem-felett.jpg",
+            "title": "Megjelenik az angyal",
+            "creator": "Georges Scott, James Tissot vázlata után",
+            "date": "1904",
+            "holder": null,
+            "alt": "Nyomat: ragyogó, szárnyas angyal a város fölött, előtte térdelő emberek.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Phillip Medhurst",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Un_ange_apparut_(1_Chronicles_21_16)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_Georges_Bertin_Scott_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+            "focus": [
+                35,
+                12
+            ]
+        },
+        "tissot-absalom": {
+            "file": "tissot-absalom.jpg",
+            "title": "Absalom a tölgyfán",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: a hajánál fogva fennakadó Absalom alól továbbvágtat az állat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_307_Absalom_hanging_on_the_oak_tree_2_Samuel_18_15_for_Brunoff_294_Absalon_suspendu_par_les_cheveux.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

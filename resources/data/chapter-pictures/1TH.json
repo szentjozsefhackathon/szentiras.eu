@@ -1,0 +1,67 @@
+{
+    "chapters": {
+        "1": "lievens-pal",
+        "2": "millet-kasa",
+        "3": "raffaello-athen",
+        "4": "brown-munka",
+        "5": "durer-kezek"
+    },
+    "pictures": {
+        "lievens-pal": {
+            "file": "lievens-pal.jpg",
+            "title": "Pál apostol",
+            "creator": "Jan Lievens",
+            "date": "1627 körül",
+            "holder": "Nationalmuseum, Stockholm",
+            "alt": "Festmény: hosszú szakállú idős férfi nyitott könyv fölött ír, mögötte kard.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Apostle_Paul_(Jan_Lievens)_-_Nationalmuseum_-_132629.tif",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "brown-munka": {
+            "file": "brown-munka.jpg",
+            "title": "Munka",
+            "creator": "Ford Madox Brown",
+            "date": "1852–1865",
+            "holder": "Manchester Art Gallery",
+            "alt": "Festmény: napsütötte utcán árkot ásó munkások, körülöttük járókelők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_Work_-_artchive.com.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "raffaello-athen": {
+            "file": "raffaello-athen.jpg",
+            "title": "Szent Pál prédikál Athénban",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: Pál felemelt karokkal beszél a lépcsőn, körben hallgatóság, mögöttük kerek templom.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raphael_-_St_Paul_Preaching_at_Athens_c.1515-6.jpg",
+            "focus": [
+                25,
+                40
+            ]
+        },
+        "millet-kasa": {
+            "file": "millet-kasa.jpg",
+            "title": "A kása",
+            "creator": "Jean-François Millet",
+            "date": "1861",
+            "holder": null,
+            "alt": "Rézkarc: anya a kanálra fúj, ölében a gyermeke.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_La_Bouillie,_1861.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        }
+    }
+}

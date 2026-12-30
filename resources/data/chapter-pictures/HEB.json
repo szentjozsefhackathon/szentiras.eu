@@ -1,0 +1,201 @@
+{
+    "chapters": {
+        "1": "tissot-angyalok-szolgalnak",
+        "2": "decaisne-angyal",
+        "3": "rembrandt-tizparancsolat",
+        "4": "hirszenberg-szombat",
+        "5": "rubens-melkizedek",
+        "6": "breton-gyomegetes",
+        "7": "la-hyre-melkizedek",
+        "8": "holman-szentsator",
+        "9": "maffei-aron",
+        "10": "gerome-vertanuk",
+        "11": "caravaggio-izsak",
+        "12": "gerome-sinai",
+        "13": "rembrandt-abraham-angyalok"
+    },
+    "pictures": {
+        "maffei-aron": {
+            "file": "maffei-aron.jpg",
+            "title": "Áron főpap füstölővel és könyvvel",
+            "creator": "Francesco Maffei",
+            "date": "1657–1660 körül",
+            "holder": "Agnes Etherington Art Centre, Kingston",
+            "alt": "Festmény: sötét háttér előtt szakállas, fejkendős férfi, előtte nyitott könyv és füstölő.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Francesco_Maffei_-_The_High_Priest_Aaron_Holding_a_Censer_and_a_Book,_circa_1657-1660.jpg",
+            "focus": [
+                55,
+                30
+            ]
+        },
+        "caravaggio-izsak": {
+            "file": "caravaggio-izsak.jpg",
+            "title": "Izsák feláldozása",
+            "creator": "Caravaggio",
+            "date": "1603 körül",
+            "holder": "Uffizi Képtár, Firenze",
+            "alt": "Festmény: Ábrahám kést tart a földre szorított fiú fölött, egy angyal megfogja a karját, és a kosra mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sacrifice_of_Isaac-Caravaggio_(Uffizi).jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "gerome-sinai": {
+            "file": "gerome-sinai.jpg",
+            "title": "Mózes a Sínai-hegyen",
+            "creator": "Jean-Léon Gérôme",
+            "date": "1895–1900",
+            "holder": "",
+            "alt": "Festmény: kék hegy csúcsán lángoló fényben Mózes apró alakja, lent a síkságon óriási tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%A9r%C3%B4me,_Jean-L%C3%A9on_-_Moses_on_Mount_Sinai_Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-1895-1900.jpg",
+            "focus": [
+                72,
+                35
+            ]
+        },
+        "rembrandt-abraham-angyalok": {
+            "file": "rembrandt-abraham-angyalok.jpg",
+            "title": "Ábrahám megvendégeli a három angyalt",
+            "creator": "Rembrandt",
+            "date": "1646",
+            "holder": "magángyűjtemény",
+            "alt": "Festmény: nagy fa alatt fénylő, szárnyas vendégek ülnek, Ábrahám mellettük, Sára az ajtóból figyel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Abraham_Serving_the_Three_Angels.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "la-hyre-melkizedek": {
+            "file": "la-hyre-melkizedek.jpg",
+            "title": "Ábrahám és Melkizedek találkozása",
+            "creator": "Laurent de La Hyre",
+            "date": "1629 körül",
+            "holder": "Musée des Beaux-Arts, Rennes",
+            "alt": "Festmény: süveges főpap áldást mond az oltárnál, előtte sisakját tartó, meghajló harcos.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:MBAR_La_Hyre_-_La_Rencontre_d%27Abraham_et_Melchis%C3%A9dech.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "decaisne-angyal": {
+            "file": "decaisne-angyal.jpg",
+            "title": "Az őrangyal",
+            "creator": "Henri Decaisne",
+            "date": "1836 körül",
+            "holder": "Royal Museum of Fine Arts, Antwerpen",
+            "alt": "Festmény: szárnyas angyal hajol az alvó kisgyermek és a mellette elszunnyadt anya fölé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Henri_Decaisne_-_L%27Ange_gardien,_vers_1836.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "rembrandt-tizparancsolat": {
+            "file": "rembrandt-tizparancsolat.jpg",
+            "title": "Mózes a Tízparancsolattal",
+            "creator": "Rembrandt",
+            "date": "1659",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: szakállas Mózes feje fölé emeli a két héber feliratú, fekete kőtáblát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "rubens-melkizedek": {
+            "file": "rubens-melkizedek.jpg",
+            "title": "Ábrahám és Melkizedek találkozása",
+            "creator": "Peter Paul Rubens",
+            "date": "1620–1621",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: lépcsőn páncélos harcosok és egy papi ruhás király hajol egymáshoz, kenyeret adnak át.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Meeting_of_Abraham_and_Melchisedek_-_WGA20438.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "gerome-vertanuk": {
+            "file": "gerome-vertanuk.jpg",
+            "title": "A keresztény vértanúk utolsó imája",
+            "creator": "Jean-Léon Gérôme",
+            "date": "1863–1883",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: a cirkusz homokján térdelő csoport, előttük kilépő oroszlán, körben tömött lelátók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Christian_Martyrs%27_Last_Prayer_-_Walters_37113.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "breton-gyomegetes": {
+            "file": "breton-gyomegetes.jpg",
+            "title": "A gyomok elégetése",
+            "creator": "Jules Breton",
+            "date": "1868",
+            "holder": null,
+            "alt": "Festmény: földműves villával emeli a lángoló gyomot a szántóföldön.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jules_Breton_-_Les_Mauvaises_Herbes_4783W_N07984-28.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "hirszenberg-szombat": {
+            "file": "hirszenberg-szombat.jpg",
+            "title": "Szombati pihenő",
+            "creator": "Samuel Hirszenberg",
+            "date": "1894",
+            "holder": null,
+            "alt": "Festmény: szegényes szobában, ablak mellett ülő család a szombati asztalnál, egyikük olvas.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sabbath_Rest_-_Samuel_Hirszenberg_-_Google_Arts_%26_Culture.jpg",
+            "focus": [
+                40,
+                40
+            ]
+        },
+        "holman-szentsator": {
+            "file": "holman-szentsator.jpg",
+            "title": "A szentsátor a pusztában",
+            "creator": "Az 1890-es Holman Biblia illusztrátora",
+            "date": "1890",
+            "holder": "",
+            "alt": "Színezett metszet: függönyökkel kerített udvar közepén a szentsátor, fölötte tűz és füst, körben sátrak ezrei.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holman_The_Tabernacle_in_the_Wilderness.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tissot-angyalok-szolgalnak": {
+            "file": "tissot-angyalok-szolgalnak.jpg",
+            "title": "Jézust angyalok szolgálják",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "Akvarell: a földön fekvő, fehér ruhás Jézus felé sok kéz nyúl a sötétből, fölötte kis lángok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Ministered_to_by_Angels_(J%C3%A9sus_assist%C3%A9_par_les_anges)_-_James_Tissot_-_overall.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        }
+    }
+}

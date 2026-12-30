@@ -1,0 +1,336 @@
+{
+    "chapters": {
+        "1": "eeckhout-batseba",
+        "2": "victors-david",
+        "3": "piombo-salamon",
+        "4": "dore-oreg-salamon",
+        "5": "schussele-salamon",
+        "6": "koninck-salamon",
+        "7": "holman-rezmedence",
+        "8": "blocke-salamon",
+        "9": "giordano-salamon",
+        "10": "poynter-saba",
+        "11": "bourdon-balvanyok",
+        "12": "lairesse-jeroboam",
+        "13": "eeckhout-jeroboam",
+        "14": "mieris-ahija",
+        "15": "nome-asza",
+        "16": "fenykep-szamaria",
+        "17": "brown-illes",
+        "18": "breenbergh-illes",
+        "19": "rubens-illes",
+        "20": "dore-szirek",
+        "21": "smetham-nabot",
+        "22": "luyken-achab"
+    },
+    "pictures": {
+        "eeckhout-batseba": {
+            "file": "eeckhout-batseba.jpg",
+            "title": "Dávid megígéri Batsebának, hogy Salamon lesz az utóda",
+            "creator": "Gerbrand van den Eeckhout",
+            "date": "1646",
+            "holder": "Nemzeti Galéria, Prága",
+            "alt": "Festmény: félhomályos hálóteremben az ágya szélén ülő idős Dávid előtt fehér ruhás Batseba térdel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_David_Promises_Bathsheba_that_Solomon_will_be_his_Successor.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "victors-david": {
+            "file": "victors-david.jpg",
+            "title": "A haldokló Dávid inti Salamont",
+            "creator": "Jan Victors",
+            "date": "17. század közepe",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény: az ágyban fekvő, szakállas Dávid kezét kitárva beszél a fölé hajoló, tollas turbános Salamonhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Victors_-_The_Dying_David_Admonishes_Solomon_-_KMSsp464_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "piombo-salamon": {
+            "file": "piombo-salamon.jpg",
+            "title": "Salamon ítélete",
+            "creator": "Sebastiano del Piombo",
+            "date": "1505–1510 körül",
+            "holder": "Kingston Lacy, Dorset",
+            "alt": "Festmény: oszlopos csarnokban magas trónon ülő király, előtte a két asszony és a katona.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sebastiano_del_Piombo_-_The_Judgment_of_Solomon_-_WGA21124.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "schussele-salamon": {
+            "file": "schussele-salamon.jpg",
+            "title": "Salamon király és a vasműves",
+            "creator": "Christian Schussele",
+            "date": "1863",
+            "holder": "Pennsylvania Academy of the Fine Arts, Philadelphia",
+            "alt": "Festmény: vörös mennyezet alatt a trón mellett ül a kovács, a fehér ruhás Salamon bemutatja őt a népnek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%27King_Solomon_and_the_Iron_Worker%27_by_Christian_Schussele,_1863.JPG",
+            "focus": [
+                42,
+                50
+            ]
+        },
+        "koninck-salamon": {
+            "file": "koninck-salamon.jpg",
+            "title": "Salamon felszenteli a templomot",
+            "creator": "Philips Koninck",
+            "date": "1664",
+            "holder": "Agnes Etherington Art Centre, Kingston",
+            "alt": "Festmény: viharos ég alatt fehér ruhás papok és díszes ruhás király a szabadban, mögöttük hatalmas tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Philips_Koninck_-_Solomon_Dedicating_the_Temple_outside_Jerusalem,_circa_1664.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "blocke-salamon": {
+            "file": "blocke-salamon.jpg",
+            "title": "Salamon imádkozik a templomban",
+            "creator": "Isaac van den Blocke",
+            "date": "1611–1614",
+            "holder": "Germanisches Nationalmuseum, Nürnberg",
+            "alt": "Festmény: aranyló palástban térdelő király kitárt karral imádkozik egy oszlopos templomban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Isaac_van_den_Blocke_-_Solomon_praying_in_the_temple.jpeg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "poynter-saba": {
+            "file": "poynter-saba.jpg",
+            "title": "Sába királynőjének látogatása Salamon királynál",
+            "creator": "Edward Poynter",
+            "date": "1890",
+            "holder": "Art Gallery of New South Wales, Sydney",
+            "alt": "Festmény: vörös oszlopos trónteremben Sába királynője felmegy az oroszlánokkal díszített lépcsőn Salamonhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Edward_John_Poynter_-_The_visit_of_the_Queen_of_Sheba_to_King_Solomon_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "bourdon-balvanyok": {
+            "file": "bourdon-balvanyok.jpg",
+            "title": "Salamon áldozatot mutat be a bálványoknak",
+            "creator": "Sébastien Bourdon",
+            "date": "1646–1647",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: szobor előtt kék köpenyes Salamon imára kulcsolt kézzel, mellette nők az áldozati oltárnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Bourdon_-_Solomon_making_a_sacrifice_to_the_idols.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "eeckhout-jeroboam": {
+            "file": "eeckhout-jeroboam.jpg",
+            "title": "Jeroboám áldozata Bételben",
+            "creator": "Gerbrand van den Eeckhout",
+            "date": "1656",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: füstölgő oltár előtt vörös palástos király kinyújtott karral a prófétára mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Jeroboam%27s_Sacrifice_at_Bethel_-_WGA7465.jpg",
+            "focus": [
+                52,
+                40
+            ]
+        },
+        "mieris-ahija": {
+            "file": "mieris-ahija.jpg",
+            "title": "Jeroboám felesége és Ahija próféta",
+            "creator": "Frans van Mieris",
+            "date": "1671",
+            "holder": "Palais des Beaux-Arts, Lille",
+            "alt": "Festmény: vak, idős próféta székéből szól az ajtón belépő, álruhás asszonyhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lille_PdBA_mieris_femme_de_jeroboam.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "brown-illes": {
+            "file": "brown-illes.jpg",
+            "title": "Illés és az özvegy fia",
+            "creator": "Ford Madox Brown",
+            "date": "1864",
+            "holder": "Birmingham Museum and Art Gallery",
+            "alt": "Festmény: Illés karjában hozza le a lépcsőn az életre kelt kisfiút, lent anyja imára kulcsolja a kezét.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_Elijah_and_the_Widow%27s_Son_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                22
+            ]
+        },
+        "breenbergh-illes": {
+            "file": "breenbergh-illes.jpg",
+            "title": "Illés áldozata",
+            "creator": "Bartholomeus Breenbergh",
+            "date": "1645",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Fekete-fehér felvétel a festményről: az oltárra tűz száll le az égből, a nép arcra borul.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bartholomeus_Breenbergh_-_Elijah%27s_Sacrifice_-_KMSsp500_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "rubens-illes": {
+            "file": "rubens-illes.jpg",
+            "title": "Illés kenyeret és vizet kap az angyaltól",
+            "creator": "Peter Paul Rubens",
+            "date": "1625–1628",
+            "holder": "Musée Bonnat-Helleu, Bayonne",
+            "alt": "Festmény: szárnyas angyal kenyeret és poharat nyújt a szakállas Illésnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Prophet_Elijah_Receiving_Bread_and_Water_from_an_Angel_-_WGA20436.jpg",
+            "focus": [
+                48,
+                30
+            ]
+        },
+        "dore-oreg-salamon": {
+            "file": "dore-oreg-salamon.jpg",
+            "title": "Salamon király öregkorában",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: trónján ülő, hosszú szakállú, koronás király iratokkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:087.King_Solomon_in_Old_Age.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "dore-szirek": {
+            "file": "dore-szirek.jpg",
+            "title": "Az izraeliták legyőzik a szíreket",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: domboldalon összecsapó hatalmas seregek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:092.The_Israelites_Slaughter_the_Syrians.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "smetham-nabot": {
+            "file": "smetham-nabot.jpg",
+            "title": "Nábót a szőlőjében",
+            "creator": "James Smetham",
+            "date": "1856",
+            "holder": "Tate, London",
+            "alt": "Festmény: szőlőlugas alatt fekvő, fehér ruhás férfi szőlőt szemez.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:James_Smetham_(1821-1889)_-_Naboth_in_his_Vineyard_-_N03203_-_National_Gallery.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "lairesse-jeroboam": {
+            "file": "lairesse-jeroboam.jpg",
+            "title": "Jeroboám áldozatot mutat be az aranyborjúnak",
+            "creator": "Gerard de Lairesse",
+            "date": "17. század második fele",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény (fekete-fehér felvétel): oszlop tetején álló borjú körül hódoló tömeg, az oltárnál a király.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerard_de_Lairesse_-_King_Jeroboam_Making_Sacrifice_to_the_Golden_Calf_(Jeroboam%27s_Sin)_-_KMSsp308_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "giordano-salamon": {
+            "file": "giordano-salamon.jpg",
+            "title": "Salamon álma",
+            "creator": "Luca Giordano",
+            "date": "1694–1695 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: ágyán alvó ifjú királyra fénysugár hull az égből, fölötte felhőkön trónoló alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Luca_Giordano_-_Dream_of_Solomon_-_WGA09004.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "nome-asza": {
+            "file": "nome-asza.jpg",
+            "title": "Ásza király leromboltatja a bálványokat",
+            "creator": "François de Nomé",
+            "date": "17. század",
+            "holder": "Fitzwilliam Museum, Cambridge",
+            "alt": "Festmény: sötétből kiemelkedő, aranyló oszlopcsarnok, jobb oldala darabokra hullik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_de_Nom%C3%A9_(c.1593-after_1644)_-_King_Asa_of_Judah_Destroying_the_Idols_-_PD.12-1962_-_Fitzwilliam_Museum.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "luyken-achab": {
+            "file": "luyken-achab.jpg",
+            "title": "Acháb halála",
+            "creator": "Jan Luyken",
+            "date": "1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: íjász céloz a harci kocsiján álló királyra a csatában.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dood_van_Achab_op_zijn_strijdwagen,_RP-P-OB-45.894.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "holman-rezmedence": {
+            "file": "holman-rezmedence.jpg",
+            "title": "A réz „tenger”",
+            "creator": "A Holman-Biblia illusztrátora",
+            "date": "1890",
+            "holder": null,
+            "alt": "Színes nyomat: nagy medence, amelyet tizenkét réz ökör tart.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holman_Molten_Sea.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fenykep-szamaria": {
+            "file": "fenykep-szamaria.jpg",
+            "title": "Szamaria látképe (Szebasztije)",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: dombos táj, előtérben két álló ember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Northern_views._Distant_view_of_Samaria_(Sebastiyeh)_LOC_matpc.01061.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

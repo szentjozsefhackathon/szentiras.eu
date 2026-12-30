@@ -1,0 +1,471 @@
+{
+    "chapters": {
+        "1": "de-gelder-hanna",
+        "2": "eeckhout-samuel",
+        "3": "sant-samuel",
+        "4": "copley-heli",
+        "5": "poussin-asdod",
+        "6": "dore-szovetseg-ladaja",
+        "7": "field-lada",
+        "8": "hoet-kiralyt-kernek",
+        "9": "moeyaert-samuel-saul",
+        "10": "dore-samuel-saul",
+        "11": "picart-gibea",
+        "12": "hoet-samuel-esoert",
+        "13": "fenykep-mikmasz",
+        "14": "delacroix-hegyek",
+        "15": "copley-samuel",
+        "16": "veronese-david",
+        "17": "caravaggio-david",
+        "18": "steen-david",
+        "19": "rembrandt-saul",
+        "20": "leighton-jonatan",
+        "21": "de-gelder-ahimelek",
+        "22": "tissot-adullam",
+        "23": "dore-jonatan",
+        "24": "de-poorter-engedi",
+        "25": "rubens-abigail",
+        "26": "dore-david-saul",
+        "27": "fenykep-portya-utan",
+        "28": "van-oostsanen-endor",
+        "29": "fenykep-ain-dzsalud",
+        "30": "roberts-semua",
+        "31": "saul-halala"
+    },
+    "pictures": {
+        "de-gelder-hanna": {
+            "file": "de-gelder-hanna.jpg",
+            "title": "Hanna bemutatja Sámuelt Élinek",
+            "creator": "Arent de Gelder",
+            "date": "1710 körül",
+            "holder": "Agnes Etherington Art Centre, Kingston",
+            "alt": "Festmény: vörös-arany ruhás Éli ül a templomban, lábához kisfiú lép, mögötte szülei egy báránnyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arent_de_Gelder_-_Hannah_Presenting_Samuel_to_Eli,_circa_1710.jpg",
+            "focus": [
+                65,
+                40
+            ]
+        },
+        "eeckhout-samuel": {
+            "file": "eeckhout-samuel.jpg",
+            "title": "Hanna elviszi a gyermek Sámuelt Élihez",
+            "creator": "Gerbrand van den Eeckhout",
+            "date": "1660-as évek",
+            "holder": "Ashmolean Museum, Oxford",
+            "alt": "Festmény: fehér ruhás kisfiú áll a térdelő anyja mellett, a főpapi süveges Éli felé fordulva.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eeckhout,_Gerbrand_van_den_-_The_Infant_Samuel_brought_by_Hannah_to_Eli_-_Ashmolean_Museum.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "sant-samuel": {
+            "file": "sant-samuel.jpg",
+            "title": "A gyermek Sámuel",
+            "creator": "James Sant",
+            "date": "19. század",
+            "holder": "Bury Art Museum",
+            "alt": "Festmény: ágyában felülő fehér inges kisfiú, tágra nyílt szemmel figyel felfelé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:James_Sant_(1820-1916)_-_The_Infant_Samuel_-_0104-1901_-_Bury_Art_Museum.jpg",
+            "focus": [
+                55,
+                28
+            ]
+        },
+        "moeyaert-samuel-saul": {
+            "file": "moeyaert-samuel-saul.jpg",
+            "title": "Sámuel és Saul",
+            "creator": "Claes Moeyaert",
+            "date": "17. század első fele",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: dombos tájban emberek juhokat készítenek elő az áldozathoz, jobbra Sámuel Saullal beszél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Claes_Moeyaert_-_Samuel_and_Saul.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "copley-samuel": {
+            "file": "copley-samuel.jpg",
+            "title": "Sámuel megfeddi Sault",
+            "creator": "John Singleton Copley",
+            "date": "1798",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: fehér fejkendős Sámuel kinyújtott karral szól a vörös köpenyes Saulhoz, akit katonák vesznek körül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Samuel_reproving_Saul.jpg",
+            "focus": [
+                45,
+                35
+            ]
+        },
+        "veronese-david": {
+            "file": "veronese-david.jpg",
+            "title": "Dávid felkenése",
+            "creator": "Paolo Veronese",
+            "date": "1555 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: tömeg közepén az idős Sámuel olajat önt a térdelő fiatal Dávid fejére.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paolo_Caliari,_called_Veronese_-_The_Anointment_of_David_-_Google_Art_Project.jpg",
+            "focus": [
+                42,
+                55
+            ]
+        },
+        "caravaggio-david": {
+            "file": "caravaggio-david.jpg",
+            "title": "Dávid Góliát fejével",
+            "creator": "Caravaggio",
+            "date": "1605–1610 között",
+            "holder": "Galleria Borghese, Róma",
+            "alt": "Festmény: sötétből kilépő fiatal Dávid karddal a kezében, kinyújtott karjával Góliát fejét tartja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_with_the_Head_of_Goliath-Caravaggio_(1610).jpg",
+            "focus": [
+                52,
+                20
+            ]
+        },
+        "steen-david": {
+            "file": "steen-david.jpg",
+            "title": "Dávid győztes hazatérése",
+            "creator": "Jan Steen",
+            "date": "1671",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Festmény: várkapu előtt zenélő, ünneplő nép fogadja Dávidot, lábánál Góliát feje.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_David_Returning_Victorious_after_Defeating_Goliath_and_the_Philistines,_1671.jpg",
+            "focus": [
+                52,
+                50
+            ]
+        },
+        "rembrandt-saul": {
+            "file": "rembrandt-saul.jpg",
+            "title": "Saul és Dávid",
+            "creator": "Rembrandt",
+            "date": "1651–1658 körül",
+            "holder": "Mauritshuis, Hága",
+            "alt": "Festmény: turbános Saul lándzsával ül, függönnyel törli a szemét, mellette Dávid hárfázik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Saul_and_David_-_621_-_Mauritshuis.jpg",
+            "focus": [
+                32,
+                30
+            ]
+        },
+        "leighton-jonatan": {
+            "file": "leighton-jonatan.jpg",
+            "title": "Jonatán jele Dávidnak",
+            "creator": "Frederic Leighton",
+            "date": "1868 körül",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Festmény: fák között íjjal álló, vörös övű férfi a távolba néz, mellette fiatal szolgája.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_Leighton,_1st_Baron_Leighton_of_Stretton_-_Jonathan%E2%80%99s_Token_to_David_-_Google_Art_Project.jpg",
+            "focus": [
+                42,
+                18
+            ]
+        },
+        "de-gelder-ahimelek": {
+            "file": "de-gelder-ahimelek.jpg",
+            "title": "Ahimelek odaadja Dávidnak Góliát kardját",
+            "creator": "Arent de Gelder",
+            "date": "1680-as évek",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Festmény: fátylas, díszes papi ruhát viselő öregember kardot nyújt át a kalapos Dávidnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aert_de_Gelder_(Dutch_-_Ahimelech_Giving_the_Sword_of_Goliath_to_David_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "de-poorter-engedi": {
+            "file": "de-poorter-engedi.jpg",
+            "title": "Saul és Dávid az én-gedi barlangban",
+            "creator": "Willem de Poorter",
+            "date": "1625–1650 között",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Festmény: sötét barlang szájánál a páncélos Dávid térdet hajt a köpenyes Saul előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Willem_de_Poorter_-_Saul_and_David_in_the_cave_of_En-Gedi_-_M.Ob.1888_-_National_Museum_in_Warsaw.jpg",
+            "focus": [
+                52,
+                60
+            ]
+        },
+        "rubens-abigail": {
+            "file": "rubens-abigail.jpg",
+            "title": "Dávid és Abigail találkozása",
+            "creator": "Peter Paul Rubens",
+            "date": "1630 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: fák alatt a térdelő Abigail ajándékokkal fogadja a lóról leszállt, vörös köpenyes Dávidot.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sir_Peter_Paul_Rubens,_The_Meeting_of_David_and_Abigail,_c._1630,_NGA_99280.jpg",
+            "focus": [
+                48,
+                50
+            ]
+        },
+        "van-oostsanen-endor": {
+            "file": "van-oostsanen-endor.jpg",
+            "title": "Saul az endori halottidézőnél",
+            "creator": "Jacob Cornelisz van Oostsanen",
+            "date": "1526",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: romok között bagoly mellett ülő nő varázsol, a háttérben Sámuel alakja kel ki a sírból.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saul_bij_de_heks_van_Endor_Rijksmuseum_SK-A-668.jpeg",
+            "focus": [
+                35,
+                50
+            ]
+        },
+        "saul-halala": {
+            "file": "saul-halala.jpg",
+            "title": "Saul halála",
+            "creator": "Johann Rottenhammer követője",
+            "date": "1620 körül",
+            "holder": "Royal Collection, London",
+            "alt": "Festmény: barnás tájban fák között lovasok kavargó csatája.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Imitator_of_Johann_Rottenhammer_the_Elder_(1565-1625)_-_The_Death_of_Saul_-_RCIN_403463_-_Royal_Collection.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "dore-szovetseg-ladaja": {
+            "file": "dore-szovetseg-ladaja.jpg",
+            "title": "A szövetség ládája visszatér Bét-Semesbe",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: aratók a gabonatáblában a felkelő nap fényében közeledő szekér felé fordulnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:070.The_Ark_Is_Returned_to_Beth-shemesh.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "dore-samuel-saul": {
+            "file": "dore-samuel-saul.jpg",
+            "title": "Sámuel megáldja Sault",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: botra támaszkodó öreg próféta előtt térdelő fiatal férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:070A.Samuel_Blesses_Saul.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "dore-david-saul": {
+            "file": "dore-david-saul.jpg",
+            "title": "Dávid megmutatja Saulnak, hogy megkímélte",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: szakadék szélén kiáltó férfi, a túloldalon sereg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:074.David_Shows_Saul_How_He_Spared_His_Life.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "poussin-asdod": {
+            "file": "poussin-asdod.jpg",
+            "title": "Az asdódi dögvész",
+            "creator": "Nicolas Poussin",
+            "date": "1630–1631",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: antik város terén haldoklók és menekülők, balra ledőlt bálványszobor.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:La_Peste_d%27Asdod_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7276_;_MR_2312.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "dore-jonatan": {
+            "file": "dore-jonatan.jpg",
+            "title": "Dávid és Jonatán",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: két ifjú sűrű erdő mélyén, víz mellett búcsúzik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:073A.David_and_Jonathan.jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "field-lada": {
+            "file": "field-lada.jpg",
+            "title": "A szövetség ládája",
+            "creator": "Erastus Salisbury Field",
+            "date": "1865–1880 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: aratók a búzatáblán, mögöttük szekéren érkezik a szövetség ládája.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ark_of_the_Covenant_(Erastus_Salisbury_Field).jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "copley-heli": {
+            "file": "copley-heli.jpg",
+            "title": "Éli és Sámuel",
+            "creator": "John Singleton Copley",
+            "date": "1780",
+            "holder": "Wadsworth Atheneum, Hartford",
+            "alt": "Festmény: ülő, ősz szakállú főpap, mellette a fölfelé mutató gyermek Sámuel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eli_and_Samuel.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "roberts-semua": {
+            "file": "roberts-semua.jpg",
+            "title": "Szemua (az ókori Estemoa)",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: hegyi ösvényen ereszkedő tevés utasok, a gerincen a falu.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Semua_-_1927.99_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "delacroix-hegyek": {
+            "file": "delacroix-hegyek.jpg",
+            "title": "Arabok csatározása a hegyekben",
+            "creator": "Eugène Delacroix",
+            "date": "1863",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: sziklás hegyszorosban harcoló puskások és lovasok, fent vár áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Arabes_escarmouches_dans_les_montagnes_(1863).jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "hoet-kiralyt-kernek": {
+            "file": "hoet-kiralyt-kernek.jpg",
+            "title": "Izrael vénei királyt kérnek Sámueltől",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: a vének meghajolva beszélnek a köpenyes Sámuelhez egy udvarban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753507).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "picart-gibea": {
+            "file": "picart-gibea.jpg",
+            "title": "Sírás Gibeában",
+            "creator": "Bernard Picart",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: a város előtt asszonyok és férfiak siratják a rossz hírt, a követek a háttérben állnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753524).jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "hoet-samuel-esoert": {
+            "file": "hoet-samuel-esoert.jpg",
+            "title": "Sámuel esőért kiált",
+            "creator": "Gerard Hoet",
+            "date": "1728",
+            "holder": null,
+            "alt": "Rézmetszet: Sámuel térden állva emeli kezét, az égen villámlik, mellette Saul király dárdával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Figures_de_la_Bible._1728_(5753535).jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "fenykep-mikmasz": {
+            "file": "fenykep-mikmasz.jpg",
+            "title": "A mikmászi szurdok",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: meredek sziklák közt futó keskeny völgy.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Northern_views._Gorge_at_Michmash_LOC_matpc.01043.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "fenykep-ain-dzsalud": {
+            "file": "fenykep-ain-dzsalud.jpg",
+            "title": "Forrás a Jezreel völgyében (Ain Dzsálúd)",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1914",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: lovasok a sziklafal alatti tó vizében.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Northern_views._Gideon%27s_Fountain_(%27Ain_Jalud)_LOC_matpc.06984.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fenykep-portya-utan": {
+            "file": "fenykep-portya-utan.jpg",
+            "title": "Beduin portya után",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: férfiak pihennek egy lóval egy kőfal tövében.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Costumes,_characters,_etc._Aftermath_of_a_Bedouin_raid_LOC_matpc.22615.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tissot-adullam": {
+            "file": "tissot-adullam.jpg",
+            "title": "Dávid az adullámi barlangba megy",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: sziklák között kúszó férfi egy barlang szájánál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_277_David_goes_to_the_cave_of_Adullam_1_Samuel_22_1_for_Brunoff_265_David_se_retire_dans_la_caverne_d%27Odollam.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        }
+    }
+}

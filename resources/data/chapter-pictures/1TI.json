@@ -1,0 +1,82 @@
+{
+    "chapters": {
+        "1": "caravaggio-damaszkusz",
+        "2": "priscilla-orans",
+        "3": "bloemaert-pal",
+        "4": "steen-asztali-aldas",
+        "5": "memling-ima",
+        "6": "bosch-fukar"
+    },
+    "pictures": {
+        "memling-ima": {
+            "file": "memling-ima.jpg",
+            "title": "Imádkozó öregasszony Szent Annával",
+            "creator": "Hans Memling",
+            "date": "1465–1470 körül",
+            "holder": "Morgan Library & Museum, New York",
+            "alt": "Festmény: fehér kendős, összetett kezű asszony, mögötte Szent Anna, háttérben város.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hans_Memling_-_Old_Woman_at_Prayer_with_St._Anne_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                36
+            ]
+        },
+        "steen-asztali-aldas": {
+            "file": "steen-asztali-aldas.jpg",
+            "title": "Asztali ima",
+            "creator": "Jan Steen",
+            "date": "1660",
+            "holder": "magángyűjtemény",
+            "alt": "Festmény: hordóból rögtönzött asztalnál imádkozó férfi, vele szemben anya a gyermekével.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Steen_-_The_Prayer_Before_the_Meal,_1660.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bosch-fukar": {
+            "file": "bosch-fukar.jpg",
+            "title": "A halál és a fukar",
+            "creator": "Hieronymus Bosch",
+            "date": "1485–1490 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: boltíves szobában ágyában ülő ember, az ajtón belép a halál, az ágy előtt pénzesláda.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_050.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "caravaggio-damaszkusz": {
+            "file": "caravaggio-damaszkusz.jpg",
+            "title": "Megtérés a damaszkuszi úton",
+            "creator": "Caravaggio",
+            "date": "1600–1601",
+            "holder": "Santa Maria del Popolo, Róma",
+            "alt": "Festmény: a földön fekvő férfi kitárja a karját egy hatalmas foltos ló alatt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Conversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "bloemaert-pal": {
+            "file": "bloemaert-pal.jpg",
+            "title": "Pál apostol",
+            "creator": "Abraham Bloemaert",
+            "date": "1631",
+            "holder": "Centraal Museum, Utrecht",
+            "alt": "Festmény: oldalra néző, hosszú fehér szakállú férfi, összekulcsolt keze könyvön.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Apostle_Paul_by_Abraham_Bloemaert_Centraal_Museum_6180.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        }
+    }
+}

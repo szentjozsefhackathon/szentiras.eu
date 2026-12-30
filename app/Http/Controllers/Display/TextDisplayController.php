@@ -37,6 +37,8 @@ use SzentirasHu\Service\Text\TranslationLinkService;
 use SzentirasHu\Service\Text\TranslationService;
 use View;
 use SzentirasHu\Service\Reference\NumberingSchemeService;
+use SzentirasHu\Data\Enum\BookGroup;
+use SzentirasHu\Models\ChapterPicture;
 use SzentirasHu\Service\Editor\EditorService;
 use SzentirasHu\Service\Ai\CommentaryService;
 use SzentirasHu\Service\Cdn\CacheTagCollector;
@@ -207,6 +209,42 @@ class TextDisplayController extends Controller
         }
 
         return [$inText, $below];
+    }
+
+    /**
+     * The picture behind the header of the page: that of the chapter in which the text begins. Among several
+     * passages, as in the readings of a mass, the first one from a Gospel decides.
+     *
+     * @param VerseContainer[] $verseContainers
+     */
+    private function backgroundPicture(array $verseContainers, Translation $translation): ?Picture
+    {
+        $gospels = array_filter(
+            $verseContainers,
+            static fn (VerseContainer $verseContainer): bool => in_array($verseContainer->book->usx_code, ['MAT', 'MRK', 'LUK', 'JHN'], true)
+        );
+        foreach ([...$gospels, ...$verseContainers] as $verseContainer) {
+            $verse = $verseContainer->getParsedVerses()[0] ?? null;
+            if ($verse === null) {
+                continue;
+            }
+            $usxCode = $verseContainer->book->usx_code;
+            $chapter = (int) $verse->chapter;
+            if ($usxCode === 'PSA') {
+                $chapter = $this->psalmNumberingService->convertVerse(
+                    $chapter,
+                    (int) $verse->numv,
+                    $translation,
+                    $this->translationService->getDefaultTranslation()
+                )[0]['chapter'] ?? $chapter;
+            }
+            $chapterPicture = ChapterPicture::query()->where('usx_code', $usxCode)->where('chapter', $chapter)->with('picture')->first();
+            if ($chapterPicture !== null) {
+                return $chapterPicture->picture;
+            }
+        }
+
+        return null;
     }
 
     private function isWholeChapters(VerseContainer $verseContainer): bool
@@ -517,6 +555,7 @@ class TextDisplayController extends Controller
                 'famousPassages' => $this->famousPassagesIn($verseContainers, $translation),
                 'picturePage' => $picturePage,
                 'picturePageImage' => $picturePage === null ? null : $this->pericopePageService->sharePicture($picturePage),
+                'backgroundPicture' => $this->backgroundPicture($verseContainers, $translation),
                 'picturePagesInText' => $picturePagesInText,
                 'picturePagesBelow' => $compareTranslation
                     ? $this->pericopePageService->findOverlapping($displayContainers, $translation)
@@ -654,7 +693,11 @@ class TextDisplayController extends Controller
         $translatedRef = $this->referenceService->translateReference($canonicalRef, $translation->id);
         $book = $this->bookRepository->getByAbbrevForTranslation($translatedRef->bookRefs[0]->bookId, $translation);
         if ($book) {
-            return View::make('textDisplay.book', $this->getBookViewArray($book, $this->textService->getTranslatedVerses($canonicalRef, $translation), $translation, $canonicalRef, $translatedRef));
+            return View::make('textDisplay.book', [
+                ...$this->getBookViewArray($book, $this->textService->getTranslatedVerses($canonicalRef, $translation), $translation, $canonicalRef, $translatedRef),
+                'bookGroup' => BookGroup::fromUsxCode($book->usx_code),
+                'chapterPictures' => ChapterPicture::query()->where('usx_code', $book->usx_code)->with('picture')->get()->pluck('picture', 'chapter'),
+            ]);
         } else {
             $defaultTranslation = $this->translationService->getDefaultTranslation();
             $defaultCanonicalRef = $this->referenceService->translateReference($canonicalRef, $defaultTranslation->id);
