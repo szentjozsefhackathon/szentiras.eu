@@ -3,17 +3,16 @@
 .large-print-toggle {
     display: inline-flex;
     align-items: center;
-    gap: 0.6rem;
+    justify-content: center;
+    min-width: 2.75rem;
     min-height: 2.75rem;
-    padding: 0.3rem 0.75rem;
+    padding: 0.3rem 0.5rem;
     border: 1px solid currentColor;
     border-radius: 0.5rem;
     background: none;
     color: var(--text-color);
     font-family: var(--text-font);
-    font-size: 1rem;
-    font-weight: 600;
-    line-height: 1.2;
+    font-size: 0.9375rem;
 
     &:hover {
         background-color: ~"color-mix(in srgb, var(--text-color) 12%, transparent)";
@@ -25,10 +24,11 @@
     }
 }
 
-/* The menu across the top of the picture pages has little room to spare. */
-body:not(.has-sidebar) .large-print-toggle {
-    padding-inline: 0.5rem;
-    font-size: 0.9375rem;
+/* In the menu across the top of the picture pages it is followed by the first item. */
+@media (min-width: 992px) {
+    body:not(.has-sidebar) .large-print-toggle {
+        margin-right: 0.5rem;
+    }
 }
 
 .large-print-icon {
@@ -101,24 +101,6 @@ body:not(.has-sidebar) .large-print-toggle {
 
         .sitesubtitle {
             white-space: normal;
-        }
-
-        /* On phones the name and the menu button share the first row, this button has the second. */
-        @media (max-width: 767.98px) {
-            .navbar-toggler {
-                order: 1;
-            }
-
-            .large-print-toggle {
-                order: 2;
-                flex: 1 0 100%;
-                justify-content: center;
-                margin-top: 0.5rem;
-            }
-
-            .navbar-collapse {
-                order: 3;
-            }
         }
 
         /* The menu across the top of the picture pages is wider than the screen at this size. */

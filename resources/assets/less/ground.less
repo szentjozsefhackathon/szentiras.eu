@@ -68,6 +68,7 @@
         }
 
         .navbar {
+            --menu-panel-color: #372f28;
             --bs-navbar-brand-color: var(--text-color);
             --bs-navbar-brand-hover-color: var(--link-hover-color);
             --bs-navbar-toggler-border-color: var(--bs-border-color);
@@ -113,14 +114,12 @@
             border-radius: 0.6rem;
         }
 
-        /* In the fixed menu the submenus have no ground of their own. */
-        @media (min-width: 992px) {
-            .site-sidebar .navbar-nav .dropdown-menu {
-                .wall-colors();
-                --bs-dropdown-link-color: var(--text-color);
-                --bs-dropdown-link-hover-color: var(--text-color);
-                --bs-dropdown-link-hover-bg: var(--control-hover-color);
-            }
+        /* In the menu the submenus have no ground of their own. */
+        .navbar .navbar-nav .dropdown-menu {
+            .wall-colors();
+            --bs-dropdown-link-color: var(--text-color);
+            --bs-dropdown-link-hover-color: var(--text-color);
+            --bs-dropdown-link-hover-bg: var(--control-hover-color);
         }
     }
 }

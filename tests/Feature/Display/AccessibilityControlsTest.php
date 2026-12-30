@@ -258,7 +258,7 @@ class AccessibilityControlsTest extends FastDatabaseTestCase
             ], false);
     }
 
-    public function test_every_page_offers_the_large_print_view_with_a_visible_label(): void
+    public function test_every_page_offers_the_large_print_view_by_an_icon_with_an_accessible_name(): void
     {
         foreach (['/', '/TESTTRANS/Ter2'] as $path) {
             $response = $this->get($path)->assertOk();
@@ -267,8 +267,9 @@ class AccessibilityControlsTest extends FastDatabaseTestCase
             $response->assertSeeInOrder([
                 'class="navbar-brand"',
                 'class="large-print-toggle"',
-                '<span class="large-print-on">Nagybetűs</span>',
-                '<span class="large-print-off">Normál betűk</span>',
+                'class="large-print-icon" aria-hidden="true"',
+                '<span class="large-print-on"><span class="visually-hidden">Nagybetűs</span></span>',
+                '<span class="large-print-off"><span class="visually-hidden">Normál betűk</span></span>',
                 'id="navbar"',
             ], false);
         }
