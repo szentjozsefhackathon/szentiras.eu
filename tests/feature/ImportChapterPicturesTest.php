@@ -62,9 +62,27 @@ class ImportChapterPicturesTest extends FastDatabaseTestCase
         }
     }
 
+    public function test_the_picture_of_the_chapter_is_the_picture_of_the_link_preview(): void
+    {
+        $this->writeBook('GEN', [2 => 'edenkert']);
+        $this->import()->assertSuccessful();
+        $picture = Picture::query()->where('slug', 'edenkert')->firstOrFail();
+
+        foreach (['/TESTTRANS/Ter2', '/TESTTRANS/Ter2,1'] as $address) {
+            $this->get($address)
+                ->assertOk()
+                ->assertSee('<meta property="og:image" content="'.$picture->url('share').'">', false)
+                ->assertSee('<meta property="og:image:alt" content="Festmény egy kertről.">', false)
+                ->assertDontSee('img/biblia.jpg', false);
+        }
+    }
+
     public function test_the_text_of_a_chapter_without_a_picture_has_no_background(): void
     {
-        $this->get('/TESTTRANS/Ter2')->assertOk()->assertDontSee('reading-background', false);
+        $this->get('/TESTTRANS/Ter2')
+            ->assertOk()
+            ->assertDontSee('reading-background', false)
+            ->assertSee('<meta property="og:image" content="'.asset('img/biblia.jpg').'">', false);
     }
 
     public function test_the_photographer_and_the_license_are_named_when_the_license_requires_it(): void

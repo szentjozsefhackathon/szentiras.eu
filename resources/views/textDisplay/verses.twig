@@ -16,10 +16,12 @@
     <meta property="og:url" content="{{ url('/' ~ canonicalUrl ) }}">
     <meta property="og:title" content="{{ metaTitle }}">
     <meta property="og:description" content="{{ teaser }}">
-    {% if picturePageImage %}
-        <meta property="og:image" content="{{ picturePageImage.url('share') }}">
+    {% set shareImage = picturePageImage ?: backgroundPicture %}
+    {% if shareImage %}
+        <meta property="og:image" content="{{ shareImage.url('share') }}">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="{{ shareImage.alt }}">
     {% else %}
         <meta property="og:image" content="{{ asset('img/biblia.jpg')}}">
     {% endif %}
