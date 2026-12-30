@@ -339,18 +339,27 @@
     }
 }
 
-/* Notes and commentaries: small sans-serif text, so that they never read on from the scripture. */
+/* No specificity beyond that of its caller, so the reader's choice of left aligned text still wins. */
+.justified-text() {
+    text-align: justify;
+    hyphens: auto;
+    hyphenate-limit-chars: 7 3 3;
+}
+
+/* Notes and commentaries: sans-serif text a little smaller than the scripture, so that they never read on
+   from it. They are read at length too, hence the full text colour and the short lines. */
 main .footnotes.parsedVerses,
 main .commentary-container {
     font-family: var(--text-font);
-    font-size: calc(var(--book-font-size) * 0.875);
-    line-height: 1.55;
+    font-size: calc(var(--book-font-size) * 0.9375);
+    line-height: 1.45;
     text-align: left;
     hyphens: manual;
 }
 
 main .footnotes.parsedVerses {
     background: none;
+    .justified-text();
 
     summary {
         display: flex;
@@ -383,11 +392,11 @@ main .footnotes.parsedVerses {
     }
 
     p.footnote {
-        max-width: 48rem;
+        max-width: 42em;
         margin: 0;
-        padding: 0.25rem 0 0.25rem 1.3rem;
+        padding: 0.2rem 0 0.2rem 1.3rem;
         font-size: 1em;
-        color: var(--muted-text-color);
+        color: var(--text-color);
     }
 }
 
@@ -415,15 +424,14 @@ main .footnotes.parsedVerses {
 }
 
 main .commentary-panel {
-    max-width: 48rem;
+    max-width: 42em;
     margin: 0.4rem 0 0.75rem;
     padding-left: 1.3rem;
     background: none;
     font-family: inherit;
     font-size: 1em;
-    line-height: 1.6;
-    text-align: left;
-    hyphens: manual;
+    line-height: inherit;
+    .justified-text();
 
     .commentary > header {
         display: flex;
@@ -433,6 +441,8 @@ main .commentary-panel {
 
     h1, h2, h3, h4, h5, h6 {
         color: var(--text-color);
+        text-align: left;
+        hyphens: manual;
     }
 
     .commentary > header h3 {
