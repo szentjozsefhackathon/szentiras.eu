@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\Session;
 use Illuminate\Support\Str;
 use Redirect;
 use SzentirasHu\Http\Controllers\Controller;
+use SzentirasHu\Service\MarginNote\MarginNoteService;
 use SzentirasHu\Service\Reference\CanonicalReference;
 use SzentirasHu\Service\Reference\ChapterRequestGuard;
 use SzentirasHu\Service\Reference\ParsingException;
@@ -86,7 +87,7 @@ class TextDisplayController extends Controller
      * @var \SzentirasHu\Service\Ai\CommentaryService
      */
     private $commentaryService;
-    function __construct(TranslationRepository $translationRepository, BookRepository $bookRepository, VerseRepository $verseRepository, ReadingPlanRepository $readingPlanRepository, ReferenceService $referenceService, TextService $textService, NumberingSchemeService $numberingSchemeService, CommentaryService $commentaryService, protected BookService $bookService, protected TranslationService $translationService, protected EditorService $editorService, protected ChapterRequestGuard $chapterRequestGuard, protected CacheTagCollector $cacheTagCollector, protected PericopePageService $pericopePageService, protected TranslationLinkService $translationLinkService, protected PsalmNumberingService $psalmNumberingService)
+    function __construct(TranslationRepository $translationRepository, BookRepository $bookRepository, VerseRepository $verseRepository, ReadingPlanRepository $readingPlanRepository, ReferenceService $referenceService, TextService $textService, NumberingSchemeService $numberingSchemeService, CommentaryService $commentaryService, protected BookService $bookService, protected TranslationService $translationService, protected EditorService $editorService, protected ChapterRequestGuard $chapterRequestGuard, protected CacheTagCollector $cacheTagCollector, protected PericopePageService $pericopePageService, protected TranslationLinkService $translationLinkService, protected PsalmNumberingService $psalmNumberingService, protected MarginNoteService $marginNoteService)
     {
         $this->translationRepository = $translationRepository;
         $this->bookRepository = $bookRepository;
@@ -561,6 +562,7 @@ class TextDisplayController extends Controller
                     ? $this->pericopePageService->findOverlapping($displayContainers, $translation)
                         ->reject(fn (FamousPassage $passage): bool => $passage->id === $picturePage?->id)
                     : $picturePagesBelow,
+                'marginNotes' => $compareTranslation ? [] : $this->marginNoteService->forContainers($displayContainers, $translation),
                 'teaser' => $this->buildMetaDescription($verseContainers, $translation),
                 'chapterLinks' => $chapterLinks,
                 'media' => $mediaVerses ?? [],

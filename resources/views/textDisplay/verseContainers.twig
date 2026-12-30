@@ -1,6 +1,7 @@
 {% for verseContainer in verseContainers %}
     {% set containerIndex = loop.index0 %}
-    <section class="passage"{% if hasPassageHeaders %} id="szakasz-{{ loop.index }}" aria-labelledby="szakasz-cim-{{ loop.index }}"{% endif %}>
+    {% set containerNotes = marginNotes[containerIndex] ?? null %}
+    <section class="passage{{ containerNotes ? ' passage-with-notes' }}"{% if hasPassageHeaders %} id="szakasz-{{ loop.index }}" aria-labelledby="szakasz-cim-{{ loop.index }}"{% endif %}>
     <div>
         {% if hasPassageHeaders %}
             {% set passageChapter = verseContainer.bookRef.chapterRanges[0].chapterRef.chapterId %}
@@ -57,7 +58,10 @@
                 'highlightedGepis': highlightedGepis|default([])
             }) }}
          {% else %}
-            {{ include('textDisplay.parsedVerseContainer', { 'verseContainer' : verseContainer, 'translation' : translation, 'verseToPlaces': verseToPlaces, 'picturePagesByVerse': picturePagesInText[containerIndex] ?? {} }) }}
+            {{ include('textDisplay.parsedVerseContainer', { 'verseContainer' : verseContainer, 'translation' : translation, 'verseToPlaces': verseToPlaces, 'picturePagesByVerse': picturePagesInText[containerIndex] ?? {}, 'noteLinks': containerNotes.links ?? {} }) }}
+            {% if containerNotes %}
+                {% include 'textDisplay.marginNotes' with { 'marginNotes': containerNotes.notes } only %}
+            {% endif %}
          {% endif %}
         </div>
         {# What belongs to the passage but is not scripture: a band of its own at the foot of the sheet #}

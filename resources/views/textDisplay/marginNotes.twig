@@ -1,0 +1,36 @@
+{% import 'pictureCredit.twig' as pictures %}
+{# Small pictures and quotations beside the text; marginNotes.js finds their place and opens their cards. #}
+<div class="margin-notes">
+    {% for item in marginNotes %}
+        {% set note = item.note %}
+        <div class="margin-note" id="{{ item.elementId }}" data-side="{{ note.side.value }}" data-priority="{{ note.priority }}" data-anchor="{{ item.anchor }}">
+            <button type="button" class="margin-note-preview" aria-haspopup="dialog">
+                {% if note.picture %}
+                    <img src="{{ note.picture.url('small') }}" width="{{ note.picture.width }}" height="{{ note.picture.height }}" alt="{{ note.picture.alt }}" loading="lazy" decoding="async" style="object-position: {{ note.picture.focus_x }}% {{ note.picture.focus_y }}%">
+                    <span class="margin-note-title">{{ note.title }}</span>
+                    <span class="margin-note-caption">{{ note.caption }}</span>
+                {% elseif item.quotation %}
+                    <span class="margin-note-quotation">{{ item.quotation.text }}</span>
+                    <span class="margin-note-caption">{{ item.quotation.reference }}</span>
+                {% else %}
+                    <span class="margin-note-title">{{ note.title }}</span>
+                {% endif %}
+            </button>
+            <div class="margin-note-card{{ note.picture ? '' : ' margin-note-card-plain' }}">
+                {% if note.picture %}
+                    <img src="{{ note.picture.url('small') }}" width="{{ note.picture.width }}" height="{{ note.picture.height }}" alt="{{ note.picture.alt }}" loading="lazy" decoding="async">
+                {% endif %}
+                <div class="margin-note-text">
+                    <h2>{{ note.title }}</h2>
+                    {% if note.body %}<p>{{ note.body }}</p>{% endif %}
+                    {% if item.quotation %}
+                        <blockquote>{{ item.quotation.text }}</blockquote>
+                        <p>{% if item.quotation.url %}<a href="{{ item.quotation.url }}">{{ item.quotation.reference }}</a>{% else %}{{ note.catechism ? 'A Katolikus Egyház Katekizmusa, ' ~ note.catechism : item.quotation.reference }}{% endif %}</p>
+                    {% endif %}
+                    {% if note.source %}<p class="margin-note-credit">Forrás: {{ note.source }}</p>{% endif %}
+                    {% if note.picture %}<p class="margin-note-credit">{{ pictures.credit(note.picture) }}</p>{% endif %}
+                </div>
+            </div>
+        </div>
+    {% endfor %}
+</div>

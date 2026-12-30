@@ -381,7 +381,7 @@ class PericopePageService
      *
      * @return array{text: string, reference: string, url: string}|null
      */
-    private function quotation(?string $reference, ?string $excerpt): ?array
+    public function quotation(?string $reference, ?string $excerpt): ?array
     {
         $text = $reference === null ? null : $this->famousPassageService->quotedText($reference);
         if ($reference === null || $text === null) {
@@ -401,7 +401,7 @@ class PericopePageService
      * Speech already has its own marks („Kelj föl…”). A mark whose pair is outside the quoted
      * part is dropped, and text without marks gets them.
      */
-    private function withQuotationMarks(string $text): string
+    public function withQuotationMarks(string $text): string
     {
         $opening = mb_substr_count($text, '„');
         $closing = mb_substr_count($text, '”');

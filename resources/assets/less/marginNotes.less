@@ -1,0 +1,405 @@
+/* Pictures and quotations beside the text: no frames, no headings, so that the text stays the main thing.
+   They stand beside it where the sheet is wide enough, elsewhere a pile of pictures opens them. */
+@margin-notes-width: 11rem;
+@margin-notes-gap: 2rem;
+
+.passage-with-notes {
+    container: passage / inline-size;
+}
+
+.margin-notes,
+.margin-note-card {
+    --has-margins: 0;
+
+    display: none;
+}
+
+.margin-note-link,
+main .parsedVerses .margin-note-link {
+    color: inherit;
+    text-decoration: underline dotted 1px color-mix(in srgb, var(--text-color) 38%, transparent);
+    text-underline-offset: 0.25em;
+    border-radius: 0.2rem;
+    transition: background-color 0.2s;
+
+    &:hover,
+    &.is-active {
+        background-color: var(--control-active-color);
+    }
+}
+
+.margin-note {
+    width: @margin-notes-width;
+
+    &.is-placed {
+        position: absolute;
+    }
+
+    &.is-placed[data-side="left"] {
+        left: var(--sheet-padding);
+    }
+
+    &.is-placed[data-side="right"] {
+        right: var(--sheet-padding);
+    }
+
+    &.is-left-out {
+        display: none;
+    }
+}
+
+.margin-note-preview {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--text-color);
+    font-family: var(--text-font);
+    font-size: 0.86rem;
+    line-height: 1.45;
+    text-align: left;
+
+    > span {
+        display: block;
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 10.5rem;
+        margin-bottom: 0.45rem;
+        border-radius: 0.2rem;
+        object-fit: cover;
+        transition: filter 0.2s;
+
+        :root:not([data-theme="dark"]) & {
+            mix-blend-mode: multiply;
+        }
+    }
+
+    .margin-note-title {
+        font-family: var(--book-font);
+        font-size: 0.95rem;
+        font-weight: 600;
+        line-height: 1.35;
+    }
+
+    .margin-note-quotation {
+        margin-bottom: 0.2rem;
+        font-family: var(--book-font);
+        font-size: 0.98rem;
+        font-style: italic;
+        line-height: 1.55;
+    }
+
+    .margin-note-caption {
+        color: var(--muted-text-color);
+    }
+
+    &:hover img,
+    .is-active > & img {
+        filter: brightness(1.08) saturate(1.1);
+    }
+
+    &:hover .margin-note-title,
+    &:hover .margin-note-quotation {
+        color: var(--link-color);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--link-color);
+        outline-offset: 3px;
+    }
+}
+
+@container passage (min-width: 54rem) {
+    .passage-text:has(> .margin-notes) {
+        position: relative;
+
+        > .parsedVerses {
+            margin-inline: @margin-notes-width + @margin-notes-gap;
+        }
+    }
+
+    .margin-notes {
+        --has-margins: 1;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.75rem 2rem;
+    }
+
+    .margin-notes:has(> .is-below) {
+        padding-top: 2.75rem;
+    }
+
+    main .parsedVerses .margin-note-link {
+        text-decoration: none;
+
+        &.is-left-out {
+            pointer-events: none;
+        }
+    }
+}
+
+/* Without scripts the notes are listed under the text, whole. */
+@media (scripting: none) {
+    .margin-notes {
+        display: grid;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    .margin-note {
+        width: auto;
+        max-width: 35rem;
+    }
+
+    .margin-note-preview {
+        display: none;
+    }
+
+    .margin-note-card {
+        display: block;
+    }
+}
+
+.margin-note-pile {
+    position: fixed;
+    bottom: 1rem;
+    left: 1rem;
+    z-index: 1040;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 3.4rem;
+    min-height: 3.4rem;
+    padding: 0.3rem;
+    border: 0;
+    border-radius: 2rem;
+    background-color: #372e27;
+    color: #f5eee2;
+    font-size: 1.5rem;
+    box-shadow: 0 0.25rem 1.1rem rgb(0 0 0 / 0.45);
+
+    /* On wider screens it stands on the right, next to the floating arrows of the chapters. */
+    @media (min-width: 768px) {
+        right: 1.25rem;
+        left: auto;
+
+        body:has([class^="floating-pagination"]) & {
+            right: 6.5rem;
+        }
+    }
+
+    &[hidden] {
+        display: none;
+    }
+
+    img {
+        width: 2.75rem;
+        height: 2.75rem;
+        border: 2px solid #f5eee2;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    img + img {
+        margin-left: -0.9rem;
+    }
+}
+
+.margin-note-dialog {
+    width: 100%;
+    max-width: 100%;
+    margin: auto 0 0;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: 1rem 1rem 0 0;
+    background-color: var(--sheet-color);
+    color: var(--text-color);
+    font-family: var(--text-font);
+    overscroll-behavior: contain;
+
+    &::backdrop {
+        background-color: rgb(23 16 11 / 0.8);
+    }
+
+    .margin-note-cards {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+
+        &:focus-visible {
+            outline: none;
+        }
+    }
+
+    .margin-note-card {
+        display: block;
+        flex: 0 0 90%;
+        max-height: 78vh;
+        overflow-y: auto;
+        scroll-snap-align: start;
+
+        &:last-child {
+            flex-basis: 100%;
+        }
+
+        > img {
+            display: block;
+            width: 100%;
+            height: 38vh;
+            background-color: #1d1510;
+            object-fit: contain;
+        }
+    }
+
+    .margin-note-card-plain .margin-note-text {
+        padding-top: 3.25rem;
+    }
+
+    .margin-note-text {
+        padding: 1.1rem 1.25rem 1.75rem;
+
+        h2 {
+            margin: 0 0 0.5rem;
+            font-family: var(--book-font);
+            font-size: 1.45rem;
+            font-weight: 400;
+            line-height: 1.25;
+        }
+
+        p {
+            margin: 0 0 0.7rem;
+        }
+
+        blockquote {
+            margin: 0 0 0.7rem;
+            padding: 0;
+            border: 0;
+            background: none;
+            color: inherit;
+            font-family: var(--book-font);
+            font-size: 1.15rem;
+            font-style: normal;
+            line-height: 1.65;
+        }
+
+        .margin-note-credit {
+            margin: 0.5rem 0 0;
+            color: var(--muted-text-color);
+            font-size: 0.84rem;
+
+            a {
+                color: inherit;
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+.margin-note-close,
+.margin-note-step {
+    position: absolute;
+    z-index: 1;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 0;
+    border-radius: 50%;
+    background-color: color-mix(in srgb, var(--sheet-color) 88%, transparent);
+    color: var(--text-color);
+    font-size: 1.15rem;
+
+    &:hover {
+        background-color: var(--sheet-extras-color);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--link-color);
+    }
+}
+
+.margin-note-close {
+    top: 0.5rem;
+    right: 0.5rem;
+}
+
+.margin-note-step {
+    display: none;
+}
+
+@media (min-width: 900px) {
+    .margin-note-dialog {
+        width: min(62rem, 92vw);
+        margin: auto;
+        border-radius: 0.6rem;
+
+        .margin-note-card,
+        .margin-note-card:last-child {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            flex-basis: 100%;
+            height: min(36rem, 80vh);
+
+            > img {
+                height: 100%;
+                min-height: 0;
+            }
+        }
+
+        .margin-note-card-plain,
+        .margin-note-card-plain:last-child {
+            grid-template-columns: minmax(0, 36rem);
+            justify-content: center;
+
+            blockquote {
+                font-size: 1.35rem;
+            }
+        }
+
+        .margin-note-text {
+            align-self: center;
+            max-height: 100%;
+            padding: 3.5rem 2rem 4rem;
+            overflow-y: auto;
+        }
+    }
+
+    .margin-note-step {
+        bottom: 0.6rem;
+        display: block;
+    }
+
+    .margin-note-previous {
+        right: 3.6rem;
+    }
+
+    .margin-note-next {
+        right: 0.6rem;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 899.98px) {
+    .margin-note-dialog[open] {
+        animation: margin-note-rise 0.28s cubic-bezier(0.2, 0.8, 0.3, 1);
+    }
+}
+
+@keyframes margin-note-rise {
+    from {
+        transform: translateY(60%);
+    }
+}
+
+@media print {
+    .margin-notes,
+    .margin-note-pile {
+        display: none !important;
+    }
+}

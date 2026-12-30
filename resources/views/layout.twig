@@ -101,7 +101,7 @@
                     <div class="site-extra-menu">
                         {% block extramenu %}{% endblock %}
                         {% if showRufAd %}
-                        <div class="d-none d-md-block">{# Only show on medium and up #}
+                        <div class="d-none d-lg-block">{# Only in the fixed menu #}
                             {% include 'RUFAd.twig' %}
                         </div>
                         {% endif %}
@@ -121,7 +121,7 @@
                 <div>
                     {% block comments %}{% endblock %}
                     {% if showRufAd %}
-                        <div class="d-block d-md-none">{# Only show on small screens #}
+                        <div class="d-block d-lg-none">{# Below the text where there is no fixed menu #}
                             {% include 'RUFAd.twig' %}
                         </div>
                     {% endif %}

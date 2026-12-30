@@ -190,24 +190,27 @@
             {{ include('textDisplay.translationButtons') }}
         </nav>
         {{ include('textDisplay.share') }}
-        {% include 'textDisplay.relatedLinks' with { 'extraClass': 'd-md-none' } %}
+        {% include 'textDisplay.relatedLinks' with { 'extraClass': 'd-lg-none' } %}
         {% if backgroundPicture %}
             <p class="reading-background-credit">A fejléc képe: {{ pictures.credit(backgroundPicture) }}</p>
         {% endif %}
     </footer>
     </div>
+    {% if marginNotes is not empty %}
+        {% include 'textDisplay.marginNoteDialog' %}
+    {% endif %}
 {% endblock %}
 
 {% block extramenu %}
     {% if verseContainers|length > 1 %}
-        <nav class="related-links d-none d-md-block" aria-label="Ugrás a szakaszokhoz">
+        <nav class="related-links d-none d-lg-block" aria-label="Ugrás a szakaszokhoz">
             <h2>Szakaszok</h2>
             {% for verseContainer in verseContainers %}
                 <a href="#szakasz-{{ loop.index }}">{% if passageTitles[loop.index0] ?? null %}{{ passageTitles[loop.index0] }}: {% endif %}{{ verseContainer.bookRef.toString() }}</a>
             {% endfor %}
         </nav>
     {% endif %}
-    {% include 'textDisplay.relatedLinks' with { 'extraClass': 'd-none d-md-block' } %}
+    {% include 'textDisplay.relatedLinks' with { 'extraClass': 'd-none d-lg-block' } %}
 {% endblock %}
 
 {% if isEditor and mediaEnabled %}

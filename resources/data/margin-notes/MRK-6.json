@@ -1,0 +1,398 @@
+{
+    "reference": "Mk 6",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "saját városába",
+            "title": "Názáret",
+            "caption": "Mária kútja, 1890 körül",
+            "body": "Zsidó falu volt Galileában. Az Ószövetség nem említi.",
+            "picture": "maria-kutja"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "az ács",
+            "title": "Jézus az ácsműhelyben",
+            "caption": "John Everett Millais, 1849–1850",
+            "body": "Jézust az evangéliumok közül egyedül Márké nevezi ácsnak. Máténál „az ácsnak a fia”.",
+            "picture": "millais-acsmuhely"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "testvére",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 500,
+            "excerpt": "Az Ószövetség közismert kifejezésmódjának megfelelően Jézus közeli rokonait jelenti a „testvérei” szó."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "a tizenkettőt",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 765,
+            "excerpt": "Ők, akik Izrael tizenkét törzsét képviselik, az új Jeruzsálem alapkövei."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "Sarut kössenek",
+            "title": "Saru a római korból",
+            "caption": "Eszpartófűből font lábbeli",
+            "body": "A Márk-evangélium szerint a tanítványok sarut viselhettek az úton. Máténál Jézus azt mondja, hogy sarut se vigyenek (Mt 10,10).",
+            "picture": "romai-saru"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "olajjal megkenve",
+            "title": "Jakab levele",
+            "reference": "Jak 5,14",
+            "excerpt": "Beteg valamelyiktek? Hívassa el az Egyház elöljáróit, és azok imádkozzanak fölötte, s kenjék meg olajjal az Úr nevében."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Heródes király",
+            "title": "Heródes Antipász pénze",
+            "caption": "„Heródes tetrarkha”",
+            "body": "Bronzérme Tibériásból. A görög felirat Heródest nem királynak, hanem tetrarkhának nevezi.",
+            "picture": "antipasz-erem-elolap"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "börtönbe vetette",
+            "title": "Makhérusz",
+            "caption": "Heródes erődje a Holt-tengernél",
+            "body": "Josephus Flavius zsidó történetíró szerint Heródes ide küldte fogságba Jánost, és itt végeztette ki. Az erőd romjai Jordániában, a Holt-tengertől keletre állnak.",
+            "source": "A zsidók története 18,5,2",
+            "picture": "makherusz"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "Nem szabad testvéred feleségével élned",
+            "title": "Mózes törvénye",
+            "reference": "Lev 18,16",
+            "excerpt": "Ne fedd föl testvéred feleségének meztelenségét, hiszen az magának testvérednek a meztelensége."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "akár országom felét is",
+            "title": "Eszter könyve",
+            "reference": "Eszt 5,3",
+            "excerpt": "Mi a baj, Eszter, mondd, mi a kívánságod? Országom felét is megkapod, ha kívánod."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "lefejezte a börtönben",
+            "title": "János lefejezése",
+            "caption": "Caravaggio, 1608",
+            "body": "A máltai Vallettában, a Szent János-társszékesegyházban látható.",
+            "picture": "caravaggio-lefejezes"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "odaadta a leánynak",
+            "title": "Heródes lakomája",
+            "caption": "Pedro García de Benabarre, 1473–1482",
+            "body": "A lakoma 15. századi főúri házban, korabeli ruhákban látható. Egy Keresztelő Jánosnak szentelt oltár része volt.",
+            "picture": "benabarre-herodes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "juhok pásztor nélkül",
+            "title": "Mózes kérése",
+            "reference": "Szám 27,17",
+            "excerpt": "Ne hasonlítson az Úr közössége pásztor nélküli nyájhoz."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "kétszáz dénárért",
+            "title": "Dénár",
+            "caption": "Tiberius császár ezüstpénze",
+            "body": "Máté evangéliumában egy dénár a szőlőmunkás napi bére (Mt 20,2).",
+            "picture": "denar"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "Ti adjatok nekik enni",
+            "title": "Elizeus kenyérszaporítása",
+            "reference": "2Kir 4,43",
+            "excerpt": "Szolgája ellene vetette: „Hogy adjak ennyit száz ember elé?” De ő azt felelte: „Adj csak az embereknek enni!”"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "az öt kenyeret és a két halat",
+            "title": "A tabgai mozaik",
+            "caption": "5. század, Galileai-tó",
+            "body": "A kenyérszaporítás temploma Tabgában, a tó partján áll. Az oltár előtti mozaik két hal között kosarat ábrázol, benne négy kenyérrel.",
+            "picture": "tabgha-mozaik"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "Mindenki evett",
+            "title": "A kenyérszaporítás",
+            "caption": "Marten van Valckenborch, 1580–1590",
+            "picture": "valckenborch-kenyerek"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 46,
+            "phrase": "a hegyre imádkozni",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2602,
+            "excerpt": "Jézus gyakran vonul vissza a magányba, a hegyre, leginkább éjszaka, hogy imádkozzék."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 48,
+            "phrase": "a vízen járva",
+            "title": "Dura-Európosz",
+            "caption": "Falkép a 3. századból",
+            "body": "A szíriai város házi templomának keresztelőkápolnájából. A várost 256 körül elpusztították. A részleten a tanítványok a bárkában, előttük egy alak a vízen.",
+            "picture": "dura-vizen-jaras-reszlet"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 48,
+            "phrase": "El akarta őket kerülni",
+            "title": "Jób könyve",
+            "reference": "Jób 9,8",
+            "excerpt": "tenger magas árját lába alá gyűrte."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 49,
+            "phrase": "kísértet",
+            "title": "A tanítványok meglátják a vízen járó Krisztust",
+            "caption": "Henry Ossawa Tanner, 1907 körül",
+            "picture": "tanner-vizen-jaras"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 53,
+            "phrase": "Genezáret földjére",
+            "title": "Bárka Ginoszárból",
+            "caption": "A Galileai-tóból, 1. század",
+            "body": "1986-ban Ginoszárnál, a tó nyugati partján találták az iszapban. A Kr. e. 1. és a Kr. u. 1. század közé keltezik.",
+            "source": "Izraeli Régiségügyi Hatóság",
+            "picture": "ginoszari-barka"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 56,
+            "phrase": "ruhája szegélyét",
+            "title": "Bojt a ruha szegélyén",
+            "caption": "Mai cicit",
+            "reference": "Szám 15,38",
+            "excerpt": "Köntösük csücskeire csináljanak bojtokat ők és utódaik",
+            "body": "Mózes törvénye bojtot írt elő a ruha csücskeire. A képen egy mai bojt (cicit) látható.",
+            "picture": "ruhabojt"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 56,
+            "phrase": "megérintette",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1504,
+            "excerpt": "A betegek keresték, hogy érinthessék Őt"
+        }
+    ],
+    "pictures": {
+        "antipasz-erem-elolap": {
+            "file": "antipasz-erem-elolap.jpg",
+            "title": "Heródes Antipász bronzérméje, Tibériás",
+            "holder": "American Numismatic Society",
+            "alt": "Zöldes bronzérme pálmaággal, körülötte görög felirat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_Coin_of_Herod_Antipas,_Tiberias,_4_BCE%E2%80%9339._1944.100.62830_(Obverse_and_reverse).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "benabarre-herodes": {
+            "file": "benabarre-herodes.jpg",
+            "title": "Heródes lakomája",
+            "creator": "Pedro García de Benabarre",
+            "date": "1473–1482",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Festmény: aranymintás ruhás leány János fejét viszi tálcán a lakomaasztalhoz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pedro_Garc%C3%ADa_de_Benabarre_and_workshop_-_Herod%27s_Banquet_-_Google_Art_Project.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "caravaggio-lefejezes": {
+            "file": "caravaggio-lefejezes.jpg",
+            "title": "Keresztelő János lefejezése",
+            "creator": "Caravaggio",
+            "date": "1608",
+            "holder": "Szent János-társszékesegyház, Valletta",
+            "alt": "Festmény: börtönudvaron a földön fekvő János fölé hajol a hóhér, egy leány tálat tart.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_021.jpg",
+            "focus": [
+                40,
+                60
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "dura-vizen-jaras-reszlet": {
+            "file": "dura-vizen-jaras-reszlet.jpg",
+            "title": "Krisztus a vízen jár, falkép részlete Dura-Európosz keresztelőkápolnájából",
+            "date": "3. század",
+            "holder": "Yale University Art Gallery",
+            "alt": "Falképtöredék: bárka négy emberrel, előtte egy alak áll a vízen.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Baptistery_wall_painting,_Christ_Walking_on_Water_-_1932.1203_-_Yale_University_Art_Gallery.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "ginoszari-barka": {
+            "file": "ginoszari-barka.jpg",
+            "title": "A ginoszári bárka",
+            "holder": "Jigal Alon Központ, Ginoszár",
+            "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+            "license": "CC0",
+            "attribution": "Yong Woo Park",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "makherusz": {
+            "file": "makherusz.jpg",
+            "title": "Makhérusz, Jordánia",
+            "alt": "Kopár, csonkakúp alakú hegy, oldalán út kanyarog.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Machaerus,_Jordan_(34163138844).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "millais-acsmuhely": {
+            "file": "millais-acsmuhely.jpg",
+            "title": "Krisztus szülei házában (Az ácsműhely)",
+            "creator": "John Everett Millais",
+            "date": "1849–1850",
+            "holder": "Tate, London",
+            "alt": "Festmény: ácsműhelyben a gyermek Jézust anyja öleli, körülöttük József és mások a munkapadnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Christ_in_the_House_of_His_Parents_(%60The_Carpenter%27s_Shop%27)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "ruhabojt": {
+            "file": "ruhabojt.jpg",
+            "title": "Mai cicit",
+            "alt": "Fehér, csomózott zsinór egy ruha sarkán.",
+            "license": "Közkincs",
+            "attribution": "DRosenbach",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tzitzis_Shot.JPG",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "tabgha-mozaik": {
+            "file": "tabgha-mozaik.jpg",
+            "title": "Mozaik a kenyérszaporítás templomában, Tabga",
+            "date": "5. század",
+            "alt": "Padlómozaik: kosár kenyerekkel, két oldalán egy-egy hal.",
+            "license": "Közkincs",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brotvermehrungskirche_BW_3-2.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tanner-vizen-jaras": {
+            "file": "tanner-vizen-jaras.jpg",
+            "title": "A tanítványok meglátják a vízen járó Krisztust",
+            "creator": "Henry Ossawa Tanner",
+            "date": "1907 körül",
+            "holder": "Des Moines Art Center",
+            "alt": "Festmény kék árnyalatokban: bárka a holdfényes vízen, a távolban világos alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Disciples_See_Christ_Walking_on_the_Water,_by_Henry_Ossawa_Tanner.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "valckenborch-kenyerek": {
+            "file": "valckenborch-kenyerek.jpg",
+            "title": "Az ötezer ember megvendégelése (Július)",
+            "creator": "Marten van Valckenborch",
+            "date": "1580–1590",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: fás domboldalon Jézus és a tanítványok, mögöttük a letelepedett tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marten_van_Valckenborch_-_Feeding_the_Five_Thousand_(July).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}

@@ -4,6 +4,7 @@ import { initGreekWordPanel, wordExplanationUrl } from '../greekWordPanel.js';
 import { applyHebrewAccents } from '../hebrewAccents.js';
 import { initVerseAnalysisToggles } from '../verseAnalysis.js';
 import { initReadAloud } from '../readAloud.js';
+import { initMarginNotes } from '../marginNotes.js';
 
 /**
  * Toggles the inline word-by-word Hungarian translation for a single Greek verse
@@ -493,6 +494,7 @@ function initVerseCardModal() {
     }
 }
 
+initMarginNotes();
 initToggler();
 footnotePopovers();
 xrefPopovers();

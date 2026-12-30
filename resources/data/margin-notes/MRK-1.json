@@ -1,0 +1,400 @@
+{
+    "reference": "Mk 1",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 4,
+            "verse": 2,
+            "phrase": "Izajás próféta",
+            "title": "Izajás könyve",
+            "caption": "Qumráni tekercs",
+            "body": "Az 1940-es évek végén a Holt-tenger melletti Qumránban találtak egy tekercset, amely Izajás szinte teljes könyvét tartalmazza. Jézus születésénél több mint száz évvel régebbi.",
+            "picture": "izajas-53"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "Keresztelő János",
+            "title": "Keresztelő János prédikációja",
+            "caption": "Id. Pieter Bruegel, 1566",
+            "body": "Bruegel hallgatósága 16. századi ruhát visel. A kép Budapesten látható.",
+            "picture": "bruegel-keresztelo"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "teveszőrből készült ruhát",
+            "title": "Illés próféta",
+            "reference": "2Kir 1,8",
+            "excerpt": "„Szőrruha volt rajta, a derekán pedig bőröv” – felelték. Erre megjegyezte: „Illés volt, a tisbei.”"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "saruszíját",
+            "title": "A saru leoldása",
+            "caption": "Rabszolgák feladata volt",
+            "body": "Rabszolgák feladata volt. A Talmud szerint a tanítvány mindent megtesz a mesterének, amit a szolga, a saru leoldását kivéve.",
+            "source": "Babiloni Talmud, Ketubbót 96a",
+            "picture": "romai-saru"
+        },
+        {
+            "side": "left",
+            "priority": 5,
+            "verse": 9,
+            "phrase": "a Jordánban",
+            "title": "A Jordán",
+            "caption": "Keresztények a folyónál, 1913",
+            "body": "Jordániai keresztény asszonyok a Jordánnál, Al-Maghtaszban. A hagyomány ide helyezi Jézus megkeresztelését.",
+            "picture": "zarandokok-1913"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "megkereszteltette magát",
+            "title": "Krisztus megkeresztelése",
+            "caption": "Joachim Patinir, 1510–1520",
+            "picture": "patinir-keresztseg"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 10,
+            "phrase": "megnyílik az ég",
+            "title": "Izajás kérése",
+            "reference": "Iz 63,19",
+            "excerpt": "Ó, bárcsak széttépnéd az egeket és leszállnál!"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 13,
+            "phrase": "a pusztában",
+            "title": "A puszta",
+            "caption": "A Júdeai-sivatag",
+            "body": "A Júdeai-sivatag Jeruzsálem és a Holt-tenger között húzódik.",
+            "picture": "judeai-sivatag"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Vadállatokkal volt együtt",
+            "title": "Krisztus a pusztában",
+            "caption": "Moretto da Brescia, 1515 körül",
+            "body": "A vadállatokat az evangélisták közül csak Márk említi.",
+            "picture": "moretto-puszta"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "megkísértette a sátán",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 539,
+            "excerpt": "Jézus az új Ádám, aki hűséges marad abban, amiben az első engedett a kísértésnek."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "hálót vetnek a vízbe",
+            "title": "Hálóvetés",
+            "caption": "Ginoszár, 1938–1940",
+            "body": "Hálót vető halász a 20. század első felében, Ginoszár kibucnál, a Galileai-tó mellett.",
+            "picture": "halovetes"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Gyertek, kövessetek",
+            "title": "Péter és András meghívása",
+            "caption": "Caravaggio, 1603–1606",
+            "picture": "caravaggio-meghivas"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "a hálót szedték rendbe",
+            "title": "A háló rendbetétele",
+            "caption": "Galileai-tó, 1937–1940",
+            "body": "Halászok a hálóval a Galileai-tó partján, Én-Gév kibucnál.",
+            "picture": "halojavitas"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "a bárkában",
+            "title": "Halászbárka",
+            "caption": "A Galileai-tóból, 1. század",
+            "body": "1986-ban, amikor a tó vízszintje alacsony volt, két halász találta meg az iszapban Ginoszárnál. A Kr. e. 1. és a Kr. u. 1. század közé keltezik.",
+            "source": "Izraeli Régiségügyi Hatóság",
+            "picture": "ginoszari-barka"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "a nyomába szegődtek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 787,
+            "excerpt": "Jézus kezdettől fogva részt adott életéből a tanítványoknak"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "a zsinagógába",
+            "title": "A kafarnaumi zsinagóga",
+            "caption": "4–5. századi romok",
+            "body": "A fehér mészkő romok az ásatók szerint a 4–5. századból valók, ezt a keltezést nem minden kutató fogadja el. Alattuk egy korábbi, 1. századi zsinagóga maradványait azonosították.",
+            "picture": "kafarnaumi-zsinagoga"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "tisztátalan lélektől megszállt ember",
+            "title": "A kafarnaumi megszállott",
+            "caption": "Falkép Lambachból, 11. század",
+            "body": "A felső-ausztriai Lambach apátságának egykori nyugati kórusából. Ausztria legrégebbi román kori falképei közé tartozik.",
+            "picture": "lambach-ordoguzes"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "tud parancsolni",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1673,
+            "excerpt": "Jézus űzött ördögöket, és az Egyház tőle kapta a hatalmat és a megbízást az ördögűzésre."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "Simon és András házába",
+            "title": "Péter háza",
+            "caption": "Romok a mai templom alatt",
+            "body": "A hagyomány szerint ez Péter háza Kafarnaumban. Az 5. század második felében nyolcszögű templomot építettek fölé. Ma modern templom áll a romok felett.",
+            "picture": "peter-haza"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "fölsegítette",
+            "title": "Simon anyósa",
+            "caption": "John Bridges, 1839",
+            "picture": "bridges-anyos"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "imádkozni",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2602,
+            "excerpt": "Jézus gyakran vonul vissza a magányba, a hegyre, leginkább éjszaka, hogy imádkozzék."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 40,
+            "phrase": "leprás",
+            "title": "A leprások törvénye",
+            "reference": "Lev 13,46",
+            "excerpt": "tisztátalan, lakjék elkülönülve, tartózkodjék a táboron kívül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "kinyújtotta kezét",
+            "title": "A leprás meggyógyítása",
+            "caption": "Cosimo Rosselli, 1481–1482",
+            "body": "Részlet a Sixtus-kápolna falképéről, amelynek fő jelenete a hegyi beszéd.",
+            "picture": "rosselli-lepras-reszlet"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 44,
+            "phrase": "mutasd meg magadat a papnak",
+            "title": "Mózes rendelkezése",
+            "reference": "Lev 14,2",
+            "excerpt": "A leprásra megtisztulása napján ezt a törvényt kell alkalmazni: Vezessék a paphoz"
+        }
+    ],
+    "pictures": {
+        "halovetes": {
+            "file": "halovetes.jpg",
+            "title": "Halász hálót vet Ginoszárnál",
+            "date": "1938–1940",
+            "holder": "Ginoszár kibuc archívuma, PikiWiki Israel",
+            "alt": "Fekete-fehér fénykép: sapkás halász levegőbe dobott hálója a víz fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:92959_kibbutz_ginosar_PikiWiki_Israel.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "halojavitas": {
+            "file": "halojavitas.jpg",
+            "title": "Halászok a hálóval Én-Gévnél",
+            "date": "1937–1940",
+            "holder": "PikiWiki Israel",
+            "alt": "Fekete-fehér fénykép: három férfi hajol a kavicsos parton fekvő halászháló fölé.",
+            "license": "Közkincs",
+            "attribution": "Naftali Oppenheim",
+            "source_url": "https://commons.wikimedia.org/wiki/File:95239_kibbutz_ein_gev_PikiWiki_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "ginoszari-barka": {
+            "file": "ginoszari-barka.jpg",
+            "title": "A ginoszári bárka",
+            "holder": "Jigal Alon Központ, Ginoszár",
+            "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+            "license": "CC0",
+            "attribution": "Yong Woo Park",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "kafarnaumi-zsinagoga": {
+            "file": "kafarnaumi-zsinagoga.jpg",
+            "title": "A kafarnaumi zsinagóga romjai",
+            "alt": "Fehér kőből épült romos csarnok oszlopokkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "David Shankbone",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "peter-haza": {
+            "file": "peter-haza.jpg",
+            "title": "Péter háza és a fölé épült mai templom Kafarnaumban",
+            "alt": "Modern, lábakon álló templom, alatta ókori kőfalak.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Hoshvilim",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum,_Israel_10.jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "bruegel-keresztelo": {
+            "file": "bruegel-keresztelo.jpg",
+            "title": "Keresztelő Szent János prédikációja",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1566",
+            "holder": "Szépművészeti Múzeum, Budapest",
+            "alt": "Festmény: erdőszélen nagy, tarka tömeg hallgatja a középen álló Keresztelő Jánost.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Sermon_of_Saint_John_the_Baptist_(1566)_-_Szépművészeti_Múzeum.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "moretto-puszta": {
+            "file": "moretto-puszta.jpg",
+            "title": "Krisztus a pusztában",
+            "creator": "Moretto da Brescia",
+            "date": "1515 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: Jézus egy sziklán ül, körülötte vadállatok és madarak, fölötte angyalok.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_in_the_Wilderness_MET_DT200983.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "caravaggio-meghivas": {
+            "file": "caravaggio-meghivas.jpg",
+            "title": "Szent Péter és András meghívása",
+            "creator": "Caravaggio",
+            "date": "1603–1606",
+            "holder": "Royal Collection",
+            "alt": "Festmény: a fiatal Jézus előremutat, két idősebb férfi figyeli.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Merisi_da_Caravaggio_(Milan_1571-Port'_Ercole_1610)_-_The_Calling_of_Saints_Peter_and_Andrew_-_RCIN_402824_-_Hampton_Court_Palace.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "lambach-ordoguzes": {
+            "file": "lambach-ordoguzes.jpg",
+            "title": "Krisztus megszállottat gyógyít a kafarnaumi zsinagógában, falkép",
+            "date": "11. század",
+            "holder": "Lambach apátsága, Ausztria",
+            "alt": "Kopott középkori falkép: középen Jézus áll, két oldalán férfiak csoportja nézi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christus_heilt_einen_Besessenen.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "bridges-anyos": {
+            "file": "bridges-anyos.jpg",
+            "title": "Krisztus meggyógyítja Simon Péter anyósát",
+            "creator": "John Bridges",
+            "date": "1839",
+            "holder": "Birmingham Museum of Art, Alabama",
+            "alt": "Festmény: vörös ruhás Jézus az ágyban fekvő asszony felé nyúl, körülöttük a család és a tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Healing_the_Mother_of_Simon_Peter’s_Wife_by_John_Bridges.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "rosselli-lepras-reszlet": {
+            "file": "rosselli-lepras-reszlet.jpg",
+            "title": "A hegyi beszéd (részlet: a leprás meggyógyítása)",
+            "creator": "Cosimo Rosselli",
+            "date": "1481–1482",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falképrészlet: Jézus a tanítványaival, előtte térdelő leprás férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cosimo_Rosselli_Sermone_della_Montagna.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "izajas-53": {
+            "file": "izajas-53.jpg",
+            "title": "A Nagy Izajás-tekercs részlete (Iz 52–53)",
+            "date": "Kr. e. 2. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Megbarnult pergamen sűrű héber kézírással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        }
+    }
+}
