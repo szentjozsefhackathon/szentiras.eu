@@ -1,13 +1,13 @@
-<div class="quick-search">
+<div class="quick-search" data-quick-search>
     <form id="quickSearchForm" role="search" method="post" action="/kereses/quicksearch">
         <div class="input-group">
-            <input id="quickSearch" autocomplete="off" type="text" class="form-control" name="textToSearch" value="{{ form.textToSearch }}" placeholder="Keresés a Bibliában" aria-label="Keresés a Bibliában">
-            <input id="grouping" type="hidden" name="grouping" value="verse">
+            <input id="quickSearch" autocomplete="off" type="text" class="quick-search-input form-control" name="textToSearch" value="{{ form.textToSearch }}" placeholder="Keresés a Bibliában" aria-label="Keresés a Bibliában">
+            <input type="hidden" name="grouping" value="verse">
             {{ csrf_field() }}
             <a href="javascript:void(0)" class="quickSearchButton btn btn-primary position-relative" title="Keresés" aria-label="Keresés">
-                <span id="quickSearchHitsButtonContent"><i class="bi-search" aria-hidden="true"></i></span>
-                <span id="quickSearchResultsBadge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none z-3">
-                    <span id="quickSearchResultsCount">0</span>
+                <span class="quick-search-icon"><i class="bi-search" aria-hidden="true"></i></span>
+                <span class="quick-search-badge position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none z-3">
+                    <span class="quick-search-count">0</span>
                     <span class="visually-hidden">találat</span>
                 </span>
             </a>

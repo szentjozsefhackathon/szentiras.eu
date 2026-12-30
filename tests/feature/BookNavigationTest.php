@@ -3,6 +3,7 @@
 namespace SzentirasHu\Test;
 
 use SzentirasHu\Data\Entity\Book;
+use SzentirasHu\Data\Entity\Translation;
 use SzentirasHu\Data\Enum\BookGroup;
 use SzentirasHu\Data\UsxCodes;
 use SzentirasHu\Test\Common\FastDatabaseTestCase;
@@ -75,6 +76,34 @@ class BookNavigationTest extends FastDatabaseTestCase
             ->assertSeeInOrder(['class="site-sidebar"', 'href="/KNB"', 'href="/SZIT"', 'id="quickSearchForm"', 'class="site-content"'], false);
 
         $this->assertStringContainsString('{% block bodyClass %}{% endblock %}', file_get_contents(resource_path('views/famousPassages/pericope.twig')));
+    }
+
+    public function test_the_menu_groups_the_translations_and_has_the_passages_under_their_own_item(): void
+    {
+        $menu = view('navbar', ['translation' => (new Translation)->forceFill(['abbrev' => 'RUF'])])->render();
+
+        $this->assertStringContainsString('<a class="dropdown-item active" href="/RUF" title="Magyar Bibliatársulat Újfordítású Bibliája 2014" aria-current="true">', $menu);
+        $this->assertSame(1, substr_count($menu, 'aria-current="true"'));
+
+        $this->get('/tervek')->assertOk()
+            ->assertDontSee('aria-current="true"', false)
+            ->assertSeeInOrder([
+                'Katolikus</h6>', 'href="/KNB"', 'href="/SZIT"', 'href="/BD"', 'href="/STL"', 'href="/KAL"',
+                'Protestáns</h6>', 'href="/RUF"', 'href="/KG"',
+                'Eredeti nyelven</h6>', 'href="/GNT"',
+                'Szakaszok</a>', 'href="'.route('famousPassages.index').'"', 'href="'.route('famousPassages.pictures').'"',
+                'Olvasási tervek</a>', 'Játékok</a>', 'Honlapok</a>', 'Információk</a>',
+                'menu-footer', 'href="/contact"',
+            ], false);
+        $this->get(route('tools.index'))->assertOk()->assertSee('<h1>Játékok</h1>', false);
+        $this->get('/')->assertOk()->assertSee('Játékok')->assertDontSee('Eszközök');
+    }
+
+    public function test_the_hebrew_bible_has_its_code_in_the_menu(): void
+    {
+        config(['hebrew.enabled' => true]);
+
+        $this->assertStringContainsString('<span class="translation-abbrev">WLC</span> <span>Héber Ószövetség</span>', view('navbar')->render());
     }
 
     public function test_table_of_contents_links_to_the_chapters_and_their_headings(): void

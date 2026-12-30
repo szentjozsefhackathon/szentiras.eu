@@ -1,16 +1,16 @@
-<section class="home-card home-card-search" aria-labelledby="search-heading">
+<section class="home-card home-card-search" data-quick-search aria-labelledby="search-heading">
     {% include 'homeCardPicture' with { file: 'kereses', width: 1280, height: 800, eager: true } only %}
     <div class="home-card-body">
         <h2 id="search-heading">Keresés</h2>
-        <form id="quickSearchForm" role="form" method="post" action="/kereses/quicksearch">
+        <form class="home-search-form" role="search" method="post" action="/kereses/quicksearch">
             <div class="input-group">
-                <input id="quickSearch" autocomplete="off" type="text" class="form-control" name="textToSearch" value="{{ form.textToSearch }}" placeholder="Gyorskeresés" aria-label="Gyorskeresés" aria-describedby="quickSearchHelp">
-                <input id="grouping" type="hidden" name="grouping" value="verse">
+                <input autocomplete="off" type="text" class="quick-search-input form-control" name="textToSearch" value="{{ form.textToSearch }}" placeholder="Gyorskeresés" aria-label="Gyorskeresés" aria-describedby="quickSearchHelp">
+                <input type="hidden" name="grouping" value="verse">
                 {{ csrf_field() }}
                 <a href="javascript:void(0)" class="quickSearchButton home-button home-button-main position-relative" title="Keresés" aria-label="Keresés">
-                    <span id="quickSearchHitsButtonContent"><i class="bi-search"></i></span>
-                    <span id="quickSearchResultsBadge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none z-3">
-                        <span id="quickSearchResultsCount">0</span>
+                    <span class="quick-search-icon"><i class="bi-search"></i></span>
+                    <span class="quick-search-badge position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none z-3">
+                        <span class="quick-search-count">0</span>
                         <span class="visually-hidden">találat</span>
                     </span>
                 </a>

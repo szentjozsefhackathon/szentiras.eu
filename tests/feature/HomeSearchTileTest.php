@@ -16,6 +16,15 @@ class HomeSearchTileTest extends FastDatabaseTestCase
         $response->assertSeeInOrder(['MI keresés', 'Pontos szöveg nélkül is', 'az Egyház tanítását is figyelembe véve']);
     }
 
+    public function test_the_menu_has_its_search_on_the_home_page_too(): void
+    {
+        $response = $this->get('/');
+
+        $response->assertOk()->assertSeeInOrder(['class="site-sidebar"', 'site-left-column-wide-only', 'id="quickSearchForm"', 'class="site-content"', 'class="home-search-form"'], false);
+        $this->assertSame(1, substr_count((string) $response->getContent(), 'id="quickSearch"'));
+        $this->get('/tervek')->assertOk()->assertDontSee('site-left-column-wide-only');
+    }
+
     public function test_home_page_title_and_description_target_online_bible_searches(): void
     {
         $response = $this->get('/');

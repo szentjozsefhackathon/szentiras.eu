@@ -2,6 +2,26 @@
     display: none;
 }
 
+.translation-menu .dropdown-item {
+    display: flex;
+    gap: 0.4rem;
+
+    &.active {
+        background-color: ~"color-mix(in srgb, var(--button-color) 16%, transparent)";
+        color: var(--text-color);
+    }
+}
+
+.translation-abbrev {
+    flex: 0 0 2.2rem;
+    color: var(--muted-text-color);
+    font-weight: 600;
+
+    .dropdown-item.active & {
+        color: inherit;
+    }
+}
+
 .site-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -19,6 +39,90 @@
     .site-layout {
         max-width: none;
         padding-inline: 1.25rem;
+    }
+}
+
+/* News of the publisher of the RÚF translation, in the fixed menu or below the text. */
+.bible-society {
+    padding-block: 0.75rem 1.25rem;
+    border-top: 1px solid ~"color-mix(in srgb, var(--text-color) 12%, transparent)";
+    font-size: 0.875rem;
+    line-height: 1.4;
+
+    ul {
+        display: grid;
+        gap: 0.6rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    li a {
+        display: -webkit-box;
+        overflow: hidden;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+    }
+
+    small,
+    p {
+        margin: 0;
+        color: var(--muted-text-color);
+    }
+
+    small {
+        font-size: 0.75rem;
+    }
+}
+
+.bible-society-name {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.6rem;
+    color: var(--text-color);
+    font-weight: 600;
+    line-height: 1.25;
+
+    /* The logo is black on transparent, so it brings its own paper. */
+    img {
+        flex: none;
+        padding: 2px;
+        border-radius: 50%;
+        background-color: #fbf7ef;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .site-left-column-wide-only {
+        display: none;
+    }
+}
+
+/* In the opened menu of phones and tablets the icons have their names too. */
+@media screen and (max-width: 991.98px) {
+    .menu-footer {
+        .sidebar-only {
+            display: inline;
+        }
+
+        .nav-link,
+        .nav-link.theme-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 0.75rem;
+            width: 100%;
+            height: auto;
+            padding: 0.5rem 0 !important;
+
+            > .bi {
+                width: 1.25rem;
+                font-size: 1.15rem;
+                line-height: 1;
+                text-align: center;
+            }
+        }
     }
 }
 
@@ -83,17 +187,23 @@
             gap: 0.5rem;
         }
 
+        /* Its two lists are placed separately: the pages here, the footer at the bottom edge. */
         .navbar-collapse {
-            order: 3;
-            flex: 0 0 auto;
-            flex-direction: column;
-            align-items: stretch;
-            gap: 0.75rem;
+            display: contents !important;
         }
 
         .site-extra-menu {
             order: 4;
             padding: 0 0.75rem;
+
+            .bible-society {
+                padding-bottom: 0;
+                font-size: 0.8125rem;
+
+                li:nth-child(n + 4) {
+                    display: none;
+                }
+            }
 
             &:not(:has(*)) {
                 display: none;
@@ -101,13 +211,25 @@
         }
 
         .navbar-nav {
+            order: 3;
             flex-direction: column;
             gap: 0.125rem;
             margin: 0 !important;
 
-            & + .navbar-nav {
-                padding-top: 0.75rem;
-                border-top: 1px solid ~"color-mix(in srgb, var(--text-color) 12%, transparent)";
+            .menu-heading {
+                display: block;
+                padding: 0.75rem 0.75rem 0.25rem;
+                color: var(--muted-text-color);
+                font-size: 0.75rem;
+                font-weight: 600;
+
+                &:first-child {
+                    padding-top: 0;
+                }
+            }
+
+            &:not(.menu-footer) .nav-item .nav-link {
+                color: var(--text-color) !important;
             }
 
             .nav-item {
@@ -121,8 +243,9 @@
                 gap: 0.75rem;
                 width: 100%;
                 border: 0;
-                padding: 0.5rem 0.75rem;
+                padding: 0.4rem 0.75rem;
                 border-radius: 0.5rem;
+                font-size: 0.9375rem;
                 text-align: left;
 
                 > .bi {
@@ -130,15 +253,7 @@
                     font-size: 1.15rem;
                     line-height: 1;
                     text-align: center;
-                }
-
-                &.theme-toggle {
-                    padding: 0.5rem 0.75rem !important;
-                    height: auto;
-                }
-
-                &.theme-toggle:not(:hover) {
-                    background-color: transparent !important;
+                    color: var(--link-color);
                 }
 
                 &:hover,
@@ -156,11 +271,17 @@
 
             .dropdown-toggle::after {
                 margin-left: auto;
+                opacity: 0.6;
+                transition: transform 0.15s ease-in-out;
+            }
+
+            .dropdown-toggle.show::after {
+                transform: rotate(180deg);
             }
 
             .dropdown-menu {
                 position: static;
-                margin: 0.125rem 0 0.375rem 1.35rem;
+                margin: 0.125rem 0 0.375rem 1.1rem;
                 padding: 0 0 0 0.5rem;
                 border: 0;
                 border-left: 1px solid ~"color-mix(in srgb, var(--text-color) 15%, transparent)";
@@ -168,11 +289,55 @@
                 background-color: transparent;
             }
 
+            .dropdown-header {
+                padding: 0.5rem 0.5rem 0.15rem;
+                color: var(--muted-text-color);
+                font-size: 0.75rem;
+            }
+
             .dropdown-item {
-                padding: 0.35rem 0.5rem;
+                padding: 0.25rem 0.5rem;
                 border-radius: 0.375rem;
                 font-size: 0.85rem;
                 white-space: normal;
+            }
+        }
+
+        /* Contact, profile and theme: always in reach at the bottom, but quieter than the pages. */
+        .menu-footer {
+            position: sticky;
+            bottom: -1rem;
+            z-index: 1;
+            order: 5;
+            flex-direction: row;
+            margin: auto -0.75rem -1rem !important;
+            padding: 0.5rem 0.75rem;
+            border-top: 1px solid ~"color-mix(in srgb, var(--text-color) 12%, transparent)";
+            background-color: var(--background-color);
+
+            .nav-item {
+                flex: 1 1 0;
+                min-width: 0;
+            }
+
+            .nav-link,
+            .nav-link.theme-toggle {
+                flex-direction: column;
+                justify-content: center;
+                gap: 0.25rem;
+                width: 100%;
+                height: auto;
+                padding: 0.4rem 0.25rem !important;
+                color: var(--muted-text-color) !important;
+                font-size: 0.75rem;
+
+                &:not(:hover, :focus-visible) {
+                    background-color: transparent !important;
+                }
+
+                > .bi {
+                    color: inherit;
+                }
             }
         }
     }

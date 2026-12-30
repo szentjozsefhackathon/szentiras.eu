@@ -1,8 +1,22 @@
 {% set externalIcon %}<i class="bi bi-box-arrow-up-right"></i>{% endset %}
 
 {% set menuPath = app.request.pathInfo %}
+{% set currentTranslation = translation.abbrev ?? null %}
+{% set translationGroups = [
+    { name: 'Katolikus', items: [
+        { abbrev: 'KNB', name: 'Káldi-Neovulgáta', title: 'Káldi-Neovulgáta' },
+        { abbrev: 'SZIT', name: 'Szent István Társulat', title: 'Szent István Társulati Biblia' },
+        { abbrev: 'BD', name: 'Békés–Dalos', title: 'Békés-Dalos Újszövetségi Szentírás' },
+        { abbrev: 'STL', name: 'Simon Tamás László', title: 'Simon Tamás László Újszövetség-fordítása' },
+        { abbrev: 'KAL', name: 'Káldi–Tárkányi', title: 'Káldi–Tárkányi Biblia (1865)' },
+    ] },
+    { name: 'Protestáns', items: [
+        { abbrev: 'RUF', name: 'Újfordítású Biblia', title: 'Magyar Bibliatársulat Újfordítású Bibliája 2014' },
+        { abbrev: 'KG', name: 'Károli Gáspár', title: 'Károli Gáspár revideált fordítása' },
+    ] },
+] %}
 
-<nav class="navbar navbar-light navbar-expand-md" role="navigation">
+<nav class="navbar navbar-light navbar-expand-lg" role="navigation">
     <div class="container-fluid">
     <a class="navbar-brand" href="/">Szentírás.eu</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Menü">
@@ -11,49 +25,45 @@
         <!-- Collect the nav links, forms, and other content for toggling -->
         <div class="collapse navbar-collapse" id="navbar">
             <ul class="navbar-nav mr-auto">
+                <li class="menu-heading sidebar-only" aria-hidden="true">Szentírás</li>
                 <li class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle{{ (translation is defined and translation) ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-book sidebar-only" aria-hidden="true"></i> Fordítások</a>
-                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <a class="dropdown-item" href="/KNB">Káldi-Neovulgáta (KNB)</a>
-                        <a class="dropdown-item" href="/SZIT">Szent István Társulati Biblia (SZIT)</a>
-                        <a class="dropdown-item" href="/BD">Békés-Dalos Újszövetségi Szentírás (BD)</a>
-                        <a class="dropdown-item" href="/STL">Simon Tamás László Újszövetség-fordítása (STL)</a>
-                        <div class="dropdown-divider"></div>
-                        <a class="dropdown-item" href="/RUF">Magyar Bibliatársulat Újfordítású Bibliája 2014 (RUF)</a>
-                        <a class="dropdown-item" href="/KG">Károli Gáspár revideált fordítása (KG)</a>
-                        <div class="dropdown-divider"></div>
-                        <a class="dropdown-item" href="/GNT">Görög Újszövetség és szószedet</a>
+                    <div class="dropdown-menu translation-menu">
+                        {% for group in translationGroups %}
+                        <h6 class="dropdown-header">{{ group.name }}</h6>
+                        {% for item in group.items %}
+                        {% set isCurrent = currentTranslation == item.abbrev %}
+                        <a class="dropdown-item{{ isCurrent ? ' active' : '' }}" href="/{{ item.abbrev }}" title="{{ item.title }}"{% if isCurrent %} aria-current="true"{% endif %}><span class="translation-abbrev">{{ item.abbrev }}</span> <span>{{ item.name }}</span></a>
+                        {% endfor %}
+                        {% endfor %}
+                        <h6 class="dropdown-header">Eredeti nyelven</h6>
+                        <a class="dropdown-item" href="/GNT" title="Görög Újszövetség és szószedet"><span class="translation-abbrev">GNT</span> <span>Görög Újszövetség</span></a>
                         {% if config_get('hebrew.enabled') %}
-                        <a class="dropdown-item" href="{{ route('hebrewText.show') }}">Héber Biblia (Ószövetség)</a>
+                        <a class="dropdown-item" href="{{ route('hebrewText.show') }}" title="Héber Biblia (Ószövetség)"><span class="translation-abbrev">WLC</span> <span>Héber Ószövetség</span></a>
                         {% endif %}
                         <div class="dropdown-divider"></div>
-                        <a class="dropdown-item" href="/forditasok">Ismertetés a fordításokról/licenszek</a>
-                      </div>
-                <li class="nav-item"><a class="nav-link{{ menuPath starts with '/tervek' ? ' active' : '' }}" href="/tervek"><i class="bi bi-calendar-week sidebar-only" aria-hidden="true"></i> Tervek</a></li>
+                        <a class="dropdown-item" href="/forditasok">A fordításokról, licencek</a>
+                    </div>
+                </li>
                 <li class="nav-item dropdown">
-                    <a href="#" class="nav-link dropdown-toggle{{ (menuPath starts with '/tools' or menuPath starts with '/quiz') ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-puzzle sidebar-only" aria-hidden="true"></i> Eszközök</a>
+                    <a href="#" class="nav-link dropdown-toggle{{ menuPath starts with '/szakasz' ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-bookmark-star sidebar-only" aria-hidden="true"></i> Szakaszok</a>
                     <div class="dropdown-menu">
-                        <a class="dropdown-item" href="/tools/memorygame">
-                            <i class="bi bi-puzzle"></i> Memóriajáték készítő
-                        </a>
-                        <a class="dropdown-item" href="/tools/memory-game-play">
-                            <i class="bi bi-puzzle-fill"></i> Online memóriajáték
-                        </a>
-                        <a class="dropdown-item" href="/tools/guessbook">
-                            <i class="bi bi-book-half"></i> Találd ki a könyvet
-                        </a>
-                        <a class="dropdown-item" href="/tools/guess-word">
-                            <i class="bi bi-fonts"></i> Találd ki a hiányzó szót
-                        </a>
-                        <a class="dropdown-item" href="/tools/verse-scramble">
-                            <i class="bi bi-shuffle"></i> Verskirakó játék
-                        </a>
-                        <a class="dropdown-item" href="/tools/word-from-next-verse">
-                            <i class="bi bi-text-paragraph"></i> Szó a következő versből
-                        </a>
-                        <a class="dropdown-item" href="/quiz">
-                            <i class="bi bi-question"></i> Kvíz
-                        </a>
+                        <a class="dropdown-item" href="{{ route('famousPassages.index') }}">Nevezetes szakaszok</a>
+                        <a class="dropdown-item" href="{{ route('famousPassages.pictures') }}">Képekkel és háttérrel</a>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link{{ menuPath starts with '/tervek' ? ' active' : '' }}" href="/tervek"><i class="bi bi-calendar-week sidebar-only" aria-hidden="true"></i> Olvasási tervek</a></li>
+                <li class="menu-heading sidebar-only" aria-hidden="true">Továbbiak</li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle{{ (menuPath starts with '/tools' or menuPath starts with '/quiz') ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-puzzle sidebar-only" aria-hidden="true"></i> Játékok</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="/tools/memorygame">Memóriajáték készítő</a>
+                        <a class="dropdown-item" href="/tools/memory-game-play">Online memóriajáték</a>
+                        <a class="dropdown-item" href="/tools/guessbook">Találd ki a könyvet</a>
+                        <a class="dropdown-item" href="/tools/guess-word">Találd ki a hiányzó szót</a>
+                        <a class="dropdown-item" href="/tools/verse-scramble">Verskirakó játék</a>
+                        <a class="dropdown-item" href="/tools/word-from-next-verse">Szó a következő versből</a>
+                        <a class="dropdown-item" href="/quiz">Kvíz</a>
                     </div>
                 </li>
                 <li class="nav-item dropdown">
@@ -68,59 +78,29 @@
                 <li class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle{{ (menuPath starts with '/informaciok') ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-info-circle sidebar-only" aria-hidden="true"></i> Információk</a>
                     <div class="dropdown-menu">
-                        <a class="dropdown-item" href="/informaciok">
-                            <i class="bi bi-info-square"></i> Áttekintés
-                        </a>
-                        <a class="dropdown-item" href="{{ route('guides.index') }}">
-                            <i class="bi bi-journal-text"></i> Útmutatók/Cikkek
-                        </a>
-                        <a class="dropdown-item" href="{{ config_get('settings.youtubeUrl') }}">
-                            <i class="bi bi-youtube"></i> YouTube-csatorna {{ externalIcon }}
-                        </a>
-                        <a class="dropdown-item" href="{{ route('famousPassages.index') }}">
-                            <i class="bi bi-bookmark-star"></i> Nevezetes szentírási szakaszok
-                        </a>
-                        <a class="dropdown-item" href="{{ route('famousPassages.pictures') }}">
-                            <i class="bi bi-image"></i> Szakaszok képekkel és háttérrel
-                        </a>
+                        <a class="dropdown-item" href="/informaciok">Áttekintés</a>
+                        <a class="dropdown-item" href="{{ route('guides.index') }}">Útmutatók/Cikkek</a>
+                        <a class="dropdown-item" href="{{ config_get('settings.youtubeUrl') }}">YouTube-csatorna {{ externalIcon }}</a>
                     </div>
                 </li>
                 {% if isEditor() %}
                 <li class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle{{ (menuPath starts with '/editor') ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-pencil-square sidebar-only" aria-hidden="true"></i> Szerkesztés</a>
                     <div class="dropdown-menu">
-                        <a class="dropdown-item" href="{{ route('editor.commentaries.index') }}">
-                            <i class="bi bi-chat-left-text"></i> Kommentárok
-                        </a>
-                        <a class="dropdown-item" href="{{ route('editor.strongWords.index') }}">
-                            <i class="bi bi-book-half"></i> Görög szótár
-                        </a>
-                        <a class="dropdown-item" href="{{ route('editor.verseFixes.index') }}">
-                            <i class="bi bi-spellcheck"></i> Szövegjavítások
-                        </a>
-                        <a class="dropdown-item" href="{{ route('editor.contactMessages.index') }}">
-                            <i class="bi bi-inbox-fill"></i> Beérkezett üzenetek
-                        </a>
-                        <a class="dropdown-item" href="{{ route('editor.anonymousIds.index') }}">
-                            <i class="bi bi-person-badge"></i> Anonim azonosítók
-                        </a>
-                        <a class="dropdown-item" href="{{ route('editor.apiKeys.index') }}">
-                            <i class="bi bi-key-fill"></i> API kulcsok
-                        </a>
-                        <a class="dropdown-item" href="{{ route('editor.themes.index') }}">
-                            <i class="bi bi-tags-fill"></i> Témák
-                        </a>
-                        <a class="dropdown-item" href="{{ route('editor.guides.index') }}">
-                            <i class="bi bi-journal-text"></i> Útmutatók/Cikkek
-                        </a>
-                        <a class="dropdown-item" href="{{ route('editor.famousPassages.index') }}">
-                            <i class="bi bi-bookmark-star"></i> Nevezetes szakaszok
-                        </a>
+                        <a class="dropdown-item" href="{{ route('editor.commentaries.index') }}">Kommentárok</a>
+                        <a class="dropdown-item" href="{{ route('editor.strongWords.index') }}">Görög szótár</a>
+                        <a class="dropdown-item" href="{{ route('editor.verseFixes.index') }}">Szövegjavítások</a>
+                        <a class="dropdown-item" href="{{ route('editor.contactMessages.index') }}">Beérkezett üzenetek</a>
+                        <a class="dropdown-item" href="{{ route('editor.anonymousIds.index') }}">Anonim azonosítók</a>
+                        <a class="dropdown-item" href="{{ route('editor.apiKeys.index') }}">API kulcsok</a>
+                        <a class="dropdown-item" href="{{ route('editor.themes.index') }}">Témák</a>
+                        <a class="dropdown-item" href="{{ route('editor.guides.index') }}">Útmutatók/Cikkek</a>
+                        <a class="dropdown-item" href="{{ route('editor.famousPassages.index') }}">Nevezetes szakaszok</a>
                     </div>
                 </li>
                 {% endif %}
               </ul>
-              <ul class="navbar-nav ms-auto">
+              <ul class="navbar-nav ms-auto menu-footer">
                 <li class="nav-item my-auto">
                     <a class="nav-link" href="/contact" title="Kapcsolatfelvétel" aria-label="Kapcsolatfelvétel">
                         <i class="bi bi-envelope" aria-hidden="true"></i>
@@ -140,10 +120,10 @@
                             {% if isEditor() %}
                                 <i class="bi bi-person-gear bi-large" style="color: #28a745;" aria-hidden="true"></i>
                                 <span class="badge bg-success ms-1" style="font-size: 0.6em;">Szerk.</span>
-                        <span class="sidebar-only">Profil</span>
+                                <span class="sidebar-only">Profil</span>
                             {% else %}
                                 <i class="bi bi-person-check bi-large" aria-hidden="true"></i>
-                        <span class="sidebar-only">Profil</span>
+                                <span class="sidebar-only">Profil</span>
                             {% endif %}
                         </a>
                     {% endif %}

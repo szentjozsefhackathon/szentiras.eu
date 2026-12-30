@@ -15,8 +15,8 @@ class ToolsController extends Controller
     public function index()
     {
         return \View::make("tools/index", [
-            'pageTitle' => 'Eszközök - Szentírás.eu',
-            'metaTitle' => 'Eszközök - Szentírás.eu'
+            'pageTitle' => 'Játékok - Szentírás.eu',
+            'metaTitle' => 'Játékok - Szentírás.eu'
         ]);
     }
 }

@@ -92,11 +92,11 @@
         {% set showRufAd = request().path() == 'RUF' or request().path() starts with 'RUF/' %}
         {% set hasLeftColumn = hideLeftColumn is not defined or not hideLeftColumn %}
         <div class="container site-layout{{ hasLeftColumn ? ' site-layout-columns' : '' }}">
-            {# On wide screens this is one fixed menu at the left edge, below that a top bar and a left column. #}
+            {# The home page has a search of its own, so there the left column is only part of the fixed menu.
+               On wide screens this is one fixed menu at the left edge, below that a top bar and a left column. #}
             <div class="site-sidebar">
                 {% include 'navbar' %}
-                {% if hasLeftColumn %}
-                <div class="site-left-column">
+                <div class="site-left-column{{ hasLeftColumn ? '' : ' site-left-column-wide-only' }}">
                     {% include 'menu' %}
                     <div class="site-extra-menu">
                         {% block extramenu %}{% endblock %}
@@ -107,7 +107,6 @@
                         {% endif %}
                     </div>
                 </div>
-                {% endif %}
             </div>
             <div class="site-content">
                 {% block pageHeader %}{% endblock %}

@@ -20,11 +20,15 @@ export function itemRender(ul, item) {
   }
 }
 
-function quickSearch() {
-  const $quickSearch = $('#quickSearch');
-  if ($quickSearch.length === 0) {
-    return;
-  }
+/**
+ * The home page has two of these, one in the menu and one on its tile, so everything is looked up within the container.
+ * @param {HTMLElement} container
+ */
+function quickSearch(container) {
+  const $container = $(container);
+  const $quickSearch = $container.find('.quick-search-input');
+  const $badge = $container.find('.quick-search-badge');
+  const $icon = $container.find('.quick-search-icon');
   let currentRequest = null;
 
   // Create debounced search function
@@ -70,25 +74,18 @@ function quickSearch() {
       return false;
     },
     search: (event, ui) => {
-      $("#quickSearchHitsButtonContent").html('<span class="spinner-border-sm spinner-border"></span>');
+      $icon.html('<span class="spinner-border-sm spinner-border"></span>');
     },
     response: (event, ui) => {
-      // Find the badge and count span within the same form as the input
-      const input = $(event.target);
-      const form = input.closest('form');
-      const badge = form.find("#quickSearchResultsBadge");
-      const countSpan = form.find("#quickSearchResultsCount");
-      const buttonContent = form.find("#quickSearchHitsButtonContent");
-      
       if (ui.content[0]) {
         const hitCount = ui.content[0].hitCount;
-        countSpan.text(hitCount);
-        badge.removeClass("d-none");
+        $container.find('.quick-search-count').text(hitCount);
+        $badge.removeClass("d-none");
         // Keep button content as just the search icon
-        buttonContent.html('<i class="bi-search"></i>');
+        $icon.html('<i class="bi-search"></i>');
       } else {
-        badge.addClass("d-none");
-        buttonContent.html('<i class="bi-search"></i>');
+        $badge.addClass("d-none");
+        $icon.html('<i class="bi-search"></i>');
       }
     }
 
@@ -99,29 +96,21 @@ function quickSearch() {
   // Debounced input handler
   $quickSearch.on('input', debounce((event) => {
     if (!event.target.value) {
-      const input = $(event.target);
-      const form = input.closest('form');
-      form.find("#quickSearchResultsBadge").addClass("d-none");
-      form.find("#quickSearchHitsButtonContent").html('<i class="bi-search"></i>');
+      $badge.addClass("d-none");
+      $icon.html('<i class="bi-search"></i>');
     } else {
       // Trigger debounced search on input
       debouncedSearch();
     }
   }, 300));
 
-  $('.quickSearchButton').on('click', () => {
+  $container.find('.quickSearchButton').on('click', () => {
     $('#interstitial').show();
-    $('#quickSearchForm').trigger("submit");
+    $container.find('form').trigger("submit");
   });
-
-  $('#quickSearchHitsButton').on('click', () => {
-    $('#interstitial').show();
-    $('#quickSearchForm').trigger("submit");
-  });
-
 }
 
-quickSearch();
+document.querySelectorAll('[data-quick-search]').forEach(quickSearch);
 
 $(".translationHit").on('click', function () {
   $('#interstitial').show();
