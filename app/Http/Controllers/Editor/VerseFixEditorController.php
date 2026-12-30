@@ -55,7 +55,7 @@ class VerseFixEditorController extends Controller
         $translation = $translationId ? Translation::query()->find($translationId) : null;
         if ($reference !== '') {
             if (! $translation) {
-                $lookupError = 'Válasszon fordítást a kereséshez.';
+                $lookupError = 'Válassz fordítást a kereséshez.';
             } else {
                 try {
                     $lookupVerses = $this->lookupVerses(CanonicalReference::fromString($reference, $translation->id), $translation);

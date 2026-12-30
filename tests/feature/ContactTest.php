@@ -17,7 +17,9 @@ class ContactTest extends TestCase
         $response->assertOk();
         $response->assertSee('Kapcsolatfelvétel');
         $response->assertSee('CAPTCHA');
-        $response->assertSeeInOrder(['így nem tudunk válaszolni', 'elérhetőségét', '<textarea'], false);
+        $response->assertSee('Kérdésed, észrevételed van? Írj nekünk!');
+        $response->assertDontSee('Önnek');
+        $response->assertSeeInOrder(['így nem tudunk válaszolni', 'elérhetőségedet', '<textarea'], false);
         $response->assertSee('/login?r=/contact', false);
     }
 

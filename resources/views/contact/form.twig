@@ -10,9 +10,9 @@
                 </div>
                 <div class="card-body">
                     <p class="text-muted">
-                        Kérdése, észrevétele van? Írjon nekünk!
+                        Kérdésed, észrevételed van? Írj nekünk!
                         {% if isLoggedIn %}
-                            A választ az <a href="{{ route('contact.inbox') }}">Üzeneteim</a> oldalon fogja látni.
+                            A választ az <a href="{{ route('contact.inbox') }}">Üzeneteim</a> oldalon fogod látni.
                         {% endif %}
                     </p>
 
@@ -20,15 +20,15 @@
                         <div class="alert alert-warning" role="alert">
                             <p class="mb-2">
                                 <i class="bi bi-exclamation-triangle-fill"></i>
-                                <strong>Nincs bejelentkezve, ezért így nem tudunk válaszolni Önnek.</strong>
+                                <strong>Nem vagy bejelentkezve, ezért így nem tudunk válaszolni neked.</strong>
                             </p>
-                            <p class="mb-1">Ha választ szeretne kapni:</p>
+                            <p class="mb-1">Ha választ szeretnél kapni:</p>
                             <ul class="mb-0">
                                 <li>
-                                    az üzenet megírása előtt <a href="{{ url('/login') }}?r=/contact" class="alert-link">jelentkezzen be</a>
-                                    vagy <a href="{{ url('/register') }}" class="alert-link">hozzon létre egy névtelen azonosítót</a>, vagy
+                                    az üzenet megírása előtt <a href="{{ url('/login') }}?r=/contact" class="alert-link">jelentkezz be</a>
+                                    vagy <a href="{{ url('/register') }}" class="alert-link">hozz létre egy névtelen azonosítót</a>, vagy
                                 </li>
-                                <li>írja bele az üzenetbe az elérhetőségét (például az e-mail-címét).</li>
+                                <li>írd bele az üzenetbe az elérhetőségedet (például az e-mail-címedet).</li>
                             </ul>
                         </div>
                     {% endif %}
@@ -43,7 +43,7 @@
                                 name="message"
                                 class="form-control"
                                 rows="6"
-                                placeholder="Írja ide üzenetét…"
+                                placeholder="Írd ide az üzenetedet…"
                                 required
                                 minlength="5"
                                 maxlength="2000"

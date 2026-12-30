@@ -63,7 +63,7 @@ class VerseFixService
             ]);
 
             if ($this->replaceVerseRecords($verseFix, [$verseFix->original_text], [$verseFix->tip], $fixedText, $verseFix->targetTip()) === 0) {
-                throw new VerseFixNotApplicableException('A vers szövege időközben megváltozott, töltse be újra.');
+                throw new VerseFixNotApplicableException('A vers szövege időközben megváltozott, töltsd be újra.');
             }
 
             $this->recordRevision($verseFix, VerseFixRevision::SOURCE_EDITOR, $editorToken);
@@ -92,7 +92,7 @@ class VerseFixService
             ]);
 
             if ($this->replaceVerseRecords($verseFix, array_values(array_unique($replaceableTexts)), $replaceableTips, $fixedText, $verseFix->targetTip()) === 0) {
-                throw new VerseFixNotApplicableException('Sem az eredeti, sem a javított szöveg nem található a versben. Válasszon új alapszöveget.');
+                throw new VerseFixNotApplicableException('Sem az eredeti, sem a javított szöveg nem található a versben. Válassz új alapszöveget.');
             }
 
             $verseFix->status = VerseFixStatus::Active;

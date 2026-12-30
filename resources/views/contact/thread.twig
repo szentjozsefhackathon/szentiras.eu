@@ -24,7 +24,7 @@
                         <div class="flex-grow-1 ms-3">
                             <h6 class="mb-1">
                                 {% if message.sender_anonymous_id == anonymousId.id %}
-                                    <span class="badge bg-primary">Ön</span>
+                                    <span class="badge bg-primary">Te</span>
                                 {% else %}
                                     <span class="badge bg-secondary">Szerkesztő</span>
                                 {% endif %}
@@ -48,7 +48,7 @@
                                     <div class="d-flex justify-content-between align-items-center mb-1">
                                         <h6 class="mb-0">
                                             {% if reply.sender_anonymous_id == anonymousId.id %}
-                                                <span class="badge bg-primary">Ön</span>
+                                                <span class="badge bg-primary">Te</span>
                                             {% else %}
                                                 <span class="badge bg-secondary">Szerkesztő</span>
                                             {% endif %}

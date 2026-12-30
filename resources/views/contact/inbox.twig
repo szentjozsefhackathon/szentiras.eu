@@ -19,8 +19,8 @@
                 <div class="card">
                     <div class="card-body text-center py-5">
                         <i class="bi bi-inbox text-muted" style="font-size: 3rem;"></i>
-                        <h5 class="mt-3">Nincsenek üzenetei</h5>
-                        <p class="text-muted">Még nem kapott választ a szerkesztőktől.</p>
+                        <h5 class="mt-3">Nincsenek üzeneteid</h5>
+                        <p class="text-muted">Még nem kaptál választ a szerkesztőktől.</p>
                         <a href="{{ route('contact.form') }}" class="btn btn-outline-primary">Üzenet küldése</a>
                     </div>
                 </div>
@@ -32,7 +32,7 @@
                             <div class="ms-2 me-auto">
                                 <div class="fw-bold">
                                     {% if thread.user_is_sender %}
-                                        <span class="badge bg-light text-dark me-2">Ön</span>
+                                        <span class="badge bg-light text-dark me-2">Te</span>
                                     {% else %}
                                         <span class="badge bg-secondary me-2">Szerkesztő</span>
                                     {% endif %}

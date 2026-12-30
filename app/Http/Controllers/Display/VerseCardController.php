@@ -158,7 +158,7 @@ class VerseCardController extends Controller
         if ($session->expires_at && $session->expires_at->isPast()) {
             return response()->json([
                 'status' => 'error',
-                'message' => 'A munkamenet lejárt. Kérjük, kezdje újra.',
+                'message' => 'A munkamenet lejárt. Kérjük, kezdd újra.',
             ], 410);
         }
 

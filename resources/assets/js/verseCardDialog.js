@@ -119,7 +119,7 @@ export class VerseCardDialog {
             })
             .catch(error => {
                 console.error('Error finding themes:', error);
-                this.showError('Hiba történt a témák keresése közben. Kérjük, próbálja újra.');
+                this.showError('Hiba történt a témák keresése közben. Kérjük, próbáld újra.');
             });
     }
 
@@ -195,7 +195,7 @@ export class VerseCardDialog {
             })
             .catch(error => {
                 console.error('Error creating session:', error);
-                this.showError('Hálózati hiba történt. Kérjük, próbálja újra.');
+                this.showError('Hálózati hiba történt. Kérjük, próbáld újra.');
             });
     }
 

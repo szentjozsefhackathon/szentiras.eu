@@ -72,7 +72,7 @@
                                         <label for="commentary_text" class="form-label">Kommentár szöveg (Markdown formátumban)</label>
                                         <textarea class="form-control font-monospace" id="commentary_text" name="commentary_text" rows="15">{{ commentaryData.commentary_text }}</textarea>
                                         <div class="form-text">
-                                            Használhatja a Markdown formázást: **félkövér**, *dőlt*, `kód`, listák, stb.
+                                            Használhatod a Markdown formázást: **félkövér**, *dőlt*, `kód`, listák, stb.
                                         </div>
                                     </div>
                                     
@@ -316,7 +316,7 @@
                                 <option value="theology" {% if commentary.verification_level == 'theology' %}selected{% endif %}>theology - Teológiai ellenőrzés</option>
                             </select>
                             <div class="form-text">
-                                Válassza ki a kommentár ellenőrzési szintjét. A "theology" a legmagasabb szintű ellenőrzést jelenti.
+                                Válaszd ki a kommentár ellenőrzési szintjét. A "theology" a legmagasabb szintű ellenőrzést jelenti.
                             </div>
                         </div>
                         
@@ -337,7 +337,7 @@
                         <a href="{{ route('editor.commentaries.index') }}" class="btn btn-outline-secondary">
                             <i class="bi bi-arrow-left"></i> Vissza
                         </a>
-                        <form method="POST" action="{{ route('editor.commentaries.destroy', commentary.id) }}" onsubmit="return confirm('Biztosan törölni szeretné ezt a kommentárt?');">
+                        <form method="POST" action="{{ route('editor.commentaries.destroy', commentary.id) }}" onsubmit="return confirm('Biztosan törölni szeretnéd ezt a kommentárt?');">
                             {{ csrf_field() }}
                             <input type="hidden" name="_method" value="DELETE">
                             <button type="submit" class="btn btn-outline-danger w-100">

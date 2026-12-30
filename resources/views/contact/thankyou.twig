@@ -13,18 +13,18 @@
                         <i class="bi bi-check-circle-fill text-success" style="font-size: 4rem;"></i>
                     </div>
                     <p class="lead text-center">
-                        Köszönjük üzenetét! Sikeresen megkaptuk.
+                        Köszönjük az üzenetedet! Sikeresen megkaptuk.
                     </p>
                     <div class="alert alert-info">
                         <h5 class="alert-heading">Mi történik most?</h5>
                         <ul class="mb-0">
-                            <li>Az üzenetét a szerkesztők hamarosan megtekintik.</li>
+                            <li>Az üzenetedet a szerkesztők hamarosan megtekintik.</li>
                             {% if session('anonymous_token') %}
-                                <li>Mivel be van jelentkezve, választ is kaphat. A választ a <strong>profiljában</strong> fogja látni.</li>
-                                <li>Ha szeretné, azonnal megnézheti az üzeneteit.</li>
+                                <li>Mivel be vagy jelentkezve, választ is kaphatsz. A választ a <strong>profilodban</strong> fogod látni.</li>
+                                <li>Ha szeretnéd, azonnal megnézheted az üzeneteidet.</li>
                             {% else %}
-                                <li>Mivel nem jelentkezett be, <strong>csak akkor tudunk válaszolni</strong>, ha az üzenetben megadta az elérhetőségét.</li>
-                                <li>Ha nem adta meg, de választ szeretne kapni, <a href="{{ url('/login') }}?r=/contact">jelentkezzen be</a> vagy <a href="{{ url('/register') }}">hozzon létre egy névtelen azonosítót</a>, majd küldje el újra az üzenetét.</li>
+                                <li>Mivel nem jelentkeztél be, <strong>csak akkor tudunk válaszolni</strong>, ha az üzenetben megadtad az elérhetőségedet.</li>
+                                <li>Ha nem adtad meg, de választ szeretnél kapni, <a href="{{ url('/login') }}?r=/contact">jelentkezz be</a> vagy <a href="{{ url('/register') }}">hozz létre egy névtelen azonosítót</a>, majd küldd el újra az üzenetedet.</li>
                             {% endif %}
                         </ul>
                     </div>

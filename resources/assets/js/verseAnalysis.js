@@ -69,7 +69,7 @@ export function initVerseAnalysisToggles(onLoaded = () => {}) {
             })
             .catch(error => {
                 console.log('Error loading verse analysis', error);
-                target.innerHTML = '<span class="text-danger ms-1" role="alert">Az elemzés betöltése nem sikerült. Kérjük, próbálja újra.</span>';
+                target.innerHTML = '<span class="text-danger ms-1" role="alert">Az elemzés betöltése nem sikerült. Kérjük, próbáld újra.</span>';
                 target.classList.remove('d-none');
                 button.setAttribute('aria-expanded', 'true');
             })

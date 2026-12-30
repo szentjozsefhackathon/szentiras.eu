@@ -30,7 +30,7 @@ class OnlineMemoryGameService
         
         $totalCards = $rows * $cols;
         if ($totalCards % 2 !== 0) {
-            $errors[] = 'A kártyák száma (' . $totalCards . ') nem páros. Kérem válasszon olyan sort és oszlopot, amelyek szorzata páros!';
+            $errors[] = 'A kártyák száma (' . $totalCards . ') nem páros. Kérjük, válassz olyan sort és oszlopot, amelyek szorzata páros!';
         }
         
         if (!empty($errors)) {
@@ -78,7 +78,7 @@ class OnlineMemoryGameService
         }
         
         if (count($cards) < $pairsNeeded) {
-            $errors[] = 'Nem sikerült elegendő verset találni. Próbálja meg kevesebb kártyával.';
+            $errors[] = 'Nem sikerült elegendő verset találni. Próbáld meg kevesebb kártyával.';
             $cards = [];
         }
         

@@ -103,7 +103,7 @@ class VerseCardCreator {
             .catch(error => {
                 console.error('Error polling for candidates:', error);
                 this.stopPolling();
-                this.showError('Hálózati hiba történt. Kérjük, próbálja újra.');
+                this.showError('Hálózati hiba történt. Kérjük, próbáld újra.');
                 this.setState('error');
             });
     }
@@ -179,7 +179,7 @@ class VerseCardCreator {
                 this.moreButton.disabled = false;
                 this.moreSpinner.style.display = 'none';
                 this.updateMoreButtonStatus('Több jelölt');
-                this.showError('Hálózati hiba történt. Kérjük, próbálja újra.');
+                this.showError('Hálózati hiba történt. Kérjük, próbáld újra.');
             });
     }
 
@@ -423,7 +423,7 @@ class VerseCardCreator {
                     card.style.opacity = '1';
                 });
                 this.moreButton.disabled = false;
-                this.showError('Hálózati hiba történt. Kérjük, próbálja újra.');
+                this.showError('Hálózati hiba történt. Kérjük, próbáld újra.');
             });
     }
 
@@ -494,7 +494,7 @@ class VerseCardCreator {
         const verseText = this.verseTextInput.value.trim();
 
         if (!verseRef || !verseText) {
-            this.showError('Kérjük, töltse ki mindkét mezőt');
+            this.showError('Kérjük, töltsd ki mindkét mezőt');
             return;
         }
 
@@ -518,7 +518,7 @@ class VerseCardCreator {
                 console.error('Error saving edits:', error);
                 this.saveEditsButton.disabled = false;
                 this.cancelEditsButton.disabled = false;
-                this.showError('Hálózati hiba történt. Kérjük, próbálja újra.');
+                this.showError('Hálózati hiba történt. Kérjük, próbáld újra.');
             });
     }
 

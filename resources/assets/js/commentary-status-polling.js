@@ -193,7 +193,7 @@ class CommentaryStatusPoller {
                 if (statusContainer) {
                     statusContainer.innerHTML = '';
                 }
-                alert('Hiba történt a kommentár generálása során. Kérjük, próbálja újra.');
+                alert('Hiba történt a kommentár generálása során. Kérjük, próbáld újra.');
             });
     }
 

@@ -82,7 +82,7 @@
                             <a href="{{ route('editor.commentaries.show', commentary.id) }}" class="btn btn-sm btn-outline-primary">
                                 <i class="bi bi-eye"></i> Megtekintés
                             </a>
-                            <form method="POST" action="{{ route('editor.commentaries.destroy', commentary.id) }}" class="d-inline" onsubmit="return confirm('Biztosan törölni szeretné ezt a kommentárt?');">
+                            <form method="POST" action="{{ route('editor.commentaries.destroy', commentary.id) }}" class="d-inline" onsubmit="return confirm('Biztosan törölni szeretnéd ezt a kommentárt?');">
                                 {{ csrf_field() }}
                                 <input type="hidden" name="_method" value="DELETE">
                                 <button type="submit" class="btn btn-sm btn-outline-danger">
@@ -138,7 +138,7 @@
         <div class="alert alert-info" role="alert">
             <i class="bi bi-info-circle"></i>
             <strong>Nincs kommentár</strong>
-            <p class="mb-0">Még nem lett generálva AI kommentár. Használja az <code>ai:generate-commentary</code> parancsot kommentárok létrehozásához.</p>
+            <p class="mb-0">Még nem lett generálva AI kommentár. Használd az <code>ai:generate-commentary</code> parancsot kommentárok létrehozásához.</p>
         </div>
     {% endif %}
 </div>
