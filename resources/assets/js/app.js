@@ -9,32 +9,29 @@ import {
     stepFontScale,
 } from './fontScale.js';
 import { initReadingPreferences } from './readingPreferences.js';
+import { LARGE_PRINT_EVENT, initLargePrint, viewStorageKey } from './largePrint.js';
 import { loadBibleSocietyNews } from './bibleSocietyNews.js';
 
 document.addEventListener('DOMContentLoaded', initReadingPreferences);
+document.addEventListener('DOMContentLoaded', initLargePrint);
 document.addEventListener('DOMContentLoaded', loadBibleSocietyNews);
 
 // Text size stepper: multiplies the browser's own default font size, see fontScale.js
 document.addEventListener('DOMContentLoaded', function() {
     const buttons = document.querySelectorAll('.text-size-step');
-    if (buttons.length === 0) return;
-
+    const storageKey = () => viewStorageKey(document.documentElement, FONT_SCALE_STORAGE_KEY);
     const status = document.querySelector('.text-size-status');
 
     const getStoredScale = () => {
         try {
-            return normalizeFontScale(localStorage.getItem(FONT_SCALE_STORAGE_KEY));
+            return normalizeFontScale(localStorage.getItem(storageKey()));
         } catch (e) {
             return FONT_SCALES[0];
         }
     };
 
-    const update = (scale) => {
+    const show = (scale) => {
         const applied = applyFontScale(document.documentElement, scale);
-
-        try {
-            localStorage.setItem(FONT_SCALE_STORAGE_KEY, String(applied));
-        } catch (e) { /* private mode: the size still applies for this page view */ }
 
         buttons.forEach((button) => {
             const direction = parseInt(button.dataset.step, 10);
@@ -50,12 +47,17 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     };
 
-    update(getStoredScale());
+    show(getStoredScale());
+    document.addEventListener(LARGE_PRINT_EVENT, () => show(getStoredScale()));
 
     buttons.forEach((button) => {
         button.addEventListener('click', function() {
             const direction = parseInt(button.dataset.step, 10);
-            update(stepFontScale(getStoredScale(), direction));
+            const scale = stepFontScale(getStoredScale(), direction);
+            try {
+                localStorage.setItem(storageKey(), String(scale));
+            } catch (e) { /* private mode: the size still applies for this page view */ }
+            show(scale);
         });
     });
 });

@@ -1,3 +1,5 @@
+import { LARGE_PRINT_EVENT, viewStorageKey, withViewDefaults } from './largePrint.js';
+
 /**
  * Reading preferences for the scripture text.
  *
@@ -110,13 +112,11 @@ export function ensureHyperlegibleFont(doc) {
  */
 export function initReadingPreferences() {
     const controls = document.querySelectorAll('[data-preference]');
-    if (controls.length === 0) {
-        return;
-    }
+    const storageKey = () => viewStorageKey(document.documentElement, READING_PREFERENCES_STORAGE_KEY);
 
     const read = () => {
         try {
-            return parseReadingPreferences(localStorage.getItem(READING_PREFERENCES_STORAGE_KEY));
+            return parseReadingPreferences(localStorage.getItem(storageKey()));
         } catch (e) {
             return {};
         }
@@ -124,12 +124,15 @@ export function initReadingPreferences() {
 
     const write = (preferences) => {
         try {
-            localStorage.setItem(READING_PREFERENCES_STORAGE_KEY, JSON.stringify(preferences));
+            localStorage.setItem(storageKey(), JSON.stringify(preferences));
         } catch (e) { /* private mode: the setting still applies for this page view */ }
     };
 
     const apply = (preferences) => {
-        const applied = applyReadingPreferences(document.documentElement, preferences);
+        const applied = applyReadingPreferences(
+            document.documentElement,
+            withViewDefaults(document.documentElement, preferences),
+        );
         if (applied.font === 'hyperlegible') {
             ensureHyperlegibleFont(document);
         }
@@ -148,8 +151,14 @@ export function initReadingPreferences() {
         });
     };
 
-    let preferences = apply(read());
-    syncControls(preferences);
+    let preferences = {};
+    const show = () => {
+        preferences = apply(read());
+        syncControls(preferences);
+    };
+
+    show();
+    document.addEventListener(LARGE_PRINT_EVENT, show);
 
     controls.forEach((control) => {
         control.addEventListener('change', function() {

@@ -36,10 +36,16 @@
                         }
                     }
                 } catch (e) {}
+                var largePrint = false;
+                try {
+                    // Mirrors largePrint.js: the large print view has a store of its own for the settings below
+                    largePrint = localStorage.getItem('largePrint') === 'on';
+                    document.documentElement.toggleAttribute('data-large-print', largePrint);
+                } catch (e) {}
                 try {
                     // Mirrors fontScale.js, applied before first paint so the text does not resize visibly
                     var scales = [1, 1.15, 1.3, 1.5, 1.75, 2];
-                    var stored = parseFloat(localStorage.getItem('fontScale'));
+                    var stored = parseFloat(localStorage.getItem(largePrint ? 'fontScaleLargePrint' : 'fontScale'));
                     if (isFinite(stored) && scales.indexOf(stored) > 0) {
                         document.documentElement.style.setProperty('--book-font-size', stored + 'rem');
                     }
@@ -53,7 +59,10 @@
                         align: ['data-text-align', ['justify', 'left']],
                         contrast: ['data-text-contrast', ['normal', 'high']]
                     };
-                    var preferences = JSON.parse(localStorage.getItem('readingPreferences') || '{}');
+                    var preferences = JSON.parse(localStorage.getItem(largePrint ? 'readingPreferencesLargePrint' : 'readingPreferences') || '{}');
+                    if (largePrint) {
+                        preferences = Object.assign({ font: 'hyperlegible', spacing: 'comfortable', align: 'left', contrast: 'high' }, preferences);
+                    }
                     Object.keys(preferenceAttributes).forEach(function (key) {
                         var attribute = preferenceAttributes[key][0];
                         var allowed = preferenceAttributes[key][1];

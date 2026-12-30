@@ -1,11 +1,14 @@
 /**
  * Pericope pages: on wide screens every note stands level with its phrase, on narrow ones the
- * phrase opens its note as a pop-up. Without this script the notes are listed under the text.
+ * phrase opens its note as a pop-up, as in the large print view of any width. Without this script the notes are listed under the text.
  */
+import { LARGE_PRINT_EVENT, isLargePrint } from '../largePrint.js';
+
 const GAP = 24;
 
 function initPericope(root) {
     const wide = window.matchMedia('(min-width: 1200px)');
+    const hasMargins = () => wide.matches && !isLargePrint(document.documentElement);
     const columns = root.querySelector('.columns');
     const article = columns.querySelector('article');
     const aside = columns.querySelector('.notes');
@@ -25,8 +28,9 @@ function initPericope(root) {
     function place() {
         columns.style.minHeight = '';
         article.style.top = `${Math.min(GAP, window.innerHeight - article.offsetHeight - 2 * GAP)}px`;
-        aside.classList.toggle('is-placed', wide.matches);
-        if (!wide.matches) {
+        aside.classList.toggle('is-placed', hasMargins());
+        if (!hasMargins()) {
+            notes.forEach(({ element }) => { element.style.top = ''; });
             return;
         }
         const top = article.getBoundingClientRect().top;
@@ -91,6 +95,7 @@ function initPericope(root) {
         }
         place();
     });
+    document.addEventListener(LARGE_PRINT_EVENT, place);
     window.addEventListener('resize', place);
     document.fonts?.ready.then(place);
 }

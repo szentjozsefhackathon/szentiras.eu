@@ -379,6 +379,18 @@
     }
 }
 
+/* Large print leaves no room for margins at any width. */
+@media (min-width: 1200px) {
+    :root[data-large-print] .notes {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 36rem;
+        margin-inline: auto;
+    }
+
+    :root[data-large-print] .has-popups .note.is-linked { display: none; }
+    :root[data-large-print] .has-popups .notes:not(:has(.note:not(.is-linked))) { display: none; }
+}
+
 /* After the text */
 .closing > div {
     display: grid;

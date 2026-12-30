@@ -239,7 +239,9 @@ main .parsedVerses .margin-note-link {
         }
     }
 
-    &[hidden] {
+    /* It would stand on the opened settings of the text. */
+    &[hidden],
+    body:has(.readingPreferences.show) & {
         display: none;
     }
 

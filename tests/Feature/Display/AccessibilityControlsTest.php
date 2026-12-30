@@ -67,7 +67,7 @@ class AccessibilityControlsTest extends FastDatabaseTestCase
     {
         $this->get('/TESTTRANS/Ter2')
             ->assertOk()
-            ->assertSee("localStorage.getItem('readingPreferences')", false)
+            ->assertSee("'readingPreferences'", false)
             ->assertSee('data-text-contrast', false);
     }
 
@@ -151,7 +151,7 @@ class AccessibilityControlsTest extends FastDatabaseTestCase
     {
         $this->get('/TESTTRANS/Ter2')
             ->assertOk()
-            ->assertSee("localStorage.getItem('fontScale')", false)
+            ->assertSee("'fontScale'", false)
             ->assertSee("setProperty('--book-font-size'", false);
     }
 
@@ -256,5 +256,37 @@ class AccessibilityControlsTest extends FastDatabaseTestCase
                 '<h2 id="szakasz-cim-2">Ter 50,9</h2>',
                 '<sup>9</sup>',
             ], false);
+    }
+
+    public function test_every_page_offers_the_large_print_view_with_a_visible_label(): void
+    {
+        foreach (['/', '/TESTTRANS/Ter2'] as $path) {
+            $response = $this->get($path)->assertOk();
+
+            $this->assertSame(1, substr_count($response->getContent(), 'class="large-print-toggle"'));
+            $response->assertSeeInOrder([
+                'class="navbar-brand"',
+                'class="large-print-toggle"',
+                '<span class="large-print-on">Nagybetűs</span>',
+                '<span class="large-print-off">Normál betűk</span>',
+                'id="navbar"',
+            ], false);
+        }
+    }
+
+    /**
+     * The inline pre-paint script repeats the store and the preset of largePrint.js.
+     */
+    public function test_the_large_print_view_is_applied_before_first_paint_as_the_module_does(): void
+    {
+        $module = file_get_contents(resource_path('assets/js/largePrint.js'));
+        $layout = file_get_contents(resource_path('views/layout.twig'));
+
+        $this->assertSame(1, preg_match('/LARGE_PRINT_PREFERENCES = \{(.*?)\}/s', $module, $preset));
+        preg_match_all("/\w+: '\w+'/", $preset[1], $preferences);
+        $this->assertStringContainsString('{ ' . implode(', ', $preferences[0]) . ' }', $layout);
+        $this->assertStringContainsString("localStorage.getItem('largePrint') === 'on'", $layout);
+        $this->assertStringContainsString("'fontScaleLargePrint' : 'fontScale'", $layout);
+        $this->assertStringContainsString("'readingPreferencesLargePrint' : 'readingPreferences'", $layout);
     }
 }

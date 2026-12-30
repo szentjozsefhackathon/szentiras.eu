@@ -1,0 +1,139 @@
+/* Large print view, see largePrint.js. Sizes are in rem all over the site, so a larger root size
+   enlarges everything: menu, search, text, notes. Printing keeps its own sizes. */
+.large-print-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 2.75rem;
+    padding: 0.3rem 0.75rem;
+    border: 1px solid currentColor;
+    border-radius: 0.5rem;
+    background: none;
+    color: var(--text-color);
+    font-family: var(--text-font);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.2;
+
+    &:hover {
+        background-color: ~"color-mix(in srgb, var(--text-color) 12%, transparent)";
+    }
+
+    &:focus-visible {
+        outline: 3px solid var(--link-color);
+        outline-offset: 2px;
+    }
+}
+
+/* The menu across the top of the picture pages has little room to spare. */
+body:not(.has-sidebar) .large-print-toggle {
+    padding-inline: 0.5rem;
+    font-size: 0.9375rem;
+}
+
+.large-print-icon {
+    display: inline-flex;
+    align-items: baseline;
+    font-weight: 700;
+    line-height: 1;
+
+    .large-print-icon-big {
+        font-size: 1.6em;
+    }
+}
+
+.large-print-off {
+    display: none;
+}
+
+:root[data-large-print] {
+    .large-print-on {
+        display: none;
+    }
+
+    .large-print-off {
+        display: inline;
+    }
+}
+
+@media print {
+    .large-print-toggle {
+        display: none;
+    }
+}
+
+@media screen {
+    :root[data-large-print] {
+        font-size: 137.5%;
+
+        @media (min-width: 768px) {
+            font-size: 150%;
+        }
+
+        &[data-text-font="hyperlegible"] {
+            --text-font: 'Atkinson Hyperlegible Next', 'Noto Sans', sans-serif;
+        }
+
+        /* Taken over by the colours of the wall and the paper, see ground.less. */
+        &[data-text-contrast="high"]:not([data-theme="dark"]) {
+            --strong-paper-color: #fff;
+            --strong-ink-color: #000;
+            --strong-link-color: #00308f;
+            --strong-wall-text-color: #fff;
+            --background-color: #fff;
+            --sheet-color: #fff;
+            --sheet-extras-color: #fff;
+            --text-color: #000;
+            --muted-text-color: #000;
+            --link-color: #00308f;
+            --link-hover-color: #00308f;
+        }
+
+        &[data-text-contrast="high"][data-theme="dark"] {
+            --background-color: #000;
+            --sheet-color: #000;
+            --sheet-extras-color: #000;
+            --text-color: #fff;
+            --muted-text-color: #fff;
+            --link-color: #9ec9ff;
+            --link-hover-color: #9ec9ff;
+        }
+
+        .sitesubtitle {
+            white-space: normal;
+        }
+
+        /* On phones the name and the menu button share the first row, this button has the second. */
+        @media (max-width: 767.98px) {
+            .navbar-toggler {
+                order: 1;
+            }
+
+            .large-print-toggle {
+                order: 2;
+                flex: 1 0 100%;
+                justify-content: center;
+                margin-top: 0.5rem;
+            }
+
+            .navbar-collapse {
+                order: 3;
+            }
+        }
+
+        /* The menu across the top of the picture pages is wider than the screen at this size. */
+        body:not(.has-sidebar) .navbar {
+            .container-fluid,
+            .navbar-collapse,
+            .navbar-nav {
+                flex-wrap: wrap;
+            }
+        }
+
+        /* One column: the sheet stays narrower than what the pictures beside the text need, so they
+           are opened from the text and from the pile of pictures. */
+        .site-layout-columns:not(:has(.book-directory, .chapter-directory)) {
+            max-width: 52rem;
+        }
+    }
+}

@@ -4,8 +4,8 @@
    outside the page (pop-ups, side panels) is paper without any rule here. Printing knows no wall. */
 .wall-colors() {
     --background-color: #40372f;
-    --text-color: #efe6d8;
-    --muted-text-color: #c9bcaa;
+    --text-color: var(--strong-wall-text-color, #efe6d8);
+    --muted-text-color: var(--strong-wall-text-color, #c9bcaa);
     --link-color: #e6c88f;
     --link-hover-color: #f5dfb4;
     --button-color: #dcb872;
@@ -19,15 +19,15 @@
 }
 
 .paper-colors() {
-    --background-color: @paper-color;
-    --text-color: @paper-text-color;
-    --muted-text-color: @paper-muted-color;
-    --link-color: @paper-link-color;
-    --link-hover-color: @paper-link-hover-color;
+    --background-color: var(--strong-paper-color, @paper-color);
+    --text-color: var(--strong-ink-color, @paper-text-color);
+    --muted-text-color: var(--strong-ink-color, @paper-muted-color);
+    --link-color: var(--strong-link-color, @paper-link-color);
+    --link-hover-color: var(--strong-link-color, @paper-link-hover-color);
     --button-color: @paper-button-color;
     --button-hover-color: @paper-button-hover-color;
     --button-text-color: #fff;
-    --bs-secondary-color: @paper-muted-color;
+    --bs-secondary-color: var(--strong-ink-color, @paper-muted-color);
     --bs-border-color: @paper-border-color;
     .derived-colors();
     color: var(--text-color);
