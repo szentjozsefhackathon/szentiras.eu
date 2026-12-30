@@ -3,8 +3,10 @@
 namespace SzentirasHu\Test\Hebrew;
 
 use Illuminate\Support\Facades\Cache;
+use SzentirasHu\Data\Entity\Book;
 use SzentirasHu\Models\HebrewVerse;
 use SzentirasHu\Models\HebrewWord;
+use SzentirasHu\Service\Hebrew\HebrewTextService;
 use SzentirasHu\Test\Common\FastDatabaseTestCase;
 
 /**
@@ -49,7 +51,11 @@ class HebrewPagesTest extends FastDatabaseTestCase
 
         $this->get('/WLC')
             ->assertOk()
-            ->assertSee('<h1 class="h2">Héber Ószövetség</h1>', false)
+            ->assertSee('<title>Héber Biblia online – magyar fordítással és szótárral</title>', false)
+            ->assertSee('<h1 class="h2">Héber Biblia: az Ószövetség eredeti szövege</h1>', false)
+            ->assertSee('<meta name="description" content="A héber Biblia (Tanakh) teljes szövege online', false)
+            ->assertSee('<a href="'.route('hebrewText.show', 'Ter1').'">A teremtés héberül (Ter 1)</a>', false)
+            ->assertDontSee('A 23. zsoltár héberül')
             ->assertSee(route('hebrewText.show', 'Ter'))
             ->assertSee('Open Scriptures Hebrew Bible')
             ->assertDontSee('<meta name="robots" content="noindex">', false);
@@ -67,6 +73,32 @@ class HebrewPagesTest extends FastDatabaseTestCase
             ->assertSee(route('hebrewText.show', 'Ter1'))
             ->assertSee(route('hebrewText.show', 'Ter3'))
             ->assertDontSee('class="hebrewVerse mark"', false);
+    }
+
+    public function test_every_chapter_has_its_own_title_and_heading(): void
+    {
+        $this->createVerses();
+        $bookName = app(HebrewTextService::class)->getBooks()->firstWhere('usx_code', 'GEN')->name;
+
+        foreach ([2, 3] as $chapter) {
+            $this->get("/WLC/Ter{$chapter}")
+                ->assertOk()
+                ->assertSee("<title>{$bookName} {$chapter}. fejezet héberül – Héber Biblia</title>", false)
+                ->assertSee("<h1 class=\"h2\">{$bookName} {$chapter}. fejezet héberül</h1>", false)
+                ->assertSee("<meta name=\"description\" content=\"{$bookName} {$chapter}. fejezet héberül: ", false);
+        }
+    }
+
+    public function test_the_psalms_are_named_by_their_number(): void
+    {
+        Book::query()->where('usx_code', 'GEN')->update(['usx_code' => 'PSA', 'abbrev' => 'Zsolt', 'name' => 'A Zsoltárok könyve']);
+        HebrewVerse::factory()->create(['usx_code' => 'PSA', 'chapter' => 23, 'verse' => 1]);
+
+        $this->get('/WLC/Zsolt23')
+            ->assertOk()
+            ->assertSee('<title>23. zsoltár héberül – Héber Biblia</title>', false)
+            ->assertSee('<h1 class="h2">23. zsoltár héberül</h1>', false);
+        $this->get('/WLC')->assertSee('<a href="'.route('hebrewText.show', 'Zsolt23').'">A 23. zsoltár héberül</a>', false);
     }
 
     public function test_the_text_is_continuous_with_paragraphs_at_the_open_sections(): void
@@ -205,6 +237,9 @@ class HebrewPagesTest extends FastDatabaseTestCase
         HebrewWord::factory()->create(['strong' => '7965', 'lemma' => 'שָׁלוֹם', 'consonants' => 'שלום', 'transliteration' => 'šālôm', 'normalized' => 'salom', 'gloss' => 'completeness']);
         HebrewWord::factory()->create(['strong' => '9', 'lemma' => 'אֲבֵדָה', 'transliteration' => 'ʾăbēdâ', 'verse_count' => 0]);
 
+        $this->get('/heber-szotar')
+            ->assertSee('<title>Bibliai héber–magyar szótár online</title>', false)
+            ->assertSee('<h1 class="h2">Bibliai héber–magyar szótár</h1>', false);
         $this->get('/heber-szotar')->assertOk()->assertSee('šālôm')->assertSee('teremt')->assertDontSee('ʾăbēdâ');
         foreach (['shalom', 'Salóm', 'שלום', 'שָׁל', 'H7965'] as $filter) {
             $this->get('/heber-szotar/filter?q='.urlencode($filter))->assertOk()->assertSee('šālôm')->assertDontSee('teremt');
@@ -247,16 +282,16 @@ class HebrewPagesTest extends FastDatabaseTestCase
     {
         $this->createVerses();
 
-        $this->get('/')->assertSee('Héber Ószövetség és szószedet')->assertSee('Héber Ószövetségi Szentírás');
+        $this->get('/')->assertSee('Héber Biblia (Ószövetség)')->assertSee('Bibliai héber–magyar szótár')->assertSee('Héber betűk és olvasás');
         $this->get('/forditasok')->assertSee('A héber szövegforrás')->assertSee('Original work of the Open Scriptures Hebrew Bible');
-        $this->get('/sitemap.xml')->assertSee(url('/WLC/Ter2'))->assertSee(url('/heber-szotar'));
+        $this->get('/sitemap.xml')->assertSee(url('/WLC/Ter2'))->assertSee(url('/heber-szotar'))->assertSee(url('/heber-olvasas'));
 
         config(['hebrew.enabled' => false]);
         Cache::flush();
 
-        $this->get('/')->assertDontSee('Héber Ószövetség');
+        $this->get('/')->assertDontSee('Héber Biblia')->assertDontSee('héber–magyar szótár')->assertDontSee('Héber betűk');
         $this->get('/forditasok')->assertDontSee('héber szövegforrás');
-        $this->get('/sitemap.xml')->assertDontSee('/WLC')->assertDontSee('heber-szotar');
+        $this->get('/sitemap.xml')->assertDontSee('/WLC')->assertDontSee('heber-szotar')->assertDontSee('heber-olvasas');
         $this->get('/WLC/Ter2')->assertOk()->assertSee('<meta name="robots" content="noindex">', false);
         $this->get('/heber-szotar')->assertOk()->assertSee('<meta name="robots" content="noindex">', false);
     }

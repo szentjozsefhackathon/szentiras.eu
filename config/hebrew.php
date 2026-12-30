@@ -45,6 +45,15 @@ return [
         'PRO' => [1, 31],
     ],
 
+    // The passages linked from the landing page, because people search for them in Hebrew.
+    'known_passages' => [
+        ['usx' => 'GEN', 'place' => '1', 'title' => 'A teremtés héberül (Ter 1)'],
+        ['usx' => 'EXO', 'place' => '20,2-17', 'title' => 'A tízparancsolat héberül (Kiv 20,2–17)'],
+        ['usx' => 'NUM', 'place' => '6,24-26', 'title' => 'Az ároni áldás héberül (Szám 6,24–26)'],
+        ['usx' => 'PSA', 'place' => '23', 'title' => 'A 23. zsoltár héberül'],
+        ['usx' => 'PSA', 'place' => '119', 'title' => 'A 119. zsoltár héberül'],
+    ],
+
     // The translations that number their verses like the Hebrew text. KG and KAL are left out on
     // purpose: their numbering differs in many places, so the wrong verses would be paired.
     // Exceptions per "USX chapter": [first verse, last verse, offset to the Hebrew number], where

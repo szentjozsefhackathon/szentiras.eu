@@ -6,6 +6,7 @@ use Illuminate\Contracts\View\View;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
+use Illuminate\Support\Collection;
 use SzentirasHu\Data\Entity\Book;
 use SzentirasHu\Data\Entity\Translation;
 use SzentirasHu\Data\Repository\TranslationRepository;
@@ -45,7 +46,8 @@ class HebrewTextController extends Controller
         if ($reference === null) {
             return view('hebrewText.landing', [
                 'books' => $books,
-                'teaser' => 'A teljes héber Ószövetség szavankénti nyelvtani elemzéssel és héber–magyar szószedettel.',
+                'knownPassages' => $this->knownPassages($books),
+                'teaser' => 'A héber Biblia (Tanakh) teljes szövege online: kattints bármelyik szóra, és megjelenik a magyar jelentése és nyelvtani elemzése. Párhuzamosan olvasható magyar fordításokkal.',
             ]);
         }
 
@@ -72,7 +74,12 @@ class HebrewTextController extends Controller
 
         [$firstPoeticChapter, $lastPoeticChapter] = config('hebrew.poetic_chapters')[$book->usx_code] ?? [0, 0];
 
+        $heading = $book->usx_code === 'PSA'
+            ? "{$currentChapter}. zsoltár héberül"
+            : "{$book->name} {$currentChapter}. fejezet héberül";
+
         return view('hebrewText.chapter', [
+            'heading' => $heading,
             'isPoetic' => $currentChapter >= $firstPoeticChapter && $currentChapter <= $lastPoeticChapter,
             'analysedVerses' => array_keys($this->verseAnalysisService->forChapter($book->usx_code, $currentChapter, $hebrewVerses)),
             'books' => $books,
@@ -89,7 +96,7 @@ class HebrewTextController extends Controller
             'translatedVerses' => $compareTranslation === null
                 ? []
                 : $this->hebrewTextService->getTranslatedChapter($compareTranslation, $book->usx_code, $currentChapter),
-            'teaser' => "{$book->name}, {$currentChapter}. fejezet héber szövege szavankénti nyelvtani elemzéssel – Héber Ószövetség",
+            'teaser' => "{$heading}: az eredeti szöveg a héber Bibliából, minden szó magyar jelentésével és nyelvtani elemzésével. Magyar fordítással párhuzamosan is olvasható.",
         ]);
     }
 
@@ -141,6 +148,26 @@ class HebrewTextController extends Controller
         $response->isNotModified($request);
 
         return $response;
+    }
+
+    /**
+     * The passages people look for in Hebrew, limited to the books that have a text.
+     *
+     * @param  Collection<int, Book>  $books
+     * @return list<array{title: string, reference: string}>
+     */
+    private function knownPassages(Collection $books): array
+    {
+        $abbrevs = $books->pluck('abbrev', 'usx_code');
+
+        return collect(config('hebrew.known_passages'))
+            ->filter(static fn (array $passage): bool => $abbrevs->has($passage['usx']))
+            ->map(static fn (array $passage): array => [
+                'title' => $passage['title'],
+                'reference' => $abbrevs[$passage['usx']].$passage['place'],
+            ])
+            ->values()
+            ->all();
     }
 
     private function parseReference(string $reference): ?BookRef

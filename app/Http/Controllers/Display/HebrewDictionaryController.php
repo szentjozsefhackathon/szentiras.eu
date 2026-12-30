@@ -26,7 +26,7 @@ class HebrewDictionaryController extends Controller
         return view('hebrewText.dictionary', [
             'hebrewWords' => $this->paginateHebrewWords($filter),
             'filter' => $filter,
-            'teaser' => 'Az Ószövetség héber és arámi szavai betűrendben: héber–magyar szótár latin átírással és ószövetségi előfordulásokkal.',
+            'teaser' => 'Bibliai héber–magyar szótár online: az Ószövetség héber és arámi szavai magyar jelentéssel, latin átírással és bibliai előfordulásokkal. Magyarul, héberül és átírással is kereshető.',
         ]);
     }
 

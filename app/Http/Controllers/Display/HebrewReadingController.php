@@ -22,7 +22,7 @@ class HebrewReadingController extends Controller
             'similarLetters' => $course->similarLetters(),
             'firstVerse' => $course->firstVerse(),
             'genesis' => $hebrewTextService->getBooks()->firstWhere('usx_code', 'GEN'),
-            'teaser' => 'Héber olvasólecke kezdőknek: a 22 betű és a magánhangzójelek hét lépésben, bibliai szavakkal és gyakorlással.',
+            'teaser' => 'A héber ábécé 22 betűje és a magánhangzójelek hét lépésben: a héber betűk neve, kiejtése és olvasása bibliai szavakkal, gyakorlással, kezdőknek.',
         ]);
     }
 }

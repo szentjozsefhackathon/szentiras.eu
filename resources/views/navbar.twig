@@ -24,7 +24,9 @@
                         <div class="dropdown-divider"></div>
                         <a class="dropdown-item" href="/GNT">Görög Újszövetség és szószedet</a>
                         {% if config_get('hebrew.enabled') %}
-                        <a class="dropdown-item" href="{{ route('hebrewText.show') }}">Héber Ószövetség és szószedet</a>
+                        <a class="dropdown-item" href="{{ route('hebrewText.show') }}">Héber Biblia (Ószövetség)</a>
+                        <a class="dropdown-item" href="{{ route('hebrewDictionary.index') }}">Bibliai héber–magyar szótár</a>
+                        <a class="dropdown-item" href="{{ route('hebrewReading.index') }}">Héber betűk és olvasás</a>
                         {% endif %}
                         <div class="dropdown-divider"></div>
                         <a class="dropdown-item" href="/forditasok">Ismertetés a fordításokról/licenszek</a>

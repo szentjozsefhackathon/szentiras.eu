@@ -28,7 +28,7 @@ class HebrewReadingTest extends FastDatabaseTestCase
 
         $this->get(route('hebrewReading.index'))
             ->assertOk()
-            ->assertSee('<h1 class="h2">Héber olvasólecke</h1>', false)
+            ->assertSee('<h1 class="h2">Héber betűk és olvasás kezdőknek</h1>', false)
             ->assertSee('שָׁלוֹם')
             ->assertSee('<strong>sálóm</strong>', false)
             ->assertSee('<strong>berésit</strong>', false)

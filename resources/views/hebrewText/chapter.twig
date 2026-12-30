@@ -1,6 +1,6 @@
 {% extends "layout" %}
 
-{% set pageTitle = book.name ~ ' ' ~ currentChapter ~ '. fejezet – Héber Ószövetség' %}
+{% set pageTitle = heading ~ ' – Héber Biblia' %}
 {% set chapterUrl = route('hebrewText.show', book.abbrev ~ currentChapter) %}
 {% set compareQuery = compareTranslation ? '?compare=' ~ compareTranslation.abbrev : '' %}
 {% set versePerRow = compareTranslation or isPoetic %}
@@ -25,7 +25,7 @@
 
 {% block content %}
 
-    <h1 class="h2">Héber Ószövetség</h1>
+    <h1 class="h2">{{ heading }}</h1>
 
     <div class="card mb-2">
         <div class="card-body d-flex flex-wrap justify-content-center gap-1">

@@ -83,7 +83,7 @@ class SitemapGenerator
      */
     private function hebrewLocations(): array
     {
-        $locations = ['/WLC', '/heber-szotar'];
+        $locations = ['/WLC', '/heber-szotar', '/heber-olvasas'];
         foreach ($this->hebrewTextService->getBooks() as $book) {
             foreach ($this->hebrewTextService->getChapters($book->usx_code) as $chapter) {
                 $locations[] = "/WLC/{$book->abbrev}{$chapter}";
