@@ -1,18 +1,14 @@
 {% extends "layout" %}
 
-{% if book %}
-    {% set pageTitle = book.name ~ (currentChapter is not null ? ' ' ~ currentChapter ~ '. fejezet' : '') ~ ' – Görög Újszövetségi Szentírás' %}
-{% else %}
-    {% set pageTitle = 'Görög Újszövetség és magyar újszövetségi szószedet, magyarázatokkal' %}
-{% endif %}
+{% set pageTitle = book.name ~ (currentChapter is not null ? ' ' ~ currentChapter ~ '. fejezet' : '') ~ ' – Görög Újszövetségi Szentírás' %}
 
 {% block canonical %}
-    {% set gntPath = '/GNT' ~ (book ? '/' ~ book.abbrev ~ (currentChapter is not null ? currentChapter : '') : '') %}
+    {% set gntPath = '/GNT/' ~ book.abbrev ~ currentChapter %}
     <link rel="canonical" href="{{ url(gntPath) }}" />
 {% endblock %}
 
 {% block meta %}
-    {% set gntPath = '/GNT' ~ (book ? '/' ~ book.abbrev ~ (currentChapter is not null ? currentChapter : '') : '') %}
+    {% set gntPath = '/GNT/' ~ book.abbrev ~ currentChapter %}
     <meta property="og:url" content="{{ url(gntPath) }}">
     <meta property="og:title" content="{{ pageTitle }}">
     <meta property="og:description" content="{{ teaser }}">
@@ -24,97 +20,9 @@
     {% set compareQuery = (compareTranslation is defined and compareTranslation) ? '?compare=' ~ compareTranslation.abbrev : '' %}
     {% set highlightedGreekVerseGepis = highlightedGreekVerseGepis|default([]) %}
 
-    <h1 class="h2">Görög Újszövetség</h2>
-
-    {% if showLanding %}
-    <div class="alert alert-light border d-flex align-items-center gap-2 mb-2" role="note">
-        <i class="bi bi-link-45deg text-primary" aria-hidden="true"></i>
-        <span>
-            Ezt az oldalt a könnyen megjegyezhető
-            <a href="https://ujszov.szentiras.eu" class="alert-link">ujszov.szentiras.eu</a>
-            címen is eléred.
-        </span>
-    </div>
-
-    <div class="card mb-2">
-        <div class="card-body">
-            <p class="lead">
-                Teljes újszövetségi görög Szentírás, melynek alapszövege az <strong>OpenGNT</strong>, a legkorszerűbb, szabadon
-                felhasználható újszövetségi szövegforrás, amely a lehető legközelebb áll a Nestle-Aland NA28/NA27 szövegforráshoz.
-            </p>
-            <p class="mb-1">
-                Elérhető itt egy görög–magyar újszövetségi szószedet, magyarázatokkal, amelyet mesterséges intelligencia eszközök
-                segítségével készítettünk. A szószedet a Szentírás.eu saját anyaga, a
-                <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu" rel="license">CC BY-SA 4.0</a>
-                licenc szerint használható fel, a forrás (szentiras.eu) feltüntetésével; a görög szövegforrás licencéről a
-                <a href="/forditasok">fordítások ismertetése</a> oldalon olvashatsz.
-            </p>
-            <p>
-            <p class="mb-1">
-                <i class="bi bi-info-circle"></i>
-                A szöveget olvasva a <strong>versszámokra kattintva</strong> megjelennek az adott vershez tartozó
-                magyar fordítások, valamint a görög szavak szómagyarázatai.
-            </p>
-            <p class="mb-0">
-                <i class="bi bi-info-circle"></i>
-                Minden görög szóhoz <strong>magyar nyelvű nyelvtani elemzés</strong> is tartozik: a szófaj, valamint
-                – az alaktól függően – az eset, a szám, a nem, az idő, a mód és az igenem is.
-            </p>
-        </div>
-    </div>
-
-    <div class="card mb-2">
-        <div class="card-body">
-            <h5 class="card-title"><i class="bi bi-book"></i> Olvasás könyv szerint</h5>
-            <div class="d-flex flex-wrap gap-2">
-                {{
-                    books
-                        |map(b => "<a href=\"/GNT/#{b.abbrev}\" class=\"btn btn-sm btn-outline-primary\" role=\"button\">#{b.abbrev}</a>")
-                        |join("")|raw
-                }}
-            </div>
-        </div>
-    </div>
-
-    <div class="row g-2 mb-2">
-        <div class="col-md-6">
-            <div class="card h-100">
-                <div class="card-body">
-                    <h5 class="card-title"><i class="bi bi-search"></i> Görög kereső</h5>
-                    <p class="card-text">
-                        Keresés görög szó / magyar jelentés és görög szövegrészlet alapján, latin átírással.
-                    </p>
-                    <a href="/kereses?greek=1" class="btn btn-outline-primary btn-sm">Görög kereső megnyitása</a>
-                </div>
-            </div>
-        </div>
-        <div class="col-md-6">
-            <div class="card h-100">
-                <div class="card-body">
-                    <h5 class="card-title"><i class="bi bi-journal-text"></i> Görög szótár</h5>
-                    <p class="card-text">
-                        Az összes Strong szó betűrendben: jelentés, magyarázat és előfordulások.
-                    </p>
-                    <a href="{{ route('greekDictionary.index') }}" class="btn btn-outline-primary btn-sm">Szótár megnyitása</a>
-                </div>
-            </div>
-        </div>
-        <div class="col-md-6">
-            <div class="card h-100">
-                <div class="card-body">
-                    <h5 class="card-title"><i class="bi bi-columns-gap"></i> Párhuzamos olvasás</h5>
-                    <p class="card-text">
-                        A görög szöveget bármelyik magyar fordítással <strong>párhuzamosan, egymás mellett</strong>
-                        olvashatod. A fejezet fölötti választóval bármikor kiválaszthatod a fordítást.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-    {% endif %}
+    <h1 class="h2">Görög Újszövetség</h1>
 
     {# Translation switcher #}
-    {% if translationLinks is defined and not showLanding %}
     <div class="card mb-2">
         <div class="card-body text-center">
             <div class="d-flex flex-wrap justify-content-center gap-1">
@@ -132,10 +40,8 @@
             </div>
         </div>
     </div>
-    {% endif %}
 
-    {% if not showLanding %}
-    {% include 'bookNavigation' with { books: books, translationAbbrev: 'GNT', currentBook: book ?? null } only %}
+    {% include 'bookNavigation' with { books: books, translationAbbrev: 'GNT', currentBook: book } only %}
 
     {% if currentChapter is not null %}
     <div class="card mb-2">
@@ -191,7 +97,6 @@
             </div>
         </div>
     </div>
-    {% endif %}
     {% endif %}
 
     <span id="data"{% if scrollTo %} data-scroll-to="{{ scrollTo }}"{% endif %}></span>

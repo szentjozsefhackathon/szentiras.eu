@@ -14,75 +14,30 @@
 
 {% block content %}
 
-    <h1 class="h2">Héber Biblia: az Ószövetség eredeti szövege</h1>
+    {% set openingVerse %}{% if firstVerse %}<div class="hebrewText" dir="rtl" lang="he">{% include 'hebrewText.clickableHebrewText' with {'words': firstVerse.annotatedWords()} only %}</div>{% endif %}{% endset %}
+    {% set about %}{% include 'hebrewText.sources' %}{% endset %}
 
-    <div class="card mb-2">
-        <div class="card-body">
-            <p class="lead">
-                A héber Biblia (Tanakh) teljes, eredeti héber és arámi szövege azoknak, akik bibliai héberül tanulnak,
-                vagy egy-egy magyar fordítás mögé szeretnének nézni.
-            </p>
-            <h2 class="h5">Héber–magyar olvasás szavanként</h2>
-            <p class="mb-1">
-                <i class="bi bi-info-circle"></i>
-                <strong>Bármelyik szóra kattintva</strong> megjelenik a szótári alakja, a jelentése és a nyelvtani
-                elemzése, külön az előtagoké és a ragoké is.
-            </p>
-            <p class="mb-1">
-                <i class="bi bi-info-circle"></i>
-                Minden fejezetnél választhatsz <strong>magyar fordítást</strong> is, amely versenként a héber szöveg mellett áll.
-            </p>
-            <p class="mb-3">
-                <i class="bi bi-info-circle"></i>
-                A héber szövegben a protokanonikus könyvek szerepelnek. A deuterokanonikus könyvek (Tób, Jud, 1–2Makk,
-                Bölcs, Sir, Bár), valamint Dániel és Eszter görög részei nem részei ennek a szövegforrásnak.
-            </p>
-            {% include 'hebrewText.sources' %}
-        </div>
-    </div>
+    {% include 'partials.originalTextLanding' with {
+        heading: 'Héber Biblia: az Ószövetség eredeti szövege',
+        lead: 'A teljes Tanakh héberül és arámiul, szavanként magyarázva.',
+        openingVerse: firstVerse ? openingVerse : null,
+        openingReference: 'Ter 1,1',
+        openingTranslation: openingTranslation,
+        readUrl: route('hebrewText.show', 'Ter1'),
+        translationAbbrev: 'WLC',
+        books: books,
+        booksNote: 'A deuterokanonikus könyvek, valamint Dániel és Eszter görög részei nincsenek a héber szövegben.',
+        passagesHeading: 'Ismert részek héberül',
+        knownPassages: knownPassages,
+        tools: [
+            { icon: 'bi-alphabet', title: 'Héber betűk és olvasás kezdőknek', text: 'Hét rövid lépés, ha még egy betűt sem ismersz.', url: route('hebrewReading.index') },
+            { icon: 'bi-journal-text', title: 'Bibliai héber–magyar szótár', text: 'Az Ószövetség szavai, jelentéssel és előfordulásokkal.', url: route('hebrewDictionary.index') },
+        ],
+        about: about,
+    } only %}
 
-    <div class="card mb-2">
-        <div class="card-body">
-            <h2 class="h5 card-title"><i class="bi bi-book"></i> A héber Biblia könyvei</h2>
-            <div class="d-flex flex-wrap gap-2">
-                {% for book in books %}
-                    <a href="{{ route('hebrewText.show', book.abbrev) }}" class="btn btn-sm btn-outline-primary" title="{{ book.name }}">{{ book.abbrev }}</a>
-                {% endfor %}
-            </div>
-        </div>
-    </div>
-
-    {% if knownPassages is not empty %}
-    <div class="card mb-2">
-        <div class="card-body">
-            <h2 class="h5 card-title"><i class="bi bi-bookmark-star"></i> Ismert részek héberül</h2>
-            <ul class="mb-0">
-                {% for passage in knownPassages %}
-                    <li><a href="{{ route('hebrewText.show', passage.reference) }}">{{ passage.title }}</a></li>
-                {% endfor %}
-            </ul>
-        </div>
-    </div>
-    {% endif %}
-
-    <div class="card mb-2">
-        <div class="card-body">
-            <h2 class="h5 card-title"><i class="bi bi-alphabet"></i> Héber betűk és olvasás kezdőknek</h2>
-            <p class="card-text">
-                A héber betűk és magánhangzójelek hét lépésben, bibliai szavakkal, azoknak, akik még egy betűt sem ismernek.
-            </p>
-            <a href="{{ route('hebrewReading.index') }}" class="btn btn-outline-primary btn-sm">Héber betűk tanulása</a>
-        </div>
-    </div>
-
-    <div class="card mb-2">
-        <div class="card-body">
-            <h2 class="h5 card-title"><i class="bi bi-journal-text"></i> Bibliai héber–magyar szótár</h2>
-            <p class="card-text">
-                Az Ószövetség szavai betűrendben: jelentés, magyarázat és előfordulások.
-            </p>
-            <a href="{{ route('hebrewDictionary.index') }}" class="btn btn-outline-primary btn-sm">Héber–magyar szótár megnyitása</a>
-        </div>
-    </div>
+    {% include 'greekText.greekWordOffcanvas' with {'wordPanelTitle': 'Héber szó', 'wordPanelLang': 'hu'} %}
 
 {% endblock %}
+
+{% set js=['pages/hebrewText'] %}

@@ -14,6 +14,7 @@ use SzentirasHu\Service\Reference\NumberingSchemeService;
 use SzentirasHu\Service\Reference\ParsingException;
 use SzentirasHu\Service\Reference\ReferenceService;
 use SzentirasHu\Service\Text\BookService;
+use SzentirasHu\Service\Text\OriginalTextLandingService;
 use SzentirasHu\Service\Text\TextService;
 use SzentirasHu\Service\Text\TranslationLinkService;
 use SzentirasHu\Service\Text\TranslationService;
@@ -27,7 +28,8 @@ class GreekTextController extends Controller
         protected ReferenceService $referenceService,
         protected NumberingSchemeService $numberingSchemeService,
         protected TextService $textService,
-        protected TranslationLinkService $translationLinkService
+        protected TranslationLinkService $translationLinkService,
+        protected OriginalTextLandingService $landingService,
     ) {}
 
     public function show(?string $reference = null)
@@ -95,6 +97,19 @@ class GreekTextController extends Controller
             }
         }
 
+        if ($book === null) {
+            $firstVerse = GreekVerse::query()->where(['usx_code' => 'JHN', 'chapter' => 1, 'verse' => 1])->first();
+
+            return view('greekText.landing', [
+                'translation' => $translation,
+                'books' => $books,
+                'teaser' => 'Teljes görög Újszövetség és görög–magyar szószedet, görög újszövetségi szentírás, újszövetségi szótár',
+                'firstVerse' => $firstVerse,
+                'openingTranslation' => $firstVerse === null ? null : $this->landingService->firstVerseTranslation('JHN'),
+                'knownPassages' => $this->landingService->knownPassages($books, config('greek.known_passages')),
+            ]);
+        }
+
         $hasExplicitVerseSelection = $bookRef !== null
             && collect($bookRef->chapterRanges)->contains(
                 static fn (ChapterRange $chapterRange): bool => count($chapterRange->chapterRef->verseRanges) > 0
@@ -128,7 +143,7 @@ class GreekTextController extends Controller
         $compareTranslation = null;
         $compareVerseContainers = null;
         $compareAbbrev = request()->query('compare');
-        if ($compareAbbrev && $compareAbbrev !== 'GNT' && $book && $currentChapter !== null) {
+        if ($compareAbbrev && $compareAbbrev !== 'GNT' && $currentChapter !== null) {
             $candidate = $this->translationRepository->getByAbbrev($compareAbbrev);
             if ($this->translationRepository->getAll()->contains($candidate)) {
                 try {
@@ -145,23 +160,19 @@ class GreekTextController extends Controller
             }
         }
 
-        $translationLinks = $book === null
-            ? []
-            : $this->translationLinkService->getLinks(
-                $canonicalRef ?? new CanonicalReference([new BookRef($book->abbrev)], $templateTranslation),
-                $translation,
-                $this->translationRepository->getAll()
-            );
+        $translationLinks = $this->translationLinkService->getLinks(
+            $canonicalRef ?? new CanonicalReference([new BookRef($book->abbrev)], $templateTranslation),
+            $translation,
+            $this->translationRepository->getAll()
+        );
 
-        if ($book && $currentChapter !== null) {
+        if ($currentChapter !== null) {
             $teaser = "{$book->name}, {$currentChapter}. fejezet görög szövege – Görög Újszövetség";
-        } elseif ($book) {
-            $teaser = "{$book->name} görög szövege az Újszövetségből – Görög Újszövetség";
         } else {
-            $teaser = 'Teljes görög Újszövetség és görög–magyar szószedet, görög újszövetségi szentírás, újszövetségi szótár';
+            $teaser = "{$book->name} görög szövege az Újszövetségből – Görög Újszövetség";
         }
 
-        $gntReferencePath = $book && $currentChapter !== null
+        $gntReferencePath = $currentChapter !== null
             ? "/GNT/{$book->abbrev}{$currentChapter}"
             : '/GNT';
         if ($hasExplicitVerseSelection && $canonicalRef !== null) {
@@ -178,7 +189,6 @@ class GreekTextController extends Controller
             'previousChapter' => $previousChapter,
             'nextChapter' => $nextChapter,
             'translationLinks' => $translationLinks,
-            'showLanding' => $book === null,
             'teaser' => $teaser,
             'compareTranslation' => $compareTranslation,
             'compareVerseContainers' => $compareVerseContainers,

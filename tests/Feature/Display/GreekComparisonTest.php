@@ -199,9 +199,27 @@ class GreekComparisonTest extends FastDatabaseTestCase
         $response = $this->get('/GNT');
 
         $response->assertStatus(200);
-        $response->assertSeeText('magyar nyelvű nyelvtani elemzés');
-        $response->assertSeeText('Párhuzamos olvasás');
+        $response->assertSeeText('magyar fordítást is tehetsz a szöveg mellé');
         $response->assertSeeText('könnyen megjegyezhető');
         $response->assertSee('href="https://ujszov.szentiras.eu"', false);
+    }
+
+    public function test_gnt_landing_opens_with_a_clickable_verse_and_the_coloured_book_buttons(): void
+    {
+        $this->createGreekBook();
+        $this->createGreekVerse(1, 1, 'Ἐν ἀρχῇ');
+        $this->get('/GNT')->assertOk()->assertDontSee('data-usx="JHN"', false);
+
+        GreekVerse::query()->where('usx_code', 'MAT')->update(['usx_code' => 'JHN']);
+
+        $this->get('/GNT')
+            ->assertOk()
+            ->assertSee('<h1 class="h2">Görög Újszövetség</h1>', false)
+            ->assertSee('data-usx="JHN" data-chapter="1" data-verse="1" data-i="1"', false)
+            ->assertSee('id="greekWordOffcanvas"', false)
+            ->assertSee('<ul class="book-group-gospels"', false)
+            ->assertSee('<a href="/GNT/Mt6,9-13">Miatyánk</a>', false)
+            ->assertSee('<a href="/GNT/Lk1,46-55">Magnificat</a>', false)
+            ->assertSee(route('greekDictionary.index'));
     }
 }

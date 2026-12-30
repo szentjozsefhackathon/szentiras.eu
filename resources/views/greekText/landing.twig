@@ -1,0 +1,50 @@
+{% extends "layout" %}
+
+{% set pageTitle = 'Görög Újszövetség és magyar újszövetségi szószedet, magyarázatokkal' %}
+
+{% block canonical %}<link rel="canonical" href="{{ url('/GNT') }}" />{% endblock %}
+
+{% block meta %}
+    <meta property="og:url" content="{{ url('/GNT') }}">
+    <meta property="og:title" content="{{ pageTitle }}">
+    <meta property="og:description" content="{{ teaser }}">
+    <meta property="og:image" content="{{ asset('img/biblia.jpg') }}">
+{% endblock %}
+
+{% block content %}
+
+    {% set openingVerse %}{% if firstVerse %}<div class="greek" lang="grc">{% include 'greekText.clickableGreekText' with {'words': firstVerse.annotatedWords, 'preserveBreaks': false} only %}</div>{% endif %}{% endset %}
+    {% set about %}
+        <p>
+            A görög szöveg az OpenGNT, amely a Nestle–Aland-kiadáshoz (NA27/NA28) áll a lehető legközelebb. A görög–magyar
+            szószedet a Szentírás.eu saját anyaga, mesterséges intelligencia segítségével készült, a
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.hu" rel="license">CC BY-SA 4.0</a> licenc szerint
+            használható fel, a forrás (szentiras.eu) feltüntetésével. Bővebben a
+            <a href="/forditasok">fordítások ismertetése</a> oldalon olvashatsz.
+        </p>
+        <p>Az oldal könnyen megjegyezhető címe: <a href="https://ujszov.szentiras.eu">ujszov.szentiras.eu</a></p>
+    {% endset %}
+
+    {% include 'partials.originalTextLanding' with {
+        heading: 'Görög Újszövetség',
+        lead: 'Az Újszövetség eredeti szövege, szavanként magyarázva.',
+        openingVerse: firstVerse ? openingVerse : null,
+        openingReference: 'Jn 1,1',
+        openingTranslation: openingTranslation,
+        readUrl: '/GNT/Jn1',
+        translationAbbrev: 'GNT',
+        books: books,
+        passagesHeading: 'Ismert részek görögül',
+        knownPassages: knownPassages,
+        tools: [
+            { icon: 'bi-journal-text', title: 'Görög–magyar szótár', text: 'Az Újszövetség szavai, jelentéssel és előfordulásokkal.', url: route('greekDictionary.index') },
+            { icon: 'bi-search', title: 'Görög kereső', text: 'Görög szóra, magyar jelentésre vagy latin átírással.', url: '/kereses?greek=1' },
+        ],
+        about: about,
+    } only %}
+
+    {% include 'greekText.greekWordOffcanvas' %}
+
+{% endblock %}
+
+{% set js=['pages/greekWord'] %}

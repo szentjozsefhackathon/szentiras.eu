@@ -6,7 +6,6 @@ use Illuminate\Contracts\View\View;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
-use Illuminate\Support\Collection;
 use SzentirasHu\Data\Entity\Book;
 use SzentirasHu\Data\Entity\Translation;
 use SzentirasHu\Data\Repository\TranslationRepository;
@@ -23,6 +22,7 @@ use SzentirasHu\Service\Reference\BookRef;
 use SzentirasHu\Service\Reference\CanonicalReference;
 use SzentirasHu\Service\Reference\ChapterRange;
 use SzentirasHu\Service\Reference\ParsingException;
+use SzentirasHu\Service\Text\OriginalTextLandingService;
 use SzentirasHu\Service\Text\TranslationLinkService;
 use SzentirasHu\Service\Text\TranslationService;
 
@@ -36,6 +36,7 @@ class HebrewTextController extends Controller
         protected TranslationService $translationService,
         protected TranslationLinkService $translationLinkService,
         protected HebrewVerseAnalysisService $verseAnalysisService,
+        protected OriginalTextLandingService $landingService,
     ) {}
 
     public function show(Request $request, ?string $reference = null): View
@@ -46,7 +47,9 @@ class HebrewTextController extends Controller
         if ($reference === null) {
             return view('hebrewText.landing', [
                 'books' => $books,
-                'knownPassages' => $this->knownPassages($books),
+                'knownPassages' => $this->landingService->knownPassages($books, config('hebrew.known_passages')),
+                'firstVerse' => HebrewVerse::query()->where(['usx_code' => 'GEN', 'chapter' => 1, 'verse' => 1])->first(),
+                'openingTranslation' => $this->landingService->firstVerseTranslation('GEN'),
                 'teaser' => 'A héber Biblia (Tanakh) teljes szövege online: kattints bármelyik szóra, és megjelenik a magyar jelentése és nyelvtani elemzése. Párhuzamosan olvasható magyar fordításokkal.',
             ]);
         }
@@ -148,26 +151,6 @@ class HebrewTextController extends Controller
         $response->isNotModified($request);
 
         return $response;
-    }
-
-    /**
-     * The passages people look for in Hebrew, limited to the books that have a text.
-     *
-     * @param  Collection<int, Book>  $books
-     * @return list<array{title: string, reference: string}>
-     */
-    private function knownPassages(Collection $books): array
-    {
-        $abbrevs = $books->pluck('abbrev', 'usx_code');
-
-        return collect(config('hebrew.known_passages'))
-            ->filter(static fn (array $passage): bool => $abbrevs->has($passage['usx']))
-            ->map(static fn (array $passage): array => [
-                'title' => $passage['title'],
-                'reference' => $abbrevs[$passage['usx']].$passage['place'],
-            ])
-            ->values()
-            ->all();
     }
 
     private function parseReference(string $reference): ?BookRef

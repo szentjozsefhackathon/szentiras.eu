@@ -1390,6 +1390,141 @@ p.footnote {
     }
 }
 
+/* The opening pages of the Greek and of the Hebrew text. */
+.original-text {
+    display: grid;
+    gap: 2rem;
+
+    > * {
+        min-width: 0;
+    }
+
+    h1,
+    p {
+        margin: 0;
+    }
+
+    h2 {
+        margin: 0 0 0.6rem;
+        font-size: 1.25rem;
+    }
+
+    ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .book-navigation {
+        margin: 0 0 0.6rem;
+
+        a {
+            padding: 0.3rem 0.65rem;
+            font-size: 0.95rem;
+        }
+    }
+}
+
+.original-text-lead {
+    color: var(--muted-text-color);
+    font-size: 1.1rem;
+}
+
+.original-text-opening {
+    display: grid;
+    justify-items: center;
+    gap: 0.9rem;
+    padding: 1.5rem 1rem;
+    border-block: 1px solid var(--bs-border-color);
+    text-align: center;
+}
+
+.original-text-verse {
+    font-size: ~"clamp(1.5rem, 4vw, 2.1rem)";
+    line-height: 1.6;
+
+    .hebrewText {
+        line-height: 1.7;
+    }
+}
+
+.original-text-translation {
+    font-family: var(--book-font);
+    font-style: italic;
+
+    span {
+        color: var(--muted-text-color);
+        font-size: 0.85em;
+        font-style: normal;
+    }
+}
+
+.original-text-note,
+.original-text-about {
+    color: var(--muted-text-color);
+    font-size: 0.875rem;
+}
+
+.original-text-about {
+    display: grid;
+    gap: 0.4rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--bs-border-color);
+
+    .small {
+        font-size: inherit;
+    }
+}
+
+.original-text-passages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.5rem;
+}
+
+.original-text-tools {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 0.75rem;
+
+    li {
+        position: relative;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        column-gap: 0.75rem;
+        padding: 0.9rem 1rem;
+        border: 1px solid var(--bs-border-color);
+        border-radius: 0.5rem;
+
+        &:hover,
+        &:focus-within {
+            border-color: var(--link-color);
+        }
+    }
+
+    .bi {
+        grid-row: span 2;
+        font-size: 1.4rem;
+    }
+
+    h3 {
+        margin: 0;
+        font-size: 1rem;
+
+        /* The whole tile opens the page. */
+        a::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+        }
+    }
+
+    p {
+        color: var(--muted-text-color);
+        font-size: 0.875rem;
+    }
+}
+
 @media print {
     .book-navigation,
     .translation-title .quick-chapter-selector,

@@ -1,0 +1,55 @@
+{#
+  The opening page of the Greek and of the Hebrew text.
+  Needs: heading, lead, openingVerse (HTML), openingReference, readUrl, translationAbbrev, books,
+         passagesHeading, knownPassages, tools (icon, title, text, url)
+  Optional: openingTranslation, booksNote, about (HTML)
+#}
+<div class="original-text">
+    <header>
+        <h1 class="h2">{{ heading }}</h1>
+        <p class="original-text-lead">{{ lead }}</p>
+    </header>
+
+    {% if openingVerse %}
+        <section class="original-text-opening" aria-label="Az első vers">
+            <div class="original-text-verse">{{ openingVerse|raw }}</div>
+            {% if openingTranslation %}
+                <p class="original-text-translation">{{ openingTranslation.text }} <span class="text-nowrap">({{ openingReference }}, {{ openingTranslation.abbrev }})</span></p>
+            {% endif %}
+            <p class="original-text-hint"><i class="bi bi-hand-index-thumb" aria-hidden="true"></i> <strong>Kattints egy szóra:</strong> megjelenik a jelentése és a nyelvtani elemzése.</p>
+            <a class="btn btn-primary" href="{{ readUrl }}">Tovább olvasom <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </section>
+    {% endif %}
+
+    <section>
+        <h2>Válassz könyvet</h2>
+        {% include 'bookNavigation' with { books: books, translationAbbrev: translationAbbrev } only %}
+        <p class="original-text-note">A fejezeteknél magyar fordítást is tehetsz a szöveg mellé.{% if booksNote|default('') %} {{ booksNote }}{% endif %}</p>
+    </section>
+
+    {% if knownPassages is not empty %}
+        <section>
+            <h2>{{ passagesHeading }}</h2>
+            <ul class="original-text-passages">
+                {% for passage in knownPassages %}
+                    <li><a href="/{{ translationAbbrev }}/{{ passage.reference }}">{{ passage.title }}</a></li>
+                {% endfor %}
+            </ul>
+        </section>
+    {% endif %}
+
+    <section>
+        <h2>Segítség a szöveghez</h2>
+        <ul class="original-text-tools">
+            {% for tool in tools %}
+                <li>
+                    <i class="bi {{ tool.icon }}" aria-hidden="true"></i>
+                    <h3><a href="{{ tool.url }}">{{ tool.title }}</a></h3>
+                    <p>{{ tool.text }}</p>
+                </li>
+            {% endfor %}
+        </ul>
+    </section>
+
+    <footer class="original-text-about">{{ about|raw }}</footer>
+</div>
