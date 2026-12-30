@@ -3,7 +3,7 @@
 <div class="margin-notes">
     {% for item in marginNotes %}
         {% set note = item.note %}
-        <div class="margin-note" id="{{ item.elementId }}" data-side="{{ note.side.value }}" data-priority="{{ note.priority }}" data-anchor="{{ item.anchor }}">
+        <div class="margin-note" id="{{ item.elementId }}" data-side="{{ note.side.value }}" data-priority="{{ note.priority }}" data-anchor="{{ item.anchor }}"{% if note.picture %} style="--picture-ratio: {{ (note.picture.width / note.picture.height)|round(3) }}"{% endif %}>
             <button type="button" class="margin-note-preview" aria-haspopup="dialog">
                 {% if note.picture %}
                     <img src="{{ note.picture.url('small') }}" width="{{ note.picture.width }}" height="{{ note.picture.height }}" alt="{{ note.picture.alt }}" loading="lazy" decoding="async" style="object-position: {{ note.picture.focus_x }}% {{ note.picture.focus_y }}%">

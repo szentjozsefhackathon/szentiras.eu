@@ -1,10 +1,17 @@
 /* Pictures and quotations beside the text: no frames, no headings, so that the text stays the main thing.
+   The margins where they stand are a shade darker than the text.
    They stand beside it where the sheet is wide enough, elsewhere a pile of pictures opens them. */
 @margin-notes-width: 11rem;
 @margin-notes-gap: 2rem;
 
 .passage-with-notes {
+    --margin-color: #e8dcc6;
+
     container: passage / inline-size;
+
+    :root[data-theme="dark"] & {
+        --margin-color: #2e2c2a;
+    }
 }
 
 .margin-notes,
@@ -115,6 +122,19 @@ main .parsedVerses .margin-note-link {
 }
 
 @container passage (min-width: 54rem) {
+    .passage-text:has(> .margin-notes),
+    .passage-with-notes > :first-child:not(:has(.passage-header)) {
+        --margin-width: calc(var(--sheet-padding) + @margin-notes-width + @margin-notes-gap / 2);
+
+        background:
+            linear-gradient(var(--margin-color) 0 0) left / var(--margin-width) 100% no-repeat,
+            linear-gradient(var(--margin-color) 0 0) right / var(--margin-width) 100% no-repeat;
+    }
+
+    .passage-with-notes > :first-child {
+        display: flow-root;
+    }
+
     .passage-text:has(> .margin-notes) {
         position: relative;
 
@@ -133,7 +153,31 @@ main .parsedVerses .margin-note-link {
     }
 
     .margin-notes:has(> .is-below) {
-        padding-top: 2.75rem;
+        margin: 0 calc(-1 * var(--sheet-padding)) -1.5rem;
+        padding: 3rem var(--sheet-padding) 1.75rem;
+        column-gap: 1.5rem;
+        background: linear-gradient(var(--margin-color) 0 0) 0 1.5rem no-repeat;
+    }
+
+    /* Pictures of one row share its width by their proportions, so all of them are of the same height. */
+    .margin-note.is-below {
+        --ratio: clamp(1, var(--picture-ratio), 1.9);
+        --tallest: 12rem;
+
+        flex: var(--ratio) 1 calc(var(--ratio) * 7.5rem);
+        width: auto;
+        max-width: calc(var(--ratio) * var(--tallest));
+        hyphens: auto;
+        hyphenate-limit-chars: 11 5 4;
+
+        .margin-note-preview img {
+            max-height: none;
+            aspect-ratio: var(--ratio);
+        }
+    }
+
+    .margin-notes:has(> .is-below ~ .is-below ~ .is-below) > .is-below {
+        --tallest: 16rem;
     }
 
     main .parsedVerses .margin-note-link {

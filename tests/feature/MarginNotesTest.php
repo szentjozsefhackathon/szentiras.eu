@@ -48,6 +48,7 @@ class MarginNotesTest extends FastDatabaseTestCase
             ->assertSee('passage-with-notes', false)
             ->assertSee('verse 100<a class="margin-note-link" href="#szeljegyzet-0-'.$fact->id.'">100200300</a>', false)
             ->assertSee('id="szeljegyzet-0-'.$fact->id.'" data-side="left" data-priority="1"', false)
+            ->assertSee('style="--picture-ratio: '.round($picture->width / $picture->height, 3).'"', false)
             ->assertSee($picture->url('small'), false)
             ->assertSee('Régi Mester: Az Édenkert, 1500')
             ->assertSee('Forrás: Forrásmű')
