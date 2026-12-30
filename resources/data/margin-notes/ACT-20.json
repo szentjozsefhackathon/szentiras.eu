@@ -1,0 +1,257 @@
+{
+    "reference": "ApCsel 20",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Troászban, ahol",
+            "title": "Troász",
+            "picture": "troasz",
+            "caption": "A római fürdő romja, Törökország",
+            "body": "Kikötőváros a mai Törökország északnyugati partján. Pál itt hagyta a köpenyét és a könyveit is (2Tim 4,13)."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "kenyértörésre",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1343,
+            "excerpt": "A keresztények elsősorban „a szombatok első napján”, azaz vasárnap, Jézus föltámadásának napján gyűltek össze"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "A hét első napján",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 16,2",
+            "excerpt": "A hét első napján mindegyiktek tegye félre és gyűjtse össze, ami tőle telik"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "volt lámpa bőven",
+            "title": "Mécsesek",
+            "picture": "antik-mecsesek",
+            "caption": "Hellenisztikus és római kori mécsesek"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "Eutichusz nevű ifjú",
+            "title": "Pál Eutichusz fölé hajol",
+            "picture": "eutichusz-metszet",
+            "caption": "Metszet, 1720-as évek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "átölelte",
+            "title": "Pál feltámasztja Eutichuszt",
+            "picture": "courtin-eutichusz",
+            "caption": "Jacques-François Courtin, 1707"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "ráborult",
+            "title": "Illés és az özvegy fia",
+            "reference": "1Kir 17,21",
+            "excerpt": "Majd háromszor a fiúra borult, és segítségül hívta az Urat"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Asszoszba",
+            "title": "Asszosz",
+            "picture": "asszosz",
+            "caption": "Athéné temploma, Kr. e. 6. század",
+            "body": "Kikötőváros Troásztól délre. Kis-Ázsia egyetlen archaikus dór temploma áll itt."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Milétuszba",
+            "title": "Milétosz",
+            "picture": "miletosz",
+            "caption": "A színház, Törökország",
+            "body": "A színházban egy görög felirat a zsidók ülőhelyeit jelöli."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "nyilvánosan és magánházaknál",
+            "title": "Pál apostol prédikál a romok között",
+            "picture": "pannini-pal-romok",
+            "caption": "Giovanni Paolo Pannini, 1744"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "végigfussam pályámat",
+            "title": "A második levél Timóteusnak",
+            "reference": "2Tim 4,7",
+            "excerpt": "A jó harcot megharcoltam, a pályát végigfutottam, hitemet megtartottam."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "nem szárad rajtam senkinek a vére",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 33,8",
+            "excerpt": "te nem teszel semmit, hogy az istentelent visszatérítsd útjáról, az istentelen vétke miatt hal ugyan meg, de vérét tőled kérem számon."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "az egész nyájra",
+            "title": "A jó pásztor",
+            "reference": "1Pt 5,2",
+            "excerpt": "Legeltessétek Istennek rátok bízott nyáját",
+            "picture": "ravenna-jo-pasztor",
+            "caption": "Galla Placidia mauzóleuma, Ravenna, 5. század"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "a tulajdon vére árán",
+            "title": "Az efezusi levél",
+            "reference": "Ef 1,7",
+            "excerpt": "Őbenne nyertük el a megváltást a vére árán"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "ragadozó farkasok",
+            "title": "Máté evangéliuma",
+            "reference": "Mt 7,15",
+            "excerpt": "Báránybőrben jönnek hozzátok, de belül ragadozó farkasok."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 30,
+            "phrase": "Közületek is akadnak",
+            "title": "A jelenések könyve",
+            "reference": "Jel 2,2",
+            "excerpt": "próbára tetted, akik apostolnak mondják magukat, noha nem azok, és hazugnak találtad őket.",
+            "body": "Az efezusi egyháznak írt levélből."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "Senki ezüstjét",
+            "title": "Sámuel első könyve",
+            "reference": "1Sám 12,3",
+            "excerpt": "Kinek vettem el egyetlen ökrét is? Kitől vettem el egyetlen szamarat is?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "a kezem munkájával",
+            "title": "Az első levél a tesszalonikieknek",
+            "reference": "1Tessz 2,9",
+            "excerpt": "Éjjel-nappal dolgoztunk, hogy senkinek se legyünk terhére."
+        }
+    ],
+    "pictures": {
+        "troasz": {
+            "file": "troasz.jpg",
+            "title": "Alexandria Troasz fürdőjének romja",
+            "alt": "Magányosan álló, faragott kőből rakott boltív bozótos romok között.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Horacio36",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Troas_Therme_2.JPG",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "eutichusz-metszet": {
+            "file": "eutichusz-metszet.jpg",
+            "title": "Pál Eutichusz fölé hajol",
+            "date": "1720-as évek",
+            "alt": "Metszet: a földön fekvő ifjú fölé egy szakállas férfi hajol, mellette fáklyás ember áll.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paul_raiseth_Eutychus_to_life_(5754773).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "courtin-eutichusz": {
+            "file": "courtin-eutichusz.jpg",
+            "title": "Pál feltámasztja Eutichuszt",
+            "creator": "Jacques-François Courtin",
+            "date": "1707",
+            "holder": "Szent István-székesegyház, Toulouse",
+            "alt": "Festmény: sötét, mécsessel megvilágított teremben Pál az eszméletlen, sárga lepelbe burkolt ifjú fölé hajol.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Didier Descouens",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-%C3%89tienne_de_Toulouse_-_Saint_Paul_ressuscitant_Eutyque_par_Jacques_Fran%C3%A7ois_Courtin_PM31001406.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "asszosz": {
+            "file": "asszosz.jpg",
+            "title": "Athéné temploma Asszoszban",
+            "date": "Kr. e. 6. század",
+            "alt": "Hegytetőn, felhős ég alatt néhány zömök oszlop és szétszórt kövek.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Sonnyhill",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Assos-Tempel.jpg",
+            "focus": [
+                60,
+                40
+            ]
+        },
+        "miletosz": {
+            "file": "miletosz.jpg",
+            "title": "A milétoszi színház",
+            "alt": "Hatalmas félkör alakú kőszínház lépcsőzetes ülőhelyekkel.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Jiuguang Wang",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Theater_of_Miletus.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "pannini-pal-romok": {
+            "file": "pannini-pal-romok.jpg",
+            "title": "Pál apostol prédikál a romok között",
+            "creator": "Giovanni Paolo Pannini",
+            "date": "1744",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: antik oszlopok és boltív romjai között Pál apostol beszél néhány emberhez.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Pannini_-_Apostle_Paul_Preaching_on_the_Ruins_-_WGA16977.jpg",
+            "focus": [
+                48,
+                70
+            ]
+        }
+    }
+}

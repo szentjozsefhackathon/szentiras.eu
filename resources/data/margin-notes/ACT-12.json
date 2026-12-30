@@ -1,0 +1,355 @@
+{
+    "reference": "ApCsel 12",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Heródes király",
+            "title": "I. Heródes Agrippa",
+            "picture": "agrippa-penz",
+            "caption": "A király pénze, 42–43",
+            "body": "Nagy Heródes unokája. Claudius császár Júdeát és Szamáriát is neki adta.",
+            "source": "Josephus Flavius: A zsidók története 19,5,1"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "karddal kivégeztette",
+            "title": "Jakab apostol vértanúsága",
+            "picture": "zurbaran-jakab",
+            "caption": "Francisco de Zurbarán, 1640 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "János testvérét",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 10,39",
+            "excerpt": "A kehelyből, amelyből én iszom, ti is isztok"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "A kovásztalan kenyér ünnepét",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 12,42",
+            "excerpt": "Ez az éjszaka, amelyen az Úr virrasztott, hogy kihozza őket Egyiptom földjéről"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "állandóan imádkozott érte",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2636,
+            "excerpt": "Az első keresztény közösségek szüntelenül imádkoztak egymásért"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "Pétert fogva tartották",
+            "title": "Péter a börtönben",
+            "picture": "rembrandt-peter-borton",
+            "caption": "Rembrandt, 1631"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "a láncok lehulltak",
+            "title": "Péter láncai",
+            "picture": "peter-lancai",
+            "caption": "San Pietro in Vincoli, Róma",
+            "body": "A „láncos Szent Péter” temploma. Itt őrzik azokat a láncokat, amelyeket a hagyomány Péterének tart."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "megjelent az Úr angyala",
+            "title": "Péter szabadulása",
+            "picture": "raffaello-peter-szabadulasa",
+            "caption": "Raffaello, 1514"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "a kezéről",
+            "title": "A 107. zsoltár",
+            "reference": "Zsolt 107,14",
+            "excerpt": "Kivezette őket a sötétségből s a halál árnyékából, és széttörte bilincsüket."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "fölébresztette",
+            "title": "Péter szabadulása",
+            "picture": "ter-brugghen-peter",
+            "caption": "Hendrick ter Brugghen, 1624"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "Csatold fel övedet",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 12,11",
+            "excerpt": "a derekatok felövezve, saru a lábatokon"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "látomása van",
+            "title": "Péter szabadulása",
+            "picture": "murillo-peter-angyal",
+            "caption": "Bartolomé Esteban Murillo, 1665–1667"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "Átmentek az első őrségen",
+            "title": "Péter szabadulása",
+            "picture": "witz-peter-angyal",
+            "caption": "Konrad Witz, 1444"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "elküldte angyalát",
+            "title": "Dániel könyve",
+            "reference": "Dán 3,95",
+            "excerpt": "elküldte angyalát, és megmentette szolgáit, akik benne bíztak."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "a Márknak nevezett János",
+            "title": "Péter első levele",
+            "reference": "1Pt 5,13",
+            "excerpt": "fiammal, Márkkal együtt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Az angyala lesz az",
+            "title": "Máté evangéliuma",
+            "reference": "Mt 18,10",
+            "excerpt": "angyalaik az égben szüntelenül látják mennyei Atyám arcát."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "tírusziakra",
+            "title": "Türosz",
+            "picture": "turosz-hippodrom",
+            "caption": "Római kori hippodrom, 2. század",
+            "body": "Föníciai kikötőváros a mai Libanonban."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "a királytól kapta az élelmet",
+            "title": "Salamon és Hirám",
+            "reference": "1Kir 5,23",
+            "excerpt": "szállítasz élelmet udvarom számára.",
+            "body": "Türosz királya fát küldött Salamonnak, és élelmet kért érte."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "királyi díszbe öltözött",
+            "title": "Agrippa halála",
+            "picture": "caesarea-szinhaz",
+            "caption": "A caesareai színház",
+            "body": "Josephus Flavius is leírja: a király ezüstruhában jelent meg a színházban, és istennek kiáltották ki. Rosszul lett, és öt nap múlva meghalt.",
+            "source": "A zsidók története 19,8,2"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "az Isten szava, nem emberé",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 28,2",
+            "excerpt": "Noha ember vagy, nem Isten, szívedet mégis Isten szívéhez tetted hasonlóvá.",
+            "body": "Türosz fejedelméről mondja a próféta."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "Férgek emésztették",
+            "title": "A Makkabeusok második könyve",
+            "reference": "2Makk 9,9",
+            "excerpt": "férgek nyüzsögtek az istentelen szemében",
+            "body": "Így írja le a könyv Antiochus király halálát."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "másik nevén Márkot",
+            "title": "A kolosszei levél",
+            "reference": "Kol 4,10",
+            "excerpt": "Márk, Barnabás unokaöccse"
+        }
+    ],
+    "pictures": {
+        "agrippa-penz": {
+            "file": "agrippa-penz.jpg",
+            "title": "I. Heródes Agrippa pénze",
+            "date": "42–43",
+            "alt": "Bronzérme két oldala: férfifej, illetve ágat tartó álló alak görög felirattal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Classical Numismatic Group",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Agrippa_I.jpg",
+            "focus": [
+                25,
+                50
+            ]
+        },
+        "zurbaran-jakab": {
+            "file": "zurbaran-jakab.jpg",
+            "title": "Jakab apostol vértanúsága",
+            "creator": "Francisco de Zurbarán",
+            "date": "1640 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: a hóhér kardot emel a térdelő, rózsaszín ruhás Jakab fölé, fent angyal koszorúval.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Museo del Prado",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zurbar%C3%A1n_-_Martirio_de_Santiago,_Hacia_1640.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "rembrandt-peter-borton": {
+            "file": "rembrandt-peter-borton.jpg",
+            "title": "Péter a börtönben",
+            "creator": "Rembrandt",
+            "date": "1631",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Festmény: sötét cellában térdelő, ősz szakállú férfi összekulcsolt kézzel, mellette két kulcs.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_St._Peter_in_Prison_(The_Apostle_Peter_Kneeling)_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "raffaello-peter-szabadulasa": {
+            "file": "raffaello-peter-szabadulasa.jpg",
+            "title": "Szent Péter kiszabadítása a börtönből",
+            "creator": "Raffaello",
+            "date": "1514",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Freskó: rácsos börtönben fényben álló angyal ébreszti a megláncolt Pétert, jobbra kivezeti.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Deliveranceofstpeter.jpg",
+            "focus": [
+                52,
+                40
+            ]
+        },
+        "ter-brugghen-peter": {
+            "file": "ter-brugghen-peter.jpg",
+            "title": "Péter szabadulása",
+            "creator": "Hendrick ter Brugghen",
+            "date": "1624",
+            "holder": "Mauritshuis, Hága",
+            "alt": "Festmény: vörös ruhás angyal hajol az idős, megkötözött kezű Péter fölé, és felfelé mutat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hendrick_ter_Brugghen_-_The_Liberation_of_Peter_-_966_-_Mauritshuis.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "peter-lancai": {
+            "file": "peter-lancai.jpg",
+            "title": "A San Pietro in Vincoli belseje",
+            "holder": "Róma",
+            "alt": "Fehér oszlopos templombelső festett mennyezettel, a szentélyben oltár.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Philippos, Rabanus Flavus",
+            "source_url": "https://commons.wikimedia.org/wiki/File:SPIV_small-2.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "murillo-peter-angyal": {
+            "file": "murillo-peter-angyal.jpg",
+            "title": "Péter szabadulása",
+            "creator": "Bartolomé Esteban Murillo",
+            "date": "1665–1667",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: fényben álló, vörös ruhás angyal nyúl a börtönben ülő Péter felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Liberacion_de_San_Pedro_Murillo_1667.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "witz-peter-angyal": {
+            "file": "witz-peter-angyal.jpg",
+            "title": "Péter szabadulása",
+            "creator": "Konrad Witz",
+            "date": "1444",
+            "holder": "Musée d’Art et d’Histoire, Genf",
+            "alt": "Festmény: jobbra a börtönajtóban ülő Pétert angyal érinti meg, balra az angyal már kivezeti; elöl alvó őrök.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Liberation_of_St_Peter_(Witz).jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "turosz-hippodrom": {
+            "file": "turosz-hippodrom.jpg",
+            "title": "Türosz romjai",
+            "date": "2. század",
+            "alt": "Füves lóversenypálya középen obeliszkkel, mögötte a mai város házai.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tyre_Roman_Circus_01.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "caesarea-szinhaz": {
+            "file": "caesarea-szinhaz.jpg",
+            "title": "A caesareai színház",
+            "alt": "Légi felvétel: félkör alakú római színház a tengerparton.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Gilad Topaz",
+            "source_url": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%9E%D7%A4%D7%99_%D7%A7%D7%99%D7%A1%D7%A8%D7%99%D7%94.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}

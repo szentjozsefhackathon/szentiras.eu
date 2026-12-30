@@ -1,0 +1,337 @@
+{
+    "reference": "ApCsel 27",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "szálltunk fel",
+            "title": "Cezárea kikötője, Pál útra kel",
+            "picture": "brueghel-cezarea",
+            "caption": "Idősebb Jan Brueghel, 1596"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "Szidónba",
+            "title": "Szidón",
+            "picture": "szidon-kikoto",
+            "caption": "A kikötő egy 19. századi képen",
+            "body": "Föníciai kikötőváros, a mai Szaida Libanonban."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "Mírába",
+            "title": "Müra",
+            "picture": "mura-sirok",
+            "caption": "Likiai sziklasírok, Demre, Törökország",
+            "body": "A kikötőjében, Andriakéban nagy gabonaraktár maradt fenn Hadrianus korából. Az Egyiptomból jövő gabonaszállító hajók állomása volt."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "egy alexandriai hajót",
+            "title": "Hajó a 2. századból",
+            "picture": "szidon-hajo",
+            "caption": "Szarkofág Szidónból",
+            "body": "Alexandriából gabonát szállítottak Rómába. Lukianosz egy ilyen hajót 120 könyök, kb. 55 méter hosszúnak ír le.",
+            "source": "Lukianosz: A hajó 5; Nemzeti Múzeum, Bejrút"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Knidoszig",
+            "title": "Knidosz",
+            "picture": "knidosz",
+            "caption": "A két kikötő, Törökország",
+            "body": "A város két kikötője egy földnyelv két oldalán feküdt."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "a Jókikötőnek nevezett",
+            "title": "A Jókikötő",
+            "picture": "jokikoto",
+            "caption": "Thomas Spratt rajza, 1865",
+            "body": "Kréta déli partján ma is így hívják az öblöt: Kaloi Limenesz."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "a böjt ideje",
+            "title": "Mózes törvénye",
+            "reference": "Lev 16,29",
+            "excerpt": "A hetedik hónapban, a hónap tizedik napján böjtöljetek",
+            "body": "Az engesztelés napja szeptember–októberre esik. Vegetius szerint a tenger november 11-től március 10-ig volt zárva a hajók előtt.",
+            "source": "Vegetius 4,39"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "forgószél",
+            "title": "Jónás könyve",
+            "reference": "Jón 1,4",
+            "excerpt": "Az Úr azonban nagy szelet támasztott a tengeren."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "a vihar elsodort minket",
+            "title": "Hajók viharos tengeren",
+            "picture": "ruisdael-hajok",
+            "caption": "Jacob van Ruisdael, 1670-es évek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "Klaudának nevezett",
+            "title": "Klauda",
+            "picture": "gavdosz",
+            "caption": "Gavdosz partja",
+            "body": "Krétától délre fekvő kis sziget, a legtöbben a mai Gavdosszal azonosítják."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "a tengerbe szórták a rakományt",
+            "title": "Jónás könyve",
+            "reference": "Jón 1,5",
+            "excerpt": "A hajó rakományát mind a tengerbe dobálták, csakhogy könnyítsenek rajta."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "minden reményünk odavolt",
+            "title": "A 107. zsoltár",
+            "reference": "Zsolt 107,28",
+            "excerpt": "Szorult helyzetükben az Úrhoz kiáltottak, s megmentette őket minden félelmüktől."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "Ne félj, Pál",
+            "title": "Izajás könyve",
+            "reference": "Iz 43,2",
+            "excerpt": "Ha tengereken kelsz át, veled leszek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "négy vasmacskát",
+            "title": "Horgonyok",
+            "picture": "kohorgonyok",
+            "caption": "Ókori kőhorgonyok, Pireusz",
+            "body": "A korai horgony átlyukasztott kő volt. A római hajókon fából és ólomból vagy vasból készült horgonyt használtak."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "a haja szála sem",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 21,18",
+            "excerpt": "De nem vész el egy hajszál sem fejetekről."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "kezébe vette a kenyeret",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 22,19",
+            "excerpt": "Most a kenyeret vette kezébe, hálát adott, megtörte"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "kétszázhetvenhatan",
+            "title": "A második korintusi levél",
+            "reference": "2Kor 11,25",
+            "excerpt": "Háromszor szenvedtem hajótörést, egy nap és egy éjjel a nyílt tengeren hányódtam.",
+            "body": "Josephus Flavius Rómába tartó hajóján is mintegy hatszázan voltak, amikor az Adriai-tengeren elsüllyedt.",
+            "source": "Josephus Flavius: Önéletrajz 3"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "ráfuttatták a hajót",
+            "title": "A hajóroncs",
+            "picture": "church-hajoroncs",
+            "caption": "Frederic Edwin Church, 1852"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "hajóroncsokon",
+            "title": "Hajótörés",
+            "picture": "csontvary-hajotores",
+            "caption": "Csontváry Kosztka Tivadar, 1903"
+        }
+    ],
+    "pictures": {
+        "szidon-kikoto": {
+            "file": "szidon-kikoto.jpg",
+            "title": "Szidón kikötője",
+            "date": "19. század",
+            "alt": "Régi metszet: tengerparti város sűrű házsorai, előtte kőhíd a vízben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Port_of_Sidon_19th_Century.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "mura-sirok": {
+            "file": "mura-sirok.jpg",
+            "title": "Sziklasírok Mürában",
+            "alt": "Meredek sziklafalba vágott, templomhomlokzatú sírok sora.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Saffron Blaze",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Myra_Rock_Tombs.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "szidon-hajo": {
+            "file": "szidon-hajo.jpg",
+            "title": "Szarkofág hajóval Szidónból",
+            "date": "2. század",
+            "holder": "Nemzeti Múzeum, Bejrút",
+            "alt": "Kődombormű: kidagadt vitorlájú kereskedőhajó a hullámokon.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sidon,_Sarcophagus_relief_of_a_boat.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "knidosz": {
+            "file": "knidosz.jpg",
+            "title": "A knidoszi kikötők",
+            "alt": "Romokkal borított lejtő és két öböl egy hegyes földnyelv két oldalán.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Tischbeinahe",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Knidos-H%C3%A4fen.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "jokikoto": {
+            "file": "jokikoto.jpg",
+            "title": "A Jókikötő Krétán",
+            "creator": "Thomas Spratt",
+            "date": "1865",
+            "alt": "Rajz: hegyekkel körülvett tengeröböl kis szigetekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Spratt_thomas_kaloi_limenes.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "ruisdael-hajok": {
+            "file": "ruisdael-hajok.jpg",
+            "title": "Hajók viharos tengeren",
+            "creator": "Jacob van Ruisdael",
+            "date": "1670-es évek",
+            "holder": null,
+            "alt": "Festmény: megdőlt vitorlások a tajtékzó hullámokon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_van_Ruisdael_-_Boats_on_a_Stormy_Sea.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "gavdosz": {
+            "file": "gavdosz.jpg",
+            "title": "Gavdosz partja",
+            "alt": "Magas, világos sziklafal a hullámzó tenger fölött.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Eneas_Ts",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gavdos,_Tripiti_coast.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "kohorgonyok": {
+            "file": "kohorgonyok.jpg",
+            "title": "Ókori kőhorgonyok",
+            "holder": "Tengerészeti Múzeum, Pireusz",
+            "alt": "Trapéz alakú, faragott kövek felül nagy lyukkal.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "José M. Ciordia",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Stone_anchors_-_Hellenic_Maritime_Museum_-_Piraeus.JPG",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "church-hajoroncs": {
+            "file": "church-hajoroncs.jpg",
+            "title": "A hajóroncs",
+            "creator": "Frederic Edwin Church",
+            "date": "1852",
+            "holder": null,
+            "alt": "Festmény: vöröslő ég alatt sziklás parton félig elsüllyedt hajó.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Wreck_Frederic_Edwin_Church.jpg",
+            "focus": [
+                60,
+                60
+            ]
+        },
+        "csontvary-hajotores": {
+            "file": "csontvary-hajotores.jpg",
+            "title": "Hajótörés",
+            "creator": "Csontváry Kosztka Tivadar",
+            "date": "1903",
+            "holder": null,
+            "alt": "Festmény: hullámok közt hánykolódó hajóorrban kapaszkodó, integető emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Csontv%C3%A1ry_Kosztka_Tivadar_-_1903_-_Haj%C3%B3t%C3%B6r%C3%A9s.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "brueghel-cezarea": {
+            "file": "brueghel-cezarea.jpg",
+            "title": "Kikötő Szent Pál elindulásával Cézáreából",
+            "creator": "Idősebb Jan Brueghel",
+            "date": "1596",
+            "holder": "North Carolina Museum of Art, Raleigh",
+            "alt": "Festmény: nyüzsgő kikötő halárusokkal és nagy tömeggel, a vízen vitorlás hajók, a távolban kék hegyek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Harbor_Scene_with_St._Paul%27s_Departure_from_Caesarea_-_Jan_Brueghel_the_Elder_-_Google_Cultural_Institute.jpg",
+            "focus": [
+                35,
+                45
+            ]
+        }
+    }
+}

@@ -1,0 +1,207 @@
+{
+    "reference": "ApCsel 3",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a kilencórai imádság idején",
+            "title": "Délutáni áldozat a templomban",
+            "picture": "masodik-templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "A papok naponta kétszer, reggel és a kilencedik óra (délután három) körül mutattak be áldozatot.",
+            "source": "Josephus Flavius: A zsidók története 14,4,3"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Ékes-kapujánál",
+            "title": "A kapuk készítőjének csontládája",
+            "picture": "nikanor-felirat",
+            "caption": "Jeruzsálem, Szkopus-hegy, 1. század",
+            "body": "A felirat az alexandriai Nikanort nevezi meg, „aki a kapukat készítette”. Sokan a templom Nikanor-kapujával azonosítják az Ékes-kaput, de ez csak feltevés.",
+            "source": "British Museum, London"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "alamizsnát kérjen",
+            "title": "Péter és János meggyógyítja a bénát",
+            "picture": "durer-bena",
+            "caption": "Albrecht Dürer, 1513"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Aranyom, ezüstöm nincs",
+            "title": "Péter meggyógyítja a bénát",
+            "picture": "raffaello-bena",
+            "caption": "Raffaello, 1515–1516"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "Jobb kezénél fogva",
+            "title": "Péter és János meggyógyítja a bénát",
+            "picture": "poussin-peter-janos",
+            "caption": "Nicolas Poussin, 1655"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "ugrándozott",
+            "title": "Izajás könyve",
+            "reference": "Iz 35,6",
+            "excerpt": "Ugrándozik majd a sánta, mint a szarvas"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "Salamon-csarnokba",
+            "title": "Salamon csarnoka",
+            "picture": "tissot-salamon-csarnoka",
+            "caption": "James Tissot, 1886–1894",
+            "body": "A templomtér keleti oldalán húzódó fedett oszlopcsarnok volt. János evangéliuma szerint Jézus is járt itt (Jn 10,23)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "Ábrahám, Izsák és Jákob Istene",
+            "title": "Mózes és az égő csipkebokor",
+            "reference": "Kiv 3,6",
+            "excerpt": "Én vagyok az Isten, atyáid Istene: Ábrahám Istene, Izsák Istene, Jákob Istene."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "tudatlanságból tettétek",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 23,34",
+            "excerpt": "Atyám, bocsáss meg nekik, hisz nem tudják, mit tesznek."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "ahogy vezetőitek is",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 597,
+            "excerpt": "Amikor Jézus a kereszten megbocsátott – és az Ő nyomában Péter is –, a magyarázatot a jeruzsálemi zsidók és vezetőik „tudatlanságában” jelölte meg."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "prófétát támaszt nektek",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 18,15",
+            "excerpt": "Neked prófétát támaszt az Úr körödből, testvéreid közül, mint engem, őrá hallgassatok."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "amikor így szólt Ábrahámhoz",
+            "title": "Isten megújítja ígéretét Ábrahámnak",
+            "reference": "Ter 22,18",
+            "excerpt": "Utódaid által nyer áldást a föld minden népe, mivel hallgattál a szavamra.",
+            "picture": "tissot-isten-igerete",
+            "caption": "James Tissot, 1896–1902 körül"
+        }
+    ],
+    "pictures": {
+        "durer-bena": {
+            "file": "durer-bena.jpg",
+            "title": "Péter és János meggyógyítja a bénát",
+            "creator": "Albrecht Dürer",
+            "date": "1513",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Rézmetszet: az oszlopos templomkapunál ülő rongyos béna fölé két apostol hajol.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Peter_and_John_Healing_the_Cripple_at_the_Gate_of_the_Temple_-_1921.1176_-_Cleveland_Museum_of_Art.tif",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "nikanor-felirat": {
+            "file": "nikanor-felirat.jpg",
+            "title": "A Nikanor-csontláda felirata",
+            "date": "1. század",
+            "holder": "British Museum, London",
+            "alt": "Kőbe karcolt, háromsoros görög felirat, alatta néhány héber betű.",
+            "license": "Attribution",
+            "license_url": "https://commons.wikimedia.org/wiki/Template:Attribution",
+            "attribution": "Tamar Hayardeni",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nikanor_inscription.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "raffaello-bena": {
+            "file": "raffaello-bena.jpg",
+            "title": "A béna meggyógyítása",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Csavart oszlopok között Péter kézen fogja a földön ülő béna férfit, körülöttük tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raffaello,_guarigione_dello_storpio.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "poussin-peter-janos": {
+            "file": "poussin-peter-janos.jpg",
+            "title": "Szent Péter és Szent János meggyógyítja a bénát",
+            "creator": "Nicolas Poussin",
+            "date": "1655",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: a templom lépcsőjén két apostol egy ülő béna férfi fölé hajol, körülöttük járókelők.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saints_Peter_and_John_Healing_the_Lame_Man_MET_DP340180.jpg",
+            "focus": [
+                48,
+                45
+            ]
+        },
+        "tissot-salamon-csarnoka": {
+            "file": "tissot-salamon-csarnoka.jpg",
+            "title": "Jézus Salamon csarnokában",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum",
+            "alt": "Festmény: hosszú oszlopcsarnokban Jézus a tanítványaival sétál, körülöttük ülő emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Walks_in_the_Portico_of_Solomon_(J%C3%A9sus_se_prom%C3%A8ne_dans_le_portique_de_Salomon)_-_James_Tissot.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "tissot-isten-igerete": {
+            "file": "tissot-isten-igerete.jpg",
+            "title": "Isten megújítja ígéretét Ábrahámnak",
+            "creator": "James Tissot",
+            "date": "1896–1902 körül",
+            "holder": "The Jewish Museum, New York",
+            "alt": "Akvarell: sátor alatt a földön ülő, köpenybe burkolózó öreg férfi a kezébe temeti az arcát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_God_Renews_His_Promises_to_Abraham.jpg",
+            "focus": [
+                50,
+                62
+            ]
+        }
+    }
+}

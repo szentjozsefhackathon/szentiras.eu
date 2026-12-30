@@ -1,0 +1,314 @@
+{
+    "reference": "ApCsel 11",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "ettél velük",
+            "title": "A galatáknak írt levél",
+            "reference": "Gal 2,12",
+            "excerpt": "együtt étkezett a pogányokkal, azután azonban, hogy ezek megjelentek, visszahúzódott",
+            "body": "Pál apostol írja Péterről, amikor az Antiochiában járt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "látomásom volt",
+            "title": "Péter látomása",
+            "picture": "fetti-peter-latomasa",
+            "caption": "Domenico Fetti, 1619 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "soha semmi közönséges",
+            "title": "Mózes törvénye",
+            "reference": "Lev 11,47",
+            "excerpt": "Az a célja, hogy megkülönböztesse a tisztát a tisztátalantól"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "angyal jelent meg házában",
+            "title": "Kornéliusz látomása",
+            "picture": "eeckhout-kornelius",
+            "caption": "Gerbrand van den Eeckhout, 1664"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "egész házad népének",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1655,
+            "excerpt": "Kezdettől fogva az Egyház magvát gyakran azok alkották, akik „házuk népével” együtt lettek hívőkké."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "János csak vízzel keresztelt",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 1,8",
+            "excerpt": "ő majd Szentlélekkel keresztel benneteket."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "a pogányoknak is megadta",
+            "title": "Az efezusi levél",
+            "reference": "Ef 2,14",
+            "excerpt": "a kettőt eggyé forrasztotta, és a közéjük emelt válaszfalat ledöntötte"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "Antiochiáig",
+            "title": "Antiochia szerencseistennője",
+            "picture": "antiokhia-tukhe",
+            "caption": "Római másolat egy Kr. e. 300 körüli szoborról",
+            "body": "Tükhé lábánál az Orontész folyó úszik. Antiochia Róma és Alexandria után a birodalom harmadik városa volt, ma Antakya, Törökország.",
+            "source": "Josephus Flavius: A zsidó háború 3,2,4; Vatikáni Múzeumok"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "cirenei férfi",
+            "title": "Cirene",
+            "picture": "cirene",
+            "caption": "A város romjai, Líbia",
+            "body": "Észak-afrikai görög város, jelentős zsidó közösséggel."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "derék ember volt",
+            "title": "Barnabás betegeket gyógyít",
+            "picture": "veronese-barnabas",
+            "caption": "Paolo Veronese, 1566 körül"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "Tarzuszba",
+            "title": "Tarzusz",
+            "picture": "tarzusz-kapu",
+            "caption": "Római kori városkapu, Törökország",
+            "body": "Pál szülővárosa Kilikiában. A megmaradt kaput „Kleopátra kapujának” hívják."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "az egyházban",
+            "title": "Szent Péter barlangtemploma",
+            "picture": "antakya-templom",
+            "caption": "Antakya, Törökország",
+            "body": "A legrégebbi részei a 4–5. századból valók. A homlokzatot a keresztesek építették, 1863-ban kapucinusok állították helyre."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "keresztényeknek",
+            "title": "Péter első levele",
+            "reference": "1Pt 4,16",
+            "excerpt": "Ha pedig mint kereszténynek kell szenvednie, ne szégyellje, hanem dicsőítse meg Istent ezzel a névvel."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "Klaudiusz idejében",
+            "title": "Claudius császár",
+            "picture": "claudius",
+            "caption": "Mellszobor, 1. század",
+            "body": "41 és 54 között uralkodott. Suetonius is ír a gyakori rossz termésről és a római kenyérhiányról az ő idejében.",
+            "source": "Suetonius: Claudius 18"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "Agabusz",
+            "title": "Szent Agabosz",
+            "picture": "agabosz-maino",
+            "caption": "Juan Bautista Maíno, 17. század"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "nagy éhínség",
+            "title": "József Egyiptomban",
+            "reference": "Ter 41,54",
+            "excerpt": "Éhínség tört ki minden országban, csak Egyiptom egész földjén volt kenyér."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "a júdeai testvéreket",
+            "title": "Gabona Jeruzsálemnek",
+            "picture": "helena-szarkofag",
+            "caption": "Szarkofág a jeruzsálemi „Királyok sírjából”",
+            "body": "Josephus Flavius szerint az éhínség idején Heléna adiabénéi királynő Egyiptomból gabonát hozatott Jeruzsálembe. Ezt a szarkofágot sokan az övének tartják, de ez vitatott.",
+            "source": "A zsidók története 20,2,5; Louvre, Párizs"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "segítik anyagilag",
+            "title": "A római levél",
+            "reference": "Róm 15,26",
+            "excerpt": "Macedónia és Achája ugyanis jónak látták, hogy gyűjtést rendezzenek a jeruzsálemi szegény hívek javára."
+        }
+    ],
+    "pictures": {
+        "fetti-peter-latomasa": {
+            "file": "fetti-peter-latomasa.jpg",
+            "title": "Péter látomása a lepellel és az állatokkal",
+            "creator": "Domenico Fetti",
+            "date": "1619 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: Péter fejét a kezére hajtva alszik, fölötte angyalok fehér leplet eresztenek le.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Peter%27s_vision_of_a_sheet_with_animals_-_Kunsthistorisches_Museum_Wien.jpg",
+            "focus": [
+                25,
+                15
+            ]
+        },
+        "eeckhout-kornelius": {
+            "file": "eeckhout-kornelius.jpg",
+            "title": "Kornéliusz százados látomása",
+            "creator": "Gerbrand van den Eeckhout",
+            "date": "1664",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: sötét szobában fényes, szárnyas angyal jelenik meg a térdelő, sisakos katona előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Vision_of_Cornelius_the_Centurion_-_Walters_372492.jpg",
+            "focus": [
+                35,
+                30
+            ]
+        },
+        "antiokhia-tukhe": {
+            "file": "antiokhia-tukhe.jpg",
+            "title": "Antiochia Tükhéje",
+            "date": "római másolat Eutükhidész műve után",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Márványszobor: sziklán ülő, köpenybe burkolózó nő falkoronával, a lábánál úszó férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tyche_Antioch_Vatican_Inv2672.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "cirene": {
+            "file": "cirene.jpg",
+            "title": "Zeusz temploma Cirenében",
+            "alt": "Dór oszlopos görög templom romjai.",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "David Stanley",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Zeus_-_Cyrene.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "veronese-barnabas": {
+            "file": "veronese-barnabas.jpg",
+            "title": "Barnabás betegeket gyógyít",
+            "creator": "Paolo Veronese",
+            "date": "1566 körül",
+            "holder": "Musée des Beaux-Arts, Rouen",
+            "alt": "Festmény: oszlopcsarnok előtt a sötét köpenyes, szakállas Barnabás egy lefektetett beteg fölé hajol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:St-barnab%C3%A9-veronese-rouen.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tarzusz-kapu": {
+            "file": "tarzusz-kapu.jpg",
+            "title": "Római kori városkapu Tarzuszban",
+            "alt": "Kőből épült, kopott városkapu nagy boltívvel, az ívben járókelők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cleopatra_Gate_in_Tarsus.JPG",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "antakya-templom": {
+            "file": "antakya-templom.jpg",
+            "title": "Szent Péter barlangtemploma",
+            "alt": "Sziklafal előtt álló kőhomlokzat három ajtóval és csillag alakú nyílásokkal.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:ChurchSaintPeterAntakya.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "agabosz-maino": {
+            "file": "agabosz-maino.jpg",
+            "title": "Szent Agabosz",
+            "creator": "Juan Bautista Maíno",
+            "date": "17. század első fele",
+            "holder": "Bowes Museum, Barnard Castle",
+            "alt": "Festmény: fehér ruhás, fekete skapulárés, szakállas szerzetes templommakettet tart.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Maino_St._Agabus_standing_in_front_of_a_clouded_sky_110.5_x_90.2_cm.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "claudius": {
+            "file": "claudius.jpg",
+            "title": "Claudius császár mellszobra",
+            "date": "1. század",
+            "alt": "Fehér márvány mellszobor: rövid hajú férfi lombkoszorúval a fején.",
+            "license": "CC BY 2.5",
+            "license_url": "https://creativecommons.org/licenses/by/2.5/",
+            "attribution": "Marie-Lan Nguyen",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Claudius_crop.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "helena-szarkofag": {
+            "file": "helena-szarkofag.jpg",
+            "title": "A „Királyok sírjában” talált szarkofág",
+            "date": "1. század",
+            "holder": "Louvre, Párizs",
+            "alt": "Sima kőszarkofág domború fedéllel, az oldalán két kerek rozetta.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Coyau",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sarcophagus_Louvre_AO5029_n01.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

@@ -1,0 +1,217 @@
+{
+    "reference": "ApCsel 23",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Ananiás főpap",
+            "title": "Ananiás főpap",
+            "picture": "masodik-templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "Nebedaiosz fia, kb. 47-től 59-ig volt főpap. A zsidó háború elején a felkelők megölték.",
+            "source": "Josephus Flavius: A zsidó háború 2,17,9"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "üssék szájon",
+            "title": "János evangéliuma",
+            "reference": "Jn 18,22",
+            "excerpt": "az egyik poroszló arcul ütötte Jézust ezt mondva: „Így felelsz-e a főpapnak?”"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "fehérre meszelt fal",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 13,14",
+            "excerpt": "Ledöntöm a falat, amit bevakoltatok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Ne átkozd néped fejedelmét",
+            "title": "Mózes törvénye",
+            "reference": "Kiv 22,27",
+            "excerpt": "Istent ne káromold, néped vezetőjét ne átkozd."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "A halottak feltámadásába",
+            "title": "Dániel könyve",
+            "reference": "Dán 12,2",
+            "excerpt": "Akik a föld porában alszanak, azok közül sokan feltámadnak"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "A szadduceusok ugyanis",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 993,
+            "excerpt": "A farizeusok és az Úr sok kortársa várta a föltámadást."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "nincs sem feltámadás",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 20,27",
+            "excerpt": "a szadduceusok közül, akik azt tartják, hogy nincs feltámadás"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "vezesse föl a várba",
+            "title": "Az Antónia-vár",
+            "picture": "antonia-makett",
+            "caption": "Makett, Jeruzsálem",
+            "body": "A templomtér északnyugati sarkánál álló erődben római helyőrség volt.",
+            "source": "Josephus Flavius: A zsidó háború 5,5,8"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "megjelent neki az Úr",
+            "title": "Pál apostol",
+            "picture": "rembrandt-pal-iroasztal",
+            "caption": "Rembrandt és műhelye, 1657 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "Légy bátor",
+            "title": "A második levél Timóteusnak",
+            "reference": "2Tim 4,17",
+            "excerpt": "Ám az Úr mellém állt, és erőt öntött belém"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "a zsidók összeszövetkeztek",
+            "title": "A 37. zsoltár",
+            "reference": "Zsolt 37,32",
+            "excerpt": "A gonosz leselkedik az igazra, s annak elvesztésén fáradozik."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "a cselszövésnek",
+            "title": "A 64. zsoltár",
+            "reference": "Zsolt 64,3",
+            "excerpt": "Oltalmazz a gonoszok hadától"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "Antipatriszba",
+            "title": "Antipatrisz",
+            "picture": "antipatrisz",
+            "caption": "Az erőd 1948-ban",
+            "body": "Nagy Heródes építette, és apjáról, Antipaterről nevezte el. A ma látható falak egy 16. századi oszmán erődéi.",
+            "source": "Josephus Flavius: A zsidó háború 1,21,9"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 33,
+            "phrase": "Cezáreába érkeztek",
+            "title": "Caesarea",
+            "picture": "caesarea-romok",
+            "caption": "A lovarend romjai a tengerparton",
+            "body": "A római helytartók székhelye volt."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "Heródes palotájában",
+            "title": "Heródes palotája",
+            "picture": "caesarea-palota",
+            "caption": "A palota romjai, Caesarea",
+            "body": "A tengerbe nyúló palotát később a római helytartók használták."
+        }
+    ],
+    "pictures": {
+        "antonia-makett": {
+            "file": "antonia-makett.jpg",
+            "title": "Az Antónia-vár makettje",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Makett: négy zömök, szögletes tornyú kővár a templomtér sarkánál.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Ariely",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Antonia_Fortress.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "rembrandt-pal-iroasztal": {
+            "file": "rembrandt-pal-iroasztal.jpg",
+            "title": "Pál apostol",
+            "creator": "Rembrandt és műhelye",
+            "date": "1657 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: íróasztalánál homlokát kezére támasztó, tollat tartó öregember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "antipatrisz": {
+            "file": "antipatrisz.jpg",
+            "title": "Antipatrisz erődje",
+            "creator": "Eliyahu Sela",
+            "date": "1948",
+            "alt": "Fekete-fehér fénykép: romos erőd falai a síkságon, felhős ég alatt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antipatris.jpg",
+            "focus": [
+                60,
+                70
+            ]
+        },
+        "caesarea-romok": {
+            "file": "caesarea-romok.jpg",
+            "title": "Heródes lovarendje Caesareában",
+            "alt": "Hosszú, homokos versenypálya a tengerparton, a szélén kő ülőhelyek sorai.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caesarea_Maritima_BW_2010-09-23_09-26-26_stitch.jpg",
+            "focus": [
+                75,
+                55
+            ]
+        },
+        "caesarea-palota": {
+            "file": "caesarea-palota.jpg",
+            "title": "Heródes palotájának romjai, Caesarea",
+            "alt": "Tengerbe nyúló földnyelven alacsony falmaradványok, a háttérben a nyílt tenger.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Deror Avi",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Herods_Promontory_Palace_P1080647.JPG",
+            "focus": [
+                50,
+                75
+            ]
+        }
+    }
+}

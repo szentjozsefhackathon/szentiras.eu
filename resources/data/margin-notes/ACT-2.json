@@ -1,0 +1,377 @@
+{
+    "reference": "ApCsel 2",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "pünkösd napja",
+            "title": "Pünkösd",
+            "picture": "duccio-punkosd",
+            "caption": "Duccio, 1308–1311"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Amikor elérkezett",
+            "title": "Mózes törvénye",
+            "reference": "Lev 23,16",
+            "excerpt": "Számoljatok ötven napot a hetedik szombat utáni napig, és akkor mutassátok be az Úrnak az új kenyér áldozatát."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "olyan zúgás támadt",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 19,18",
+            "excerpt": "Az egész Sínai-hegyet beborította a füst, mivel az Úr tűzben szállt le rá."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "lángnyelvek jelentek meg",
+            "title": "Pünkösd",
+            "picture": "el-greco-punkosd",
+            "caption": "El Greco, 1600 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "Mindannyiukat eltöltötte a Szentlélek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 696,
+            "excerpt": "A Szentlélek „lángnyelvek alakjában” száll a tanítványokra pünkösd reggelén, és tölti el őket."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "az ég alatt minden népből",
+            "title": "A Theodotosz-felirat",
+            "picture": "theodotosz-felirat",
+            "caption": "Jeruzsálem, Kr. u. 70 előtt",
+            "body": "Görög nyelvű kőfelirat egy jeruzsálemi zsinagógáról, amelyhez külföldről érkezőknek szállás is tartozott.",
+            "source": "Izrael Múzeum, Jeruzsálem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "mindenki a saját nyelvén hallotta",
+            "title": "Bábel tornya",
+            "reference": "Ter 11,9",
+            "excerpt": "az Úr ott zavarta össze az egész föld nyelvét, és onnét szórta szét őket az Úr az egész földön.",
+            "picture": "bruegel-babel",
+            "caption": "Idősebb Pieter Bruegel, 1563"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "Mi pártusok",
+            "title": "Pártus lovas",
+            "picture": "partus-lovas",
+            "caption": "Dombormű, Torino",
+            "body": "A Pártus Birodalom az Eufrátesztől keletre terült el, a Római Birodalom határán túl. A képen látható visszafelé nyilazás a pártus lovasok ismert harcmodora volt.",
+            "source": "Palazzo Madama, Torino"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "Líbia Cirene",
+            "title": "Cirene",
+            "picture": "cirene",
+            "caption": "A város romjai, Líbia",
+            "body": "Észak-afrikai görög város, jelentős zsidó közösséggel."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "zengő hangon beszédet intézett",
+            "title": "Péter prédikál",
+            "picture": "masolino-peter-predikal",
+            "caption": "Masolino, 1426–1427"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "Joel próféta",
+            "title": "Joel próféta",
+            "picture": "michelangelo-joel",
+            "caption": "Michelangelo, 1509"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "üdvözül",
+            "title": "Joel könyve",
+            "reference": "Joel 3,5",
+            "excerpt": "Aki segítségül hívja az Úr nevét, az megmenekül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "Mert nem hagyod",
+            "title": "A 16. zsoltár",
+            "reference": "Zsolt 16,10",
+            "excerpt": "Nem adod lelkemet a holtak országának, s nem hagyod, hogy szented meglássa a sírt."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "sírja mind a mai napig",
+            "title": "Dávid sírja",
+            "picture": "david-sirja",
+            "caption": "Síremlék a Sion-hegyen, Jeruzsálem",
+            "body": "A mai síremlék a keresztesek korából való. A Biblia szerint Dávidot „Dávid városában temették el” (1Kir 2,10), ezt a régészek a Sion-hegytől keletre fekvő dombon keresik."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "az ő ágyékának gyümölcséből",
+            "title": "Nátán jövendölése",
+            "reference": "2Sám 7,12",
+            "excerpt": "megtartom utánad magvadból származó utódodat, és megszilárdítom királyságát."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "Így szólt az Úr",
+            "title": "A 110. zsoltár",
+            "reference": "Zsolt 110,1",
+            "excerpt": "Ülj jobbomra, és minden ellenségedet lábad elé teszem zsámolyul!"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "szíven találták",
+            "title": "Péter prédikál Jeruzsálemben",
+            "picture": "poerson-peter-predikal",
+            "caption": "Charles Poërson, 1642"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "keresztelkedjék meg",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1226,
+            "excerpt": "Az Egyház Pünkösd napjától kezdve ünnepelte és kiszolgáltatta a szent keresztséget."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "megkeresztelkedtek",
+            "title": "Péter keresztel",
+            "picture": "masaccio-kereszteles",
+            "caption": "Masaccio, 1424–1428"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "a kenyértörésben",
+            "title": "Kenyértörés",
+            "picture": "priscilla-kenyertores",
+            "caption": "Priscilla-katakomba, Róma, 2. század (?)",
+            "body": "A görög kápolna falképét Joseph Wilpert találta meg 1893-ban. Vitatott, hogy eucharisztiát vagy halotti lakomát ábrázol-e."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "Állhatatosan kitartottak",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2624,
+            "excerpt": "Ez az összefüggés az Egyház imádságának állandó jellemzője: az apostoli hitre alapszik, a szeretet pecsételi meg és az Eucharisztia táplálja."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 46,
+            "phrase": "A kenyeret házaknál törték meg",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 10,17",
+            "excerpt": "sokan egy kenyér, egy test vagyunk, mivel mindnyájan egy kenyérből részesülünk."
+        }
+    ],
+    "pictures": {
+        "duccio-punkosd": {
+            "file": "duccio-punkosd.jpg",
+            "title": "Pünkösd",
+            "creator": "Duccio di Buoninsegna",
+            "date": "1308–1311",
+            "holder": "Museo dell'Opera del Duomo, Siena",
+            "alt": "Táblakép: középen Mária ül, két oldalán az apostolok, a fejük fölött apró lángok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna_018.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "el-greco-punkosd": {
+            "file": "el-greco-punkosd.jpg",
+            "title": "Pünkösd",
+            "creator": "El Greco",
+            "date": "1600 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: Mária és az apostolok fölött lángnyelvek, legfelül fényben galamb.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pentecost%C3%A9s_(El_Greco,_c._1600)_Prado.jpg",
+            "focus": [
+                50,
+                22
+            ]
+        },
+        "theodotosz-felirat": {
+            "file": "theodotosz-felirat.jpg",
+            "title": "A Theodotosz-felirat",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Kettétört, összeillesztett mészkőtábla görög felirattal.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Andrey Zeigarnik from Raanana, Israel",
+            "source_url": "https://commons.wikimedia.org/wiki/File:8V2A3067_(47715698331).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bruegel-babel": {
+            "file": "bruegel-babel.jpg",
+            "title": "Bábel tornya",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1563",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: óriási, félkész, emeletes kerek torony a tengerparti város fölött, körülötte munkások.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84.,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_Turmbau_zu_Babel_-_GG_1026_-_Kunsthistorisches_Museum.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "partus-lovas": {
+            "file": "partus-lovas.jpg",
+            "title": "Visszafelé nyilazó pártus lovas",
+            "holder": "Palazzo Madama, Torino",
+            "alt": "Agyagdombormű: vágtató ló hátán hátraforduló íjász.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Jean Chardin",
+            "source_url": "https://commons.wikimedia.org/wiki/File:ParthianHorseman.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "cirene": {
+            "file": "cirene.jpg",
+            "title": "Zeusz temploma Cirenében",
+            "alt": "Dór oszlopos görög templom romjai.",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "David Stanley",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Zeus_-_Cyrene.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "masolino-peter-predikal": {
+            "file": "masolino-peter-predikal.jpg",
+            "title": "Péter prédikál",
+            "creator": "Masolino da Panicale",
+            "date": "1426–1427",
+            "holder": "Santa Maria del Carmine, Brancacci-kápolna, Firenze",
+            "alt": "Freskó: a sárga köpenyes Péter felemelt kézzel beszél egy ülő és álló csoporthoz, mögöttük hegy.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Masolino,_predica_di_san_pietro,_cappella_brancacci.jpg",
+            "focus": [
+                45,
+                65
+            ]
+        },
+        "michelangelo-joel": {
+            "file": "michelangelo-joel.jpg",
+            "title": "Joel próféta",
+            "creator": "Michelangelo",
+            "date": "1509",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Falfestmény: vörös köpenyes, ősz próféta irattekercset olvas.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_profeti,_Joel_01.jpg",
+            "focus": [
+                50,
+                25
+            ]
+        },
+        "david-sirja": {
+            "file": "david-sirja.jpg",
+            "title": "Dávid király síremléke a Sion-hegyen",
+            "alt": "Boltozatos kőfülkében kék, héber feliratokkal hímzett terítővel letakart síremlék.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_Tomb_of_David_BW_1.JPG",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "poerson-peter-predikal": {
+            "file": "poerson-peter-predikal.jpg",
+            "title": "Péter prédikál Jeruzsálemben",
+            "creator": "Charles Poërson",
+            "date": "1642",
+            "holder": "Los Angeles County Museum of Art",
+            "alt": "Festmény: csavart oszlopok előtt a kék ruhás, sárga köpenyes Péter felemelt karral beszél, körülötte tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:St._Peter_Preaching_in_Jerusalem_LACMA_M.81.73.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "masaccio-kereszteles": {
+            "file": "masaccio-kereszteles.jpg",
+            "title": "Péter keresztel",
+            "creator": "Masaccio",
+            "date": "1424–1428",
+            "holder": "Santa Maria del Carmine, Brancacci-kápolna, Firenze",
+            "alt": "Freskó: Péter vizet önt egy térdelő, félmeztelen férfira a folyóban, mögötte várakozók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cappella_brancacci,_Battesimo_dei_neofiti_(restaurato),_Masaccio2.jpg",
+            "focus": [
+                55,
+                65
+            ]
+        },
+        "priscilla-kenyertores": {
+            "file": "priscilla-kenyertores.jpg",
+            "title": "A kenyértörés (Fractio panis)",
+            "holder": "Priscilla-katakomba, Róma",
+            "alt": "Katakombafreskó: hét ember ül egy félkör alakú asztalnál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Agape_feast_05.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        }
+    }
+}

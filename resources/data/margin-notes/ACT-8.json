@@ -1,0 +1,344 @@
+{
+    "reference": "ApCsel 8",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "börtönbe vetette őket",
+            "title": "A galatáknak írt levél",
+            "reference": "Gal 1,13",
+            "excerpt": "könyörtelenül üldöztem az Isten egyházát és a romlására törtem."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Szamária városába",
+            "title": "Szamária",
+            "picture": "szamaria",
+            "caption": "Az ókori Szamária romjai",
+            "body": "Heródes építtette újjá, és Augustus tiszteletére Szebaszténak nevezte el.",
+            "source": "Josephus Flavius: A zsidók története 15,8,5"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "figyelemmel hallgatta",
+            "title": "János evangéliuma",
+            "reference": "Jn 4,39",
+            "excerpt": "Abból a városból sokan hittek benne a szamáriaiak közül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "egy Simon nevű férfi",
+            "title": "Simon mágus bukása",
+            "picture": "gozzoli-simon-magus",
+            "caption": "Benozzo Gozzoli, 1460-as évek",
+            "body": "A 2. századi Jusztinosz szerint a szamáriai Gitta faluból származott. A kép egy későbbi, római legenda jelenetét ábrázolja.",
+            "source": "Első apológia 26"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Rájuk tették hát kezüket",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1288,
+            "excerpt": "Ezt a kézrátételt a katolikus hagyományban joggal tekintették a bérmálás szentsége kezdetének"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "pénzt ajánlott fel nekik",
+            "title": "Simon mágus pénzt kínál Péternek",
+            "picture": "liberale-simon-magus",
+            "caption": "Liberale da Verona, 1470–1475"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "pénzen meg lehet venni",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2121,
+            "excerpt": "A simónia a lelki javak adásvétele."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "Péter elutasította",
+            "title": "Péter és Simon mágus",
+            "picture": "nucci-simon-magus",
+            "caption": "Avanzino Nucci, 1620"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "az Isten ajándékát",
+            "title": "Máté evangéliuma",
+            "reference": "Mt 10,8",
+            "excerpt": "Ingyen kaptátok, ingyen is adjátok."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "Gázába vezető",
+            "title": "Gáza",
+            "picture": "roberts-gaza",
+            "caption": "David Roberts, 1839"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "Kandákénak",
+            "title": "Királyi piramisok Meroéban",
+            "picture": "meroe",
+            "caption": "Szudán",
+            "body": "Az ókori Etiópia a Nílus mentén, Egyiptomtól délre fekvő Kus királyság volt, Meroé központtal. A „kandaké” a királynőinek címe volt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "Egy etiópiai férfi",
+            "title": "A 68. zsoltár",
+            "reference": "Zsolt 68,32",
+            "excerpt": "Etiópia nyújtsa ki kezét Isten felé"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "magas rangú udvari tisztje",
+            "title": "Izajás könyve",
+            "reference": "Iz 56,3",
+            "excerpt": "Még a herélt se mondja: „Jaj, én csak kiszáradt fa vagyok.”",
+            "body": "A „tiszt” görög szava, az eunukhosz, heréltet jelent."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "Izajás prófétát olvasta",
+            "title": "Izajás könyve",
+            "picture": "izajas-53",
+            "caption": "Qumráni tekercs, Kr. e. 2. század",
+            "body": "Izajás könyvének ezen a részén olvasható a szenvedő Szolga éneke (Iz 52,13–53,12)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "szálljon fel",
+            "title": "Fülöp és az udvari tiszt",
+            "picture": "bloemaert-etiop",
+            "caption": "Abraham Bloemaert, 1620–1625"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "Mint a juhot",
+            "title": "Izajás könyve",
+            "reference": "Iz 53,7",
+            "excerpt": "Mint a juh, amelyet leölni visznek, vagy amint a bárány elnémul nyírója előtt, ő sem nyitotta ki a száját."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "mi akadálya van",
+            "title": "A hiányzó vers",
+            "picture": "codex-laudianus",
+            "caption": "Codex Laudianus, 6–7. század (ApCsel 15,22–24)",
+            "body": "A 37. vers, az udvari tiszt hitvallása, a legrégebbi kéziratokból hiányzik. Ez a kódex a legkorábbi ismert görög kézirat, amelyben megvan.",
+            "source": "Bodleian Library, Oxford"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "Fülöp megkeresztelte",
+            "title": "Az udvari tiszt keresztsége",
+            "picture": "rembrandt-etiop",
+            "caption": "Rembrandt, 1626"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "boldogan folytatta útját",
+            "title": "Táj Fülöppel és a megkeresztelt tiszttel",
+            "picture": "lorrain-etiop",
+            "caption": "Claude Lorrain, 1678"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 39,
+            "phrase": "az Úr Lelke elragadta",
+            "title": "A királyok első könyve",
+            "reference": "1Kir 18,12",
+            "excerpt": "az Úr lelke elvisz valami ismeretlen helyre"
+        }
+    ],
+    "pictures": {
+        "szamaria": {
+            "file": "szamaria.jpg",
+            "title": "Az ókori Szamária romjai",
+            "alt": "Faragott kövekből rakott kerek torony alapja.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ovedc",
+            "source_url": "https://commons.wikimedia.org/wiki/File:2016_WLM_-_OVEDC_-_Shomron_capital_of_the_Kingdom_of_Israel_042.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "gozzoli-simon-magus": {
+            "file": "gozzoli-simon-magus.jpg",
+            "title": "Simon mágus bukása",
+            "creator": "Benozzo Gozzoli",
+            "date": "1460-as évek",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Táblakép: Simon a földön fekszik a trónon ülő uralkodó előtt, balra Péter áll; fent Simont démonok tartják a levegőben.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Peter_and_Simon_Magus_MET_EP290.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "liberale-simon-magus": {
+            "file": "liberale-simon-magus.jpg",
+            "title": "Simon mágus pénzt kínál Péternek",
+            "creator": "Liberale da Verona",
+            "date": "1470–1475",
+            "holder": "Fitzwilliam Museum, Cambridge",
+            "alt": "Festmény: a kék ruhás Simon pénzeszacskót nyújt a sárga köpenyes Péter felé, jobbra egy nő jön le a palota lépcsőjén.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Liberale_da_Verona_(c.1445-c.1526)_-_Simon_Magus_Offering_St_Peter_Money_for_the_Power_of_Conferring_the_Holy_Spirit_-_PD.21-1961_-_Fitzwilliam_Museum.jpg",
+            "focus": [
+                30,
+                50
+            ]
+        },
+        "nucci-simon-magus": {
+            "file": "nucci-simon-magus.jpg",
+            "title": "Péter és Simon mágus",
+            "creator": "Avanzino Nucci",
+            "date": "1620",
+            "alt": "Festmény: lépcső tetején áll a kék-narancs ruhás Péter, körülötte emberek, elöl félmeztelen koldus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nucci,_Avanzino_-_Petrus%27_Auseinandersetzung_mit_Simon_Magus_-_1620.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "roberts-gaza": {
+            "file": "roberts-gaza.jpg",
+            "title": "Gáza",
+            "creator": "David Roberts",
+            "date": "1839",
+            "holder": "Cleveland Museum of Art",
+            "alt": "Litográfia: ledőlt oszlopfők a domboldalon, távolabb a város házai.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_Gaza_-_1927.138_-_Cleveland_Museum_of_Art.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "meroe": {
+            "file": "meroe.jpg",
+            "title": "Királyi piramisok Meroéban",
+            "holder": "Meroé, Szudán",
+            "alt": "Homoksivatagban álló, meredek oldalú kőpiramisok, előttük kis kápolnák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:NubianMeroePyramids30sep2005(2).jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "izajas-53": {
+            "file": "izajas-53.jpg",
+            "title": "A Nagy Izajás-tekercs részlete (Iz 52–53)",
+            "date": "Kr. e. 2. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Megbarnult pergamen sűrű héber kézírással.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "bloemaert-etiop": {
+            "file": "bloemaert-etiop.jpg",
+            "title": "Fülöp megkereszteli az udvari tisztet",
+            "creator": "Abraham Bloemaert",
+            "date": "1620–1625",
+            "holder": "Centraal Museum, Utrecht",
+            "alt": "Festmény: a kék-vörös ruhás etióp térdel, az ősz szakállú Fülöp a kezét fölé emeli, mögöttük kíséret.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Baptism_of_the_Eunuch_by_Abraham_Bloemaert_Centraal_Museum_11225.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "codex-laudianus": {
+            "file": "codex-laudianus.jpg",
+            "title": "Codex Laudianus",
+            "date": "6–7. század",
+            "holder": "Bodleian Library, Oxford",
+            "alt": "Két hasábban nagybetűs kézírás: balra latin, jobbra görög szöveg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Codex_laudianus_(The_S.S._Teacher%27s_Edition-The_Holy_Bible_-_Plate_XXIX).jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "rembrandt-etiop": {
+            "file": "rembrandt-etiop.jpg",
+            "title": "Az etióp udvari tiszt megkeresztelése",
+            "creator": "Rembrandt",
+            "date": "1626",
+            "holder": "Museum Catharijneconvent, Utrecht",
+            "alt": "Festmény: díszes köpenyű fekete férfi térdel, Fülöp a feje fölé tartja a kezét, mögöttük kocsi és kísérők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt,_The_Baptism_of_the_Eunuch,_1626,_Museum_Catharijneconvent,_Utrecht.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "lorrain-etiop": {
+            "file": "lorrain-etiop.jpg",
+            "title": "Táj Fülöppel és a megkeresztelt udvari tiszttel",
+            "creator": "Claude Lorrain",
+            "date": "1678",
+            "holder": "National Museum Cardiff",
+            "alt": "Festmény: tágas, fás táj tengeröböllel, elöl apró alakokként Fülöp, a térdelő tiszt és a kocsi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Landscape_with_St._Philip_Baptizing_the_Eunuch_-_L.2016.2.1_-_Princeton_University_Art_Museum.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        }
+    }
+}

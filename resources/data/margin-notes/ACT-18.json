@@ -1,0 +1,283 @@
+{
+    "reference": "ApCsel 18",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Korintusba ment",
+            "title": "Korintus",
+            "picture": "korintus-foto",
+            "caption": "Apollón temploma, Kr. e. 6. század",
+            "body": "Achája római tartomány székhelye volt. A rómaiak Kr. e. 146-ban lerombolták, Julius Caesar alapította újra."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Klaudiusz elrendelte",
+            "title": "A zsidók kiűzése Rómából",
+            "picture": "claudius",
+            "caption": "Claudius mellszobra, 1. század",
+            "body": "Suetonius szerint a császár kiűzte Rómából a zsidókat, akik „egy bizonyos Chrestus bujtogatására” folyton zavarogtak. Az évet nem írja meg; a szokásos 49-es évszám a későbbi Orosiustól való.",
+            "source": "Suetonius: Claudius 25"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Aquila nevű",
+            "title": "Akvila és Priszka vértanúsága",
+            "picture": "menologion-priszka",
+            "caption": "Bizánci miniatúra, 1000 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "ugyanazt a mesterséget űzte",
+            "title": "Pál Akvilánál és Priszkánál",
+            "picture": "venne-priszka",
+            "caption": "Jan van de Venne, 17. század"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "velük dolgozott",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 4,12",
+            "excerpt": "kezünk munkájával keressük kenyerünk."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "Véretek szálljon a fejetekre",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 33,4",
+            "excerpt": "akkor a vére a saját fejére száll."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "Kriszpusz, a zsinagóga elöljárója",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 1,14",
+            "excerpt": "senkit sem kereszteltem meg közületek, csak Kriszpuszt és Gájuszt"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "egész háza népével",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1252,
+            "excerpt": "valószínű, hogy már az apostoli igehirdetés kezdetén, amikor egész „házak” megkeresztelkedtek, a gyermekeket is megkeresztelték."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "Ne félj, hanem beszélj",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 1,8",
+            "excerpt": "Ne félj tőlük, mert veled vagyok, és megoltalmazlak"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "Ott maradt hát másfél évig",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 2,3",
+            "excerpt": "félve és nagyon elfogódottan mentem hozzátok."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "Gallió volt Achája helytartója",
+            "title": "A Gallio-felirat",
+            "picture": "gallio-felirat",
+            "caption": "Delphoi, 52 körül",
+            "body": "Claudius császár levele megnevezi Gallio helytartót. Ebből tudjuk, hogy 51–52 körül volt hivatalban, így Pál korintusi tartózkodása is keltezhető.",
+            "source": "Régészeti Múzeum, Delphoi"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "nekiestek Szosztenésznek",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 1,1",
+            "excerpt": "Pál, Jézus Krisztusnak Isten akaratából meghívott apostola és Szosztenész testvér",
+            "body": "Hogy ugyanarról a Szosztenészről van-e szó, nem tudjuk."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "Kenkreában",
+            "title": "Kenkrea",
+            "picture": "kenkrea",
+            "caption": "Az ókori kikötő maradványai",
+            "body": "Korintus keleti kikötője volt. Főbe, akit a római levél ajánl, az itteni egyház szolgálatában állt (Róm 16,1)."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "lenyíratta a haját",
+            "title": "Mózes törvénye",
+            "reference": "Szám 6,18",
+            "excerpt": "a nazireus a megnyilatkozás sátorának bejáratánál nyírja le fölszentelt haját"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "mert fogadalmat tett",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2102,
+            "excerpt": "A fogadalom az áhítat cselekedete, mellyel a keresztény Istennek ajánlja önmagát, vagy egy jócselekedetet ígér meg."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "Ha Isten is akarja",
+            "title": "Jakab levele",
+            "reference": "Jak 4,15",
+            "excerpt": "Ha az Úr akarja, és élünk, ezt vagy azt fogjuk tenni!"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "Apolló nevű zsidó",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 3,6",
+            "excerpt": "Én ültettem, Apolló öntözte, de a növekedést az Isten adta."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "elhívták magukhoz",
+            "title": "A római levél",
+            "reference": "Róm 16,3-4",
+            "excerpt": "Köszöntsétek Priszkát és Aquilát, munkatársaimat Krisztus Jézusban. Ők életüket kockáztatták értem."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "a testvérek biztatták",
+            "title": "Papirusz 38",
+            "picture": "papirusz-38-a",
+            "caption": "ApCsel 18,27–19,6 görög szövege, 3. század",
+            "body": "Az Apostolok cselekedeteinek hosszabb, úgynevezett nyugati szövegét őrizte meg.",
+            "source": "University of Michigan, Ann Arbor"
+        }
+    ],
+    "pictures": {
+        "korintus-foto": {
+            "file": "korintus-foto.jpg",
+            "title": "Apollón temploma Korinthoszban",
+            "date": "Kr. e. 6. század",
+            "alt": "Hét zömök dór oszlop maradék gerendázattal egy magaslaton.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Korinth_BW_2017-10-10_10-55-28.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "claudius": {
+            "file": "claudius.jpg",
+            "title": "Claudius császár mellszobra",
+            "date": "1. század",
+            "alt": "Fehér márvány mellszobor: rövid hajú férfi lombkoszorúval a fején.",
+            "license": "CC BY 2.5",
+            "license_url": "https://creativecommons.org/licenses/by/2.5/",
+            "attribution": "Marie-Lan Nguyen",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Claudius_crop.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "menologion-priszka": {
+            "file": "menologion-priszka.jpg",
+            "title": "Akvila és Priszka a II. Baszileiosz-féle menologionból",
+            "date": "1000 körül",
+            "holder": "Vatikáni Apostoli Könyvtár",
+            "alt": "Miniatúra: arany háttér előtt hóhér emeli a kardját a térdelő szent fölé, mellettük a másik szent már lefejezve fekszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Menologion_of_Basil_II_-_Priscilla_and_Aquila.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "venne-priszka": {
+            "file": "venne-priszka.jpg",
+            "title": "Pál Akvilánál és Priszkánál",
+            "creator": "Jan van de Venne",
+            "date": "17. század első fele",
+            "holder": "Museum Plantin-Moretus, Antwerpen",
+            "alt": "Festmény: műhelyben asztalnál író Pál, mögötte szövő férfi és rokkánál ülő asszony.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_van_de_Venne_-_Saint_Paul_with_Saints_Aquila_and_Priscilla.jpg",
+            "focus": [
+                30,
+                45
+            ]
+        },
+        "gallio-felirat": {
+            "file": "gallio-felirat.jpg",
+            "title": "A Gallio-felirat töredéke",
+            "date": "52 körül",
+            "holder": "Régészeti Múzeum, Delphoi",
+            "alt": "Kőtöredék kopott görög betűkkel, kis keret jelöli Gallio nevét.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Gérard",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Delphes_Gallion.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "kenkrea": {
+            "file": "kenkrea.jpg",
+            "title": "Kenkrea ókori kikötője",
+            "alt": "Sekély tengeröböl, a vízben és a parton kőfalak maradványai.",
+            "license": "CC BY-SA 2.5",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+            "attribution": "Heinz Schmitz",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kenchreai.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "papirusz-38-a": {
+            "file": "papirusz-38-a.jpg",
+            "title": "Papirusz 38",
+            "date": "3. század",
+            "holder": "University of Michigan, Ann Arbor",
+            "alt": "Barna, szakadozott papirusztöredék görög írással, fekete háttéren.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ann_Arbor,_University_of_Michigan_Ms_P.Mich.inv._1571_(Papyrus_38)_recto_Acts_18,27_%E2%80%93_19,6.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        }
+    }
+}

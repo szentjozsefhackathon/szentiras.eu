@@ -1,0 +1,483 @@
+{
+    "reference": "ApCsel 7",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Háránban letelepedett",
+            "title": "Hárán",
+            "picture": "harran",
+            "caption": "Vályogházak Harranban, Törökország",
+            "body": "Az ókori város a mai Délkelet-Törökországban, Şanlıurfa tartományban feküdt."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "menj arra a földre",
+            "title": "Ábrahám útja Kánaánba",
+            "reference": "Ter 12,1",
+            "excerpt": "Vonulj ki földedről, rokonságod köréből és atyád házából arra a földre, amelyet majd mutatok neked.",
+            "picture": "lastman-abraham-utja",
+            "caption": "Pieter Lastman, 1614"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "négyszáz esztendeig",
+            "title": "A teremtés könyve",
+            "reference": "Ter 15,13",
+            "excerpt": "Szolgálni fognak nekik, azok pedig elnyomják őket 400 esztendeig."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "eladták Józsefet",
+            "title": "Józsefet eladják a testvérei",
+            "picture": "bottalla-jozsef",
+            "caption": "Giovanni Maria Bottalla, 1640 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "Egyiptom királya, a fáraó előtt",
+            "title": "József megkapja a fáraó gyűrűjét",
+            "reference": "Ter 41,41",
+            "excerpt": "Ezennel Egyiptom egész földje fölé rendellek.",
+            "picture": "tiepolo-gyuru",
+            "caption": "Giovanni Battista Tiepolo, 1733–1735"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "József fölfedte",
+            "title": "József fölfedi magát testvéreinek",
+            "picture": "cornelius-jozsef",
+            "caption": "Peter von Cornelius, 1816–1817"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "Szichembe szállították",
+            "title": "Szichem",
+            "picture": "szichem",
+            "caption": "A városfal és a kapu romjai, Tell Balata",
+            "body": "A mai Náblusz mellett fekszik. A romhalmot 1903-ban azonosították az ókori Szichemmel."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 16,
+            "phrase": "a szichemi Hámor fiaitól",
+            "title": "Józsue könyve",
+            "reference": "Józs 24,32",
+            "excerpt": "József csontjait, amelyeket Izrael fiai magukkal hoztak Egyiptomból, Szichemben temették el"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "a fáraó leánya magához vette",
+            "title": "Mózes megtalálása",
+            "picture": "alma-tadema-mozes",
+            "caption": "Lawrence Alma-Tadema, 1904"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "Ki tett meg elöljárónkká",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 2,14",
+            "excerpt": "Ki tett téged főnökünkké és bíránkká, talán engem is meg akarsz ölni, ahogy megölted az egyiptomit?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "égő csipkebokor",
+            "title": "Mózes és az égő csipkebokor",
+            "reference": "Kiv 3,5",
+            "excerpt": "Vedd le sarudat a lábadról, mert a hely, ahol állasz, szent föld.",
+            "picture": "bourdon-egocsipkebokor",
+            "caption": "Sébastien Bourdon, 1642–1645"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "Prófétát támaszt nektek",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 18,15",
+            "excerpt": "Neked prófétát támaszt az Úr körödből, testvéreid közül, mint engem, őrá hallgassatok."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "a Sínai-hegyen szólt hozzá",
+            "title": "Mózes a Sínai-hegyen",
+            "picture": "gerome-sinai",
+            "caption": "Jean-Léon Gérôme, 1895–1900"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "borjút készítettek",
+            "title": "Az aranyborjú imádása",
+            "picture": "perrier-aranyborju",
+            "caption": "François Perrier, 1642 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 42,
+            "phrase": "Vajon mutattatok-e",
+            "title": "Ámosz könyve",
+            "reference": "Ám 5,25",
+            "excerpt": "Hoztatok-e nekem étel- és véres áldozatokat negyven éven át a pusztában, ó Izrael háza?"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 44,
+            "phrase": "a bizonyság sátora",
+            "title": "A szent sátor",
+            "reference": "Kiv 25,40",
+            "excerpt": "Vigyázz, hogy a szerint a minta szerint készítsd el, amelyet a hegyen mutattam neked.",
+            "picture": "holman-szentsator",
+            "caption": "Színezett metszet, 1890"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 49,
+            "phrase": "Az ég az én trónom",
+            "title": "Izajás könyve",
+            "reference": "Iz 66,1",
+            "excerpt": "az ég a trónusom, és a föld a lábam zsámolya, miféle házat építhetnének nekem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 52,
+            "phrase": "Melyik prófétát nem üldözték",
+            "title": "A krónikák második könyve",
+            "reference": "2Krón 24,21",
+            "excerpt": "Erre összefogtak ellene, és a király parancsára megkövezték a templom udvarán.",
+            "body": "Így halt meg Zecharja, Jehojada főpap fia."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 55,
+            "phrase": "Jézust az Isten jobbján",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 14,62",
+            "excerpt": "látni fogjátok, hogy az Emberfia ott ül a hatalom jobbján"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 57,
+            "phrase": "rárontottak",
+            "title": "Istvánt kiűzik a városból és megkövezik",
+            "picture": "angelico-istvan-2",
+            "caption": "Fra Angelico, 1447–1449"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 58,
+            "phrase": "kivonszolták a városból",
+            "title": "Az Oroszlános kapu",
+            "picture": "oroszlanos-kapu",
+            "caption": "Jeruzsálem",
+            "body": "Szent István-kapunak is hívják, a mai formájában 1538–1539-ben épült. Egy régebbi hagyomány a megkövezés helyét északra, a Damaszkuszi kapu elé teszi; ott épült az 5. században Eudokia császárné István-temploma."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 58,
+            "phrase": "A tanúk egy Saul nevű",
+            "title": "Mózes törvénye",
+            "reference": "MTörv 17,7",
+            "excerpt": "Először a tanúk emeljék föl megkövezésre a kezüket"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 59,
+            "phrase": "Míg kövezték Istvánt",
+            "title": "István megkövezése",
+            "picture": "carracci-istvan-megkovezese",
+            "caption": "Annibale Carracci, 1603–1604"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 59,
+            "phrase": "vedd magadhoz lelkemet",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 23,46",
+            "excerpt": "Atyám, kezedbe ajánlom lelkemet."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 60,
+            "phrase": "térdre esett",
+            "title": "István megkövezése",
+            "picture": "elsheimer-istvan",
+            "caption": "Adam Elsheimer, 1603–1604 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 60,
+            "phrase": "ne ródd fel nekik bűnül",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 23,34",
+            "excerpt": "Atyám, bocsáss meg nekik, hisz nem tudják, mit tesznek."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 60,
+            "phrase": "Ezekkel a szavakkal elszenderült",
+            "title": "István megkövezése",
+            "picture": "van-dyck-istvan",
+            "caption": "Anthony van Dyck, 1623–1625"
+        }
+    ],
+    "pictures": {
+        "harran": {
+            "file": "harran.jpg",
+            "title": "Kúp alakú vályogházak Harranban",
+            "alt": "Kúp alakú, vályogból rakott házak sora poros udvaron.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Acar54",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kubbe_ev_harran.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "lastman-abraham-utja": {
+            "file": "lastman-abraham-utja.jpg",
+            "title": "Ábrahám útja Kánaánba",
+            "creator": "Pieter Lastman",
+            "date": "1614",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: dombos tájban karaván: szamáron ülő asszony, málhás állatok, kecske, elöl az ülő Ábrahám.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lastman,_Pieter_-_Abraham%27s_Journey_to_Canaan_-_1614.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "bottalla-jozsef": {
+            "file": "bottalla-jozsef.jpg",
+            "title": "Józsefet eladják a testvérei",
+            "creator": "Giovanni Maria Bottalla",
+            "date": "1640 körül",
+            "holder": "Capitoliumi Múzeumok, Róma",
+            "alt": "Festmény: férfiak sűrű csoportja közepén zöld ruhás fiú, jobbra kereskedő alkudozik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raffaellino_Bottalla_-_Joseph_sold_by_his_brothers_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "tiepolo-gyuru": {
+            "file": "tiepolo-gyuru.jpg",
+            "title": "József megkapja a fáraó gyűrűjét",
+            "creator": "Giovanni Battista Tiepolo",
+            "date": "1733–1735",
+            "holder": "Dulwich Picture Gallery, London",
+            "alt": "Festmény: turbános, szakállas fáraó gyűrűt húz a vörös köpenyes fiatal József ujjára, mögöttük harsonások.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_receiving_Pharaoh%27s_Ring_(2018_photo).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "cornelius-jozsef": {
+            "file": "cornelius-jozsef.jpg",
+            "title": "József fölfedi magát testvéreinek",
+            "creator": "Peter von Cornelius",
+            "date": "1816–1817",
+            "holder": "Alte Nationalgalerie, Berlin",
+            "alt": "Freskó: oszlopos csarnokban József átöleli Benjámint, testvérei térdre borulnak előtte.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_von_Cornelius_-_Joseph_gibt_sich_seinen_Br%C3%BCdern_zu_erkennen_-_Google_Art_Project.jpg",
+            "focus": [
+                35,
+                45
+            ]
+        },
+        "szichem": {
+            "file": "szichem.jpg",
+            "title": "Tell Balata: Szichem városkapuja",
+            "alt": "Kőfalak és kapu romjai füves dombon, mögötte hegyoldalra épült város.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "TrickyH",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tell_Balata.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "alma-tadema-mozes": {
+            "file": "alma-tadema-mozes.jpg",
+            "title": "Mózes megtalálása",
+            "creator": "Lawrence Alma-Tadema",
+            "date": "1904",
+            "holder": "magángyűjtemény",
+            "alt": "Festmény: hordszékben ülő fáraólány előtt két nő virágos kosárban viszi a csecsemőt, mögöttük a Nílus.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1904_Lawrence_Alma-Tadema_-_The_Finding_of_Moses.jpg",
+            "focus": [
+                42,
+                40
+            ]
+        },
+        "bourdon-egocsipkebokor": {
+            "file": "bourdon-egocsipkebokor.jpg",
+            "title": "Mózes és az égő csipkebokor",
+            "creator": "Sébastien Bourdon",
+            "date": "1642–1645",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "A térdelő Mózes a szeme elé emeli a kezét; a lángoló bokor fölött Isten alakja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bourdon,_S%C3%A9bastien_-_Burning_bush.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "gerome-sinai": {
+            "file": "gerome-sinai.jpg",
+            "title": "Mózes a Sínai-hegyen",
+            "creator": "Jean-Léon Gérôme",
+            "date": "1895–1900",
+            "holder": "",
+            "alt": "Festmény: kék hegy csúcsán lángoló fényben Mózes apró alakja, lent a síkságon óriási tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:G%C3%A9r%C3%B4me,_Jean-L%C3%A9on_-_Moses_on_Mount_Sinai_Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-1895-1900.jpg",
+            "focus": [
+                72,
+                35
+            ]
+        },
+        "perrier-aranyborju": {
+            "file": "perrier-aranyborju.jpg",
+            "title": "Az aranyborjú imádása",
+            "creator": "François Perrier",
+            "date": "1642 körül",
+            "holder": "Capitoliumi Múzeumok, Róma",
+            "alt": "Festmény: pálmák között az emberek az aranyborjú körül táncolnak, elöl ledőlt táblák.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Perrier_-_Adoration_of_the_Golden_Calf_-_Google_Art_Project.jpg",
+            "focus": [
+                70,
+                55
+            ]
+        },
+        "holman-szentsator": {
+            "file": "holman-szentsator.jpg",
+            "title": "A szentsátor a pusztában",
+            "creator": "Az 1890-es Holman Biblia illusztrátora",
+            "date": "1890",
+            "holder": "",
+            "alt": "Színezett metszet: függönyökkel kerített udvar közepén a szentsátor, fölötte tűz és füst, körben sátrak ezrei.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holman_The_Tabernacle_in_the_Wilderness.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "angelico-istvan-2": {
+            "file": "angelico-istvan-2.jpg",
+            "title": "Istvánt kiűzik a városból és megkövezik",
+            "creator": "Fra Angelico",
+            "date": "1447–1449",
+            "holder": "Niccolina-kápolna, Vatikán",
+            "alt": "Falfestmény: balra a városkapun kihajtják Istvánt, a torony másik oldalán a térdelő szentet kövekkel dobálják.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Angelico,_niccolina_04.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "oroszlanos-kapu": {
+            "file": "oroszlanos-kapu.jpg",
+            "title": "Az Oroszlános kapu, Jeruzsálem",
+            "alt": "Magas kővárosfal csúcsíves kapuval, fölötte kis erkély, a kapu két oldalán faragott oroszlánok.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Pontificake",
+            "source_url": "https://commons.wikimedia.org/wiki/File:LionsGate_Jerusalem.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "carracci-istvan-megkovezese": {
+            "file": "carracci-istvan-megkovezese.jpg",
+            "title": "Szent István megkövezése",
+            "creator": "Annibale Carracci",
+            "date": "1603–1604",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: városfal előtt a térdelő Istvánt kövekkel dobálják, fölötte angyal repül koronával.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Carracci_-_La_Lapidation_de_saint_%C3%89tienne,_1600_-_1605,_INV_203_;_MR_121.jpg",
+            "focus": [
+                65,
+                70
+            ]
+        },
+        "elsheimer-istvan": {
+            "file": "elsheimer-istvan.jpg",
+            "title": "István megkövezése",
+            "creator": "Adam Elsheimer",
+            "date": "1603–1604 körül",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Festmény: a tömegben a vörös-arany palástos István térdel, a felhőből angyalok ereszkednek le hozzá.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Adam_Elsheimer_-_Steinigung_des_heiligen_Stephanus_(Edinburgh).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "van-dyck-istvan": {
+            "file": "van-dyck-istvan.jpg",
+            "title": "István megkövezése",
+            "creator": "Anthony van Dyck",
+            "date": "1623–1625",
+            "holder": "Tatton Park, Cheshire",
+            "alt": "Festmény: a vörös ruhás István térdel, körülötte félmeztelen férfiak köveket emelnek, fent angyalok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Van_Dyck_-_The_Stoning_of_Saint_Stephen,_1623-1625.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        }
+    }
+}

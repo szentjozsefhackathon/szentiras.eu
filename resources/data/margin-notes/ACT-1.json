@@ -1,0 +1,271 @@
+{
+    "reference": "ApCsel 1",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Első könyvemben, kedves Teofil",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 1,3",
+            "excerpt": "jónak láttam én is, hogy elejétől kezdve mindennek szorgalmasan utánajárjak, és sorban leírjak neked mindent, tiszteletreméltó Teofil"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 3,
+            "phrase": "negyven napon át",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 659,
+            "excerpt": "De negyven napon át, amikor tanítványaival bensőségesen együtt evett és ivott és az Országról tanította őket, dicsősége még a megszokott emberség körvonalai alatt elfátyolozott marad."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "várjanak az Atya ígéretére",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 24,49",
+            "excerpt": "Maradjatok a városban, míg fel nem öltitek a magasságból való erőt."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "Szamáriában",
+            "title": "Szamária",
+            "picture": "fenykep-szamaria",
+            "caption": "Szamaria látképe, 1900",
+            "body": "A tartomány Júdea és Galilea között feküdt. Az evangélium hirdetése itt a 8. fejezetben kezdődik (ApCsel 8,5)."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "tanúim lesztek",
+            "title": "Izajás könyve",
+            "reference": "Iz 43,10",
+            "excerpt": "Magatok vagytok a tanúim – mondja az Úr"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "a szemük láttára",
+            "title": "A Mennybemenetel kápolnája",
+            "picture": "mennybemenetel-kapolna",
+            "caption": "Olajfák hegye, Jeruzsálem",
+            "body": "Az első, kerek templomot a 4. században építették ide. A nyolcszögű épület a keresztesektől való, 1187 után mecset lett."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "fölemelkedett",
+            "title": "Mennybemenetel",
+            "picture": "rabbula-mennybemenetel",
+            "caption": "Rabbula-evangélium, 586",
+            "body": "A szír nyelvű kódexet a zagbai kolostorban fejezte be Rabbula, a másolója.",
+            "source": "Biblioteca Medicea Laurenziana, Firenze"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "felhő takarta el",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 665,
+            "excerpt": "Krisztus mennybemenetele Jézus emberségének végleges bemenetelét jelenti Isten mennyei országába, ahonnan ismét el fog jönni, de a közbülső idő elrejti Őt az emberek szeme elől."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "nézték, hogyan emelkedik",
+            "title": "Krisztus mennybemenetele",
+            "picture": "tintoretto-mennybemenetel",
+            "caption": "Jacopo Tintoretto, 1579–1581"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "úgy jön el ismét",
+            "title": "Dániel könyve",
+            "reference": "Dán 7,13",
+            "excerpt": "íme, az ég felhőin valaki közeledik. Olyan volt, mint az Emberfia."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "szombatnapi járásra",
+            "title": "Az Olajfák hegye",
+            "picture": "olajfak-hegye",
+            "caption": "Jeruzsálemtől keletre",
+            "body": "A rabbinikus hagyomány szerint szombaton kétezer könyöknyi, kb. egy kilométeres út volt megengedett. Josephus Flavius a hegyet öt stádiumra teszi a várostól.",
+            "source": "A zsidók története 20,8,6"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "az emeleti terembe",
+            "title": "Az utolsó vacsora terme",
+            "picture": "utolso-vacsora-terme",
+            "caption": "Jeruzsálem, Sion-hegy",
+            "body": "A ma látható gótikus terem a 12–14. században épült. A hagyomány az utolsó vacsorát és a pünkösdöt is ide helyezi."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Jézus anyjával",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 726,
+            "excerpt": "Ilyen minőségében látjuk együtt a Tizenkettővel: „egy szívvel, egy lélekkel áhítatosan imádkozva” (ApCsel 1,14) „az utolsó idők” hajnalán, amelyet a Szentléleknek kellett ébreszteni pünkösdkor az Egyház kinyilvánításával."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "amelyet a Szentlélek Dávid szájával",
+            "title": "A 69. zsoltár",
+            "reference": "Zsolt 69,26",
+            "excerpt": "Lakóhelyük váljék pusztasággá, senki ne tanyázzék többé sátraikban!"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "Hakeldamának",
+            "title": "Vérmező",
+            "picture": "hakeldama",
+            "caption": "Hakeldama, Jeruzsálem",
+            "body": "A nevet Máté evangéliuma másképp magyarázza: a telket a főpapok vették meg az árulás pénzén (Mt 27,6–8). A hagyomány a Hinnom-völgybe teszi."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "azt a helyet",
+            "title": "A 109. zsoltár",
+            "reference": "Zsolt 109,8",
+            "excerpt": "hivatalát nyerje el más"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "A sors Mátyásra esett",
+            "title": "Mátyás apostol",
+            "picture": "rubens-matyas",
+            "caption": "Peter Paul Rubens, 1611 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "sorsot vetettek",
+            "title": "A példabeszédek könyve",
+            "reference": "Péld 16,33",
+            "excerpt": "A sorsot ölbe vetik, de minden döntés az Úrtól származik."
+        }
+    ],
+    "pictures": {
+        "fenykep-szamaria": {
+            "file": "fenykep-szamaria.jpg",
+            "title": "Szamaria látképe (Szebasztije)",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: dombos táj, előtérben két álló ember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Northern_views._Distant_view_of_Samaria_(Sebastiyeh)_LOC_matpc.01061.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "rabbula-mennybemenetel": {
+            "file": "rabbula-mennybemenetel.jpg",
+            "title": "A mennybemenetel a Rabbula-evangéliumból",
+            "date": "586",
+            "holder": "Biblioteca Medicea Laurenziana, Firenze",
+            "alt": "Kódexkép: Krisztus kék mandorlában angyalok között, alatta kitárt karú Mária és az apostolok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vangeli_di_Rabbula,_Biblioteca_Medicea_Laurenziana,_Cod._Plut._I,_56,_fol._13v.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tintoretto-mennybemenetel": {
+            "file": "tintoretto-mennybemenetel.jpg",
+            "title": "Krisztus mennybemenetele",
+            "creator": "Jacopo Tintoretto",
+            "date": "1579–1581",
+            "holder": "Scuola Grande di San Rocco, Velence",
+            "alt": "Festmény: Jézus kitárt szárnyú angyalok között emelkedik a felhőkbe, lent tanítványok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tintoretto_-_The_Ascension.jpg",
+            "focus": [
+                60,
+                2
+            ]
+        },
+        "mennybemenetel-kapolna": {
+            "file": "mennybemenetel-kapolna.jpg",
+            "title": "A Mennybemenetel kápolnája",
+            "alt": "Nyolcszögű, kupolás kis kőépület udvaron.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Ascension_in_Jerusalem.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "utolso-vacsora-terme": {
+            "file": "utolso-vacsora-terme.jpg",
+            "title": "Az utolsó vacsora termének épülete",
+            "alt": "Csipkés kőívű kapu, mögötte boltozott átjáró.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Chris06",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Abendmahlssahl_Cenacle_(Jerusalem)_(01).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "hakeldama": {
+            "file": "hakeldama.jpg",
+            "title": "Hakeldama, Jeruzsálem",
+            "creator": "Seetheholyland.net",
+            "date": "2007",
+            "alt": "Fénykép: fallal körülvett kolostor a Hinnom-völgy oldalában, mögötte város.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Seetheholyland.net",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Akeldama_(12780084274).jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "rubens-matyas": {
+            "file": "rubens-matyas.jpg",
+            "title": "Mátyás apostol",
+            "creator": "Peter Paul Rubens",
+            "date": "1611 körül",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: ősz szakállú férfi oldalról, zöldeskék köpenyben, kezében bárd.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Rubens_apostle_Matthias_grt.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        }
+    }
+}

@@ -1,0 +1,229 @@
+{
+    "reference": "ApCsel 26",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Pál kinyújtotta kezét",
+            "title": "Pál Agrippa király előtt",
+            "picture": "bodarevszkij-agrippa",
+            "caption": "Nyikolaj Bodarevszkij, 1875"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "te ismered a zsidók szokásait",
+            "title": "II. Heródes Agrippa",
+            "picture": "agrippa2-penz",
+            "caption": "A király pénze, 74–75",
+            "body": "I. Heródes Agrippa fia, Nagy Heródes dédunokája volt. Ő nevezte ki a jeruzsálemi főpapokat.",
+            "source": "Josephus Flavius: A zsidók története 20,9,1"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "mint farizeus",
+            "title": "A galatáknak írt levél",
+            "reference": "Gal 1,14",
+            "excerpt": "fölöttébb buzgó követője voltam atyáim hagyományainak."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "tizenkét törzsünk",
+            "title": "Papirusz 29",
+            "picture": "papirusz-29",
+            "caption": "ApCsel 26,7–8 görög szövege, 3. század",
+            "body": "Az egyiptomi Oxürhünkhoszban találták.",
+            "source": "Bodleian Library, Oxford"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "feltámasztja a halottakat",
+            "title": "Ozeás könyve",
+            "reference": "Oz 6,2",
+            "excerpt": "Két nap múlva életet ad, harmadnapra feltámaszt, hogy színe előtt éljünk."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "Hiába rugdalózol",
+            "title": "Szántás igavonó állattal",
+            "picture": "faeke",
+            "caption": "A Szentföldön, 20. század első fele",
+            "body": "Az állatot hegyes végű bottal, az ösztökével hajtották. A mondás görög íróknál is előfordul.",
+            "source": "Euripidész: Bakkhánsnők 795"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "földre hullottunk",
+            "title": "Pál megtérése",
+            "picture": "michelangelo-pal",
+            "caption": "Michelangelo, 1542–1545"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "az ösztöke ellen",
+            "title": "A prédikátor könyve",
+            "reference": "Préd 12,11",
+            "excerpt": "A bölcsek szavai olyanok, mint az ösztöke",
+            "body": "Az ösztöke hegyes végű bot, amellyel az igavonó állatot hajtják."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "állj talpra",
+            "title": "Ezekiel meghívása",
+            "reference": "Ez 2,1",
+            "excerpt": "Emberfia, állj fel, beszélni akarok veled."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "nyisd meg a szemüket",
+            "title": "Izajás könyve",
+            "reference": "Iz 42,7",
+            "excerpt": "hogy nyisd meg a vakok szemét, és szabadítsd ki a börtönből a foglyokat"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "a sötétségből a világosságra",
+            "title": "A kolosszei levél",
+            "reference": "Kol 1,13",
+            "excerpt": "kiragadott minket a sötétség hatalmából, és áthelyezett szeretett Fia országába."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "elsőnek támad fel",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 15,20",
+            "excerpt": "Krisztus feltámadt a halálból elsőként a halottak közül."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 23,
+            "phrase": "világosságot hirdet",
+            "title": "Izajás könyve",
+            "reference": "Iz 49,6",
+            "excerpt": "a nemzetek világosságává tettelek, hogy üdvösségem eljusson a föld határáig."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "Elment az eszed",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 1,18",
+            "excerpt": "A keresztről szóló tanítás azoknak, akik elvesznek, balgaság ugyan"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "legyek keresztény",
+            "title": "Pál és Agrippa király",
+            "picture": "bloemaert-agrippa",
+            "caption": "Hendrick Bloemaert, 1635"
+        }
+    ],
+    "pictures": {
+        "bodarevszkij-agrippa": {
+            "file": "bodarevszkij-agrippa.jpg",
+            "title": "Pál apostol tárgyalása",
+            "creator": "Nyikolaj Bodarevszkij",
+            "date": "1875",
+            "holder": "Kárpátaljai Boksay József Megyei Szépművészeti Múzeum, Ungvár",
+            "alt": "Festmény: magas csarnokban emelvényen Agrippa király és Bereniké ül, előttük a lépcsőnél Pál beszél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nikolai_Bodarevsky_001.jpg",
+            "focus": [
+                62,
+                55
+            ]
+        },
+        "agrippa2-penz": {
+            "file": "agrippa2-penz.jpg",
+            "title": "II. Heródes Agrippa pénze",
+            "date": "74–75",
+            "alt": "Bronzérme két oldala: babérkoszorús férfifej, illetve álló, szárnyas nőalak görög felirattal.",
+            "license": "CC BY-SA 2.5",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+            "attribution": "Classical Numismatic Group",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Agrippa_II_Judaea_Capta_91000679.jpg",
+            "focus": [
+                25,
+                50
+            ]
+        },
+        "papirusz-29": {
+            "file": "papirusz-29.jpg",
+            "title": "Papirusz 29",
+            "date": "3. század",
+            "holder": "Bodleian Library, Oxford",
+            "alt": "Keskeny, szakadozott papirusztöredék néhány sor görög írással, fekete háttéren.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Oxford,_Bodleian_Library_MS._Gr._bib._g._4_(P)_P._Oxy._XIII_1597_(Papyrus_29)_recto_Acts_26,_20.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "michelangelo-pal": {
+            "file": "michelangelo-pal.jpg",
+            "title": "Pál megtérése",
+            "creator": "Michelangelo",
+            "date": "1542–1545",
+            "holder": "Cappella Paolina, Vatikán",
+            "alt": "Falfestmény: fentről fénysugár hull a földre esett, szakállas Pálra, körülötte szétfutó katonák és ló.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Conversion_of_Saint_Paul_(Michelangelo_Buonarroti).jpg",
+            "focus": [
+                45,
+                70
+            ]
+        },
+        "faeke": {
+            "file": "faeke.jpg",
+            "title": "Szántás tehénnel és szamárral, Palesztina",
+            "alt": "Fekete-fehér fénykép: férfi faekével szánt, előtte két állat igában.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Man_plowing_with_a_cow_and_an_ass,_Palestine_LCCN2002709409.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "bloemaert-agrippa": {
+            "file": "bloemaert-agrippa.jpg",
+            "title": "Pál és Agrippa király",
+            "creator": "Hendrick Bloemaert",
+            "date": "1635",
+            "holder": "Centraal Museum, Utrecht",
+            "alt": "Festmény: vörös köpenyes Pál a turbános király, Berniké és a trónon ülő helytartó előtt beszél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paul_and_King_Agrippa_by_Hendrick_Bloemaert_Centraal_Museum_2570.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

@@ -1,0 +1,230 @@
+{
+    "reference": "ApCsel 24",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "a helytartónál",
+            "title": "Heródes palotája",
+            "picture": "caesarea-palota",
+            "caption": "A palota romjai, Caesarea",
+            "body": "Itt volt a római helytartók székhelye. Pált is itt őrizték (ApCsel 23,35)."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "kegyelmes Félix",
+            "title": "Félix helytartó",
+            "picture": "felix-penz",
+            "caption": "Júdeai pénz, 58–59",
+            "body": "Antonius Félix felszabadított rabszolga volt, 52 körül lett Júdea helytartója. Tacitus szerint kegyetlenül, királyi hatalommal és rabszolgalélekkel kormányzott. Az érmét egyesek már Fesztusz pénzének tartják.",
+            "source": "Tacitus: Korunk története 5,9"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "viszályt szít",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 23,2",
+            "excerpt": "Azt tapasztaltuk – mondták –, hogy fellázítja népünket."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "a názáretiek",
+            "title": "Máté evangéliuma",
+            "reference": "Mt 2,23",
+            "excerpt": "Názáretinek fogják hívni."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "Pál így védekezett",
+            "title": "Pál Félix előtt",
+            "picture": "van-veen-felix",
+            "caption": "Otto van Veen, 1602"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "megvallom neked",
+            "title": "Pál védekezik a caesareai tárgyaláson",
+            "picture": "knupfer-caesarea",
+            "caption": "Nicolaus Knüpfer, 17. század közepe"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "az igazak és a gonoszok feltámadnak",
+            "title": "Dániel könyve",
+            "reference": "Dán 12,2",
+            "excerpt": "némelyek örök életre, mások gyalázatra, örök kárhozatra."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "Istenbe vetett bizalommal",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1038,
+            "excerpt": "Az összes halottak, „az igazak és a gonoszok” (ApCsel 24,15) föltámadása megelőzi az utolsó ítéletet."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "lelkiismeretem mindig tiszta",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2471,
+            "excerpt": "A hit melletti tanúságtételt igénylő esetekben a keresztény embernek félreérthetetlenül meg kell vallania a hitét, ahogyan Szent Pál tette a bírái előtt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "adományokat hozzak népemnek",
+            "title": "A római levél",
+            "reference": "Róm 15,25",
+            "excerpt": "Most azonban Jeruzsálembe indulok a szentek szolgálatára."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "Druzillával",
+            "title": "Druzilla",
+            "picture": "agrippa-penz",
+            "caption": "Apjának, I. Heródes Agrippának a pénze",
+            "body": "I. Heródes Agrippa lánya volt. Félix kedvéért hagyta el első férjét, Azizoszt, Emesza királyát.",
+            "source": "Josephus Flavius: A zsidók története 20,7,2"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "hívatta Pált",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 6,20",
+            "excerpt": "Ha beszélgetett vele, nagyon zavarba jött, de azért szívesen hallgatta.",
+            "body": "Heródes Antipasz és Keresztelő János."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "Félix megrettenve",
+            "title": "Pál Félix előtt",
+            "picture": "hogarth-felix",
+            "caption": "William Hogarth metszete, 1752"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "az eljövendő ítéletről",
+            "title": "A második korintusi levél",
+            "reference": "2Kor 5,10",
+            "excerpt": "Mindnyájunknak meg kell ugyanis jelennünk Krisztus ítélőszéke előtt"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "pénzt tud majd",
+            "title": "Mózes törvénye",
+            "reference": "MTörv 16,19",
+            "excerpt": "az ajándék megfosztja a bölcsek szemét a látástól, és kiforgatja az igazak szavait értelmükből."
+        }
+    ],
+    "pictures": {
+        "felix-penz": {
+            "file": "felix-penz.jpg",
+            "title": "Júdeai bronzpénz Nero 5. évéből",
+            "date": "58–59",
+            "alt": "Bronzérme két oldala: pálmaág, illetve görög betűk koszorúban.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Yevlem",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Coin_Antonius_Felix.jpg",
+            "focus": [
+                25,
+                50
+            ]
+        },
+        "caesarea-palota": {
+            "file": "caesarea-palota.jpg",
+            "title": "Heródes palotájának romjai, Caesarea",
+            "alt": "Tengerbe nyúló földnyelven alacsony falmaradványok, a háttérben a nyílt tenger.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Deror Avi",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Herods_Promontory_Palace_P1080647.JPG",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "van-veen-felix": {
+            "file": "van-veen-felix.jpg",
+            "title": "Szent Pál Félix helytartó előtt",
+            "creator": "Otto van Veen",
+            "date": "1602",
+            "holder": "Koninklijk Museum voor Schone Kunsten, Antwerpen",
+            "alt": "Festmény: zöld baldachin alatt trónon ülő helytartó, előtte a lépcsőn Pál és kísérői.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Otto_van_Veen_-_Heilige_Paulus_voor_proconsul_Felix_van_Caesarea_-_484_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+            "focus": [
+                60,
+                20
+            ]
+        },
+        "knupfer-caesarea": {
+            "file": "knupfer-caesarea.jpg",
+            "title": "Pál védekezik a caesareai tárgyaláson",
+            "creator": "Nicolaus Knüpfer",
+            "date": "17. század közepe",
+            "holder": "Statens Museum for Kunst, Koppenhága",
+            "alt": "Fekete-fehér felvétel egy festményről: Pál összekulcsolt kézzel áll a trónon ülő helytartó előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nikolaus_Kn%C3%BCpfer_-_Paulus_the_Apostle_defending_himself_at_the_Trial_in_Caesarea_-_KMSsp749_-_Statens_Museum_for_Kunst.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "agrippa-penz": {
+            "file": "agrippa-penz.jpg",
+            "title": "I. Heródes Agrippa pénze",
+            "date": "42–43",
+            "alt": "Bronzérme két oldala: férfifej, illetve ágat tartó álló alak görög felirattal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Classical Numismatic Group",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Agrippa_I.jpg",
+            "focus": [
+                25,
+                50
+            ]
+        },
+        "hogarth-felix": {
+            "file": "hogarth-felix.jpg",
+            "title": "Pál Félix előtt",
+            "creator": "William Hogarth",
+            "date": "1752",
+            "alt": "Metszet: a láncra vert Pál felemelt kézzel beszél az emelvényen ülő helytartóhoz és kíséretéhez.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paul_before_Felix.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        }
+    }
+}

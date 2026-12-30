@@ -1,0 +1,264 @@
+{
+    "reference": "ApCsel 19",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Efezusba érkezett",
+            "title": "Efezus",
+            "picture": "efezus-utca",
+            "caption": "Oszlopos utca, Törökország",
+            "body": "Ázsia római tartomány székhelye, a birodalom egyik legnagyobb városa volt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "aki utána jön",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 1,8",
+            "excerpt": "Én vízzel keresztellek titeket, ő majd Szentlélekkel keresztel benneteket."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "rájuk tette a kezét",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1288,
+            "excerpt": "Ezt a kézrátételt a katolikus hagyományban joggal tekintették a bérmálás szentsége kezdetének"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "két esztendeig",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 16,8-9",
+            "excerpt": "Pünkösdig Efezusban maradok, mert széles és sokat ígérő kapu tárult fel előttem, de sok az ellenfelem is."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "törülközőket és fejkendőket",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 5,28",
+            "excerpt": "Ha csak a ruháját érintem is, meggyógyulok."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Urunk Jézus nevét",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 9,38",
+            "excerpt": "Mester, láttunk valakit, aki ördögöt űzött a nevedben.",
+            "body": "Egy 300 körüli görög varázspapiruszban is szerepel Jézus neve ördögűző szövegben.",
+            "source": "A párizsi nagy varázspapirusz"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Szkéuasznak hét fia",
+            "title": "Papirusz 38",
+            "picture": "papirusz-38-b",
+            "caption": "ApCsel 19,12–16 görög szövege, 3. század",
+            "body": "A papirusz másik oldalán az ApCsel 18,27–19,6 olvasható.",
+            "source": "University of Michigan, Ann Arbor"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "könyveiket is elhozták",
+            "title": "Pál prédikál Efezusban",
+            "picture": "le-sueur-efezus",
+            "caption": "Eustache Le Sueur, 1649"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "A bűbájosok közül",
+            "title": "Mózes törvénye",
+            "reference": "MTörv 18,10",
+            "excerpt": "aki jövendőmondásra, varázslásra, csillagjóslásra vagy boszorkányságra adja magát"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "Rómát is kell látnom",
+            "title": "A római levél",
+            "reference": "Róm 1,15",
+            "excerpt": "készen vagyok rá, hogy nektek, rómaiaknak is hirdessem az evangéliumot."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "ezüst Artemisz-templomocskák",
+            "title": "Artemisz temploma egy pénzen",
+            "picture": "artemisz-erem",
+            "caption": "Efezusi bronzpénz"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "kézzel alkotott istenek",
+            "title": "A 115. zsoltár",
+            "reference": "Zsolt 115,4",
+            "excerpt": "az ő bálványaik csak arany és ezüst, emberi kéznek művei."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "a templomát is semmibe veszik",
+            "title": "Artemisz temploma",
+            "picture": "artemisz-templom",
+            "caption": "A templom helye ma",
+            "body": "Az ókori világ hét csodája közé számították, Plinius 127 oszlopot ír. Ma egyetlen, darabokból összerakott oszlop áll a helyén.",
+            "source": "Idősebb Plinius: A természet históriája 36,95"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "Nagy az efezusiak Artemisze",
+            "title": "Az efezusi Artemisz",
+            "picture": "artemisz-szobor",
+            "caption": "Római szobor, 2. század",
+            "body": "Az istennő efezusi kultuszszobrának mása. A bronzból való feje, keze és lába 19. századi kiegészítés.",
+            "source": "Nemzeti Régészeti Múzeum, Nápoly"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "a színházba rohantak",
+            "title": "Az efezusi színház",
+            "picture": "efezus-szinhaz",
+            "caption": "A színház romjai",
+            "body": "A befogadóképességét 17–25 ezer főre becsülik."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 30,
+            "phrase": "Pál a népgyűlésbe akart menni",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 15,32",
+            "excerpt": "Efezusban – emberi módon szólva – vadállatokkal küzdöttem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "a törvényes népgyűlésen",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 751,
+            "excerpt": "Népgyűlést jelent, általában vallásos jelleggel."
+        }
+    ],
+    "pictures": {
+        "efezus-utca": {
+            "file": "efezus-utca.jpg",
+            "title": "Efezus oszlopos utcája",
+            "alt": "Széles, márvánnyal burkolt ókori út két oldalán oszlopokkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Ad Meskens",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ephesus_street_scene.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "papirusz-38-b": {
+            "file": "papirusz-38-b.jpg",
+            "title": "Papirusz 38",
+            "date": "3. század",
+            "holder": "University of Michigan, Ann Arbor",
+            "alt": "Barna, szakadozott papirusztöredék görög írással, fekete háttéren.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ann_Arbor,_University_of_Michigan_Ms_P.Mich.inv._1571_(Papyrus_38)_verso_Acts_19,_12%E2%80%9316.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "le-sueur-efezus": {
+            "file": "le-sueur-efezus.jpg",
+            "title": "Szent Pál prédikál Efezusban",
+            "creator": "Eustache Le Sueur",
+            "date": "1649",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: vörös köpenyes Pál a lépcsőn beszél, előtte könyveket hordanak halomba és égetnek el.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Eustache_Le_Sueur_-_The_Preaching_of_St_Paul_at_Ephesus_-_WGA12613.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "artemisz-erem": {
+            "file": "artemisz-erem.jpg",
+            "title": "Efezusi pénz Artemisz templomával",
+            "alt": "Kopott bronzérme: oszlopos templomhomlokzat háromszögű oromzattal.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Mehveuuum",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Coin_found_at_Ephesus_depicting_the_Temple_of_Artemis.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "artemisz-templom": {
+            "file": "artemisz-templom.jpg",
+            "title": "Az efezusi Artemisz-templom helye",
+            "alt": "Mocsaras réten egyetlen magas, újra összerakott oszlop és egy csonk.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "FDV",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Templo-Artemisa-Efeso-2017.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "artemisz-szobor": {
+            "file": "artemisz-szobor.jpg",
+            "title": "Efezusi Artemisz",
+            "date": "2. század",
+            "holder": "Nemzeti Régészeti Múzeum, Nápoly",
+            "alt": "Szobor: sötét arcú, magas fejdíszű istennő, mellén sorokban csüngő domború díszek.",
+            "license": "CC BY 2.5",
+            "license_url": "https://creativecommons.org/licenses/by/2.5/",
+            "attribution": "Marie-Lan Nguyen",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_of_Ephesus_MAN_Napoli_Inv6278.jpg",
+            "focus": [
+                50,
+                8
+            ]
+        },
+        "efezus-szinhaz": {
+            "file": "efezus-szinhaz.jpg",
+            "title": "Az efezusi színház",
+            "alt": "Félkör alakú római színház felülről, mögötte egyenes út a síkság felé.",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "Jordan Klein",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ephesos_amphitheatre.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}

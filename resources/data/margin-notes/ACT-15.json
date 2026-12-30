@@ -1,0 +1,229 @@
+{
+    "reference": "ApCsel 15",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "nem metélkedtek körül",
+            "title": "Mózes törvénye",
+            "reference": "Ter 17,10",
+            "excerpt": "Ez az én szövetségem, amit meg kell tartanotok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "menjen fel Jeruzsálembe",
+            "title": "A galatáknak írt levél",
+            "reference": "Gal 2,1",
+            "excerpt": "Barnabás kíséretében ismét fölmentem Jeruzsálembe, s Tituszt is magammal vittem.",
+            "body": "Sokan ugyanerre az útra értik, mások egy korábbira."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "Szamáriát",
+            "title": "Szamária",
+            "picture": "fenykep-szamaria",
+            "caption": "Szamaria látképe, 1900"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "lettek hívővé",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 595,
+            "excerpt": "Egyáltalán nem meglepő, hogy közvetlenül pünkösd után „a papok közül is sokan engedelmeskedtek a hitnek” (ApCsel 6,7), és egyesek „a farizeusok közül lettek hívővé” (ApCsel 15,5)"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "végül felállt Péter",
+            "title": "Péter és Pál",
+            "picture": "el-greco-peter-pal",
+            "caption": "El Greco, 1590–1600"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "az igát",
+            "title": "Máté evangéliuma",
+            "reference": "Mt 11,30",
+            "excerpt": "Az én igám édes, és az én terhem könnyű."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "kegyelméből üdvözülünk",
+            "title": "Az efezusi levél",
+            "reference": "Ef 2,8",
+            "excerpt": "Kegyelemből részesültetek a megváltásban, a hit által, ez tehát nem a magatok érdeme, hanem Isten ajándéka."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Jakab vette át a szót",
+            "title": "A galatáknak írt levél",
+            "reference": "Gal 1,19",
+            "excerpt": "Más apostolt nem is láttam, csak Jakabot, az Úr testvérét."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "Dávidnak bedőlt sátrát",
+            "title": "Ámosz könyve",
+            "reference": "Ám 9,11",
+            "excerpt": "felállítom Dávid roskadozó sátrát, repedéseit kijavítom, romjait felépítem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "a vértől",
+            "title": "Mózes törvénye",
+            "reference": "Lev 17,12",
+            "excerpt": "Senki ne egyék közületek vért, s a köztetek lakó idegen se egyék vért."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 29,
+            "phrase": "a bálványoknak áldozott eledeltől",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 8,8",
+            "excerpt": "Az étel ugyanis nem tesz kedvesebbé Isten előtt."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "elmentek Antiochiába",
+            "title": "Antiochia",
+            "picture": "antakya-templom",
+            "caption": "Szent Péter barlangtemploma, Antakya",
+            "body": "A legrégebbi részei a 4–5. századból valók. A homlokzatot a keresztesek építették, 1863-ban kapucinusok állították helyre."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 37,
+            "phrase": "a Márknak nevezett Jánost",
+            "title": "A kolosszei levél",
+            "reference": "Kol 4,10",
+            "excerpt": "Márk, Barnabás unokaöccse"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "Ciprusba hajózott",
+            "title": "Szalamisz, Ciprus",
+            "picture": "szalamisz",
+            "caption": "A gümnaszion oszlopai",
+            "body": "A hagyomány szerint Barnabás sírját 478-ban a város közelében találták meg."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "nézeteltérés támadt",
+            "title": "A második levél Timóteusnak",
+            "reference": "2Tim 4,11",
+            "excerpt": "Márkot is vedd magad mellé, és hozd el, jó szolgálatot tenne nekem."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 40,
+            "phrase": "Szilást választotta",
+            "title": "Péter első levele",
+            "reference": "1Pt 5,12",
+            "excerpt": "Szilvánusz által, akit hű testvérnek tartok, röviden írtam nektek"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "Kilikiát",
+            "title": "Tarzusz, Kilikia",
+            "picture": "tarzusz-kapu",
+            "caption": "Római kori városkapu, Törökország",
+            "body": "Pál szülővárosa. A megmaradt kaput „Kleopátra kapujának” hívják."
+        }
+    ],
+    "pictures": {
+        "fenykep-szamaria": {
+            "file": "fenykep-szamaria.jpg",
+            "title": "Szamaria látképe (Szebasztije)",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: dombos táj, előtérben két álló ember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Northern_views._Distant_view_of_Samaria_(Sebastiyeh)_LOC_matpc.01061.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "el-greco-peter-pal": {
+            "file": "el-greco-peter-pal.jpg",
+            "title": "Szent Péter és Szent Pál",
+            "creator": "El Greco",
+            "date": "1590–1600",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Festmény: két szakállas férfi áll egymás mellett, az egyik barna, a másik vörös köpenyben, karddal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_Saint_Peter_and_Saint_Paul_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                15
+            ]
+        },
+        "antakya-templom": {
+            "file": "antakya-templom.jpg",
+            "title": "Szent Péter barlangtemploma",
+            "alt": "Sziklafal előtt álló kőhomlokzat három ajtóval és csillag alakú nyílásokkal.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:ChurchSaintPeterAntakya.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "szalamisz": {
+            "file": "szalamisz.jpg",
+            "title": "A szalamiszi gümnaszion",
+            "alt": "Fűvel benőtt romok között álló fehér kőoszlopok sora felhős ég alatt.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Michal Klajban",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Columns_in_Roman_gymnasium,_Salamis,_Northern_Cyprus.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tarzusz-kapu": {
+            "file": "tarzusz-kapu.jpg",
+            "title": "Római kori városkapu Tarzuszban",
+            "alt": "Kőből épült, kopott városkapu nagy boltívvel, az ívben járókelők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cleopatra_Gate_in_Tarsus.JPG",
+            "focus": [
+                55,
+                55
+            ]
+        }
+    }
+}

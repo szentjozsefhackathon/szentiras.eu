@@ -1,0 +1,412 @@
+{
+    "reference": "ApCsel 17",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Tesszalonikába értek",
+            "title": "Tesszaloniki",
+            "picture": "tesszaloniki-forum",
+            "caption": "A római fórum romjai",
+            "body": "Macedónia tartomány székhelye volt. A Via Egnatia, a tartományt átszelő római út vezetett ide Filippiből."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "a Messiásnak szenvednie kellett",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 24,26",
+            "excerpt": "Vajon nem ezeket kellett elszenvednie a Messiásnak, hogy bemehessen dicsőségébe?"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "Néhányan hittek",
+            "title": "Az első levél a tesszalonikieknek",
+            "reference": "1Tessz 1,6",
+            "excerpt": "A tanítást a sok nehézség ellenére is a Szentlélek örömével fogadtátok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "a városi elöljárók elé",
+            "title": "A politarkhák",
+            "picture": "politarkha-felirat",
+            "caption": "Tesszaloniki, 1874 előtti fénykép",
+            "body": "A város elöljáróit a görög szöveg politarkháknak nevezi. Ugyanez a cím áll ezen a római kori kövön is, amely egy azóta lebontott városkapun volt.",
+            "source": "British Museum, London"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "Szembeszállnak a császár",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 23,2",
+            "excerpt": "Azt állítja magáról, hogy ő a Messiás király."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "Bereába",
+            "title": "Berea",
+            "picture": "berea",
+            "caption": "Pál szobra a mai Veriában",
+            "body": "Macedóniai város, Tesszalonikitől nyugatra."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "Szilás és Timóteus",
+            "title": "Az első levél a tesszalonikieknek",
+            "reference": "1Tessz 3,1",
+            "excerpt": "elhatároztuk hát, hogy inkább egyedül maradunk Athénban"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "a bálványokkal tele város",
+            "title": "A Parthenón",
+            "picture": "church-parthenon",
+            "caption": "Frederic Edwin Church, 1871",
+            "body": "Athéné istennő temploma az athéni Akropoliszon, a Kr. e. 5. században épült."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "beszélt a zsidókhoz",
+            "title": "Pál prédikál az athénieknek",
+            "picture": "de-nome-athen",
+            "caption": "François de Nomé, 1620–1624 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "epikureus",
+            "title": "Epikurosz",
+            "picture": "epikurosz",
+            "caption": "Római másolat görög szobor után",
+            "body": "Kr. e. 341–270 között élt, Athénban alapított iskolát. Azt tanította, hogy a lélek a halállal megszűnik.",
+            "source": "British Museum, London"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "sztoikus",
+            "title": "Zénón",
+            "picture": "zenon",
+            "caption": "Mellszobor, Nápoly",
+            "body": "A sztoikus iskola alapítója. Az iskola neve a festett oszlopcsarnokról (sztoa) való, amely az athéni piactéren állt.",
+            "source": "Nemzeti Régészeti Múzeum, Nápoly"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "az Areopáguszra vitték",
+            "title": "Az Areopágosz",
+            "picture": "areopagosz",
+            "caption": "Athén",
+            "body": "„Árész dombja”, sziklás domb az Akropolisz mellett. Az itt ülésező athéni tanácsot is így hívták."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "Athéni férfiak",
+            "title": "Pál beszéde Athénban",
+            "picture": "raffaello-athen",
+            "caption": "Raffaello, 1515–1516"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "Az ismeretlen istennek",
+            "title": "Meg nem nevezett isten oltára",
+            "picture": "ismeretlen-isten-oltara",
+            "caption": "Róma, Palatinus, Kr. e. 1. század",
+            "body": "Latin felirata: „akár istennek, akár istennőnek szentelve”. Athén kikötőjénél ismeretlen istenek oltárait említi a 2. században Pauszaniasz.",
+            "source": "Görögország leírása 1,1,4; Museo Palatino, Róma"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "hisz ő ad mindennek életet",
+            "title": "Izajás könyve",
+            "reference": "Iz 42,5",
+            "excerpt": "aki éltető leheletet ad a földön lakó népnek, és életet mindennek, ami csak jár-kel rajta"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "mintha szüksége volna",
+            "title": "Az 50. zsoltár",
+            "reference": "Zsolt 50,12",
+            "excerpt": "enyém a földkerekség egész teljessége."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 27,
+            "phrase": "nincs messze egyikünktől sem",
+            "title": "A 145. zsoltár",
+            "reference": "Zsolt 145,18",
+            "excerpt": "Közel az Úr mindenkihez, aki hozzá kiált"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "ahogy költőitek is mondják",
+            "title": "Aratosz",
+            "picture": "aratosz",
+            "caption": "Görög költő, Kr. e. 3. század",
+            "body": "A kilikiai Szoloiból való volt. Az idézett félsor Az égi jelenségek című tankölteményében áll, amely Zeuszról szól.",
+            "source": "Aratosz: Phainomena 5"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "benne élünk, mozgunk",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 300,
+            "excerpt": "Mivel azonban Ő a Fölséges, szabad Teremtő, minden létezőnek végső oka, jelen van teremtményeinek legbensejében"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "aranyhoz, ezüsthöz",
+            "title": "Izajás könyve",
+            "reference": "Iz 40,18",
+            "excerpt": "Kihez hasonlíthatnátok az Istent; és milyen képmást alkothatnátok róla?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "kiválasztott egy napot",
+            "title": "A 96. zsoltár",
+            "reference": "Zsolt 96,13",
+            "excerpt": "Igazságosan uralkodik majd a földkerekségen"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 31,
+            "phrase": "igazságos ítéletet ül",
+            "title": "Pál az Areopágoszon",
+            "picture": "van-acker-areopagosz",
+            "caption": "Florimond Van Acker, 1882"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "kigúnyolták",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 1,23",
+            "excerpt": "mi azonban a megfeszített Krisztust hirdetjük. Ő a zsidóknak ugyan botrány, a pogányoknak meg balgaság"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "Areopagita Dénes",
+            "title": "Areopagita Szent Dénes",
+            "picture": "areopagita-denes",
+            "caption": "Mozaik, Hósziosz Lukasz, 11. század",
+            "body": "Korinthoszi Dénes 2. századi püspök szerint ő volt Athén első püspöke. A neve alatt fennmaradt teológiai művek szerzője jóval későbbi, 5–6. századi író.",
+            "source": "Euszebiosz: Egyháztörténet 3,4"
+        }
+    ],
+    "pictures": {
+        "tesszaloniki-forum": {
+            "file": "tesszaloniki-forum.jpg",
+            "title": "A tesszaloniki római fórum",
+            "alt": "Ásatási terület kőfalakkal és oszlopokkal, körülötte mai lakóházak.",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "Leandro Neumann Ciuffo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Roman_forum.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "politarkha-felirat": {
+            "file": "politarkha-felirat.jpg",
+            "title": "A tesszaloniki politarkha-felirat",
+            "creator": "Richard Wilkison",
+            "date": "1874 előtt",
+            "alt": "Régi fekete-fehér fénykép: falba épített kőtábla sűrű görög felirattal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Politarch_inscription,_Golden_Gate_Thessaloniki,_before_1874.png",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "berea": {
+            "file": "berea.jpg",
+            "title": "Pál szobra Bereában",
+            "alt": "Bronzszobor: köpenyes, szakállas férfi nyitott könyvvel, mögötte fák.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Veria_BW_2017-10-06_09-36-48.jpg",
+            "focus": [
+                45,
+                30
+            ]
+        },
+        "church-parthenon": {
+            "file": "church-parthenon.jpg",
+            "title": "A Parthenón",
+            "creator": "Frederic Edwin Church",
+            "date": "1871",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Festmény: napfényes antik templomrom a sziklás dombtetőn, elöl oszlop és kőtömbök.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Parthenon_(1871)_Frederic_Edwin_Church.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "de-nome-athen": {
+            "file": "de-nome-athen.jpg",
+            "title": "Pál prédikál az athénieknek",
+            "creator": "François de Nomé",
+            "date": "1620–1624 körül",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: óriási, romos, aranyszínű antik épületek előtt apró alakok csoportja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_de_Nom%C3%A9_-_St_Paul_Preaching_to_the_Athenians_-_Walters_37328.jpg",
+            "focus": [
+                45,
+                70
+            ]
+        },
+        "epikurosz": {
+            "file": "epikurosz.jpg",
+            "title": "Epikurosz",
+            "date": "római másolat",
+            "holder": "British Museum, London",
+            "alt": "Fehér márványfej: rövid hajú, hosszú szakállú férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Epikouros_BM_1843.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "zenon": {
+            "file": "zenon.jpg",
+            "title": "Zénón mellszobra",
+            "holder": "Nemzeti Régészeti Múzeum, Nápoly",
+            "alt": "Márvány mellszobor: homlokát ráncoló, hosszú szakállú férfi.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Paolo Monti",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Napoli,_1969)_-_BEIC_6353768.jpg",
+            "focus": [
+                45,
+                40
+            ]
+        },
+        "areopagosz": {
+            "file": "areopagosz.jpg",
+            "title": "Az Areopágosz",
+            "holder": "Athén",
+            "alt": "Fák fölé emelkedő, csupasz sziklatömb, a tetején emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Areopagus_hill.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "raffaello-athen": {
+            "file": "raffaello-athen.jpg",
+            "title": "Szent Pál prédikál Athénban",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: Pál felemelt karokkal beszél a lépcsőn, körben hallgatóság, mögöttük kerek templom.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raphael_-_St_Paul_Preaching_at_Athens_c.1515-6.jpg",
+            "focus": [
+                25,
+                40
+            ]
+        },
+        "ismeretlen-isten-oltara": {
+            "file": "ismeretlen-isten-oltara.jpg",
+            "title": "Oltár egy meg nem nevezett istennek",
+            "date": "Kr. e. 1. század",
+            "holder": "Museo Palatino, Róma",
+            "alt": "Travertin oltárkő széles talppal és felső párkánnyal, az oldalán latin felirat.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Sailko",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Altare_del_dio_ignoto,_110-90_ac_ca,_dall%27area_sudorientale_del_palatino_verso_il_velabro.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "aratosz": {
+            "file": "aratosz.jpg",
+            "title": "Aratosz",
+            "alt": "Metszet: kerek keretben szakállas férfi arcképe oldalról.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aratos_von_Soloi.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "van-acker-areopagosz": {
+            "file": "van-acker-areopagosz.jpg",
+            "title": "Pál az Areopágoszon",
+            "creator": "Florimond Van Acker",
+            "date": "1882",
+            "holder": "Groeningemuseum, Brugge",
+            "alt": "Festmény: a sötét ruhás Pál kinyújtott karral beszél félkörben ülő, fehér ruhás athéniakhoz.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:De_heilige_Paulus_voor_de_Areopagus_in_Athene,_1882,_Groeningemuseum,_0040652000.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "areopagita-denes": {
+            "file": "areopagita-denes.jpg",
+            "title": "Areopagita Szent Dénes",
+            "date": "11. század eleje",
+            "holder": "Hósziosz Lukasz-kolostor, Görögország",
+            "alt": "Mozaik: szakállas, dicsfényes püspök fehér-fekete ruhában, könyvvel, arany háttéren.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(diakonikon,_arch)_-_Dionysius_Areopagite.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

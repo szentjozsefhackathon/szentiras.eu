@@ -1,0 +1,396 @@
+{
+    "reference": "ApCsel 9",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "nagy fényesség",
+            "title": "Pál megtérése",
+            "picture": "caravaggio-saul-odescalchi",
+            "caption": "Caravaggio, 1600–1601"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "Földre hullott",
+            "title": "Pál megtérése",
+            "picture": "michelangelo-pal",
+            "caption": "Michelangelo, 1542–1545"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "akit te üldözöl",
+            "title": "Máté evangéliuma",
+            "reference": "Mt 25,40",
+            "excerpt": "amit e legkisebb testvéreim közül eggyel is tettetek, velem tettétek."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "Ki vagy, Uram",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 15,8",
+            "excerpt": "Utánuk pedig, mint egy elvetéltnek, megjelent nekem is."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Útitársainak elakadt a szavuk",
+            "title": "Pál megtérése",
+            "picture": "bruegel-pal",
+            "caption": "Idősebb Pieter Bruegel, 1567"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "kézen fogva",
+            "title": "A megvakult Sault Damaszkuszba vezetik",
+            "picture": "heemskerck-vak-saul",
+            "caption": "Maarten van Heemskerck rajza nyomán, 1575"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "az Egyenes utcába",
+            "title": "Az Egyenes utca",
+            "picture": "egyenes-utca",
+            "caption": "Római ív az utcán, Damaszkusz",
+            "body": "Az óvárost kelet–nyugati irányban átszelő, kb. másfél kilométeres út ma is megvan."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "szentjeidnek",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 823,
+            "excerpt": "Az Egyház ezért „Isten szent népe”, és tagjait „szentnek” nevezik."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "választott edényem ő",
+            "title": "A galatáknak írt levél",
+            "reference": "Gal 1,15",
+            "excerpt": "aki már születésemtől fogva kiválasztott és kegyelmével meghívott"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "a pogány népek",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 1,5",
+            "excerpt": "prófétául rendeltelek a nemzetek javára."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "betért a házba",
+            "title": "Ananiás háza",
+            "picture": "ananias-haza",
+            "caption": "Damaszkusz",
+            "body": "A föld alatti kápolnát a hagyomány Ananiás házának tartja."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "visszanyerte látását",
+            "title": "Ananiás visszaadja Pál látását",
+            "picture": "cortona-ananias",
+            "caption": "Pietro da Cortona, 1631 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "Jézus az Isten Fia",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 442,
+            "excerpt": "Ez a hitvallás volt kezdettől fogva az apostoli hit középpontja"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "leengedték a falon át",
+            "title": "A Kiszán-kapu",
+            "picture": "bab-kiszan",
+            "caption": "Damaszkusz",
+            "body": "A hagyomány itt tartja számon Pál szökését. A kapuban ma Szent Pál-kápolna van."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "egy kosárban",
+            "title": "A második korintusi levél",
+            "reference": "2Kor 11,32-33",
+            "excerpt": "Damaszkuszban Aretász király helytartója őriztette a damaszkusziak városát, hogy elfogjon, s egy ablakból kosárban bocsátottak le a falon"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "Jeruzsálembe ért",
+            "title": "A galatáknak írt levél",
+            "reference": "Gal 1,18",
+            "excerpt": "Három év múltán azután fölmentem Jeruzsálembe, hogy megismerkedjem Péterrel, s nála maradtam tizenöt napig."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Tarzuszba küldték",
+            "title": "Tarzusz",
+            "picture": "tarzusz-kapu",
+            "caption": "Római kori városkapu, Törökország",
+            "body": "Pál szülővárosa Kilikiában. A megmaradt kaput „Kleopátra kapujának” hívják."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 34,
+            "phrase": "Kelj fel",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 5,24",
+            "excerpt": "Mondom neked, kelj fel, fogd ágyadat és menj haza!"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "Lidda és Száron lakói",
+            "title": "Lidda",
+            "picture": "lidda-1900",
+            "caption": "A város 1900 körül",
+            "body": "A mai Lod, a tengerpart és Jeruzsálem között."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "körülvették az özvegyek",
+            "title": "Péter feltámasztja Tabitát",
+            "picture": "santafede-tabita",
+            "caption": "Fabrizio Santafede, 1611"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 40,
+            "phrase": "Tabita, kelj fel",
+            "title": "Tabita feltámasztása",
+            "picture": "masolino-tabita",
+            "caption": "Masolino, 1424 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 40,
+            "phrase": "Péter kiparancsolt mindenkit",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 5,41",
+            "excerpt": "Kislány, parancsolom, kelj föl!"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 43,
+            "phrase": "Joppéban maradt",
+            "title": "Joppe",
+            "picture": "bonfils-jaffa",
+            "caption": "Jaffa, 1867–1870",
+            "body": "Ókori kikötőváros, ma Tel-Aviv része."
+        }
+    ],
+    "pictures": {
+        "caravaggio-saul-odescalchi": {
+            "file": "caravaggio-saul-odescalchi.jpg",
+            "title": "Szent Pál megtérése (első változat)",
+            "creator": "Caravaggio",
+            "date": "1600–1601",
+            "holder": "Odescalchi Balbi-gyűjtemény, Róma",
+            "alt": "Festmény: félmeztelen férfi a földön az arcát eltakarja, mögötte megriadt ló és katona, fent Jézus hajol felé.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Conversion_of_Saint_Paul-Caravaggio_(c._1600-1).jpg",
+            "focus": [
+                55,
+                75
+            ]
+        },
+        "michelangelo-pal": {
+            "file": "michelangelo-pal.jpg",
+            "title": "Pál megtérése",
+            "creator": "Michelangelo",
+            "date": "1542–1545",
+            "holder": "Cappella Paolina, Vatikán",
+            "alt": "Falfestmény: fentről fénysugár hull a földre esett, szakállas Pálra, körülötte szétfutó katonák és ló.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Conversion_of_Saint_Paul_(Michelangelo_Buonarroti).jpg",
+            "focus": [
+                45,
+                70
+            ]
+        },
+        "bruegel-pal": {
+            "file": "bruegel-pal.jpg",
+            "title": "Pál megtérése",
+            "creator": "Idősebb Pieter Bruegel",
+            "date": "1567",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: hegyi szorosban vonuló sereg közepén lováról leesett, földön fekvő Pál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Conversion_of_Paul_(Bruegel).jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "heemskerck-vak-saul": {
+            "file": "heemskerck-vak-saul.jpg",
+            "title": "A megvakult Sault Damaszkuszba vezetik",
+            "creator": "Philip Galle, Maarten van Heemskerck rajza nyomán",
+            "date": "1575",
+            "holder": "Királyi Könyvtár, Brüsszel",
+            "alt": "Metszet: a megroskadt Sault két katona támogatja, mögöttük zászlós sereg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Blind_Saul_Led_to_Damascus_1575_print_by_Maarten_van_Heemskerck,_S.I_55767,_Prints_Department,_Royal_Library_of_Belgium.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "egyenes-utca": {
+            "file": "egyenes-utca.jpg",
+            "title": "Római diadalív az Egyenes utcán",
+            "holder": "Damaszkusz",
+            "alt": "Fehér kőből rakott római boltív kocsik és üzletek között egy mai városi utcán.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Bernard Gagnon",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Roman_triumphal_arch,_Damascus.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "ananias-haza": {
+            "file": "ananias-haza.jpg",
+            "title": "Ananiás háza, Damaszkusz",
+            "alt": "Kőfalú, boltozatos föld alatti kápolna padokkal, elöl oltár három képpel.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Titoni Thomas",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Inside_of_Saint_Ananias.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "cortona-ananias": {
+            "file": "cortona-ananias.jpg",
+            "title": "Ananiás visszaadja Pál látását",
+            "creator": "Pietro da Cortona",
+            "date": "1631 körül",
+            "holder": "Santa Maria della Concezione, Róma",
+            "alt": "Festmény: Ananiás a térdelő, páncélos Saul fejére teszi a kezét, fent fényből galamb száll le.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul_Ananias_Sight_Restored.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "bab-kiszan": {
+            "file": "bab-kiszan.jpg",
+            "title": "A Kiszán-kapu, Damaszkusz",
+            "alt": "Zömök, szürke kőből épült városkapu, középen boltíves ajtó, két oldalán tornyok.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Heretiq",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Damascus-Bab_Kisan.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tarzusz-kapu": {
+            "file": "tarzusz-kapu.jpg",
+            "title": "Római kori városkapu Tarzuszban",
+            "alt": "Kőből épült, kopott városkapu nagy boltívvel, az ívben járókelők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cleopatra_Gate_in_Tarsus.JPG",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "lidda-1900": {
+            "file": "lidda-1900.jpg",
+            "title": "Lidda látképe",
+            "creator": "Detroit Photographic Company",
+            "date": "1890–1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Színezett fénykép: öreg olajfa alatt lovas és pihenő emberek, a távolban a város tornyai.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lydda_between_1890_and_1900.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "santafede-tabita": {
+            "file": "santafede-tabita.jpg",
+            "title": "Péter feltámasztja Tabitát",
+            "creator": "Fabrizio Santafede",
+            "date": "1611",
+            "holder": "Pio Monte della Misericordia, Nápoly",
+            "alt": "Festmény: Péter az ágyon felülő, fehér leples Tabita keze után nyúl, körülöttük tömeg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Fabrizio_Santafede_-_Saint_Peter_raises_Tabitha.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "masolino-tabita": {
+            "file": "masolino-tabita.jpg",
+            "title": "Tabita feltámasztása",
+            "creator": "Masolino da Panicale",
+            "date": "1424 körül",
+            "holder": "Santa Maria del Carmine, Brancacci-kápolna, Firenze",
+            "alt": "Falfestmény: jobbra nyitott házban a fekhelyén felülő Tabita, előtte Péter áll felemelt kézzel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Masolino,_resurrezione_di_tabita_(full).jpg",
+            "focus": [
+                75,
+                60
+            ]
+        },
+        "bonfils-jaffa": {
+            "file": "bonfils-jaffa.jpg",
+            "title": "Jaffa a tenger felől",
+            "creator": "Félix Bonfils",
+            "date": "1867–1870",
+            "alt": "Régi fénykép: domboldalra épült, lapos tetős házak a tengerparton, előttük hajók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Bonfils_(French)_-_Jaffa,_Vue_G%C3%A9n%C3%A9rale_Prise_de_la_Mer_-_Palestine_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

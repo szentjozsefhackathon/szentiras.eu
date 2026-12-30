@@ -1,0 +1,220 @@
+{
+    "reference": "ApCsel 25",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Fesztusz három napra rá",
+            "title": "Fesztusz helytartó",
+            "picture": "felix-penz",
+            "caption": "Júdeai pénz, 58–59",
+            "body": "Porcius Fesztusz 59 körül váltotta Félixet, és pár év múlva hivatalában halt meg. Az érmét egyesek még Félix pénzének tartják.",
+            "source": "Josephus Flavius: A zsidók története 20,9,1"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "tőrbe ejtik",
+            "title": "Az 56. zsoltár",
+            "reference": "Zsolt 56,7",
+            "excerpt": "lesik lépteimet, életemre törnek."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "lement Cezáreába",
+            "title": "Caesarea",
+            "picture": "caesarea-romok",
+            "caption": "A lovarend romjai a tengerparton",
+            "body": "A római helytartók székhelye volt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "bizonyítani nem tudták",
+            "title": "Mózes törvénye",
+            "reference": "MTörv 19,15",
+            "excerpt": "csak két vagy három tanú vallomása alapján szabad ítélni."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "a kedvükbe akart járni",
+            "title": "János evangéliuma",
+            "reference": "Jn 19,12",
+            "excerpt": "Ha elbocsátod, nem vagy a császár barátja!"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "A császárhoz föllebbezek",
+            "title": "Nero császár",
+            "picture": "nero-fej",
+            "caption": "Márványfej, 1. század",
+            "body": "54 és 68 között uralkodott, ő volt a császár, akihez Pál föllebbezett."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Agrippa király és Berniké",
+            "title": "II. Heródes Agrippa",
+            "picture": "agrippa2-penz",
+            "caption": "A király pénze, 74–75",
+            "body": "I. Heródes Agrippa fia. Berniké és Druzilla, Félix felesége a testvérei voltak.",
+            "source": "Josephus Flavius: A zsidó háború 2,11,6"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "védekezhessék",
+            "title": "János evangéliuma",
+            "reference": "Jn 7,51",
+            "excerpt": "Elítél törvényünk valakit is anélkül, hogy először meghallgatták"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "bűnnek minősíthettem",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 23,14",
+            "excerpt": "az ellene felhozott vádak közül nem találtam egyben sem vétkesnek."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "magam is hallgatni",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 23,8",
+            "excerpt": "Amikor Heródes meglátta Jézust, nagyon megörült. Régóta szerette volna látni"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "nagy pompával",
+            "title": "Pál Agrippa király előtt",
+            "picture": "thornhill-agrippa",
+            "caption": "James Thornhill, 1710 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "elővezették Pált",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 21,12",
+            "excerpt": "királyok és helytartók elé hurcolnak a nevemért"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "nézzétek ezt az embert",
+            "title": "Pál és Agrippa király",
+            "picture": "bloemaert-agrippa",
+            "caption": "Hendrick Bloemaert, 1635"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "főképp teeléd, Agrippa király",
+            "title": "A 119. zsoltár",
+            "reference": "Zsolt 119,46",
+            "excerpt": "Királyok előtt hirdetem végzéseid, és nem vallok szégyent soha."
+        }
+    ],
+    "pictures": {
+        "felix-penz": {
+            "file": "felix-penz.jpg",
+            "title": "Júdeai bronzpénz Nero 5. évéből",
+            "date": "58–59",
+            "alt": "Bronzérme két oldala: pálmaág, illetve görög betűk koszorúban.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Yevlem",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Coin_Antonius_Felix.jpg",
+            "focus": [
+                25,
+                50
+            ]
+        },
+        "caesarea-romok": {
+            "file": "caesarea-romok.jpg",
+            "title": "Heródes lovarendje Caesareában",
+            "alt": "Hosszú, homokos versenypálya a tengerparton, a szélén kő ülőhelyek sorai.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caesarea_Maritima_BW_2010-09-23_09-26-26_stitch.jpg",
+            "focus": [
+                75,
+                55
+            ]
+        },
+        "nero-fej": {
+            "file": "nero-fej.jpg",
+            "title": "Nero császár",
+            "date": "1. század",
+            "alt": "Márványfej: telt arcú, göndör hajú fiatal férfi, kissé elfordítva.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nero_Palatino_Inv618.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "agrippa2-penz": {
+            "file": "agrippa2-penz.jpg",
+            "title": "II. Heródes Agrippa pénze",
+            "date": "74–75",
+            "alt": "Bronzérme két oldala: babérkoszorús férfifej, illetve álló, szárnyas nőalak görög felirattal.",
+            "license": "CC BY-SA 2.5",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+            "attribution": "Classical Numismatic Group",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Agrippa_II_Judaea_Capta_91000679.jpg",
+            "focus": [
+                25,
+                50
+            ]
+        },
+        "thornhill-agrippa": {
+            "file": "thornhill-agrippa.jpg",
+            "title": "Szent Pál Agrippa király előtt",
+            "creator": "James Thornhill",
+            "date": "1710 körül",
+            "holder": "Yale Center for British Art, New Haven",
+            "alt": "Festmény kupolához készült vázlaton: oszlopok között ülő király és kísérete, előttük Pál felemelt kézzel beszél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:James_Thornhill_-_St._Paul_before_Agrippa_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "bloemaert-agrippa": {
+            "file": "bloemaert-agrippa.jpg",
+            "title": "Pál és Agrippa király",
+            "creator": "Hendrick Bloemaert",
+            "date": "1635",
+            "holder": "Centraal Museum, Utrecht",
+            "alt": "Festmény: vörös köpenyes Pál a turbános király, Berniké és a trónon ülő helytartó előtt beszél.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paul_and_King_Agrippa_by_Hendrick_Bloemaert_Centraal_Museum_2570.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

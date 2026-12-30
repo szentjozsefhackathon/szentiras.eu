@@ -1,0 +1,257 @@
+{
+    "reference": "ApCsel 14",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "tudott járni",
+            "title": "Pál meggyógyítja a lisztrai bénát",
+            "reference": "Iz 35,6",
+            "excerpt": "Ugrándozik majd a sánta, mint a szarvas",
+            "picture": "dujardin-lisztra",
+            "caption": "Karel Dujardin, 1663"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "elnevezték Zeusznak",
+            "title": "Zeusz",
+            "picture": "zeusz-otricoli",
+            "caption": "Római másolat görög szobor után",
+            "body": "Ovidius elbeszélésében Zeusz és Hermész emberi alakban járja be Frígiát, és csak egy öreg házaspár fogadja be őket.",
+            "source": "Átváltozások 8,611–724; Vatikáni Múzeumok"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "Hermésznek",
+            "title": "Hermész",
+            "picture": "hermesz",
+            "caption": "Római szobor",
+            "body": "Az istenek követe volt. Lisztra környékén 3. századi feliratokat is találtak, amelyek Zeuszt és Hermészt együtt említik.",
+            "source": "Vatikáni Múzeumok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "bikát vezetett",
+            "title": "Áldozat Lisztrában",
+            "picture": "raffaello-lisztra",
+            "caption": "Raffaello, 1515–1516"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "megszaggatták ruhájukat",
+            "title": "Pál és Barnabás Lisztrában",
+            "picture": "jordaens-lisztra",
+            "caption": "Jacob Jordaens, 1616 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "az eget, a földet és a tengert",
+            "title": "A 146. zsoltár",
+            "reference": "Zsolt 146,6",
+            "excerpt": "aki mindent alkotott: az eget és a földet, a tengert és minden élőlényét."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "nem maradt bizonyíték nélkül",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1147,
+            "excerpt": "Isten a látható teremtésen keresztül szól az emberhez."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "adott nektek esőt",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 5,24",
+            "excerpt": "aki megadja nekünk a korai és kései esőt a maga idejében"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "nehogy áldozatot mutasson be",
+            "title": "Pál és Barnabás Lisztrában",
+            "picture": "poorter-lisztra",
+            "caption": "Willem de Poorter, 1630 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "megkövezték Pált",
+            "title": "A második korintusi levél",
+            "reference": "2Kor 11,25",
+            "excerpt": "háromszor megbotoztak, egyszer megköveztek."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "visszafordultak Lisztrába",
+            "title": "A második levél Timóteusnak",
+            "reference": "2Tim 3,11",
+            "excerpt": "az üldöztetésekben és a szenvedésekben, amelyek Antiochiában, Ikóniumban és Lisztrában értek. Mi minden üldöztetést magamra vállaltam! De az Úr mindig kimentett."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "sok szorongatás",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 24,26",
+            "excerpt": "Vajon nem ezeket kellett elszenvednie a Messiásnak, hogy bemehessen dicsőségébe?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "elöljárókat rendeltek",
+            "title": "Levél Titusznak",
+            "reference": "Tit 1,5",
+            "excerpt": "a városokba presbitereket rendelj utasításaim szerint."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "lementek Attáliába",
+            "title": "Attália",
+            "picture": "schmidt-antalya",
+            "caption": "Max Schmidt, 1843",
+            "body": "A mai Antalya, kikötőváros Törökország déli partján. II. Attalosz pergamoni király alapította a Kr. e. 2. században."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 25,
+            "phrase": "hogy Pergében",
+            "title": "Perge",
+            "picture": "perge",
+            "caption": "A főutca romjai, Törökország"
+        }
+    ],
+    "pictures": {
+        "dujardin-lisztra": {
+            "file": "dujardin-lisztra.jpg",
+            "title": "Pál meggyógyítja a lisztrai bénát",
+            "creator": "Karel Dujardin",
+            "date": "1663",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Festmény: a vörös ruhás, ősz szakállú Pál kinyújtott karral áll, előtte félmeztelen béna férfi térdel, körülötte betegek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Karel_Dujardin_-_Paulus_geneest_de_kreupele_te_Lystra_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "zeusz-otricoli": {
+            "file": "zeusz-otricoli.jpg",
+            "title": "Az otricoli Zeusz",
+            "date": "római másolat",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Márványfej: dús hajú, göndör szakállú férfi.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Zeus_Otricoli_Pio-Clementino_Inv257.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "hermesz": {
+            "file": "hermesz.jpg",
+            "title": "Hermész szobra",
+            "date": "római másolat",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Márványszobor: szárnyas kalapú, meztelen fiatal férfi, a bal kezében kígyós bot.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hermes_Ingenui_Pio-Clementino_Inv544.jpg",
+            "focus": [
+                50,
+                20
+            ]
+        },
+        "raffaello-lisztra": {
+            "file": "raffaello-lisztra.jpg",
+            "title": "A lisztrai áldozat",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: tömeg bikát vezet áldozatra az oltárhoz, balra Pál a ruháját szaggatja.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:V%26A_-_Raphael,_The_Sacrifice_at_Lystra_(1515).jpg",
+            "focus": [
+                12,
+                50
+            ]
+        },
+        "jordaens-lisztra": {
+            "file": "jordaens-lisztra.jpg",
+            "title": "Pál és Barnabás Lisztrában",
+            "creator": "Jacob Jordaens",
+            "date": "1616 körül",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: sűrű tömeg közepén félmeztelen férfiak áldozathoz készülnek, balra a két apostol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jacob_Jordaens_(I)_-_Paulus_en_Barnabas_te_Lystra_(Hand.14-16-18)_-_%D0%93%D0%AD-491_-_Hermitage_Museum.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "poorter-lisztra": {
+            "file": "poorter-lisztra.jpg",
+            "title": "Pál és Barnabás Lisztrában",
+            "creator": "Willem de Poorter",
+            "date": "1630 körül",
+            "holder": "Minneapolis Institute of Art",
+            "alt": "Festmény: sötét városi téren fehér ruhás papok és sokaság egy megvilágított oltár körül.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Willem_de_Poorter_-_St._Paul_and_St._Barnabus_at_Lystra_-_2011.13_-_Minneapolis_Institute_of_Arts.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "perge": {
+            "file": "perge.jpg",
+            "title": "Az oszlopos főutca Pergében",
+            "alt": "Romváros felülről: hosszú, oszlopokkal szegélyezett kőutca bokros dombok között.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Saffron Blaze",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Perge_city_overview.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "schmidt-antalya": {
+            "file": "schmidt-antalya.jpg",
+            "title": "Antalya",
+            "creator": "Max Schmidt",
+            "date": "1843",
+            "alt": "Akvarell: sziklás parton álló régi városfal és tornyok a víz fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Max_Schmidt_-_Antaliiskaya_fortress,_Antalya_(1843).jpg",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

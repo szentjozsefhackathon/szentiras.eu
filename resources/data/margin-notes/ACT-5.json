@@ -1,0 +1,251 @@
+{
+    "reference": "ApCsel 5",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "egy részt megtartott magának",
+            "title": "Józsue könyve",
+            "reference": "Józs 7,1",
+            "excerpt": "Izrael fiai azonban megszegték az átokparancsot: Áchán, Karmi fia, aki Zerach fiának, Zabdinak volt a fia, Júda törzséből, vett abból, ami átok alá esett"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "Péter azonban így szólt hozzá",
+            "title": "Pergamenlap az Apostolok cselekedeteivel",
+            "picture": "pergamen-apcsel",
+            "caption": "ApCsel 5,3–21 görög szövege",
+            "body": "Többen az Újszövetség legrégebbi pergamen kéziratának tartják. A 2–3., mások a 3–4. századra teszik.",
+            "source": "Staatliche Museen, Berlin"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "összeesett és meghalt",
+            "title": "Ananiás halála",
+            "picture": "raffaello-ananias",
+            "caption": "Falikárpit Raffaello terve nyomán, 1515 után"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "a lábához rogyott",
+            "title": "Szafira halála",
+            "picture": "poussin-szafira",
+            "caption": "Nicolas Poussin, 1652 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Salamon-csarnokban",
+            "title": "Salamon csarnoka",
+            "picture": "masodik-templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "A templomtér keleti oldalán húzódó fedett oszlopcsarnok volt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "legalább az árnyéka",
+            "title": "Péter az árnyékával gyógyít",
+            "picture": "masaccio-peter-arnyeka",
+            "caption": "Masaccio, 1425 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "kivitték az utcára",
+            "title": "Péter az árnyékával betegeket gyógyít",
+            "picture": "la-hyre-peter-arnyeka",
+            "caption": "Laurent de La Hyre, 1635"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "hozták a betegeket",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 6,56",
+            "excerpt": "kérték, hogy legalább ruhája szegélyét érinthessék. Aki csak megérintette, meggyógyult."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "az Úr angyala",
+            "title": "A 34. zsoltár",
+            "reference": "Zsolt 34,8",
+            "excerpt": "Az Úr angyala védőfalat emel, s körülveszi az igazat, hogy oltalmazza."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "A főpap kérdőre vonta",
+            "title": "A főpapi család emléke",
+            "picture": "kaifas-csontlada",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1990-ben találták meg. A „József, Kajafás fia” feliratot a legtöbben a főpappal azonosítják, de az olvasata vitatott.",
+            "source": "Izrael Múzeum, Jeruzsálem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "Inkább kell engedelmeskedni",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2242,
+            "excerpt": "Az állampolgárt lelkiismerete kötelezi arra, hogy ne engedelmeskedjék a polgári hatóságok előírásainak, amikor ezek ellenkeznek az erkölcsi rend követelményeivel, a személyek alapvető jogaival és az Evangélium tanításával."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 29,
+            "phrase": "mint az embereknek",
+            "title": "Dániel könyve",
+            "reference": "Dán 3,18",
+            "excerpt": "tudd meg, ó király, hogy isteneidet nem tiszteljük"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "keresztfára feszítve",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 21,23",
+            "excerpt": "az akasztott ember Istentől átkozott"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "a népszámlálás idején",
+            "title": "Az összeírás",
+            "reference": "Lk 2,2",
+            "excerpt": "Ez az első összeírás Quiriniusz, Szíria helytartója alatt volt.",
+            "body": "A galileai Júdás Kr. u. 6-ban, Júdea összeírása miatt lázadt föl Róma ellen.",
+            "source": "Josephus Flavius: A zsidók története 18,1,1"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 40,
+            "phrase": "megvesszőztették őket",
+            "title": "Mózes törvénye",
+            "reference": "MTörv 25,3",
+            "excerpt": "Negyven ütést adhatnak neki, többet nem",
+            "body": "A misna szerint harminckilenc ütést mértek ki, hogy a negyvenet túl ne lépjék.",
+            "source": "Misna, Makkót 3,10"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "Boldogan távoztak",
+            "title": "Máté evangéliuma",
+            "reference": "Mt 5,11",
+            "excerpt": "Boldogok vagytok, ha miattam gyaláznak és üldöznek benneteket"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "gyalázatot szenvedjenek",
+            "title": "Péter első levele",
+            "reference": "1Pt 4,14",
+            "excerpt": "Boldogok vagytok, ha Krisztus nevéért szidnak benneteket, mert a dicsőség Lelke, vagyis Isten Lelke nyugszik rajtatok."
+        }
+    ],
+    "pictures": {
+        "pergamen-apcsel": {
+            "file": "pergamen-apcsel.jpg",
+            "title": "Az Apostolok cselekedetei pergamenlapja (0189)",
+            "date": "2–4. század",
+            "holder": "Staatliche Museen, Berlin",
+            "alt": "Szakadozott, lyukas pergamenlap görög kézírással, fekete háttéren.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Berlin,_Staatliche_Museen_zu_Berlin_MS_Uncial_8683_verso_Acts_5,_12%E2%80%9321.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "raffaello-ananias": {
+            "file": "raffaello-ananias.jpg",
+            "title": "Ananiás halála",
+            "creator": "Raffaello terve nyomán, Pieter van Aelst műhelye",
+            "date": "1515 után",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Falikárpit: emelvényen álló apostolok előtt a földön hátrazuhanó férfi, körülötte megrémült emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio_-_Death_of_Ananias_-_WGA18889.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "poussin-szafira": {
+            "file": "poussin-szafira.jpg",
+            "title": "Szafira halála",
+            "creator": "Nicolas Poussin",
+            "date": "1652 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: tágas városi téren a földre rogyott, kék ruhás nőt ketten tartják, jobbra apostolok állnak.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin,_La_Mort_de_Saphire.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "masaccio-peter-arnyeka": {
+            "file": "masaccio-peter-arnyeka.jpg",
+            "title": "Szent Péter az árnyékával gyógyítja a betegeket",
+            "creator": "Masaccio",
+            "date": "1425 körül",
+            "holder": "Santa Maria del Carmine, Brancacci-kápolna, Firenze",
+            "alt": "Freskó: sárga köpenyes Péter városi utcán halad, mellette a fal tövében beteg és béna férfiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:St._Peter_Healing_the_Sick_with_His_Shadow_00.jpg",
+            "focus": [
+                70,
+                75
+            ]
+        },
+        "la-hyre-peter-arnyeka": {
+            "file": "la-hyre-peter-arnyeka.jpg",
+            "title": "Péter az árnyékával betegeket gyógyít",
+            "creator": "Laurent de La Hyre",
+            "date": "1635",
+            "holder": "Notre-Dame, Párizs",
+            "alt": "Festmény: a narancssárga köpenyes Péter az oszlopok előtt halad, előtte betegek fekszenek a földön.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Pierre_gu%C3%A9rissant_des_malades_de_son_ombre,_par_Laurent_de_La_Hyre.jpg",
+            "focus": [
+                45,
+                65
+            ]
+        },
+        "kaifas-csontlada": {
+            "file": "kaifas-csontlada.jpg",
+            "title": "Kajafás csontládája",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott mészkő láda, elején két nagy kör rozettákkal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kayafa's_Ossuary_1.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        }
+    }
+}

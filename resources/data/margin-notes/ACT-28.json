@@ -1,0 +1,359 @@
+{
+    "reference": "ApCsel 28",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Tüzet raktak",
+            "title": "Pál hajótörése Máltán",
+            "picture": "la-hyre-hajotores",
+            "caption": "Laurent de La Hyre, 1630 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "egy vipera mászott elő",
+            "title": "A vipera",
+            "picture": "homoki-vipera",
+            "caption": "Homoki vipera",
+            "body": "Máltán ma nem él vipera. Lukács görög szava általában mérges kígyót jelent, a faját nem lehet tudni."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "a kezébe harapott",
+            "title": "Pált megmarja a vipera",
+            "picture": "vos-vipera",
+            "caption": "Maerten de Vos, 1567 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "semmi baja nem történt",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 10,19",
+            "excerpt": "Hatalmat adtam nektek, hogy kígyókon és skorpiókon járjatok"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "lerázta az állatot",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 16,18",
+            "excerpt": "kígyókat vehetnek kezükbe"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "a sziget első emberének",
+            "title": "Publiusz",
+            "picture": "malta-publiusz",
+            "caption": "Szent Publiusz szobra, Floriana, Málta",
+            "body": "„A máltaiak első embere” címet feliratok is igazolják. A hagyomány Publiuszt tartja a sziget első püspökének."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "vendégül látott",
+            "title": "Szent Pál barlangja",
+            "picture": "pal-barlangja",
+            "caption": "Rabat, Málta",
+            "body": "A hagyomány szerint Pál a szigeten itt lakott és tanított."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "imádkozott, rátette kezét",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 4,38",
+            "excerpt": "Simon anyósa magas lázban feküdt."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "a Dioszkurok",
+            "title": "A Dioszkuroszok egyike",
+            "picture": "dioszkurosz",
+            "caption": "Ókori szobor",
+            "body": "Kasztór és Polüdeukész, Zeusz ikerfiai, a tengeren járók védelmezői."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "Szirakuzába",
+            "title": "Szirakuza",
+            "picture": "szirakuza-szekesegyhaz",
+            "caption": "Ókori oszlopok a székesegyházban",
+            "body": "A dómot Athéné Kr. e. 5. századi templomába építették bele."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "Puteoliba",
+            "title": "Puteoli",
+            "picture": "puteoli",
+            "caption": "A római piac romjai, Pozzuoli",
+            "body": "A Nápoly melletti kikötőbe futottak be az alexandriai gabonaszállító hajók.",
+            "source": "Seneca: Erkölcsi levelek 77"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Tres Tabernae",
+            "title": "A Via Appia",
+            "picture": "via-appia",
+            "caption": "Az út Róma közelében",
+            "body": "Forum Appii 43, Tres Tabernae 33 római mérföldre volt Rómától, ezen az úton."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "Amikor Pál meglátta őket",
+            "title": "A római levél",
+            "reference": "Róm 1,11",
+            "excerpt": "nagyon szeretnélek látni benneteket"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "egy katona őrizete alatt",
+            "title": "Pál a börtönben",
+            "picture": "rembrandt-pal-borton",
+            "caption": "Rembrandt, 1627"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "Ezt a bilincset",
+            "title": "Az efezusi levél",
+            "reference": "Ef 6,20",
+            "excerpt": "Ennek a bilincsekben is hírnöke vagyok"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "Hallván halljátok",
+            "title": "Izajás könyve",
+            "reference": "Iz 6,9",
+            "excerpt": "Hallván halljatok, de ne értsetek, látván lássatok, de ne fogjátok föl."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "Isten üdvössége",
+            "title": "A 98. zsoltár",
+            "reference": "Zsolt 98,3",
+            "excerpt": "A föld minden határa látta Istenünk üdvösségét."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 30,
+            "phrase": "Két álló esztendeig",
+            "title": "Pál sírja",
+            "picture": "pal-bazilika",
+            "caption": "Falakon kívüli Szent Pál-bazilika, Róma",
+            "body": "Az Apostolok cselekedetei nem írja meg, mi történt Pállal a két év után. A sírját a hagyomány itt tiszteli, egy 4. századi kőlap felirata: „Pál apostol és vértanú”."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 30,
+            "phrase": "bérbe vett szállásán",
+            "title": "Pál levelet ír",
+            "picture": "valentin-pal",
+            "caption": "Valentin de Boulogne, 1618–1620 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 31,
+            "phrase": "akadálytalanul tanított",
+            "title": "A második levél Timóteusnak",
+            "reference": "2Tim 2,9",
+            "excerpt": "az Isten szava nincs megbilincselve."
+        }
+    ],
+    "pictures": {
+        "la-hyre-hajotores": {
+            "file": "la-hyre-hajotores.jpg",
+            "title": "A hajótörött Szent Pál Máltán",
+            "creator": "Laurent de La Hyre",
+            "date": "1630 körül",
+            "holder": "Birmingham Museum of Art, Alabama",
+            "alt": "Festmény: viharos parton tüzet raknak a hajótöröttek, a szakállas Pál a tűz fölé hajol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Laurent_de_La_Hyre%27s_Saint_Paul_Shipwrecked_on_Malta.jpg",
+            "focus": [
+                75,
+                35
+            ]
+        },
+        "homoki-vipera": {
+            "file": "homoki-vipera.jpg",
+            "title": "Homoki vipera",
+            "alt": "Barna, cikcakkos hátú kígyó egy fehér kövön, fű között.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Benny Trapp",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Vipera_ammodytes.jpg",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "vos-vipera": {
+            "file": "vos-vipera.jpg",
+            "title": "Pált megmarja a vipera Málta szigetén",
+            "creator": "Maerten de Vos",
+            "date": "1567 körül",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: a tűz mellett lehajló férfi rőzsét rak, körülötte színes ruhás sokaság.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Maerten_de_Vos_-_St_Paul_Bitten_by_a_Viper_on_the_Island_of_Malta.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        },
+        "malta-publiusz": {
+            "file": "malta-publiusz.jpg",
+            "title": "Szent Publiusz szobra, Floriana",
+            "alt": "Fehér püspökszobor süveggel és pásztorbottal egy templom előtt.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Bonio, Rabanus Flavus",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Publius_(cropped).jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "pal-barlangja": {
+            "file": "pal-barlangja.jpg",
+            "title": "Szent Pál barlangja, Rabat",
+            "alt": "Barlang belseje fehér Pál-szoborral, előtte lámpák.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Augustyński",
+            "source_url": "https://commons.wikimedia.org/wiki/File:St._Paul%E2%80%99s_Grotto.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dioszkurosz": {
+            "file": "dioszkurosz.jpg",
+            "title": "Dioszkurosz",
+            "alt": "Márványszobor: köpenyes ifjú egy ágaskodó ló mellett.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "NoJin",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dioscuri_(Castor_or_Pollux),_Rome,_Capitol.jpg",
+            "focus": [
+                45,
+                25
+            ]
+        },
+        "szirakuza-szekesegyhaz": {
+            "file": "szirakuza-szekesegyhaz.jpg",
+            "title": "A szirakuzai székesegyház",
+            "alt": "Templombelső, a falba vastag ókori dór oszlopok vannak beépítve.",
+            "license": "Attribution",
+            "license_url": "https://commons.wikimedia.org/wiki/Template:Attribution",
+            "attribution": "Giovanni Dall’Orto",
+            "source_url": "https://commons.wikimedia.org/wiki/File:0778_-_Siracusa_-_Duomo_-_Navata_destra_-_Foto_Giovanni_Dall%27Orto_-_22-May-2008.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "puteoli": {
+            "file": "puteoli.jpg",
+            "title": "A római piac romjai Pozzuoliban",
+            "alt": "Kőfalak és három magas, álló oszlop egy romterületen, mögötte lakóházak.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Ferdinando Marfella",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Serapeum_(Pozzuoli)_-2.jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "via-appia": {
+            "file": "via-appia.jpg",
+            "title": "A Via Appia",
+            "alt": "Nagy kőlapokkal burkolt ókori út falak és sövény között.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Paul Vlaar",
+            "source_url": "https://commons.wikimedia.org/wiki/File:RemainsViaAppia.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "rembrandt-pal-borton": {
+            "file": "rembrandt-pal-borton.jpg",
+            "title": "Pál a börtönben",
+            "creator": "Rembrandt",
+            "date": "1627",
+            "holder": "Staatsgalerie, Stuttgart",
+            "alt": "Festmény: cella padkáján ülő, ősz szakállú férfi könyvek között, kezét az állához emeli.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "José Luiz Bernardes Ribeiro",
+            "source_url": "https://commons.wikimedia.org/wiki/File:St._Paul_in_Prison_by_Rembrandt_-_Staatsgalerie_-_Stuttgart_-_Germany_2017.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "pal-bazilika": {
+            "file": "pal-bazilika.jpg",
+            "title": "A Falakon kívüli Szent Pál-bazilika",
+            "holder": "Róma",
+            "alt": "Hatalmas, oszlopos templombelső aranyozott mennyezettel.",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "NateBergin",
+            "source_url": "https://commons.wikimedia.org/wiki/File:01_San_Paolo_Fuori_Nave.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "valentin-pal": {
+            "file": "valentin-pal.jpg",
+            "title": "Pál levelet ír",
+            "creator": "Valentin de Boulogne",
+            "date": "1618–1620 körül",
+            "holder": "Museum of Fine Arts, Houston",
+            "alt": "Festmény: vörös köpenyes, szakállas férfi asztalnál ír, előtte könyvek és papírlapok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Probably_Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

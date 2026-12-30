@@ -1,0 +1,223 @@
+{
+    "reference": "ApCsel 4",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "a templomőrség parancsnoka",
+            "title": "A jeruzsálemi templom",
+            "picture": "masodik-templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "A papok és a léviták éjjel-nappal őrséget álltak a templomban.",
+            "source": "Misna, Middót 1,1"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Kaifás",
+            "title": "Kajafás csontládája",
+            "picture": "kaifas-csontlada",
+            "caption": "Jeruzsálem, 1. század",
+            "body": "1990-ben találták meg. A „József, Kajafás fia” feliratot a legtöbben a főpappal azonosítják, de az olvasata vitatott.",
+            "source": "Izrael Múzeum, Jeruzsálem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "a Szentlélektől eltelve",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 12,12",
+            "excerpt": "a Szentlélek abban az órában majd megtanít rá benneteket, hogy mit kell mondanotok."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "szegletkővé lett",
+            "title": "A szegletkő",
+            "reference": "Zsolt 118,22",
+            "excerpt": "A kő, amit az építők elvetettek, szegletkővé lett.",
+            "picture": "tissot-szegletko",
+            "caption": "James Tissot, 1886–1894"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "Nincs üdvösség senki másban",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 432,
+            "excerpt": "Jézus neve jelzi, hogy maga Isten Neve van jelen az Ő emberré lett Fiának személyében, aki emberré lett a bűnök egyetemes és végső megváltására."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "nem hallgathatunk arról",
+            "title": "Jeremiás könyve",
+            "reference": "Jer 20,9",
+            "excerpt": "De ilyenkor mintha tűz gyúlt volna szívemben, és átjárta minden csontomat."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "amit láttunk és hallottunk",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 425,
+            "excerpt": "Az első tanítványok kezdettől fogva égtek a vágytól, hogy hirdessék Krisztust"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "Miért háborognak a nemzetek",
+            "title": "A 2. zsoltár",
+            "reference": "Zsolt 2,1-2",
+            "excerpt": "A föld királyai fölkelnek, nagyjai összeesküsznek az Úr ellen és Fölkentje ellen"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 27,
+            "phrase": "Poncius Pilátus",
+            "title": "Pilátus felirata",
+            "picture": "pilatus-ko",
+            "caption": "Caesarea, 26–36",
+            "body": "1961-ben került elő a színház romjai közül. Latin felirata Poncius Pilátust Júdea prefektusának nevezi.",
+            "source": "Izrael Múzeum, Jeruzsálem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "mindenük közös volt",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 952,
+            "excerpt": "A keresztény az Úr javainak intézője."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "Nem akadt köztük szűkölködő",
+            "title": "Mózes törvénye",
+            "reference": "MTörv 15,4",
+            "excerpt": "Nem lesz közted szegény, mert az Úr, a te Istened bőségesen megáld azon a földön"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "az apostolok lába elé",
+            "title": "Péter alamizsnát oszt",
+            "picture": "masaccio-alamizsna",
+            "caption": "Masaccio, 1425–1427"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "ciprusi származású",
+            "title": "Szalamisz, Ciprus",
+            "picture": "szalamisz",
+            "caption": "A gümnaszion oszlopai",
+            "body": "A hagyomány szerint Barnabás sírját 478-ban a város közelében találták meg."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "Barnabásnak neveztek el",
+            "title": "Barnabás betegeket gyógyít",
+            "picture": "veronese-barnabas",
+            "caption": "Paolo Veronese, 1566 körül"
+        }
+    ],
+    "pictures": {
+        "kaifas-csontlada": {
+            "file": "kaifas-csontlada.jpg",
+            "title": "Kajafás csontládája",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Faragott mészkő láda, elején két nagy kör rozettákkal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kayafa's_Ossuary_1.JPG",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "tissot-szegletko": {
+            "file": "tissot-szegletko.jpg",
+            "title": "A szegletkő",
+            "creator": "James Tissot",
+            "date": "1886–1894",
+            "holder": "Brooklyn Museum, New York",
+            "alt": "A fehér ruhás Jézus a templom falának sarkára mutat, előtte írástudók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Corner_Stone_(Le_pierre_angulaire)_-_James_Tissot.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "pilatus-ko": {
+            "file": "pilatus-ko.jpg",
+            "title": "Pilátus felirata",
+            "date": "26–36",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Törött mészkőtömb három sor latin felirattal.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pontius_Pilate_Inscription.JPG",
+            "focus": [
+                48,
+                45
+            ]
+        },
+        "masaccio-alamizsna": {
+            "file": "masaccio-alamizsna.jpg",
+            "title": "Az adományok szétosztása és Ananiás halála",
+            "creator": "Masaccio",
+            "date": "1425–1427",
+            "holder": "Santa Maria del Carmine, Brancacci-kápolna, Firenze",
+            "alt": "Freskó: Péter pénzt ad egy gyermekét tartó asszonynak, a lábuknál halott férfi fekszik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Distribution_of_Alms_and_Death_of_Ananias.jpg",
+            "focus": [
+                50,
+                68
+            ]
+        },
+        "szalamisz": {
+            "file": "szalamisz.jpg",
+            "title": "A szalamiszi gümnaszion",
+            "alt": "Fűvel benőtt romok között álló fehér kőoszlopok sora felhős ég alatt.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Michal Klajban",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Columns_in_Roman_gymnasium,_Salamis,_Northern_Cyprus.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "veronese-barnabas": {
+            "file": "veronese-barnabas.jpg",
+            "title": "Barnabás betegeket gyógyít",
+            "creator": "Paolo Veronese",
+            "date": "1566 körül",
+            "holder": "Musée des Beaux-Arts, Rouen",
+            "alt": "Festmény: oszlopcsarnok előtt a sötét köpenyes, szakállas Barnabás egy lefektetett beteg fölé hajol.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:St-barnab%C3%A9-veronese-rouen.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

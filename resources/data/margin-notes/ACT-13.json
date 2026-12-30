@@ -1,0 +1,343 @@
+{
+    "reference": "ApCsel 13",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "Rendeljétek nekem",
+            "title": "Pál és Barnabás kiválasztása",
+            "picture": "francken-kivalasztas",
+            "caption": "Id. Ambrosius Francken, 16. század vége"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "rájuk tették kezüket",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 699,
+            "excerpt": "Sőt a Szentlélek az Apostolok kézrátétele által adatott."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "Szeleukiába mentek",
+            "title": "Szeleukia",
+            "picture": "szeleukia",
+            "caption": "A Titus-alagút",
+            "body": "Antiochia tengeri kikötője volt. Az árvizeket elvezető alagutat Vespasianus császár alatt kezdték építeni, pár évtizeddel Pál útja után."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Szalamiszba érve",
+            "title": "Szalamisz",
+            "picture": "szalamisz",
+            "caption": "A gümnaszion oszlopai, Ciprus",
+            "body": "A római kori épületet a 4. században, földrengések után állították helyre."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Páfuszig",
+            "title": "Páfosz",
+            "picture": "pafosz-oszlop",
+            "caption": "„Szent Pál oszlopa”",
+            "body": "Ciprus római székhelye volt. A helyi hagyomány szerint Pált ennél az oszlopnál megkorbácsolták, erről az Apostolok cselekedetei nem ír."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "hogy hallja az Isten szavát",
+            "title": "Pál, Barjézus és a helytartó",
+            "picture": "loir-barjezus",
+            "caption": "Nicolas Loir, 1650",
+            "body": "A Szergiusz Paulusz család neve felirat őrzi a pizidiai Antiochiából is. Hogy a helytartó közülük való volt-e, vitatott."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "vak sötétség szakadt rá",
+            "title": "Elimász megvakul",
+            "picture": "raffaello-elimasz",
+            "caption": "Raffaello, 1515–1516"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "a pamfiliai Pergébe",
+            "title": "Perge",
+            "picture": "perge",
+            "caption": "A főutca romjai, Törökország",
+            "body": "Innen római út, a Via Sebaste vezetett a hegyeken át Antiochia felé."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "a pizidiai Antiochiába",
+            "title": "A pizidiai Antiochia",
+            "picture": "pizidiai-antiochia",
+            "caption": "A város romjai Yalvaç mellett, Törökország",
+            "body": "Augustus Kr. e. 25-ben római kolóniává tette. Egyik romtemplomát Szent Pálról nevezték el."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "a próféták felolvasása",
+            "title": "Izajás könyve",
+            "picture": "izajas-tekercs",
+            "caption": "Qumráni tekercs, Kr. e. 2. század",
+            "body": "A zsinagógában szombatonként Mózes törvényéből és a próféták könyveiből olvastak fel."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "táplálta őket",
+            "title": "A mannagyűjtés",
+            "picture": "bouts-manna",
+            "caption": "Dieric Bouts, 1464–1467"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "Dávidot támasztotta",
+            "title": "Dávid felkenése",
+            "reference": "1Sám 13,14",
+            "excerpt": "Az Úr keresett egy szíve szerinti embert",
+            "picture": "veronese-david",
+            "caption": "Paolo Veronese, 1555 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 32,
+            "phrase": "az atyáknak tett",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 638,
+            "excerpt": "Jézus föltámadása a Krisztusba vetett hitünk legnagyobb igazsága"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "Fiam vagy",
+            "title": "A 2. zsoltár",
+            "reference": "Zsolt 2,7",
+            "excerpt": "A Fiam vagy, ma adtam neked életet."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 34,
+            "phrase": "a Dávidnak szóló szent ígéretet",
+            "title": "Izajás könyve",
+            "reference": "Iz 55,3",
+            "excerpt": "Örök szövetséget kötök veletek, a Dávidnak megígért irgalom jegyében."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "Nem engeded",
+            "title": "A 16. zsoltár",
+            "reference": "Zsolt 16,10",
+            "excerpt": "s nem hagyod, hogy szented meglássa a sírt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 39,
+            "phrase": "minden hívő megigazul",
+            "title": "A római levél",
+            "reference": "Róm 3,28",
+            "excerpt": "az ember a hit által válik igazzá, a törvény szerint tettektől függetlenül."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 41,
+            "phrase": "ti gőgösök",
+            "title": "Habakuk könyve",
+            "reference": "Hab 1,5",
+            "excerpt": "olyan dolgot viszek majd végbe napjaitokban, hogy el sem hinnétek, ha elbeszélnék."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 47,
+            "phrase": "A pogányok világosságává tettelek",
+            "title": "Izajás könyve",
+            "reference": "Iz 49,6",
+            "excerpt": "a nemzetek világosságává tettelek, hogy üdvösségem eljusson a föld határáig."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 51,
+            "phrase": "lerázták",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 10,11",
+            "excerpt": "Még a port is lerázzuk, ami városotokban a lábunkra tapadt"
+        }
+    ],
+    "pictures": {
+        "francken-kivalasztas": {
+            "file": "francken-kivalasztas.jpg",
+            "title": "Pált és Barnabást kiválasztja a Szentlélek",
+            "creator": "Id. Ambrosius Francken",
+            "date": "16. század vége",
+            "holder": "Koninklijk Museum voor Schone Kunsten, Antwerpen",
+            "alt": "Keskeny festmény: templomban álló, imádkozó csoport, előttük térdelők, fent fény ragyog.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ambrosius_Francken_(I)_-_Paul_and_Barnabas_of_Cyprus_chosen_as_apostles_by_the_Holy_Spirit.jpg",
+            "focus": [
+                50,
+                28
+            ]
+        },
+        "szeleukia": {
+            "file": "szeleukia.jpg",
+            "title": "A Titus-alagút Szeleukiában",
+            "alt": "Sziklába vágott, sötét alagút szája, előtte víz.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Htkava",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titus_Tunnel,_Seleucia_Pieria.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "szalamisz": {
+            "file": "szalamisz.jpg",
+            "title": "A szalamiszi gümnaszion",
+            "alt": "Fűvel benőtt romok között álló fehér kőoszlopok sora felhős ég alatt.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Michal Klajban",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Columns_in_Roman_gymnasium,_Salamis,_Northern_Cyprus.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "pafosz-oszlop": {
+            "file": "pafosz-oszlop.jpg",
+            "title": "Szent Pál oszlopa Páfoszban",
+            "alt": "Derékmagas, kopott fehér oszlopcsonk romok között, mögötte templom.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paulspillar.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "loir-barjezus": {
+            "file": "loir-barjezus.jpg",
+            "title": "Pál megvakítja Barjézust és megtéríti Szergiusz helytartót",
+            "creator": "Nicolas Loir",
+            "date": "1650",
+            "holder": "Notre-Dame, Párizs",
+            "alt": "Festmény: oszlopcsarnokban a trónon ülő helytartó előtt a rózsaszín ruhás Barjézus tapogatózik, jobbra a vörös köpenyes Pál.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nicolas_Loir_-_Saint-Paul_rend_aveugle_le_proph%C3%A8te_Barjesu_et_convertit_le_proconsul_Sergius.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "raffaello-elimasz": {
+            "file": "raffaello-elimasz.jpg",
+            "title": "A prokonzul megtérése (Elimász megvakítása)",
+            "creator": "Raffaello",
+            "date": "1515–1516",
+            "holder": "Royal Collection, a londoni Victoria and Albert Museumban",
+            "alt": "Falikárpitterv: trónon ülő római tiszt előtt Pál kinyújtja a kezét, vele szemben a megvakult férfi tapogatózik.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raphael_(1483-1520)_-_The_Conversion_of_the_Proconsul_-_Royal_Loans.8_-_Victoria_and_Albert_Museum.jpg",
+            "focus": [
+                75,
+                45
+            ]
+        },
+        "perge": {
+            "file": "perge.jpg",
+            "title": "Az oszlopos főutca Pergében",
+            "alt": "Romváros felülről: hosszú, oszlopokkal szegélyezett kőutca bokros dombok között.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Saffron Blaze",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Perge_city_overview.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "pizidiai-antiochia": {
+            "file": "pizidiai-antiochia.jpg",
+            "title": "A pizidiai Antiochia romjai",
+            "alt": "Zöld, dombos táj szétszórt kövekkel és falmaradványokkal, a távolban hegyek.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Dosseman",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Antioch_in_Pisidia_2966.jpg",
+            "focus": [
+                45,
+                60
+            ]
+        },
+        "izajas-tekercs": {
+            "file": "izajas-tekercs.jpg",
+            "title": "A nagy Izajás-tekercs Kumránból",
+            "creator": "Ismeretlen másoló",
+            "date": "Kr. e. 2. század vége",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Kézirat: kiterített bőrtekercs egymás melletti szöveghasábokkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bouts-manna": {
+            "file": "bouts-manna.jpg",
+            "title": "A mannagyűjtés",
+            "creator": "Dieric Bouts",
+            "date": "1464–1467",
+            "holder": "Szent Péter-templom, Leuven",
+            "alt": "Táblakép: díszes ruhás emberek hajolva szedik a mannát, hegyes tájban.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dieric_Bouts_-_The_Gathering_of_the_Manna_-_WGA03012.jpg",
+            "focus": [
+                55,
+                60
+            ]
+        },
+        "veronese-david": {
+            "file": "veronese-david.jpg",
+            "title": "Dávid felkenése",
+            "creator": "Paolo Veronese",
+            "date": "1555 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: tömeg közepén az idős Sámuel olajat önt a térdelő fiatal Dávid fejére.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paolo_Caliari,_called_Veronese_-_The_Anointment_of_David_-_Google_Art_Project.jpg",
+            "focus": [
+                42,
+                55
+            ]
+        }
+    }
+}

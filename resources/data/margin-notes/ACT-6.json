@@ -1,0 +1,222 @@
+{
+    "reference": "ApCsel 6",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "az ő özvegyeiket",
+            "title": "Mózes törvénye",
+            "reference": "MTörv 10,18",
+            "excerpt": "igazságot szolgáltat az árvának és az özvegynek, szereti az idegent, kenyeret és ruhát ad neki."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "hét jó hírben álló",
+            "title": "A kivonulás könyve",
+            "reference": "Kiv 18,21",
+            "excerpt": "válassz ki a népből derék, istenfélő és megbízható férfiakat"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "kiválasztották Istvánt",
+            "title": "István diakónussá szentelése",
+            "picture": "carpaccio-istvan-szentelese",
+            "caption": "Vittore Carpaccio, 1511"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "rájuk tették kezüket",
+            "title": "A számok könyve",
+            "reference": "Szám 27,18",
+            "excerpt": "Vedd Nun fiát, Józsuét – ő olyan ember, akiben lélek van –, tedd rá kezedet"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "azok imádkoztak",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 699,
+            "excerpt": "Az Egyház a Szentlélek mindenható kiáradásának e jelét megtartotta szentségi lélekhívásaiban (epikléziseiben)."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "cireneiek",
+            "title": "Cirene",
+            "picture": "cirene",
+            "caption": "A város romjai, Líbia",
+            "body": "Észak-afrikai görög város, jelentős zsidó közösséggel."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "zsinagógájából",
+            "title": "Zsinagóga a szórványban",
+            "picture": "delosz-zsinagoga",
+            "caption": "Délosz szigete, Kr. e. 2. század",
+            "body": "A legrégebbi ismert zsinagógák közé sorolják, de van, aki vitatja, hogy zsinagóga volt."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "alexandriaiak",
+            "title": "A Theodotosz-felirat",
+            "picture": "theodotosz-felirat",
+            "caption": "Jeruzsálem, Kr. u. 70 előtt",
+            "body": "Görög nyelvű kőfelirat egy jeruzsálemi zsinagógáról, amelyhez külföldről érkezőknek szállás is tartozott.",
+            "source": "Izrael Múzeum, Jeruzsálem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "vitatkozni kezdtek",
+            "title": "István vitája a zsidókkal",
+            "picture": "bassa-istvan",
+            "caption": "Ferrer és Arnau Bassa köre, 1350 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "a főtanács elé hurcolták",
+            "title": "István a főtanács előtt",
+            "picture": "angelico-istvan-1",
+            "caption": "Fra Angelico, 1447–1449"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "hamis tanúkat",
+            "title": "A királyok első könyve",
+            "reference": "1Kir 21,13",
+            "excerpt": "Tanúságot tettek, és kijelentették: „Nabot káromolta Istent és a királyt.”"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "ezt a helyet",
+            "title": "A jeruzsálemi templom",
+            "picture": "masodik-templom",
+            "caption": "A templom makettje, Jeruzsálem",
+            "body": "A rómaiak 70-ben pusztították el."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "romba dönti ezt a helyet",
+            "title": "Máté evangéliuma",
+            "reference": "Mt 26,61",
+            "excerpt": "Le tudom bontani az Isten templomát, és három nap alatt újra fel tudom építeni."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "olyannak találták arcát",
+            "title": "Mózes a Sínai-hegyen",
+            "reference": "Kiv 34,29",
+            "excerpt": "Mózes nem tudta, hogy arcának bőre ragyogott, mivel vele beszélt."
+        }
+    ],
+    "pictures": {
+        "carpaccio-istvan-szentelese": {
+            "file": "carpaccio-istvan-szentelese.jpg",
+            "title": "Szent István diakónussá szentelése",
+            "creator": "Vittore Carpaccio",
+            "date": "1511",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: lépcső tetején Péter a térdelő fiatal férfiak fölé tartja a kezét, balra turbános nézők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vittore_Carpaccio_(um_1460-65_-_1525-26)_-_The_Ordination_of_St._Stephen_-_23_-_Gem%C3%A4ldegalerie.jpg",
+            "focus": [
+                88,
+                60
+            ]
+        },
+        "angelico-istvan-1": {
+            "file": "angelico-istvan-1.jpg",
+            "title": "István a főtanács előtt",
+            "creator": "Fra Angelico",
+            "date": "1447–1449",
+            "holder": "Niccolina-kápolna, Vatikán",
+            "alt": "Freskó: a sárga köpenyes István felemelt kézzel beszél a trónon ülő, kék köpenyes főpaphoz, mellettük a tanács tagjai.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Angelico,_niccolina_02.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "cirene": {
+            "file": "cirene.jpg",
+            "title": "Zeusz temploma Cirenében",
+            "alt": "Dór oszlopos görög templom romjai.",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "David Stanley",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Zeus_-_Cyrene.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "delosz-zsinagoga": {
+            "file": "delosz-zsinagoga.jpg",
+            "title": "A déloszi zsinagóga romjai",
+            "date": "Kr. e. 2. század",
+            "alt": "Alacsony kőfalak maradványai a tengerparton, a háttérben kék öböl és hegyek.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Zde",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Synagogue_of_Delos,_224595.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "theodotosz-felirat": {
+            "file": "theodotosz-felirat.jpg",
+            "title": "A Theodotosz-felirat",
+            "date": "1. század",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Kettétört, összeillesztett mészkőtábla görög felirattal.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Andrey Zeigarnik from Raanana, Israel",
+            "source_url": "https://commons.wikimedia.org/wiki/File:8V2A3067_(47715698331).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bassa-istvan": {
+            "file": "bassa-istvan.jpg",
+            "title": "István vitája a zsidókkal",
+            "creator": "Ferrer és Arnau Bassa köre",
+            "date": "1350 körül",
+            "holder": "Museu Nacional d'Art de Catalunya, Barcelona",
+            "alt": "Táblakép: szószéknél álló, dicsfényes István beszél, előtte könyveket tartó, vitatkozó férfiak ülnek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Circle_of_Ferrer_and_Arnau_Bassa_-_Saint_Stephen%27s_Dispute_with_the_Jews_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

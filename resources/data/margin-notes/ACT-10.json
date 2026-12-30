@@ -1,0 +1,301 @@
+{
+    "reference": "ApCsel 10",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Cezáreában élt",
+            "title": "Caesarea",
+            "picture": "caesarea-romok",
+            "caption": "A lovarend romjai a tengerparton",
+            "body": "Nagy Heródes építtette a Kr. e. 1. század végén, és Augustus császárról nevezte el. Itt volt a római helytartók székhelye."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "századosa",
+            "title": "Római százados",
+            "picture": "caelius",
+            "caption": "Marcus Caelius síremléke, Xanten, Kr. u. 9 után",
+            "body": "A Teutoburgi-erdőben elesett százados kezében szőlővesszőből való pálca, a rangja jelvénye.",
+            "source": "LVR-LandesMuseum, Bonn"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "az Úr angyala belép",
+            "title": "Kornéliusz látomása",
+            "picture": "eeckhout-kornelius",
+            "caption": "Gerbrand van den Eeckhout, 1664"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "Imádságod és alamizsnád",
+            "title": "Tóbit könyve",
+            "reference": "Tób 12,12",
+            "excerpt": "amikor imádkoztatok, te meg Sára, kéréseteket az Úr fölséges színe elé vittem"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 5,
+            "phrase": "Joppéba",
+            "title": "Joppe",
+            "picture": "bonfils-jaffa",
+            "caption": "Jaffa, 1867–1870",
+            "body": "Ókori kikötőváros, ma Tel-Aviv része. Jónás is itt szállt hajóra (Jón 1,3)."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "lepedőféle ereszkedik alá",
+            "title": "Péter látomása",
+            "picture": "fetti-peter-latomasa",
+            "caption": "Domenico Fetti, 1619 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "tisztátalant",
+            "title": "Mózes törvénye",
+            "reference": "Lev 11,47",
+            "excerpt": "Az a célja, hogy megkülönböztesse a tisztát a tisztátalantól, az ehető állatokat azoktól, amelyeket nem szabad megenni."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "sosem ettem én",
+            "title": "Ezekiel könyve",
+            "reference": "Ez 4,14",
+            "excerpt": "Gyermekkorom óta egészen mostanáig nem ettem elhullott vagy széttépett állatot"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Amit az Isten tisztává tett",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 7,19",
+            "excerpt": "Ezzel tisztának minősített minden ételt."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "derék, istenfélő férfi",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 7,4-5",
+            "excerpt": "Megérdemli, hogy teljesítsd kérését. Szereti nemzetünket, a zsinagógát is ő építette nekünk.",
+            "body": "Így ajánlják a kafarnaumi századost Jézusnak."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "odaértek Cezáreába",
+            "title": "A caesareai vízvezeték",
+            "picture": "caesarea-vizvezetek",
+            "caption": "Római kori vízvezeték",
+            "body": "A várost a Kármel-hegy felől látta el vízzel."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "a lábához borult",
+            "title": "Kornéliusz százados Péter lábánál",
+            "picture": "vouet-kornelius",
+            "caption": "Aubin Vouet, 1639"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 26,
+            "phrase": "én is csak ember vagyok",
+            "title": "A jelenések könyve",
+            "reference": "Jel 22,9",
+            "excerpt": "Csak neked és testvéreidnek vagyok szolgatársa, a prófétáké és azoké, akik megtartják ennek a könyvnek a szavait. Az Istent imádd!"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "nem személyválogató",
+            "title": "A második törvénykönyv",
+            "reference": "MTörv 10,17",
+            "excerpt": "a nagy, a hatalmas és a félelmetes Isten, aki nem részrehajló"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 35,
+            "phrase": "bármely nép fia is",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 761,
+            "excerpt": "Az Egyház összehívása mintegy Isten válasza a bűn okozta káoszra."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 36,
+            "phrase": "békét hirdetett",
+            "title": "Izajás könyve",
+            "reference": "Iz 52,7",
+            "excerpt": "Milyen szép a hegyeken annak a lába, aki jó hírt hoz; aki békét hirdet"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 38,
+            "phrase": "kente fel az Isten",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 453,
+            "excerpt": "A Krisztus azt jelenti: „fölkent”, „Messiás”."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 41,
+            "phrase": "ettünk és ittunk vele",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 24,42-43",
+            "excerpt": "Adtak neki egy darab sült halat. Fogta, és a szemük láttára evett belőle."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 45,
+            "phrase": "a pogányokra is kiárad",
+            "title": "Joel könyve",
+            "reference": "Joel 3,1",
+            "excerpt": "kiárasztom Lelkemet minden testre."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 48,
+            "phrase": "kereszteljék meg őket",
+            "title": "Péter megkereszteli Kornéliuszt",
+            "picture": "quellinus-kornelius",
+            "caption": "Jan Erasmus Quellinus, 17. század"
+        }
+    ],
+    "pictures": {
+        "caesarea-romok": {
+            "file": "caesarea-romok.jpg",
+            "title": "Heródes lovarendje Caesareában",
+            "alt": "Hosszú, homokos versenypálya a tengerparton, a szélén kő ülőhelyek sorai.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Berthold Werner",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caesarea_Maritima_BW_2010-09-23_09-26-26_stitch.jpg",
+            "focus": [
+                75,
+                55
+            ]
+        },
+        "caelius": {
+            "file": "caelius.jpg",
+            "title": "Marcus Caelius síremléke",
+            "date": "Kr. u. 9 után",
+            "holder": "LVR-LandesMuseum, Bonn",
+            "alt": "Dombormű: páncélos, kitüntetéseket viselő százados pálcával, két oldalán egy-egy mellszobor.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato from FRANKFURT, Germany",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cenotaph_of_Marcus_Caelius,_1st_centurion_of_Legio_XVIII,_who_fell_in_the_war_of_Varus_(Battle_in_the_Teutoburg_Forest_(9_AD),_LVR-LandesMuseum_Bonn_(9510859222).jpg",
+            "focus": [
+                50,
+                22
+            ]
+        },
+        "eeckhout-kornelius": {
+            "file": "eeckhout-kornelius.jpg",
+            "title": "Kornéliusz százados látomása",
+            "creator": "Gerbrand van den Eeckhout",
+            "date": "1664",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Festmény: sötét szobában fényes, szárnyas angyal jelenik meg a térdelő, sisakos katona előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gerbrand_van_den_Eeckhout_-_Vision_of_Cornelius_the_Centurion_-_Walters_372492.jpg",
+            "focus": [
+                35,
+                30
+            ]
+        },
+        "bonfils-jaffa": {
+            "file": "bonfils-jaffa.jpg",
+            "title": "Jaffa a tenger felől",
+            "creator": "Félix Bonfils",
+            "date": "1867–1870",
+            "alt": "Régi fénykép: domboldalra épült, lapos tetős házak a tengerparton, előttük hajók.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Bonfils_(French)_-_Jaffa,_Vue_G%C3%A9n%C3%A9rale_Prise_de_la_Mer_-_Palestine_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "fetti-peter-latomasa": {
+            "file": "fetti-peter-latomasa.jpg",
+            "title": "Péter látomása a lepellel és az állatokkal",
+            "creator": "Domenico Fetti",
+            "date": "1619 körül",
+            "holder": "Kunsthistorisches Museum, Bécs",
+            "alt": "Festmény: Péter fejét a kezére hajtva alszik, fölötte angyalok fehér leplet eresztenek le.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Peter%27s_vision_of_a_sheet_with_animals_-_Kunsthistorisches_Museum_Wien.jpg",
+            "focus": [
+                25,
+                15
+            ]
+        },
+        "caesarea-vizvezetek": {
+            "file": "caesarea-vizvezetek.jpg",
+            "title": "A caesareai vízvezeték",
+            "alt": "Homokos tengerpart mentén hosszan húzódó római vízvezeték boltívei.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Caesarea_Maritima_aqueduct.jpg",
+            "focus": [
+                30,
+                50
+            ]
+        },
+        "vouet-kornelius": {
+            "file": "vouet-kornelius.jpg",
+            "title": "Kornéliusz százados Péter lábánál (részlet)",
+            "creator": "Aubin Vouet",
+            "date": "1639",
+            "holder": "Saint-Thomas-d’Aquin-templom, Párizs",
+            "alt": "Festmény: a térdelő századost a kék-sárga ruhás Péter fölemeli, balra egy asszony gyermekkel.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Le_centurion_Corneille_aux_pieds_de_Saint_Pierre.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "quellinus-kornelius": {
+            "file": "quellinus-kornelius.jpg",
+            "title": "Péter megkereszteli Kornéliuszt",
+            "creator": "Jan Erasmus Quellinus",
+            "date": "17. század második fele",
+            "holder": "Nemzeti Múzeum, Varsó",
+            "alt": "Barna rajz: a térdelő századost Péter kereszteli, körülöttük sokan állnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Quellinus_Saint_Peter_baptizing_the_centurion_Cornelius.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}

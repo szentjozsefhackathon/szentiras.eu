@@ -1,0 +1,242 @@
+{
+    "reference": "ApCsel 22",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "a kilikiai Tarzuszban",
+            "title": "Tarzusz",
+            "picture": "tarzusz-kapu",
+            "caption": "Római kori városkapu, Törökország",
+            "body": "Kilikia fővárosa volt. A megmaradt kaput „Kleopátra kapujának” hívják."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "szigorú megtartására",
+            "title": "A filippi levél",
+            "reference": "Fil 3,5",
+            "excerpt": "Izrael népéből, Benjamin törzséből származom, zsidó vagyok a zsidók közül. A törvény megtartásában farizeus"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "Halálra üldöztem",
+            "title": "A galatáknak írt levél",
+            "reference": "Gal 1,13",
+            "excerpt": "könyörtelenül üldöztem az Isten egyházát és a romlására törtem."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "A földre zuhantam",
+            "title": "Pál megtérése",
+            "picture": "caravaggio-damaszkusz",
+            "caption": "Caravaggio, 1600–1601"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "egy hangot hallottam",
+            "title": "Ezekiel látomása",
+            "reference": "Ez 1,28",
+            "excerpt": "Láttam, s arccal a földre borultam, és valakinek a hangját is hallottam, aki beszélt."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "látták a fényességet",
+            "title": "Dániel látomása",
+            "reference": "Dán 10,7",
+            "excerpt": "csak én, Dániel, láttam ezt a látomást. A férfiak, akik velem voltak, nem látták"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "kezemnél fogva vezettek",
+            "title": "A megvakult Sault Damaszkuszba vezetik",
+            "picture": "heemskerck-vak-saul",
+            "caption": "Maarten van Heemskerck rajza nyomán, 1575"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "visszakaptam a szemem világát",
+            "title": "Ananiás visszaadja Pál látását",
+            "picture": "cortona-ananias",
+            "caption": "Pietro da Cortona, 1631 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "lásd az Igazat",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 9,1",
+            "excerpt": "Nem vagyok apostol? Nem láttam Urunkat, Jézust?"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "vedd fel a keresztséget",
+            "title": "Levél Titusznak",
+            "reference": "Tit 3,5",
+            "excerpt": "a Szentlélekben való újjászületés és megújulás fürdőjében"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 20,
+            "phrase": "Istvánnak a vére kiomlott",
+            "title": "István megkövezése",
+            "picture": "elsheimer-istvan",
+            "caption": "Adam Elsheimer, 1603–1604 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 21,
+            "phrase": "a pogányok közé küldelek",
+            "title": "Az efezusi levél",
+            "reference": "Ef 3,8",
+            "excerpt": "az összes szent közül a legkisebbnek jutott osztályrészül a kegyelem, hogy Krisztus felfoghatatlan gazdagságát hirdessem a pogányoknak"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "a várba vitette",
+            "title": "Az Antónia-vár",
+            "picture": "antonia-makett",
+            "caption": "Makett, Jeruzsálem",
+            "body": "A templomtér északnyugati sarkánál álló erődben római helyőrség volt.",
+            "source": "Josephus Flavius: A zsidó háború 5,5,8"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 24,
+            "phrase": "ostorozzák meg",
+            "title": "A második korintusi levél",
+            "reference": "2Kor 11,24",
+            "excerpt": "A zsidóktól öt ízben kaptam egy híján negyvenet"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "ehhez a polgárjoghoz",
+            "title": "Római polgárjog",
+            "picture": "polgarjog-diploma-2",
+            "caption": "Katonai oklevél Carnuntumból",
+            "body": "A kiszolgált segédcsapatbeli katonák bronzoklevélen kapták meg a polgárjogot. Cassius Dio szerint Claudius idején pénzért is meg lehetett szerezni.",
+            "source": "Cassius Dio 60,17"
+        }
+    ],
+    "pictures": {
+        "tarzusz-kapu": {
+            "file": "tarzusz-kapu.jpg",
+            "title": "Római kori városkapu Tarzuszban",
+            "alt": "Kőből épült, kopott városkapu nagy boltívvel, az ívben járókelők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cleopatra_Gate_in_Tarsus.JPG",
+            "focus": [
+                55,
+                55
+            ]
+        },
+        "caravaggio-damaszkusz": {
+            "file": "caravaggio-damaszkusz.jpg",
+            "title": "Megtérés a damaszkuszi úton",
+            "creator": "Caravaggio",
+            "date": "1600–1601",
+            "holder": "Santa Maria del Popolo, Róma",
+            "alt": "Festmény: a földön fekvő férfi kitárja a karját egy hatalmas foltos ló alatt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Conversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "heemskerck-vak-saul": {
+            "file": "heemskerck-vak-saul.jpg",
+            "title": "A megvakult Sault Damaszkuszba vezetik",
+            "creator": "Philip Galle, Maarten van Heemskerck rajza nyomán",
+            "date": "1575",
+            "holder": "Királyi Könyvtár, Brüsszel",
+            "alt": "Metszet: a megroskadt Sault két katona támogatja, mögöttük zászlós sereg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Blind_Saul_Led_to_Damascus_1575_print_by_Maarten_van_Heemskerck,_S.I_55767,_Prints_Department,_Royal_Library_of_Belgium.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "cortona-ananias": {
+            "file": "cortona-ananias.jpg",
+            "title": "Ananiás visszaadja Pál látását",
+            "creator": "Pietro da Cortona",
+            "date": "1631 körül",
+            "holder": "Santa Maria della Concezione, Róma",
+            "alt": "Festmény: Ananiás a térdelő, páncélos Saul fejére teszi a kezét, fent fényből galamb száll le.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul_Ananias_Sight_Restored.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "elsheimer-istvan": {
+            "file": "elsheimer-istvan.jpg",
+            "title": "István megkövezése",
+            "creator": "Adam Elsheimer",
+            "date": "1603–1604 körül",
+            "holder": "National Galleries of Scotland, Edinburgh",
+            "alt": "Festmény: a tömegben a vörös-arany palástos István térdel, a felhőből angyalok ereszkednek le hozzá.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Adam_Elsheimer_-_Steinigung_des_heiligen_Stephanus_(Edinburgh).jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "antonia-makett": {
+            "file": "antonia-makett.jpg",
+            "title": "Az Antónia-vár makettje",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Makett: négy zömök, szögletes tornyú kővár a templomtér sarkánál.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Ariely",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Antonia_Fortress.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "polgarjog-diploma-2": {
+            "file": "polgarjog-diploma-2.jpg",
+            "title": "Római katona polgárjogi oklevele",
+            "holder": "Museum Carnuntinum",
+            "alt": "Sűrűn teleírt, aranyszínű bronztábla latin felirattal, néhány lyukkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Matthias Kabel",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Roman_military_diploma_Carnuntum_00.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}

@@ -1,0 +1,334 @@
+{
+    "reference": "ApCsel 16",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Timóteus nevű tanítvánnyal",
+            "title": "Timóteus és Loisz",
+            "reference": "2Tim 1,5",
+            "excerpt": "ez előbb nagyanyádban, Loiszban, majd anyádban, Eunikében élt",
+            "picture": "drost-timoteus",
+            "caption": "Willem Drost, 1650-es évek"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "Troászba",
+            "title": "Troász",
+            "picture": "troasz",
+            "caption": "A római fürdő romja, Törökország",
+            "body": "Kikötőváros a mai Törökország északnyugati partján."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "Szamotrákiába",
+            "title": "Szamothraké",
+            "picture": "szamothraki",
+            "caption": "A Nagy Istenek szentélye",
+            "body": "A sziget a „Nagy Istenek” misztériumairól volt híres az ókorban."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "Neápoliszba",
+            "title": "Neápolisz",
+            "picture": "kavala",
+            "caption": "Kavala, Görögország",
+            "body": "Filippi kikötője volt, a várostól mintegy 16 kilométerre."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 12,
+            "phrase": "Filippibe",
+            "title": "Filippi",
+            "picture": "filippi-forum",
+            "caption": "A fórum romjai",
+            "body": "Római kolónia volt. A Kr. e. 42-ben vívott csata után veterán katonákat telepítettek ide."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "a folyóhoz",
+            "title": "Lídia keresztelőhelye",
+            "picture": "filippi-keresztelo",
+            "caption": "Mai keresztelőhely Filippi mellett",
+            "body": "A hagyomány erre a partszakaszra teszi Lídia megkeresztelését."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "bíborárus asszony",
+            "title": "Bíborcsiga",
+            "picture": "biborcsiga",
+            "caption": "A bíborfesték alapanyaga",
+            "body": "Tiatírában feliratok igazolják a festők céhét. Hogy Lídia csigából vagy növényből nyert bíborral kereskedett-e, nem tudjuk."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "megnyitotta szívét",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 24,45",
+            "excerpt": "Ekkor megnyitotta értelmüket, hogy megértsék az Írásokat"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "megkeresztelkedett",
+            "title": "Pál megkereszteli Lídiát",
+            "picture": "ellenrieder-lidia",
+            "caption": "Marie Ellenrieder, 1861"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 15,
+            "phrase": "Egész háza népével",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1252,
+            "excerpt": "valószínű, hogy már az apostoli igehirdetés kezdetén, amikor egész „házak” megkeresztelkedtek, a gyermekeket is megkeresztelték."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "a fölséges Isten szolgái",
+            "title": "Márk evangéliuma",
+            "reference": "Mk 1,24",
+            "excerpt": "Tudom, ki vagy: Az Isten Szentje."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "Jézus Krisztus nevében",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 434,
+            "excerpt": "A gonosz lelkek félnek az Ő nevétől, Jézus tanítványai az ő nevében művelnek csodákat"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 22,
+            "phrase": "megvesszőztették őket",
+            "title": "Pál és Szilás megostorozása",
+            "picture": "testelin-ostorozas",
+            "caption": "Louis Testelin, 1655"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 23,
+            "phrase": "Sok ütést mértek",
+            "title": "Az első levél a tesszalonikieknek",
+            "reference": "1Tessz 2,2",
+            "excerpt": "előzőleg Filippiben szenvedés és bántalom ért bennünket"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 25,
+            "phrase": "éjfélkor",
+            "title": "A 119. zsoltár",
+            "reference": "Zsolt 119,62",
+            "excerpt": "Még éjszaka is fölkelek, hogy áldjalak igaz végzésedért."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "nagy földrengés",
+            "title": "Pál a börtönben",
+            "picture": "raffaello-pal-bortonben",
+            "caption": "Falikárpit Raffaello terve nyomán, 1516–1521 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "hozzátartozóival együtt",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1226,
+            "excerpt": "A keresztség mindig a hithez kötötten jelenik meg"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 37,
+            "phrase": "római polgárok vagyunk",
+            "title": "Római polgárjog bronzon",
+            "picture": "polgarjog-diploma-2",
+            "caption": "Katonai oklevél Carnuntumból",
+            "body": "Római polgárt ítélet nélkül nem volt szabad megvesszőzni, a tilalmat a Porcius-féle törvények mondták ki. Cicero is hivatkozik rájuk.",
+            "source": "Cicero: Verres ellen 2,5,163"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 40,
+            "phrase": "Lídiához tértek be",
+            "title": "A filippi levél",
+            "reference": "Fil 1,3",
+            "excerpt": "Valahányszor rátok gondolok, hálát adok Istenemnek"
+        }
+    ],
+    "pictures": {
+        "drost-timoteus": {
+            "file": "drost-timoteus.jpg",
+            "title": "Timóteus és Loisz",
+            "creator": "Willem Drost",
+            "date": "1650-es évek",
+            "holder": "Ermitázs, Szentpétervár",
+            "alt": "Festmény: fehér kendős idős asszony ölében könyvvel, hozzá simul egy gyermek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Timothy-and-Lois.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "troasz": {
+            "file": "troasz.jpg",
+            "title": "Alexandria Troasz fürdőjének romja",
+            "alt": "Magányosan álló, faragott kőből rakott boltív bozótos romok között.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Horacio36",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Troas_Therme_2.JPG",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "szamothraki": {
+            "file": "szamothraki.jpg",
+            "title": "A Nagy Istenek szentélye, Szamothraké",
+            "alt": "Erdős domb lábánál álló öt fehér oszlop, körülötte kőromok.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Marsyas",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Samothraki_Hieron.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "kavala": {
+            "file": "kavala.jpg",
+            "title": "Kavala kikötője",
+            "alt": "Esti kikötőváros kivilágított várral a dombon.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Port_of_Kavala.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "filippi-forum": {
+            "file": "filippi-forum.jpg",
+            "title": "Filippi fóruma",
+            "alt": "Napos romterület faragott oszlopfőkkel, a háttérben hegyek.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Forum,_Philippi_(7272795358).jpg",
+            "focus": [
+                40,
+                55
+            ]
+        },
+        "filippi-keresztelo": {
+            "file": "filippi-keresztelo.jpg",
+            "title": "Lídia keresztelőhelye Filippi mellett",
+            "alt": "Patak partján kőlépcsős keresztelőhely, fák és kis kápolna.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Ian W. Scott",
+            "source_url": "https://commons.wikimedia.org/wiki/File:BaptistryAtPhilippi.JPG",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "biborcsiga": {
+            "file": "biborcsiga.jpg",
+            "title": "Tüskés bíborcsiga (Bolinus brandaris)",
+            "alt": "Sárgás, tüskés csigaház vörös moszatok között.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Holger Krisp",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brandhorn_Bolinus_brandaris.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "ellenrieder-lidia": {
+            "file": "ellenrieder-lidia.jpg",
+            "title": "Lídia megkeresztelése",
+            "creator": "Marie Ellenrieder",
+            "date": "1861",
+            "holder": "Alte Nationalgalerie, Berlin",
+            "alt": "Festmény: folyóparton Pál vörös ruhás térdelő asszonyt keresztel, mellettük családtagok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:1861_Ellenrieder_Die_Taufe_der_Lydia_anagoria.JPG",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "testelin-ostorozas": {
+            "file": "testelin-ostorozas.jpg",
+            "title": "Pál és Szilás megostorozása",
+            "creator": "Louis Testelin",
+            "date": "1655",
+            "holder": "Notre-Dame, Párizs",
+            "alt": "Festmény: a földre rogyott, piros köpenyes Pált és társát katonák ostorozzák a bírói szék előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Louis_Testelin_-_La_Flagellation_de_Saint-Paul_et_de_Saint-Silas.jpg",
+            "focus": [
+                45,
+                65
+            ]
+        },
+        "raffaello-pal-bortonben": {
+            "file": "raffaello-pal-bortonben.jpg",
+            "title": "Pál a börtönben",
+            "creator": "Raffaello terve nyomán, Pieter van Aelst műhelye",
+            "date": "1516–1521 körül",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Keskeny falikárpit: fent a rács mögött Pál, alatta a földrengést megszemélyesítő óriás emeli vállával a sziklát.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul_in_Prison_(Acts_of_the_Apostles_tapestries_-_Vatican_series).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "polgarjog-diploma-2": {
+            "file": "polgarjog-diploma-2.jpg",
+            "title": "Római katona polgárjogi oklevele",
+            "holder": "Museum Carnuntinum",
+            "alt": "Sűrűn teleírt, aranyszínű bronztábla latin felirattal, néhány lyukkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Matthias Kabel",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Roman_military_diploma_Carnuntum_00.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}

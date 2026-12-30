@@ -1,0 +1,349 @@
+{
+    "reference": "ApCsel 21",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Patarába",
+            "title": "Patara",
+            "picture": "patara",
+            "caption": "A főutca romjai, Törökország",
+            "body": "Likia kikötője volt, azóta föltöltődött. A hagyomány szerint itt született Szent Miklós."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Kószba",
+            "title": "Kósz",
+            "picture": "kosz",
+            "caption": "Az Aszklépieion teraszai",
+            "body": "Hippokratész szülőföldje. Aszklépiosznak, a gyógyítás istenének híres szentélye állt itt."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Roduszba",
+            "title": "Rodosz",
+            "picture": "rodosz",
+            "caption": "A kikötő egy 19. századi nyomaton"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "Tíruszban értünk kikötőbe",
+            "title": "Türosz",
+            "picture": "turosz-hippodrom",
+            "caption": "Római kori hippodrom, 2. század",
+            "body": "Föníciai kikötőváros a mai Libanonban."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Ptolemaiszba",
+            "title": "Ptolemaisz",
+            "picture": "akko",
+            "caption": "Akko kikötője, Izrael",
+            "body": "A mai Akko (Akkó) városa."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "prófétáló tehetséggel",
+            "title": "Joel könyve",
+            "reference": "Joel 3,1",
+            "excerpt": "Fiaitok és leányaitok jövendölni fognak"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 10,
+            "phrase": "próféta érkezett",
+            "title": "Izajás könyve",
+            "reference": "Iz 20,3",
+            "excerpt": "Izajás három esztendeig köntös és saru nélkül járt, hogy jel és előkép legyen",
+            "body": "Az ószövetségi próféták is adtak hírül üzenetet jelképes cselekedettel."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 11,
+            "phrase": "elvette Pál övét",
+            "title": "Agabosz jövendölése",
+            "picture": "cheron-agabosz",
+            "caption": "Louis Chéron, 1687"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "a zsidók így kötözik majd meg",
+            "title": "János evangéliuma",
+            "reference": "Jn 21,18",
+            "excerpt": "kiterjeszted karod, s más fog felövezni, aztán oda visz, ahova nem akarod."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "a halált is",
+            "title": "A filippi levél",
+            "reference": "Fil 1,21",
+            "excerpt": "számomra az élet Krisztus, a halál pedig nyereség."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Teljesedjen az Úr akarata",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 22,42",
+            "excerpt": "ne az én akaratom teljesüljön, hanem a tied!"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "ellátogatott Jakabhoz",
+            "title": "A galatáknak írt levél",
+            "reference": "Gal 2,9",
+            "excerpt": "Jakab, Kéfás és János, akiket oszlopoknak tekintettek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 24,
+            "phrase": "megnyiratkozzanak",
+            "title": "Mózes törvénye",
+            "reference": "Szám 6,18",
+            "excerpt": "a nazireus a megnyilatkozás sátorának bejáratánál nyírja le fölszentelt haját"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "bement a templomba",
+            "title": "A jeruzsálemi templom",
+            "picture": "masodik-templom",
+            "caption": "A templom makettje, Jeruzsálem"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 26,
+            "phrase": "elvégezte velük",
+            "title": "Az első korintusi levél",
+            "reference": "1Kor 9,20",
+            "excerpt": "A zsidók előtt zsidóvá váltam, hogy megnyerjem a zsidókat."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 28,
+            "phrase": "pogányokat is hozott a templomba",
+            "title": "A tiltó felirat",
+            "picture": "korlat-felirat",
+            "caption": "A jeruzsálemi templomból, 1. század",
+            "body": "Görög felirat figyelmeztette az idegeneket, hogy a belső udvarokba ne lépjenek be: aki megteszi, a halálát maga okozza.",
+            "source": "Régészeti Múzeum, Isztambul"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 28,
+            "phrase": "a szent hely ellen",
+            "title": "Az efezusi levél",
+            "reference": "Ef 2,14",
+            "excerpt": "a kettőt eggyé forrasztotta, és a közéjük emelt válaszfalat ledöntötte"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 33,
+            "phrase": "elfogatta",
+            "title": "Pál elfogatása",
+            "picture": "pal-elfogatasa",
+            "caption": "Képeskártya, 1900 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 34,
+            "phrase": "vigyék a várba",
+            "title": "Az Antónia-vár",
+            "picture": "antonia-makett",
+            "caption": "Makett, Jeruzsálem",
+            "body": "A templomtér északnyugati sarkánál állt, Heródes nevezte el Marcus Antoniusról. A római helyőrség innen felügyelte a templomot.",
+            "source": "Josephus Flavius: A zsidó háború 5,5,8"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 36,
+            "phrase": "Halál rá",
+            "title": "Lukács evangéliuma",
+            "reference": "Lk 23,18",
+            "excerpt": "Vesszen el!"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 38,
+            "phrase": "az az egyiptomi",
+            "title": "Az egyiptomi próféta",
+            "picture": "olajfak-hegye",
+            "caption": "Az Olajfák hegye",
+            "body": "Josephus Flavius szerint egy egyiptomi próféta a sivatagból az Olajfák hegyére vezette követőit, de Félix helytartó szétverte őket. Ő harmincezer emberről ír.",
+            "source": "A zsidó háború 2,13,5"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 39,
+            "phrase": "Tarzuszból származom",
+            "title": "Tarzusz",
+            "picture": "tarzusz-kapu",
+            "caption": "Római kori városkapu, Törökország",
+            "body": "Kilikia fővárosa volt, a filozófiai iskoláiról is ismerték.",
+            "source": "Sztrabón: Geógraphika 14,5,13"
+        }
+    ],
+    "pictures": {
+        "kosz": {
+            "file": "kosz.jpg",
+            "title": "Az Aszklépieion, Kósz",
+            "alt": "Kőlépcső és árkádos támfal egy ókori szentély teraszán, mögötte fák.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Heiko Gorski",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kos_Asklepeion.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "rodosz": {
+            "file": "rodosz.jpg",
+            "title": "Rodosz kikötője",
+            "date": "19. század",
+            "alt": "Régi nyomat: kikötő várfallal és toronnyal, előtte csónakok és emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:A_small_harbour_in_Rhodes.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "patara": {
+            "file": "patara.jpg",
+            "title": "Patara főutcája",
+            "alt": "Oszlopokkal szegélyezett, vízzel részben elöntött ókori kőút.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Bjørn Christian Tørrissen",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Patara_Main_Avenue_2019.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "turosz-hippodrom": {
+            "file": "turosz-hippodrom.jpg",
+            "title": "Türosz romjai",
+            "date": "2. század",
+            "alt": "Füves lóversenypálya középen obeliszkkel, mögötte a mai város házai.",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tyre_Roman_Circus_01.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "akko": {
+            "file": "akko.jpg",
+            "title": "Akko kikötője",
+            "alt": "Tengeröböl csónakokkal, mögötte régi kőváros minarettel és zöld kupolával.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "CallMeBarcode",
+            "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Acre_Harbor.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "cheron-agabosz": {
+            "file": "cheron-agabosz.jpg",
+            "title": "Agabosz próféta megjövendöli Pál szenvedését",
+            "creator": "Louis Chéron",
+            "date": "1687",
+            "holder": "Louvre, Párizs",
+            "alt": "Festmény: templom előtt Agabosz próféta a földön ülve felemeli a karját, körülötte Pál és megrendült hívők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Agabus.JPG",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "korlat-felirat": {
+            "file": "korlat-felirat.jpg",
+            "title": "A jeruzsálemi templom tiltó felirata",
+            "date": "1. század",
+            "holder": "Régészeti Múzeum, Isztambul",
+            "alt": "Kőtábla görög nagybetűs felirattal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "oncenawhile",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Warning_Inscription.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "pal-elfogatasa": {
+            "file": "pal-elfogatasa.jpg",
+            "title": "Pál elfogatása",
+            "date": "1900 körül",
+            "alt": "Színes nyomat: a barna szakállú Pált katonák és dühös tömeg fogják közre.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Paul_arrested.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "antonia-makett": {
+            "file": "antonia-makett.jpg",
+            "title": "Az Antónia-vár makettje",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Makett: négy zömök, szögletes tornyú kővár a templomtér sarkánál.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Ariely",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Antonia_Fortress.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "tarzusz-kapu": {
+            "file": "tarzusz-kapu.jpg",
+            "title": "Római kori városkapu Tarzuszban",
+            "alt": "Kőből épült, kopott városkapu nagy boltívvel, az ívben járókelők.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cleopatra_Gate_in_Tarsus.JPG",
+            "focus": [
+                55,
+                55
+            ]
+        }
+    }
+}
