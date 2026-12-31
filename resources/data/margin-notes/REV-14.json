@@ -1,0 +1,231 @@
+{
+    "reference": "Jel 14",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 1,
+            "phrase": "ott állt Sion hegyén",
+            "title": "A Bárány Sion hegyén",
+            "picture": "angers-sion-hegye",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 1,
+            "phrase": "homlokára írt nevét",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2159,
+            "excerpt": "Az Országban fog teljes fénnyel ragyogni minden egyes Isten Nevével megjelölt személy titokzatos és egyedülálló jellege."
+        },
+        {
+            "side": "right",
+            "priority": 11,
+            "verse": 3,
+            "phrase": "Új éneket énekeltek",
+            "title": "Éneklő angyalok",
+            "reference": "Zsolt 98,1",
+            "excerpt": "Zengjetek új éneket az Úrnak",
+            "picture": "genti-eneklok",
+            "caption": "Jan van Eyck, 1432"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 4,
+            "phrase": "mindenüvé követték a Bárányt",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1618,
+            "excerpt": "Az Egyház kezdete óta voltak férfiak és nők, akik lemondtak a házasság nagy javáról azért, hogy kövessék a Bárányt"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 8,
+            "phrase": "Elesett, elesett a nagy Babilon",
+            "title": "Izajás próféta",
+            "reference": "Iz 21,9",
+            "excerpt": "Elesett, elesett Babilon"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 10,
+            "phrase": "haragja kelyhébe",
+            "title": "Jeremiás próféta",
+            "reference": "Jer 25,15",
+            "excerpt": "Vedd a kezemből ezt a borral telt serleget"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "boldogok a halottak",
+            "title": "Brahms: Német requiem",
+            "picture": "brahms",
+            "caption": "Johannes Brahms, 1866",
+            "body": "A mű utolsó, hetedik tétele ezt a verset szólaltatja meg Luther fordításában."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 14,
+            "phrase": "éles sarló",
+            "title": "Sarló",
+            "picture": "sarlo",
+            "caption": "Vassarló, Kr. e. 2–1. század",
+            "body": "A gabonát kézzel fogva, sarlóval vágták."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 15,
+            "phrase": "eljött az aratás ideje",
+            "title": "Búzamező aratóval",
+            "reference": "Mt 13,39",
+            "excerpt": "Az aratás a világ vége, az aratók az angyalok.",
+            "picture": "van-gogh-arato",
+            "caption": "Vincent van Gogh, 1889"
+        },
+        {
+            "side": "right",
+            "priority": 10,
+            "verse": 16,
+            "phrase": "learatta a földet",
+            "title": "Az aratás",
+            "picture": "angers-aratas",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 18,
+            "phrase": "Ereszd neki éles metszőkésedet",
+            "title": "Joel próféta",
+            "reference": "Joel 4,13",
+            "excerpt": "Lendítsétek meg a sarlót, mert beért a vetés"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "hatalmas sajtójába",
+            "title": "Ókori borsajtó",
+            "picture": "okori-boraspres",
+            "caption": "Hurvat Itri, Izrael",
+            "body": "A szőlőt sziklába vájt medencében, mezítláb taposták. A must lejjebb, egy gyűjtőbe folyt."
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 20,
+            "phrase": "kitaposták",
+            "title": "Izajás próféta",
+            "reference": "Iz 63,3",
+            "excerpt": "Magam tapostam a sajtót, népemből senki sem volt velem."
+        }
+    ],
+    "pictures": {
+        "okori-boraspres": {
+            "file": "okori-boraspres.jpg",
+            "title": "Sziklába vájt szőlőprés",
+            "alt": "Kerek gyűjtőgödör sziklában, fölötte keskeny levezető csatorna",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Davidbena",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Wine_press_in_Hurvat_Itri.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "sarlo": {
+            "file": "sarlo.jpg",
+            "title": "Vassarló",
+            "date": "Kr. e. 2–1. század",
+            "holder": "Museo Arqueológico Nacional, Madrid",
+            "alt": "Ívelt, rozsdás vassarló penge.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Dorieo",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hoz_celtíbera_de_hierro_forjado,_procente_de_Izana._Siglos_II-I_a._C._-_M.A.N.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "brahms": {
+            "file": "brahms.jpg",
+            "title": "Johannes Brahms",
+            "date": "1866",
+            "alt": "Fiatal férfi ülő fényképe sötét öltönyben",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Brahms_1866.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "van-gogh-arato": {
+            "file": "van-gogh-arato.jpg",
+            "title": "Búzamező aratóval",
+            "creator": "Vincent van Gogh",
+            "date": "1889",
+            "holder": "Van Gogh Museum, Amszterdam",
+            "alt": "Festmény: sárga nap alatt hullámzó búzatáblában sarlóval dolgozó ember.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Wheatfield_with_a_reaper_-_Google_Art_Project.jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "angers-sion-hegye": {
+            "file": "angers-sion-hegye.jpg",
+            "title": "A Bárány Sion hegyén (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Fent felhők között bárány zászlóval, lent két oldalt sok ember",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG044_F_Angers.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "angers-aratas": {
+            "file": "angers-aratas.jpg",
+            "title": "Az aratás (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Felhőben ülő koronás alak, alatta egy ember gabonát arat",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG050_F_Angers.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "genti-eneklok": {
+            "file": "genti-eneklok.jpg",
+            "title": "Éneklő angyalok (részlet)",
+            "creator": "Jan van Eyck",
+            "date": "1432",
+            "holder": "Szent Bavó-székesegyház, Gent",
+            "alt": "Nyolc díszes ruhás angyal énekel egy kottatartó előtt",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_The_Ghent_Altarpiece_-_Singing_Angels_(detail)_-_WGA07642.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

@@ -1,0 +1,114 @@
+{
+    "reference": "Jel 10",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "kis könyvtekercset",
+            "title": "Papirusz a 3. századból",
+            "picture": "papirusz-47",
+            "caption": "Papirusz 47, Chester Beatty Library, Dublin",
+            "body": "A Jelenések könyvének egyik legrégebbi kézirata: a 9,10–17,2 maradt meg belőle, így ez a fejezet is."
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 2,
+            "phrase": "a tengerben állt",
+            "title": "János és a hatalmas angyal",
+            "picture": "angers-angyal-konyvvel",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 3,
+            "phrase": "ahogy az oroszlán ordít",
+            "title": "Ámosz próféta",
+            "reference": "Ám 3,8",
+            "excerpt": "Ki ne félne, ha ordít az oroszlán?"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 6,
+            "phrase": "megesküdött",
+            "title": "Dániel látomása",
+            "reference": "Dán 12,7",
+            "excerpt": "jobbját és balját az égre emelte"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 7,
+            "phrase": "szolgáinak, a prófétáknak",
+            "title": "Ámosz próféta",
+            "reference": "Ám 3,7",
+            "excerpt": "az Úr nem tesz semmit anélkül, hogy szándékát el ne árulná szolgáinak, a prófétáknak"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "édes, mint a méz",
+            "title": "Ezekiel próféta",
+            "reference": "Ez 3,3",
+            "excerpt": "Megettem, és olyan édes volt a számban, mint a méz."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "Elvettem az angyal kezéből",
+            "title": "János megeszi a könyvet",
+            "picture": "durer-konyvecske",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        }
+    ],
+    "pictures": {
+        "papirusz-47": {
+            "file": "papirusz-47.jpg",
+            "title": "Papirusz 47",
+            "date": "3. század",
+            "holder": "Chester Beatty Library, Dublin",
+            "alt": "Szakadozott szélű papiruszlap sűrű görög írással",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Dublin,_Chester_Beatty_Ms_Chester_Beatty_III_Papyrus_47_fol._7r_Rev_13,16-14.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "durer-konyvecske": {
+            "file": "durer-konyvecske.jpg",
+            "title": "János megeszi a könyvet",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: napsugaras arcú, oszloplábú angyal könyvet nyújt a térdelő Jánosnak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Saint_John_Devouring_the_Book,_probably_c._1496-1498,_NGA_851.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "angers-angyal-konyvvel": {
+            "file": "angers-angyal-konyvvel.jpg",
+            "title": "János és a hatalmas angyal (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Ülve író János, jobbra szivárványos, felhőbe öltözött angyal lába a vízben",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG022_F_Angers.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        }
+    }
+}

@@ -1,0 +1,187 @@
+{
+    "reference": "Jel 7",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 1,
+            "phrase": "a föld négy szelét",
+            "title": "Négy angyal feltartóztatja a szeleket",
+            "picture": "durer-negy-szel",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "az élő Isten pecsétje",
+            "title": "Pecsétgyűrű",
+            "picture": "pecsetgyuru-2",
+            "caption": "Bizánci ezüstgyűrű, 6. század",
+            "body": "A gyűrűbe vésett jelet viaszba vagy agyagba nyomták. Iratokat, árukat, ajtókat zártak le vele."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "meg nem jelöljük homlokukon",
+            "title": "Megjelölés a homlokon",
+            "reference": "Ez 9,4",
+            "excerpt": "jelöld meg kereszttel azoknak az embereknek a homlokát",
+            "picture": "ezekiel-tau",
+            "caption": "Zománckép, Maas-vidék, 12. század közepe"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "pálmaág",
+            "title": "Lulav a sátoros ünnepre",
+            "reference": "Lev 23,40",
+            "excerpt": "pálmaágakat, patak menti fűzfaágakat, és vigadjatok hét napig",
+            "picture": "pilichowski-lulav",
+            "caption": "Leopold Pilichowski, 1890-es évek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "meg sem lehetett számolni",
+            "title": "A Bárány imádása",
+            "picture": "durer-barany-imadasa",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 9,
+            "phrase": "Minden nemzetből",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 775,
+            "excerpt": "Az Egyházban ez az egység már alakul, mivel az embereket összegyűjti „minden nemzetből, törzsből, népből és nyelvből”"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 14,
+            "phrase": "a nagy szorongatásból jöttek",
+            "title": "Vértanúk menete",
+            "picture": "ravenna-vertanuk-reszlet",
+            "caption": "Sant’Apollinare Nuovo, Ravenna, 6. század"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 16,
+            "phrase": "Nem éheznek",
+            "title": "Izajás próféta",
+            "reference": "Iz 49,10",
+            "excerpt": "Nem éheznek és nem szomjaznak, forró szél nem éri"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 17,
+            "phrase": "legelteti",
+            "title": "A jó pásztor",
+            "reference": "Zsolt 23,2",
+            "excerpt": "A nyugalom vizéhez terel",
+            "picture": "ravenna-jo-pasztor",
+            "caption": "Ravenna, 5. század"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 17,
+            "phrase": "letöröl a szemükről minden könnyet",
+            "title": "Izajás próféta",
+            "reference": "Iz 25,8",
+            "excerpt": "Istenünk, az Úr letörli a könnyet minden arcról"
+        }
+    ],
+    "pictures": {
+        "pecsetgyuru-2": {
+            "file": "pecsetgyuru-2.jpg",
+            "title": "Bizánci pecsétgyűrű",
+            "date": "6. század",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Ezüstgyűrű, kerek fejében vésett betűjellel",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Byzantine_-_Signet_Ring_-_Walters_572104_-_View_A.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "pilichowski-lulav": {
+            "file": "pilichowski-lulav.jpg",
+            "title": "A lulav vizsgálata",
+            "creator": "Leopold Pilichowski",
+            "date": "1890-es évek",
+            "holder": null,
+            "alt": "Festmény: fehér szakállú férfi mirtuszból és pálmából kötött ünnepi csokrot néz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leopold_Pilichowski_-_Examining_the_Lulav_(II).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "durer-barany-imadasa": {
+            "file": "durer-barany-imadasa.jpg",
+            "title": "A Bárány imádása",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: fénykörben álló bárány, alatta pálmaágas sokaság.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Adoration_of_the_Lamb,_probably_c._1496-1498,_NGA_849.jpg",
+            "focus": [
+                50,
+                18
+            ]
+        },
+        "ezekiel-tau": {
+            "file": "ezekiel-tau.jpg",
+            "title": "A tau jelének látomása",
+            "date": "12. század közepe",
+            "holder": "Walters Art Museum, Baltimore",
+            "alt": "Színes zománclap: egy alak jelet rajzol álló férfiak homlokára",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Flemish_-_Ezekiel%27s_Vision_of_the_Sign_%22Tau%22_(Ezekiel_IX_-2-7)_-_Walters_44616_(cropped).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "durer-negy-szel": {
+            "file": "durer-negy-szel.jpg",
+            "title": "Négy angyal feltartóztatja a szeleket",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: kardos, pajzsos angyalok és megjelölt emberek egy gyümölcsfa körül.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Four_Angels_Holding_the_Winds,_1498,_NGA_142354.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "ravenna-vertanuk-reszlet": {
+            "file": "ravenna-vertanuk-reszlet.jpg",
+            "title": "Vértanúk menete, mozaik (részlet)",
+            "date": "6. század",
+            "holder": "Sant’Apollinare Nuovo, Ravenna",
+            "alt": "Fehér ruhás férfiak sora koszorúval a kezében, pálmafák között",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Chester M. Wood",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sant_Apollinare_Nuovo_South_Wall_Panorama.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

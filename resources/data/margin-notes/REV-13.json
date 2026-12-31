@@ -1,0 +1,275 @@
+{
+    "reference": "Jel 13",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a tengerből egy vadállat bukkan fel",
+            "title": "A fenevad",
+            "picture": "durer-fenevad",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 2,
+            "phrase": "hasonlított a párduchoz",
+            "title": "Dániel négy vadállata",
+            "reference": "Dán 7,3",
+            "excerpt": "A tengerből négy hatalmas vadállat bukkant fel.",
+            "picture": "dore-negy-vadallat",
+            "caption": "Gustave Doré, 1866"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "halálos sebe meggyógyult",
+            "title": "Nero császár",
+            "picture": "nero-fej",
+            "caption": "Márványfej, 1. század",
+            "body": "Nero 68-ban öngyilkos lett, de sokáig tartotta magát a hír, hogy él, és visszatér. Sok kutató erre vonatkoztatja a verset.",
+            "source": "Suetonius, Nero 57; Tacitus, Korunk története 2,8"
+        },
+        {
+            "side": "right",
+            "priority": 10,
+            "verse": 5,
+            "phrase": "Gőgös, káromló szája volt",
+            "title": "Dániel látomása",
+            "reference": "Dán 7,8",
+            "excerpt": "emberi szemhez hasonló szemek voltak, meg fennhéjázón beszélő száj"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 7,
+            "phrase": "hogy megtámadja a szenteket",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 677,
+            "excerpt": "Az Egyház az Ország dicsőségébe csak ezen utolsó Húsvéton át léphet be, melyben követi Urát halálában és föltámadásában."
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 10,
+            "phrase": "Aki karddal öl",
+            "title": "Jézus a Getszemáni-kertben",
+            "reference": "Mt 26,52",
+            "excerpt": "Aki kardot ragad, az kard által vész el."
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 11,
+            "phrase": "mint a Báránynak",
+            "title": "Jézus a hamis prófétákról",
+            "reference": "Mt 7,15",
+            "excerpt": "Báránybőrben jönnek hozzátok, de belül ragadozó farkasok."
+        },
+        {
+            "side": "left",
+            "priority": 4,
+            "verse": 14,
+            "phrase": "emeljenek szobrot",
+            "title": "Császártemplom Efezusban",
+            "picture": "efezus-domitianus",
+            "caption": "A Domitianus-templom romjai, Efezus",
+            "body": "89–90-ben, Domitianus uralkodása alatt avatták fel a császárok tiszteletére. Óriási császárszobor állt benne."
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 15,
+            "phrase": "a vadállat szobrába",
+            "title": "A vadállat szobra",
+            "picture": "angers-fenevad-szobra",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 15,
+            "phrase": "nem borulnak le",
+            "title": "Nebukadnezár szobra",
+            "reference": "Dán 3,6",
+            "excerpt": "Aki nem borul le, és nem imádja, azt még ebben az órában tüzes kemencébe fogják vetni."
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 16,
+            "phrase": "a jobb karját vagy a homlokát",
+            "title": "Izrael hitvallása",
+            "reference": "MTörv 6,8",
+            "excerpt": "jelként kösd őket a kezedre, legyenek ék a homlokodon"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 17,
+            "phrase": "nevének a számát",
+            "title": "Nero aranypénze",
+            "picture": "nero-aranypenz",
+            "caption": "54–68",
+            "body": "A héber és a görög betűk számot is jelöltek. A legismertebb magyarázat szerint a 666 a héber betűkkel írt „Neron császár” összege, de ez vitatott."
+        },
+        {
+            "side": "right",
+            "priority": 11,
+            "verse": 17,
+            "phrase": "ne adhasson-vehessen",
+            "title": "A bélyeg",
+            "picture": "angers-belyeg",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 18,
+            "phrase": "hatszázhatvanhat",
+            "title": "A 616-os szám",
+            "picture": "papirusz-115",
+            "caption": "Papirusz 115, 3–4. század, Oxford",
+            "body": "Ebben a kéziratban 616 áll a 666 helyén: a három görög betű a számot jelöli. Már Szent Ireneusz is ismerte ezt a változatot.",
+            "source": "Szent Ireneusz, Az eretnekségek ellen 5,30,1"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 18,
+            "phrase": "a vadállat számát",
+            "title": "A fenevad száma 666",
+            "picture": "blake-666",
+            "caption": "William Blake, 1805 körül"
+        }
+    ],
+    "pictures": {
+        "papirusz-115": {
+            "file": "papirusz-115.jpg",
+            "title": "Papirusz 115 (részlet)",
+            "date": "3–4. század",
+            "holder": "Ashmolean Museum, Oxford",
+            "alt": "Szakadt papirusztöredék néhány sor görög írással",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Oxford,_Sackler_Library_Ms_LXIV_4499_(Papyrus_115)_Plate_3_verso_crop_Number_of_the_Beast_%CF%87%CE%B9%CF%9B_616.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "nero-fej": {
+            "file": "nero-fej.jpg",
+            "title": "Nero császár",
+            "date": "1. század",
+            "alt": "Márványfej: telt arcú, göndör hajú fiatal férfi, kissé elfordítva.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nero_Palatino_Inv618.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "nero-aranypenz": {
+            "file": "nero-aranypenz.jpg",
+            "title": "Nero aranypénze",
+            "date": "54–68",
+            "holder": "American Numismatic Society, New York",
+            "alt": "Aranypénz, rajta Nero feje jobbra néz, felirata NERO CAESAR",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Gold_Aureus_of_Nero.png",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "durer-fenevad": {
+            "file": "durer-fenevad.jpg",
+            "title": "A bárányszarvú fenevad",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: hétfejű szörny és bárányszarvú állat, előttük hódoló emberek, fölöttük trónoló alak.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Beast_with_Two_Horns_like_a_Lamb,_probably_c._1496-1498,_NGA_6683.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "dore-negy-vadallat": {
+            "file": "dore-negy-vadallat.jpg",
+            "title": "Dániel látomása a négy vadállatról",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: viharos tengerből kiemelkedő szörnyek, a sziklaparton álló kis alak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:132.Daniel%27s_Vision_of_the_Four_Beasts.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "blake-666": {
+            "file": "blake-666.jpg",
+            "title": "A fenevad száma 666",
+            "creator": "William Blake",
+            "date": "1805",
+            "holder": "Rosenbach Museum, Philadelphia",
+            "alt": "Két szarvas, szárnyas szörny, az alsó széttárt karral egy oltár előtt",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_number_of_the_beast_is_666_Philadelphia,_Rosenbach_Museum_and_Library.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "angers-fenevad-szobra": {
+            "file": "angers-fenevad-szobra.jpg",
+            "title": "A vadállat szobra (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Emberek térdelnek egy talapzaton álló, többfejű állatszobor előtt",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG042_F_Angers.jpg",
+            "focus": [
+                65,
+                50
+            ]
+        },
+        "angers-belyeg": {
+            "file": "angers-belyeg.jpg",
+            "title": "A bélyeg (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Kétszarvú alak embereket jelöl meg, jobbra egy lovas",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG043_F_Angers.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "efezus-domitianus": {
+            "file": "efezus-domitianus.jpg",
+            "title": "A Domitianus-templom romjai",
+            "alt": "Két magas pillér domborművű alakokkal, mögöttük téglaboltozatok",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Bernard Gagnon",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ephesus_-_Temple_of_Domitian_02.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

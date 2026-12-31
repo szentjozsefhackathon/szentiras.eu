@@ -1,0 +1,208 @@
+{
+    "reference": "Jel 9",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "sáskák lepték el a földet",
+            "title": "Sáskajárás",
+            "picture": "fenykep-saskajaras",
+            "caption": "Palesztina, 20. század első fele",
+            "body": "A sáskák nagy rajokban vonulnak, és a zöld növényzetet lerágják."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "a skorpió megmarja az embert",
+            "title": "Skorpió",
+            "picture": "skorpio",
+            "caption": "Leiurus quinquestriatus",
+            "body": "A Közel-Kelet egyik legmérgesebb skorpiója, Izraelben is él."
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 6,
+            "phrase": "keresni fogják a halált",
+            "title": "Jób könyve",
+            "reference": "Jób 3,21",
+            "excerpt": "Várják a halált, de az bizony nem jön"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 8,
+            "phrase": "az oroszlán foga",
+            "title": "Joel próféta a sáskákról",
+            "reference": "Joel 1,6",
+            "excerpt": "fogai, mint az oroszlán fogai"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 9,
+            "phrase": "harci szekerek zörgése",
+            "title": "Joel próféta a sáskákról",
+            "reference": "Joel 2,5",
+            "excerpt": "Hangjuk, mint a harci szekereké, amelyek a hegyek magasára hágnak"
+        },
+        {
+            "side": "left",
+            "priority": 4,
+            "verse": 11,
+            "phrase": "Apollión a neve",
+            "title": "Apollón",
+            "picture": "apollo-belvedere",
+            "caption": "Belvederei Apollón, 2. századi római másolat",
+            "body": "Az Apollión görög szó, jelentése „pusztító”. Többen Apollón isten nevére való célzást látnak benne, ez vitatott."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 11,
+            "phrase": "A mélység angyala volt a királyuk",
+            "title": "A sáskák királya",
+            "picture": "angers-saskakiraly",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 14,
+            "phrase": "a nagy Eufrátesz folyónál",
+            "title": "Az Eufrátesz",
+            "picture": "eufratesz",
+            "caption": "Rumkale, Törökország",
+            "body": "A könyv írásakor itt húzódott a Római és a Pártus Birodalom határa."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 14,
+            "phrase": "Oldozd fel a négy angyalt",
+            "title": "A négy büntető angyal",
+            "picture": "durer-negy-angyal",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "olyan volt, mint az oroszláné",
+            "title": "Oroszlánfejű lovak",
+            "picture": "sever-lovasok",
+            "caption": "Saint-Severi Beatus-kódex, 11. század"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 20,
+            "phrase": "bálványokat",
+            "title": "115. zsoltár",
+            "reference": "Zsolt 115,5",
+            "excerpt": "Van szájuk, de nem beszélnek, van szemük, de nem látnak"
+        }
+    ],
+    "pictures": {
+        "fenykep-saskajaras": {
+            "file": "fenykep-saskajaras.jpg",
+            "title": "Sáskajárás Palesztinában",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1898–1946",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: sáskaraj a felhős égen a dombok fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Locust_in_the_sky_LOC_matpc.10285.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "skorpio": {
+            "file": "skorpio.jpg",
+            "title": "Skorpió",
+            "alt": "Sárga skorpió a homokos földön, felemelt farokkal",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "מינוזיג",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Deathstalker_(Leiurus_quinquestriatus)_6.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "eufratesz": {
+            "file": "eufratesz.jpg",
+            "title": "Az Eufrátesz Rumkalénál",
+            "alt": "Széles kék folyó kanyarodik egy sziklás várrom körül",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato from Frankfurt, Germany",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Euphrates_River_in_Turkey,_Rumkale_(52031477798).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "apollo-belvedere": {
+            "file": "apollo-belvedere.jpg",
+            "title": "A belvederei Apollón",
+            "date": "2. század",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Göndör hajú ifjú márványszobra oldalról, vállán tegez",
+            "license": "CC BY 2.5",
+            "license_url": "https://creativecommons.org/licenses/by/2.5/",
+            "attribution": "Marie-Lan Nguyen",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Belvedere_Apollo_Pio-Clementino_Inv1015_n5.jpg",
+            "focus": [
+                60,
+                30
+            ]
+        },
+        "durer-negy-angyal": {
+            "file": "durer-negy-angyal.jpg",
+            "title": "A négy büntető angyal",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: karddal lesújtó angyalok, fölöttük oroszlánfejű lovakon érkező sereg.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Four_Avenging_Angels,_probably_c._1496-1498,_NGA_52560.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "sever-lovasok": {
+            "file": "sever-lovasok.jpg",
+            "title": "Az oroszlánfejű lovak",
+            "date": "11. század",
+            "holder": "Bibliothèque nationale de France, Párizs",
+            "alt": "Középkori könyvkép: színes sávokban oroszlánfejű lovakon ülő páncélos lovasok, alul holttestek",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:ApocalypseStSeverFol148vHorsesWithHeadsOfLions2.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "angers-saskakiraly": {
+            "file": "angers-saskakiraly.jpg",
+            "title": "A sáskák királya (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Koronás lovas, mögötte füstből előjövő sáskák és egy leeső csillag",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG019_F_Angers.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

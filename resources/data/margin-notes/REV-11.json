@@ -1,0 +1,269 @@
+{
+    "reference": "Jel 11",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Isten templomát",
+            "title": "A templom makettje",
+            "picture": "masodik-templom",
+            "caption": "Heródes temploma, Izrael Múzeum, Jeruzsálem",
+            "body": "A rómaiak 70-ben lerombolták.",
+            "source": "Josephus Flavius, A zsidó háború 6"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 1,
+            "phrase": "mérőnádat",
+            "title": "Ezekiel új temploma",
+            "reference": "Ez 40,3",
+            "excerpt": "lenzsinórt tartott a kezében, meg egy mérővesszőt",
+            "picture": "ezekiel-uj-templom",
+            "caption": "Metszet, 1697"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "a pogányoké lesz",
+            "title": "A jeruzsálemi templom tiltó felirata",
+            "picture": "korlat-felirat",
+            "caption": "1. század",
+            "body": "A pogányok csak a templom külső udvarára léphettek be. A görög felirat halállal fenyegette, aki beljebb megy."
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 2,
+            "phrase": "a szent várost",
+            "title": "Jeruzsálem ostroma 70-ben",
+            "reference": "Lk 21,24",
+            "excerpt": "Jeruzsálemet pogányok fogják tiporni",
+            "picture": "roberts-jeruzsalem",
+            "caption": "David Roberts, 1850"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "Két tanúmnak",
+            "title": "A két tanú és a vadállat",
+            "picture": "bambergi-ket-tanu",
+            "caption": "Bambergi Apokalipszis, 1000 körül"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 4,
+            "phrase": "két olajfa",
+            "title": "Zakariás próféta",
+            "reference": "Zak 4,3",
+            "excerpt": "Mellette két olajfa van, az egyik jobbról, a másik meg balról."
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 5,
+            "phrase": "tűz csap ki szájukból",
+            "title": "Illés és a tűz",
+            "reference": "2Kir 1,10",
+            "excerpt": "tűz csapott le az égből",
+            "picture": "dore-ahazja-kovetei",
+            "caption": "Gustave Doré, 1866"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "hogy bezárják az eget",
+            "title": "Illés és Hénok",
+            "reference": "1Kir 17,1",
+            "excerpt": "ezekben az években ne hulljon se harmat, se eső",
+            "picture": "illes-henok-ikon",
+            "caption": "Ikon, 17. század",
+            "body": "Az ókeresztény írók, így Hippolütosz, a két tanút Illéssel és Hénokkal azonosították."
+        },
+        {
+            "side": "right",
+            "priority": 10,
+            "verse": 7,
+            "phrase": "legyőzi és megöli őket",
+            "title": "A két tanú halála",
+            "picture": "angers-ket-tanu",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 11,
+            "phrase": "az élet lehelete",
+            "title": "Ezekiel próféta",
+            "reference": "Ez 37,10",
+            "excerpt": "éltető lehelet szállt beléjük, életre keltek, talpra álltak"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 12,
+            "phrase": "egy felhőn fölszálltak az égbe",
+            "title": "Illés elragadtatása",
+            "reference": "2Kir 2,11",
+            "excerpt": "Illés a forgószéllel fölment az égbe",
+            "picture": "angeli-illes",
+            "caption": "Giuseppe Angeli, 1740 körül"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 15,
+            "phrase": "uralkodni fog örökkön-örökké",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 450,
+            "excerpt": "az egész emberi történelem kulcsát, középpontját és célját Urában és Mesterében találja meg"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 19,
+            "phrase": "a szövetség ládája",
+            "title": "A szövetség ládája",
+            "reference": "2Makk 2,5",
+            "excerpt": "odavitte a sátort, a szövetség ládáját",
+            "picture": "field-lada",
+            "caption": "Erastus Salisbury Field, 1865–1880 körül",
+            "body": "A láda sorsa Jeruzsálem Kr. e. 587-es pusztulása óta ismeretlen."
+        }
+    ],
+    "pictures": {
+        "korlat-felirat": {
+            "file": "korlat-felirat.jpg",
+            "title": "A jeruzsálemi templom tiltó felirata",
+            "date": "1. század",
+            "holder": "Régészeti Múzeum, Isztambul",
+            "alt": "Kőtábla görög nagybetűs felirattal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "oncenawhile",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Warning_Inscription.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "field-lada": {
+            "file": "field-lada.jpg",
+            "title": "A szövetség ládája",
+            "creator": "Erastus Salisbury Field",
+            "date": "1865–1880 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: aratók a búzatáblán, mögöttük szekéren érkezik a szövetség ládája.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ark_of_the_Covenant_(Erastus_Salisbury_Field).jpg",
+            "focus": [
+                55,
+                40
+            ]
+        },
+        "bambergi-ket-tanu": {
+            "file": "bambergi-ket-tanu.jpg",
+            "title": "A két tanú és a mélységből feljövő vadállat",
+            "creator": "",
+            "date": "1000 körül",
+            "holder": "Staatsbibliothek, Bamberg",
+            "alt": "Miniatúra a Bambergi Apokalipszisből: két-két próféta arany háttér előtt, köztük kígyótestű állat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:BambergApocalypseFolio027v2ProphetsAndBeastFromAbyss.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "illes-henok-ikon": {
+            "file": "illes-henok-ikon.jpg",
+            "title": "Illés és Hénok",
+            "date": "17. század",
+            "holder": "Történeti Múzeum, Sanok",
+            "alt": "Ikon: két ősz szakállú, dicsfényes férfi ül egymás mellett, fölöttük repülő madár",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:MHS_Eliasz_i_Enoch_XVII_w_p.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "ezekiel-uj-templom": {
+            "file": "ezekiel-uj-templom.jpg",
+            "title": "Ezekiel látomása az új templomról",
+            "creator": "",
+            "date": "1697",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézmetszet: két férfi áll a templom előtt, egyikük mérőrudat tart.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ezechi%C3%ABls_visioen_van_de_nieuw_te_bouwen_tempel_in_Jeruzalem,_RP-P-OB-53.925.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "dore-ahazja-kovetei": {
+            "file": "dore-ahazja-kovetei.jpg",
+            "title": "Illés elpusztítja Ahazja küldötteit",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: villám sújt a hegyoldalon menekülő lovasokra.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:094.Elijah_Destroys_the_Messengers_of_Ahaziah.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "angeli-illes": {
+            "file": "angeli-illes.jpg",
+            "title": "Illés elragadtatása a tüzes szekéren",
+            "creator": "Giuseppe Angeli",
+            "date": "1740 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: lángoló szekéren, fehér lovakkal emelkedik Illés, lent Elizeus kitárja a karját.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Elijah_Taken_Up_in_a_Chariot_of_Fire_E11219.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "roberts-jeruzsalem": {
+            "file": "roberts-jeruzsalem.jpg",
+            "title": "Jeruzsálem ostroma és pusztulása",
+            "creator": "David Roberts",
+            "date": "1850",
+            "holder": null,
+            "alt": "Festmény: lángoló város füstje a dombok fölött, az előtérben a római sereg.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_The_Siege_and_Destruction_of_Jerusalem_by_the_Romans_Under_the_Command_of_Titus,_A.D._70.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "angers-ket-tanu": {
+            "file": "angers-ket-tanu.jpg",
+            "title": "A két tanú halála (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Vadállat karddal támad két emberre, egyikük a földön fekszik",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG027_F_Angers.jpg",
+            "focus": [
+                30,
+                50
+            ]
+        }
+    }
+}

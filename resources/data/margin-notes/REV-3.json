@@ -1,0 +1,262 @@
+{
+    "reference": "Jel 3",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 1,
+            "phrase": "A szárdeszi egyház",
+            "title": "Szárdesz",
+            "picture": "szardesz-artemisz",
+            "caption": "Artemisz temploma, Sart, Törökország",
+            "body": "A gazdag Lídia királyi székhelye volt. Artemisz-temploma az ókor legnagyobb ión templomai közé tartozott."
+        },
+        {
+            "side": "left",
+            "priority": 5,
+            "verse": 2,
+            "phrase": "Ébredj fel",
+            "title": "Kroiszosz pénze",
+            "picture": "kroiszosz",
+            "caption": "Aranypénz, Szárdesz, Kr. e. 6. század",
+            "body": "Kroiszosz lüd király idején a perzsák a fellegvár egy őrizetlen, meredek oldalán jutottak be Szárdeszbe.",
+            "source": "Hérodotosz 1,84"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 3,
+            "phrase": "mint a tolvaj",
+            "title": "Jézus szava",
+            "reference": "Mt 24,43",
+            "excerpt": "Ha a ház ura tudná, hogy melyik órában jön a tolvaj, bizonyára virrasztana"
+        },
+        {
+            "side": "left",
+            "priority": 6,
+            "verse": 4,
+            "phrase": "néhányan Szárdeszben",
+            "title": "Zsinagóga Szárdeszben",
+            "picture": "szardesz-zsinagoga",
+            "caption": "3. század",
+            "body": "1962-ben tárták fel, az ókorból ismert legnagyobb zsinagógák egyike."
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 5,
+            "phrase": "az élet könyvéből",
+            "title": "Mózes imája",
+            "reference": "Kiv 32,32",
+            "excerpt": "akkor törölj ki engem a könyvedből, amelyet írtál"
+        },
+        {
+            "side": "left",
+            "priority": 4,
+            "verse": 7,
+            "phrase": "A filadelfiai egyház",
+            "title": "Filadelfia",
+            "picture": "filadelfia-bazilika",
+            "caption": "Bizánci templom pillérei, Alaşehir",
+            "body": "A várost 17-ben földrengés rongálta meg. Sztrabón szerint a falai folyton repedeztek.",
+            "source": "Tacitus, Évkönyvek 2,47; Sztrabón, Geógraphika"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Dávid kulcsa",
+            "title": "Izajás próféta",
+            "reference": "Iz 22,22",
+            "excerpt": "Az ő vállára teszem le Dávid házának kulcsát, amit kinyit, azt senki be nem zárja"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 14,
+            "phrase": "az Ámen",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1065,
+            "excerpt": "Jézus Krisztus maga az „Amen”"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 14,
+            "phrase": "A laodiceai egyház",
+            "title": "Pál a laodiceaiakról",
+            "reference": "Kol 4,16",
+            "excerpt": "gondoskodjatok róla, hogy a laodiceai egyházban is felolvassák"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 16,
+            "phrase": "langyos vagy",
+            "title": "Meszes hőforrások",
+            "picture": "pamukkale",
+            "caption": "Pamukkale, az ókori Hierapolisz",
+            "body": "Laodicea közelében ma is langyosra hűlő hőforrások vannak. Hogy a hasonlat a város vizére utal-e, az vitatott."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 17,
+            "phrase": "Gazdag vagyok",
+            "title": "Laodicea",
+            "picture": "laodicea",
+            "caption": "Romok, Denizli mellett, Törökország",
+            "body": "A 60-as földrengés után a város Róma segítsége nélkül, a saját erejéből épült újjá.",
+            "source": "Tacitus, Évkönyvek 14,27"
+        },
+        {
+            "side": "left",
+            "priority": 7,
+            "verse": 18,
+            "phrase": "kenetet",
+            "title": "Szemorvosok bélyegzői",
+            "picture": "szemorvos-belyegzo",
+            "caption": "Római kori kőbélyegzők",
+            "body": "Ezekkel nyomták a készítmény nevét a szárított szemkenőcsbe. A verset gyakran kötik a Laodicea környéki orvosi iskolához, de ez vitatott."
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 19,
+            "phrase": "korholom és fenyítem",
+            "title": "Példabeszédek könyve",
+            "reference": "Péld 3,12",
+            "excerpt": "Az Úr megfeddi azt, akit szeret, mint apa a fiát"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 20,
+            "phrase": "az ajtóban állok és kopogok",
+            "title": "A világ világossága",
+            "picture": "hunt-vilag",
+            "caption": "William Holman Hunt, 1853–1854"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 20,
+            "phrase": "vele eszem",
+            "title": "Jézus az éber szolgákról",
+            "reference": "Lk 12,37",
+            "excerpt": "felövezi magát, asztalhoz ülteti őket, és megy, hogy kiszolgálja őket"
+        }
+    ],
+    "pictures": {
+        "laodicea": {
+            "file": "laodicea.jpg",
+            "title": "Laodicea romjai",
+            "alt": "Oszlopok és kapuívek egy füves romterületen",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato from FRANKFURT, Germany",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Laodicea_on_the_Lycus,_Phrygia,_Turkey_(21625638235).jpg",
+            "focus": [
+                40,
+                50
+            ]
+        },
+        "pamukkale": {
+            "file": "pamukkale.jpg",
+            "title": "Pamukkale mészmedencéi",
+            "alt": "Fehér mészlépcsők kék vízzel teli medencékkel",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Antoine Taveneaux",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pamukkale_30.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "szardesz-artemisz": {
+            "file": "szardesz-artemisz.jpg",
+            "title": "Artemisz temploma Szárdeszben",
+            "date": "Kr. e. 3. század – Kr. u. 2. század",
+            "alt": "Két magas oszlop és oszlopcsonkok egy templom romjai közt, háttérben hegyek",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato from FRANKFURT, Germany",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Artemis,_originally_built_in_300_BC,_renovated_by_the_Romans_in_the_2nd_century_AD,_Sardis,_Lydia_(32015884502).jpg",
+            "focus": [
+                65,
+                45
+            ]
+        },
+        "filadelfia-bazilika": {
+            "file": "filadelfia-bazilika.jpg",
+            "title": "Bizánci templom pillérei Filadelfiában",
+            "alt": "Két vastag, leomlott tetejű kőpillér egy város közepén",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "simonjenkins",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ala%C5%9Fehir_Church_of_St._John.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "kroiszosz": {
+            "file": "kroiszosz.jpg",
+            "title": "Kroiszosz aranypénze",
+            "date": "Kr. e. 6. század",
+            "alt": "Kis aranypénz, rajta egymással szemben egy oroszlán és egy bika feje",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "CNG Coins",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Kroisos._Circa_564-53-550-39_BC._AV_Stater_(16mm,_10.76_g)._Heavy_series._Sardes_mint_(cropped).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "szardesz-zsinagoga": {
+            "file": "szardesz-zsinagoga.jpg",
+            "title": "A szárdeszi zsinagóga",
+            "date": "3. század",
+            "alt": "Kövezett csarnok romja faragott kapuzattal és téglafalakkal",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato from FRANKFURT, Germany",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Sardis_Synagogue,_late_3rd_century_AD,_Sardis,_Lydia,_Turkey_(19331773400).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "hunt-vilag": {
+            "file": "hunt-vilag.jpg",
+            "title": "A világ világossága",
+            "creator": "William Holman Hunt",
+            "date": "1853–1854",
+            "holder": "Keble College, Oxford",
+            "alt": "Festmény: töviskoronás, lámpást tartó Krisztus benőtt ajtón kopogtat éjszaka.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hunt,_William_Homan_-_The_Light_of_the_World_-_1853-54.jpg",
+            "focus": [
+                50,
+                12
+            ]
+        },
+        "szemorvos-belyegzo": {
+            "file": "szemorvos-belyegzo.jpg",
+            "title": "Római szemorvosok bélyegzői",
+            "date": "Római kor",
+            "holder": "Wellcome Collection, London",
+            "alt": "Két kis kőtömb fordított latin betűkkel",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Wellcome Collection",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Oculist_stamps_or_seals._Wellcome_L0006130.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

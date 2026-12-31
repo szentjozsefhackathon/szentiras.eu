@@ -1,0 +1,183 @@
+{
+    "reference": "Jel 17",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "a nagy kéjnő ítéletét",
+            "title": "A nagy Babilon",
+            "picture": "durer-babilon",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 1,
+            "phrase": "a nagy vizek fölött ül",
+            "title": "Jeremiás Babilonról",
+            "reference": "Jer 51,13",
+            "excerpt": "Te, aki a nagy vizek mellett lakol és gazdag vagy kincsekben"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "skarlátvörös vadállaton ült",
+            "title": "A babiloni kéjnő",
+            "picture": "blake-babilon",
+            "caption": "William Blake, 1809"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 4,
+            "phrase": "bíborba és skarlátba öltözve",
+            "title": "Bíborcsiga",
+            "picture": "biborcsiga",
+            "caption": "Tüskés bíborcsiga",
+            "body": "A bíborfestéket tengeri csigák váladékából nyerték. A bíbor drága volt, és rangot jelzett."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 4,
+            "phrase": "telt aranyserleg",
+            "title": "Jeremiás Babilonról",
+            "reference": "Jer 51,7",
+            "excerpt": "Aranyserleg volt Babilon az Úr kezében, amely az egész földet megrészegítette."
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 7,
+            "phrase": "az asszony titkát",
+            "title": "Az asszony a vadállaton",
+            "picture": "angers-babilon",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 12,
+            "phrase": "tíz királyt jelent",
+            "title": "Dániel látomása",
+            "reference": "Dán 7,24",
+            "excerpt": "ebből az országból tíz király jut hatalomra"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 14,
+            "phrase": "legyőzi őket",
+            "title": "2. zsoltár",
+            "reference": "Zsolt 2,2",
+            "excerpt": "A föld királyai fölkelnek, nagyjai összeesküsznek az Úr ellen"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 16,
+            "phrase": "tűzön megégetik",
+            "title": "A nagy Babilon bukása",
+            "picture": "hortus-babilon",
+            "caption": "Hortus deliciarum, 12. század (19. századi másolat)"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 18,
+            "phrase": "a föld királyain uralkodik",
+            "title": "Róma",
+            "picture": "lorrain-forum-romanum",
+            "caption": "A Forum Romanum, Claude Lorrain, 1636",
+            "body": "A legtöbb magyarázó szerint a Babilon név itt Rómát jelöli."
+        }
+    ],
+    "pictures": {
+        "biborcsiga": {
+            "file": "biborcsiga.jpg",
+            "title": "Tüskés bíborcsiga (Bolinus brandaris)",
+            "alt": "Sárgás, tüskés csigaház vörös moszatok között.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Holger Krisp",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Brandhorn_Bolinus_brandaris.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "lorrain-forum-romanum": {
+            "file": "lorrain-forum-romanum.jpg",
+            "title": "A Forum Romanum",
+            "creator": "Claude Lorrain",
+            "date": "1636",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézkarc: oszlopok, diadalív és állatok a római romok között, elöl beszélgető emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Forum_Romanum_te_Rome_Le_Campo_Vaccino,_RP-P-1951-589.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "durer-babilon": {
+            "file": "durer-babilon.jpg",
+            "title": "A babiloni parázna",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: hétfejű állaton ülő, díszes ruhájú asszony serleggel, előtte bámészkodó emberek.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Babylonian_Whore,_probably_c._1496-1498,_NGA_6684.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "blake-babilon": {
+            "file": "blake-babilon.jpg",
+            "title": "A babiloni kéjnő",
+            "creator": "William Blake",
+            "date": "1809",
+            "holder": "British Museum, London",
+            "alt": "Koronás, félmeztelen nő serleggel egy hétfejű lény hátán",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Whore-of-babylon-blake-1809.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "hortus-babilon": {
+            "file": "hortus-babilon.jpg",
+            "title": "A nagy Babilon bukása",
+            "creator": "Herrad von Landsberg kódexe nyomán",
+            "date": "12. század",
+            "alt": "Lángok között lezuhanó koronás nő és sárkány, fölötte angyal és álló alakok",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Herrad_von_Landsberg_whore_babylon.jpg",
+            "focus": [
+                50,
+                70
+            ]
+        },
+        "angers-babilon": {
+            "file": "angers-babilon.jpg",
+            "title": "Az asszony a vadállaton (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Angyal viszi Jánost, jobbra hétfejű állaton ülő asszony serleget emel",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG063_F_Angers.jpg",
+            "focus": [
+                60,
+                50
+            ]
+        }
+    }
+}

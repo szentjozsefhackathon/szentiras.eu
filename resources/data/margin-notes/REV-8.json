@@ -1,0 +1,236 @@
+{
+    "reference": "Jel 8",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 1,
+            "phrase": "csönd lett az égben",
+            "title": "Szofoniás próféta",
+            "reference": "Szof 1,7",
+            "excerpt": "Hallgassatok el az Úr, az Isten előtt, mert közel van az Úr napja."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "hét harsonát kaptak",
+            "title": "A hét harsonás angyal",
+            "picture": "durer-harsonak",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 3,
+            "phrase": "aranyfüstölő",
+            "title": "Az illatáldozat oltára",
+            "reference": "Lev 16,12",
+            "excerpt": "Tegyen a füstölőbe parazsat",
+            "picture": "tissot-fustoloaldozat-oltara",
+            "caption": "James Tissot, 1900 körül"
+        },
+        {
+            "side": "left",
+            "priority": 4,
+            "verse": 3,
+            "phrase": "Sok tömjént",
+            "title": "Tömjén",
+            "picture": "tomjen",
+            "caption": "Gyantaszemcsék",
+            "body": "Arábia déli részéről és Kelet-Afrikából hozták."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 7,
+            "phrase": "vérrel vegyes jégeső",
+            "title": "A hetedik csapás",
+            "reference": "Kiv 9,24",
+            "excerpt": "olyan pusztító erejű jégeső, amilyet még nem láttak",
+            "picture": "martin-jegeso",
+            "caption": "John Martin, 1823"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 8,
+            "phrase": "lángban égő hatalmas hegy",
+            "title": "A Vezúv",
+            "picture": "wright-vezuv",
+            "caption": "Joseph Wright of Derby, 18. század",
+            "body": "A Vezúv 79-es kitörése elpusztította Pompejit és Herculaneumot.",
+            "source": "Ifj. Plinius, Levelek 6,16; 6,20"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 8,
+            "phrase": "vérré vált",
+            "title": "Az első egyiptomi csapás",
+            "reference": "Kiv 7,20",
+            "excerpt": "a folyó egész vize vérré változott"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 10,
+            "phrase": "lehullott egy nagy csillag",
+            "title": "A harmadik harsona",
+            "picture": "harmadik-harsona",
+            "caption": "Orosz óhitű nyomtatvány, 1909"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "Üröm volt a neve",
+            "title": "Üröm",
+            "picture": "urom",
+            "caption": "Fehér üröm, Izrael",
+            "body": "Keserű ízű növény, a Júdeai- és a Negev-sivatagban is nő."
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 11,
+            "phrase": "megkeseredett",
+            "title": "Jeremiás próféta",
+            "reference": "Jer 9,14",
+            "excerpt": "ürmöt adok ennek a népnek ételül"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 12,
+            "phrase": "elsötétedett",
+            "title": "A sötétség Egyiptomban",
+            "reference": "Kiv 10,22",
+            "excerpt": "három napig sűrű sötétség szállt egész Egyiptomra",
+            "picture": "dore-sotetseg",
+            "caption": "Gustave Doré, 1866"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "egy sas repült",
+            "title": "A sas jajkiáltása",
+            "picture": "angers-sas",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        }
+    ],
+    "pictures": {
+        "tissot-fustoloaldozat-oltara": {
+            "file": "tissot-fustoloaldozat-oltara.jpg",
+            "title": "Az illatáldozat oltára",
+            "creator": "James Tissot",
+            "date": "1900 körül",
+            "holder": "John Rylands Library, Manchester",
+            "alt": "Tollrajz: keskeny, szarvakkal díszített oltár hordozórudakkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_153_The_altar_of_incense_(Exodus_30_1)_for_Brunoff_144_L%27autel_des_parfums.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "urom": {
+            "file": "urom.jpg",
+            "title": "Fehér üröm",
+            "alt": "Szürkészöld, apró levelű cserje",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "באוקטובר",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Artemisia_herba-alba.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "wright-vezuv": {
+            "file": "wright-vezuv.jpg",
+            "title": "A Vezúv Porticiból",
+            "creator": "Joseph Wright of Derby",
+            "date": "1774–1776 körül",
+            "holder": "Huntington Library, San Marino",
+            "alt": "Éjszakai vulkánkitörés, izzó lávaoszlop és füst a hegy fölött",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_-_Vesuvius_from_Portici.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "durer-harsonak": {
+            "file": "durer-harsonak.jpg",
+            "title": "A hét harsonás angyal",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: az oltár körül harsonákat kapó angyalok, alattuk csapások a földön és a tengeren.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Seven_Angels_with_the_Trumpets,_probably_c._1496-1498,_NGA_850.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "angers-sas": {
+            "file": "angers-sas.jpg",
+            "title": "A sas jajkiáltása",
+            "creator": "Jean Bondol terve",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Szalagot tartó nagy sas repül egy omladozó város fölött, mellette János",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Kimon Berlin, user:Gribeco",
+            "source_url": "https://commons.wikimedia.org/wiki/File:L%27aigle_de_malheur.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "martin-jegeso": {
+            "file": "martin-jegeso.jpg",
+            "title": "A hetedik csapás",
+            "creator": "John Martin",
+            "date": "1823",
+            "holder": "Museum of Fine Arts, Boston",
+            "alt": "Festmény: örvénylő viharfelhő alatt villám és jégeső sújtja az egyiptomi várost, a falon Mózes emeli fel a karját.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Martin,_John_-_The_Seventh_Plague_-_1823.jpg",
+            "focus": [
+                35,
+                45
+            ]
+        },
+        "dore-sotetseg": {
+            "file": "dore-sotetseg.jpg",
+            "title": "A kilencedik csapás: a sötétség",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: sötét ég alatt lépcsőkön összebújó, leboruló egyiptomiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:034.The_Ninth_Plague._Darkness.jpg",
+            "focus": [
+                35,
+                60
+            ]
+        },
+        "harmadik-harsona": {
+            "file": "harmadik-harsona.jpg",
+            "title": "A harmadik harsona",
+            "date": "1909",
+            "alt": "Harsonázó angyal, az égből lángoló csillag hull a folyókra",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Apokalipsis_trekhtolkoviy_(1909)_24_-_Third_trumpet.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

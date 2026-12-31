@@ -1,0 +1,209 @@
+{
+    "reference": "Jel 20",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "ezer évre láncra verte",
+            "title": "Az angyal a mélység kulcsával",
+            "picture": "durer-uj-jeruzsalem",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 4,
+            "phrase": "ezer évig uralkodtak Krisztussal",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 676,
+            "excerpt": "az Egyház az eljövendő ország ezen meghamisítását „millenarizmusnak” nevezett enyhébb formájában is, és főként a „belsőleg romlott” szekularizált messianizmus politikai formájában elutasította"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 6,
+            "phrase": "ezer évig uralkodnak",
+            "title": "90. zsoltár",
+            "reference": "Zsolt 90,4",
+            "excerpt": "ezer év előtted annyi, mint a tegnapi nap"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "Gógot és Magógot",
+            "title": "Góg és Magóg",
+            "reference": "Ez 38,2",
+            "excerpt": "fordulj Góg felé és Magóg földje felé",
+            "picture": "gog-magog",
+            "caption": "Orosz óhitű nyomtatvány, 1909",
+            "body": "Josephus Flavius szerint a görögök a magógokat szkítáknak nevezik.",
+            "source": "Josephus Flavius, A zsidók története 1,6,1"
+        },
+        {
+            "side": "right",
+            "priority": 10,
+            "verse": 9,
+            "phrase": "bekerítették a szentek táborát",
+            "title": "A szeretett város ostroma",
+            "picture": "angers-ostrom",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 11,
+            "phrase": "hatalmas ragyogó trónt",
+            "title": "Jézus az ítéletről",
+            "reference": "Mt 25,31",
+            "excerpt": "Amikor eljön dicsőségében az Emberfia, és vele minden angyal, helyet foglal fönséges trónján."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 12,
+            "phrase": "a tetteik szerint",
+            "title": "Az utolsó ítélet",
+            "picture": "michelangelo-itelet",
+            "caption": "Michelangelo, Sixtus-kápolna, 1536–1541"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 12,
+            "phrase": "az élet könyvét",
+            "title": "Az utolsó ítélet",
+            "reference": "Dán 7,10",
+            "excerpt": "felnyitották a könyveket",
+            "picture": "memling-itelet",
+            "caption": "Hans Memling, 1467–1473 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "A tenger visszaadta",
+            "title": "A tenger visszaadja a halottakat",
+            "picture": "torcello-reszlet",
+            "caption": "Mozaik, Torcello, 11–12. század"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 13,
+            "phrase": "visszaadta halottjait",
+            "title": "A tenger visszaadta halottait",
+            "picture": "leighton-tenger",
+            "caption": "Frederic Leighton, 1892"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 14,
+            "phrase": "A halált és az alvilágot",
+            "title": "Pál a feltámadásról",
+            "reference": "1Kor 15,26",
+            "excerpt": "Utolsó ellenségként a halál semmisül meg"
+        }
+    ],
+    "pictures": {
+        "gog-magog": {
+            "file": "gog-magog.jpg",
+            "title": "Góg és Magóg",
+            "date": "1909",
+            "alt": "Könyvkép: seregek egy fallal körülvett város előtt",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Apokalipsis_trekhtolkoviy_(1909)_64_-_O_Goze_i_Magoze.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "durer-uj-jeruzsalem": {
+            "file": "durer-uj-jeruzsalem.jpg",
+            "title": "Az angyal a mélység kulcsával",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: angyal a megláncolt sárkánnyal, a hegyen másik angyal a várost mutatja Jánosnak.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Angel_with_the_Key_to_the_Bottomless_Pit,_probably_c._1496-1498,_NGA_6685.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "michelangelo-itelet": {
+            "file": "michelangelo-itelet.jpg",
+            "title": "Az utolsó ítélet",
+            "creator": "Michelangelo",
+            "date": "1536–1541",
+            "holder": "Sixtus-kápolna, Vatikán",
+            "alt": "Freskó: középen Krisztus felemelt karral, körülötte tömeg, lent a feltámadó halottak",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "leighton-tenger": {
+            "file": "leighton-tenger.jpg",
+            "title": "A tenger visszaadta halottait",
+            "creator": "Frederic Leighton",
+            "date": "1892",
+            "holder": "Tate, London",
+            "alt": "Férfi karjában asszonnyal és gyermekkel emelkedik ki a sötét tengerből",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Frederic_Leighton_-_And_the_Sea_Gave_Up_the_Dead_Which_Were_in_It.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "memling-itelet": {
+            "file": "memling-itelet.jpg",
+            "title": "Az utolsó ítélet",
+            "creator": "Hans Memling",
+            "date": "1467–1473 körül",
+            "holder": "Nemzeti Múzeum, Gdańsk",
+            "alt": "Festmény: szárnyas oltár: szivárványon ülő Krisztus, alatta a feltámadókat mérlegelő Mihály arkangyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Das_J%C3%BCngste_Gericht_(Memling).jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "torcello-reszlet": {
+            "file": "torcello-reszlet.jpg",
+            "title": "Az utolsó ítélet, mozaik (részlet)",
+            "date": "11–12. század",
+            "holder": "Santa Maria Assunta, Torcello",
+            "alt": "Két angyal harsonát fúj, mellettük a tengerben ülő alak, halak és szörnyek emberi testrészekkel",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Torcello_Cathedral_-_Last_Judgement.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "angers-ostrom": {
+            "file": "angers-ostrom.jpg",
+            "title": "A szeretett város ostroma (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Katonák egy bástyás vár előtt, tűz hull az égből",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG069_F_Angers.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

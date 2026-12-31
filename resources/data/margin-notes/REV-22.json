@@ -1,0 +1,258 @@
+{
+    "reference": "Jel 22",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "az élet folyóját",
+            "title": "Az élet vizének kútja",
+            "picture": "genti-kut",
+            "caption": "Hubert és Jan van Eyck, 1432",
+            "body": "A kút peremén latinul ez a vers olvasható."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 2,
+            "phrase": "az élet fái",
+            "title": "Az élet fája",
+            "reference": "Ez 47,12",
+            "excerpt": "minden hónapban friss gyümölcsöt hoznak, mert vizük a szentélyből fakad",
+            "picture": "klimt-eletfa",
+            "caption": "Gustav Klimt, 1910–1911"
+        },
+        {
+            "side": "right",
+            "priority": 12,
+            "verse": 3,
+            "phrase": "Isten és a Bárány trónja",
+            "title": "Az élet folyója",
+            "picture": "angers-elet-folyoja",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 4,
+            "phrase": "Látni fogják arcát",
+            "title": "A nyolc boldogság",
+            "reference": "Mt 5,8",
+            "excerpt": "Boldogok a tiszta szívűek, mert meglátják az Istent."
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 5,
+            "phrase": "uralkodni fognak örökkön-örökké",
+            "title": "A menny mezői",
+            "picture": "martin-menny",
+            "caption": "John Martin, 1851–1853 körül"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 8,
+            "phrase": "Én, János",
+            "title": "János evangélista Patmoszon",
+            "picture": "memling-patmosz",
+            "caption": "Hans Memling, 1479 körül"
+        },
+        {
+            "side": "right",
+            "priority": 11,
+            "verse": 10,
+            "phrase": "Ne pecsételd le",
+            "title": "Dániel próféta",
+            "reference": "Dán 12,4",
+            "excerpt": "pecsételd le a könyvet a végső időkig"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "a fényes hajnalcsillag",
+            "title": "A Vénusz",
+            "reference": "Szám 24,17",
+            "excerpt": "Csillag tűnik fel Jákob (törzséből)",
+            "picture": "venusz",
+            "caption": "A Vénusz a tenger fölött",
+            "body": "A hajnalcsillag a Vénusz bolygó. A Nap és a Hold után a legfényesebb égitest."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "az élet vizét",
+            "title": "A kereszt és az élet vize",
+            "reference": "Jn 7,37",
+            "excerpt": "Aki szomjazik, jöjjön hozzám, és igyék",
+            "picture": "clemente-reszlet",
+            "caption": "San Clemente, Róma, 12. század"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 17,
+            "phrase": "A Lélek és a menyasszony",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1130,
+            "excerpt": "Krisztus szentségeiben az Egyház már most befogadja örökségének foglalóját"
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 17,
+            "phrase": "ingyen vegye",
+            "title": "Izajás próféta",
+            "reference": "Iz 55,1",
+            "excerpt": "Ti szomjazók, gyertek a vizekre mind"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "Aki ehhez hozzáad",
+            "title": "Codex Sinaiticus",
+            "reference": "MTörv 4,2",
+            "excerpt": "ne tegyetek hozzá semmit, és ne is vegyetek el belőle",
+            "picture": "sinaiticus-2",
+            "caption": "4. század",
+            "body": "A teljes Újszövetség legrégebbi fennmaradt kézirata.",
+            "source": "British Library, London"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 20,
+            "phrase": "Jöjj el, Uram Jézus",
+            "title": "Marana tha",
+            "reference": "1Kor 16,22",
+            "excerpt": "Marana tha!",
+            "body": "Arámi szavak, jelentésük: „Urunk, jöjj el!” A Didakhé, egy 1. század végi vagy 2. század eleji irat imájában is szerepelnek.",
+            "source": "Didakhé 10,6"
+        },
+        {
+            "side": "right",
+            "priority": 10,
+            "verse": 21,
+            "phrase": "Ámen",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1061,
+            "excerpt": "Mint a Szentírás utolsó könyve, a Credo is a héber „Amen” szóval végződik."
+        }
+    ],
+    "pictures": {
+        "venusz": {
+            "file": "venusz.jpg",
+            "title": "A Vénusz a Csendes-óceán fölött",
+            "alt": "Fényes égitest a tenger fölött, fénye visszatükröződik a vízen",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Brocken Inaglory",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Venus-pacific-levelled.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "sinaiticus-2": {
+            "file": "sinaiticus-2.jpg",
+            "title": "A Codex Sinaiticus egy lapja",
+            "date": "4. század",
+            "holder": "British Library, London",
+            "alt": "Pergamenlap négy keskeny hasáb görög írással",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Codex_Sinaiticus_Matthew_6,4-32.JPG",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "genti-kut": {
+            "file": "genti-kut.jpg",
+            "title": "Az élet kútja (a genti oltár részlete)",
+            "creator": "Hubert és Jan van Eyck",
+            "date": "1432",
+            "holder": "Szent Bavó-székesegyház, Gent",
+            "alt": "Nyolcszögletű kőkút, közepén oszlopon álló angyal, sugárban folyik a víz",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ghent_Altarpiece_D_-_Fountain.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "clemente-reszlet": {
+            "file": "clemente-reszlet.jpg",
+            "title": "A San Clemente apszismozaikja (részlet)",
+            "date": "12. század",
+            "holder": "San Clemente, Róma",
+            "alt": "Aranyalapú mozaik: kereszt galambokkal, körülötte nagy, tekergő indák",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Apsis_mosaic_San_Clemente.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "klimt-eletfa": {
+            "file": "klimt-eletfa.jpg",
+            "title": "Az élet fája",
+            "creator": "Gustav Klimt",
+            "date": "1910–1911",
+            "holder": "MAK, Bécs",
+            "alt": "Aranyszínű fa, csigavonalban tekeredő ágakkal",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4,_Part_of_the_tree_of_life_(1910-11).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "memling-patmosz": {
+            "file": "memling-patmosz.jpg",
+            "title": "János evangélista Patmosz szigetén",
+            "creator": "Hans Memling",
+            "date": "1479 körül",
+            "holder": "Szent János-kórház, Brugge",
+            "alt": "János vörös köpenyben könyvvel ül a parton, az égen szivárványos körben trón",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hans_Memling_068.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "martin-menny": {
+            "file": "martin-menny.jpg",
+            "title": "A menny mezői",
+            "creator": "John Martin",
+            "date": "1851–1853 körül",
+            "holder": "Tate, London",
+            "alt": "Festmény: kék tó körül virágos dombok és ködbe vesző hegyek, a parton fehér ruhás alakok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Plains_of_Heaven_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "angers-elet-folyoja": {
+            "file": "angers-elet-folyoja.jpg",
+            "title": "Az élet folyója (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Mandorlában trónoló Isten és Bárány, a tróntól folyó ered János felé",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG072_F_Angers.jpg",
+            "focus": [
+                70,
+                50
+            ]
+        }
+    }
+}

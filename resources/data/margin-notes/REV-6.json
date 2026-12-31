@@ -1,0 +1,322 @@
+{
+    "reference": "Jel 6",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 2,
+            "phrase": "íja volt",
+            "title": "Pártus lovas íjász",
+            "picture": "partus-lovas",
+            "caption": "Dombormű, Torino",
+            "body": "A lóhátról nyilazó pártusok a Római Birodalom keleti szomszédai és ellenfelei voltak."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "egy fehér ló jelent meg",
+            "title": "A négy lovas",
+            "picture": "durer-negy-lovas",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 4,
+            "phrase": "egy vörös ló",
+            "title": "A háború",
+            "picture": "bocklin-haboru",
+            "caption": "Arnold Böcklin, 1896"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Egy mérő búza",
+            "title": "Gabonamérő",
+            "picture": "gabonamero",
+            "caption": "Római bronzedény Herculaneumból, 50–79",
+            "body": "A görög szövegben khoinix áll, ez nagyjából egy liter. Hérodotosz szerint egy ember napi gabonája.",
+            "source": "Hérodotosz 7,187"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "búza egy dénár",
+            "title": "Egy dénár",
+            "reference": "Mt 20,2",
+            "excerpt": "napi egy dénárban megegyezett a munkásokkal",
+            "picture": "denar",
+            "caption": "Tiberius ezüstpénze, 14–37",
+            "body": "Jézus példabeszédében egy napszámos napi bére."
+        },
+        {
+            "side": "left",
+            "priority": 6,
+            "verse": 6,
+            "phrase": "az olajat és a bort ne bántsd",
+            "title": "Domitianus császár",
+            "picture": "domitianus",
+            "caption": "Márványszobor, 1. század vége",
+            "body": "Elrendelte, hogy a tartományokban a szőlők felét vágják ki, de a rendeletet nem hajtatta végre. Hogy a vers erre utal-e, vitatott.",
+            "source": "Suetonius, Domitianus 7"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 8,
+            "phrase": "a Halál ült rajta",
+            "title": "A Halál a fakó lovon",
+            "picture": "west-halal",
+            "caption": "Benjamin West, 1817"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 8,
+            "phrase": "fakó lovat láttam",
+            "title": "A negyedik lovas",
+            "picture": "angers-halal",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 9,
+            "phrase": "az oltár alatt",
+            "title": "Az ötödik pecsét",
+            "picture": "el-greco-otodik-pecset",
+            "caption": "El Greco, 1608–1614 körül"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 10,
+            "phrase": "meddig vársz még",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2817,
+            "excerpt": "Az oltár alatt türelmetlenül kiáltják a vértanú lelkek az Úrnak"
+        },
+        {
+            "side": "left",
+            "priority": 4,
+            "verse": 12,
+            "phrase": "olyan, mint a vér",
+            "title": "Vörös Hold",
+            "picture": "verhold",
+            "caption": "Teljes holdfogyatkozás, 2014. április",
+            "body": "Teljes holdfogyatkozáskor a Hold vörös színű, mert csak a Föld légkörén átjutó fény éri."
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 12,
+            "phrase": "A Nap olyan fekete lett",
+            "title": "Joel próféta",
+            "reference": "Joel 3,4",
+            "excerpt": "A nap elsötétedik, a hold vérré változik"
+        },
+        {
+            "side": "left",
+            "priority": 5,
+            "verse": 14,
+            "phrase": "mint egy felgöngyölt könyvtekercs",
+            "title": "Könyvtekercs",
+            "reference": "Iz 34,4",
+            "excerpt": "Mint a könyvtekercs, összegöngyölődnek az egek",
+            "picture": "izajas-tekercs",
+            "caption": "Kumráni tekercs, Kr. e. 2. század"
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 16,
+            "phrase": "Szakadjatok ránk",
+            "title": "Jézus a keresztúton",
+            "reference": "Lk 23,30",
+            "excerpt": "Omoljatok ránk! És a dombokat: Takarjatok el!"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 17,
+            "phrase": "haragjuk nagy napja",
+            "title": "Az ő haragjának nagy napja",
+            "picture": "martin-harag",
+            "caption": "John Martin, 1851 körül"
+        }
+    ],
+    "pictures": {
+        "gabonamero": {
+            "file": "gabonamero.jpg",
+            "title": "Bronz gabonamérő Herculaneumból",
+            "date": "50–79",
+            "holder": "Museo Archeologico Nazionale, Nápoly",
+            "alt": "Hengeres bronzedény, a szájánál kereszt alakú merevítővel.",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "Tyler Bell",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Modius_(grain_measure)_with_inscriptions_(51357279746).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "denar": {
+            "file": "denar.jpg",
+            "title": "Tiberius dénárja",
+            "alt": "Ezüstpénz Tiberius babérkoszorús arcképével, körülötte latin felirat.",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "York Museums Trust",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Denarius_of_Tiberius_(YORYM_2000_1953)_obverse.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "partus-lovas": {
+            "file": "partus-lovas.jpg",
+            "title": "Visszafelé nyilazó pártus lovas",
+            "holder": "Palazzo Madama, Torino",
+            "alt": "Agyagdombormű: vágtató ló hátán hátraforduló íjász.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Jean Chardin",
+            "source_url": "https://commons.wikimedia.org/wiki/File:ParthianHorseman.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "verhold": {
+            "file": "verhold.jpg",
+            "title": "Teljes holdfogyatkozás",
+            "date": "2014. április 15.",
+            "alt": "Vörös színű telihold a csillagos égen",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Robert Jay GaBany",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "izajas-tekercs": {
+            "file": "izajas-tekercs.jpg",
+            "title": "A nagy Izajás-tekercs Kumránból",
+            "creator": "Ismeretlen másoló",
+            "date": "Kr. e. 2. század vége",
+            "holder": "Izrael Múzeum, Jeruzsálem",
+            "alt": "Kézirat: kiterített bőrtekercs egymás melletti szöveghasábokkal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "domitianus": {
+            "file": "domitianus.jpg",
+            "title": "Domitianus szobra",
+            "date": "1. század vége",
+            "holder": "Musée archéologique Théo-Desplans, Vaison-la-Romaine",
+            "alt": "Páncélos férfi márványszobra talapzaton",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "maarjaara",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domitian_Vaison-la-Romaine.jpg",
+            "focus": [
+                50,
+                20
+            ]
+        },
+        "durer-negy-lovas": {
+            "file": "durer-negy-lovas.jpg",
+            "title": "A négy lovas",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: négy vágtató lovas íjjal, karddal, mérleggel és villával emberek fölött",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Four_Horsemen,_probably_c._1496-1498,_NGA_57123.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "el-greco-otodik-pecset": {
+            "file": "el-greco-otodik-pecset.jpg",
+            "title": "Az ötödik pecsét",
+            "creator": "El Greco",
+            "date": "1609–1614 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Égre táruló karral térdelő, kék ruhás János, mögötte mezítelen alakok ruhákat kapnak",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Vision_of_Saint_John_MET_DT1052.jpg",
+            "focus": [
+                40,
+                45
+            ]
+        },
+        "martin-harag": {
+            "file": "martin-harag.jpg",
+            "title": "Az ő haragjának nagy napja",
+            "creator": "John Martin",
+            "date": "1851 körül",
+            "holder": "Tate, London",
+            "alt": "Festmény: vörösen izzó ég alatt leomló hegyek, alattuk a mélybe hulló emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "west-halal": {
+            "file": "west-halal.jpg",
+            "title": "A Halál a fakó lovon",
+            "creator": "Benjamin West",
+            "date": "1817",
+            "holder": "Pennsylvania Academy of the Fine Arts, Philadelphia",
+            "alt": "Kavargó csatajelenet fehér és barna lovasokkal, középen koronás sötét lovas",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Death_on_the_Pale_Horse_by_B.West_(1817).jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "bocklin-haboru": {
+            "file": "bocklin-haboru.jpg",
+            "title": "A háború",
+            "creator": "Arnold Böcklin",
+            "date": "1896",
+            "holder": "Galerie Neue Meister, Drezda",
+            "alt": "Vágtató lovasok egy égő város fölött, elöl kaszás alak",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Der_Krieg.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "angers-halal": {
+            "file": "angers-halal.jpg",
+            "title": "A negyedik lovas",
+            "creator": "Jean Bondol terve",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Csontváz ül egy fakó lovon, kezében kard",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Apocalypse_of_Angers_%E2%80%94_the_fourth_horseman.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

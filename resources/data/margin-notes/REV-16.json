@@ -1,0 +1,213 @@
+{
+    "reference": "Jel 16",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 2,
+            "phrase": "fájdalmas fekély",
+            "title": "A hatodik egyiptomi csapás",
+            "reference": "Kiv 9,10",
+            "excerpt": "kelevények keletkeztek, amelyek emberen és állaton, mint a fekély, felfakadtak"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 4,
+            "phrase": "vérré váltak",
+            "title": "Az első egyiptomi csapás",
+            "reference": "Kiv 7,20",
+            "excerpt": "a folyó egész vize vérré változott"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 8,
+            "phrase": "tűzzel gyötörje",
+            "title": "A negyedik csésze",
+            "picture": "angers-hoseg",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 10,
+            "phrase": "sötétség lett országában",
+            "title": "A sötétség Egyiptomban",
+            "picture": "dore-sotetseg",
+            "caption": "Gustave Doré, 1866"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 12,
+            "phrase": "a nagy Eufrátesz folyóba",
+            "title": "Az Eufrátesz",
+            "picture": "eufratesz",
+            "caption": "Rumkale, Törökország",
+            "body": "Hérodotosz szerint Kürosz perzsa király elterelte a folyót, és a medrén át vonult be Babilonba.",
+            "source": "Hérodotosz 1,191"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "békához hasonló tisztátalan lélek",
+            "title": "A három béka",
+            "reference": "Kiv 8,2",
+            "excerpt": "előjöttek a békák, és elborították Egyiptom földjét",
+            "picture": "sever-bekak",
+            "caption": "Saint-Severi Beatus-kódex, 11. század"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 15,
+            "phrase": "Boldog, aki virraszt",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2849,
+            "excerpt": "A virrasztás a „szív őrsége” és Jézus kéri az Ő Atyját, hogy őrizzen meg minket az Ő nevében."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 16,
+            "phrase": "Harmagedónnak",
+            "title": "Megiddó",
+            "reference": "Bír 5,19",
+            "excerpt": "Kánaán királyai harcba szálltak Megiddó vizei mellett",
+            "picture": "megiddo",
+            "caption": "Megiddó halma légi felvételen, Izrael",
+            "body": "A név legismertebb magyarázata a héber har Megiddó, „Megiddó hegye”, de ez vitatott. A város fontos hadiút mellett állt."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 20,
+            "phrase": "Minden sziget eltűnt",
+            "title": "Az ő haragjának nagy napja",
+            "picture": "martin-harag",
+            "caption": "John Martin, 1851 körül"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 21,
+            "phrase": "mázsás szemekben",
+            "title": "Római hajítógép",
+            "picture": "hajitogep-reszlet",
+            "caption": "Traianus oszlopa, Róma, 113",
+            "body": "A görög szöveg talentum súlyú jégről ír, ez kb. 30–40 kg. Josephus Jeruzsálem ostrománál említ talentum súlyú kilőtt köveket.",
+            "source": "Josephus Flavius, A zsidó háború 5,6,3"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 21,
+            "phrase": "a jégverés csapása",
+            "title": "Józsue harca",
+            "reference": "Józs 10,11",
+            "excerpt": "Az Úr hatalmas jégesőt bocsátott rájuk az égből"
+        }
+    ],
+    "pictures": {
+        "megiddo": {
+            "file": "megiddo.jpg",
+            "title": "Megiddó halma",
+            "alt": "Ásatási terület falmaradványokkal egy dombtetőn, a levegőből",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "AVRAMGR",
+            "source_url": "https://commons.wikimedia.org/wiki/File:TEL_MEGIDO_AERIAL_C.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "hajitogep-reszlet": {
+            "file": "hajitogep-reszlet.jpg",
+            "title": "Hajítógép Traianus oszlopán (részlet)",
+            "date": "113",
+            "holder": "Róma",
+            "alt": "Dombormű: katonák egy fal tetején felállított hajítógépnél",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:047_Conrad_Cichorius,_Die_Reliefs_der_Traianss%C3%A4ule,_Tafel_XLVII_(Ausschnitt_02).jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "eufratesz": {
+            "file": "eufratesz.jpg",
+            "title": "Az Eufrátesz Rumkalénál",
+            "alt": "Széles kék folyó kanyarodik egy sziklás várrom körül",
+            "license": "CC BY-SA 2.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "attribution": "Carole Raddato from Frankfurt, Germany",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Euphrates_River_in_Turkey,_Rumkale_(52031477798).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "sever-bekak": {
+            "file": "sever-bekak.jpg",
+            "title": "A három tisztátalan lélek (részlet)",
+            "date": "11. század",
+            "holder": "Bibliothèque nationale de France, Párizs",
+            "alt": "Középkori könyvkép: állatok és egy ember szájából béka jön elő",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Stephanus Garsia; feltöltő: Shakko",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Sever_Beatus_f._184v_-_Unclean_spirits_-_crop.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "martin-harag": {
+            "file": "martin-harag.jpg",
+            "title": "Az ő haragjának nagy napja",
+            "creator": "John Martin",
+            "date": "1851 körül",
+            "holder": "Tate, London",
+            "alt": "Festmény: vörösen izzó ég alatt leomló hegyek, alattuk a mélybe hulló emberek.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "dore-sotetseg": {
+            "file": "dore-sotetseg.jpg",
+            "title": "A kilencedik csapás: a sötétség",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: sötét ég alatt lépcsőkön összebújó, leboruló egyiptomiak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:034.The_Ninth_Plague._Darkness.jpg",
+            "focus": [
+                35,
+                60
+            ]
+        },
+        "angers-hoseg": {
+            "file": "angers-hoseg.jpg",
+            "title": "A negyedik csésze (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Felhőből lángok csapnak egymáshoz bújó emberekre",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG058_F_Angers.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        }
+    }
+}

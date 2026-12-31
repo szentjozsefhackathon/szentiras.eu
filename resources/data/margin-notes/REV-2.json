@@ -1,0 +1,292 @@
+{
+    "reference": "Jel 2",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 1,
+            "phrase": "Az efezusi egyház",
+            "title": "Efezus",
+            "picture": "efezus-utca",
+            "caption": "Oszlopos utca, Törökország",
+            "body": "Ázsia római tartomány székhelye és nagy kikötővárosa volt. Pál több mint két évig tanított itt.",
+            "source": "ApCsel 19,8–10"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 5,
+            "phrase": "ha nem tartasz bűnbánatot",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1429,
+            "excerpt": "A második megtérésnek közösségi jellege is van. Ez mutatkozik meg a meghívásben, melyet az Úr egy egész egyházhoz intéz: „Tarts bűnbánatot!”"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "az élet fájáról",
+            "title": "Az élet fája",
+            "reference": "Ter 2,9",
+            "excerpt": "kisarjasztotta az élet fáját a kert közepén",
+            "picture": "brueghel-paradicsom",
+            "caption": "Ifjabb Jan Brueghel, 1650 körül"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 8,
+            "phrase": "A szmirnai egyház",
+            "title": "Szmirna",
+            "picture": "szmirna-agora",
+            "caption": "Az agora romjai, Izmir",
+            "body": "A mai Izmir. A piactér romjai a 178-as földrengés utáni újjáépítésből valók."
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 10,
+            "phrase": "Légy hű mindhalálig",
+            "title": "Szent Polikárp",
+            "picture": "polikarp-ravenna",
+            "caption": "Sant’Apollinare Nuovo, Ravenna, 6. század",
+            "body": "Polikárp Szmirna püspöke volt, máglyán halt meg. Vértanúságának hagyományos napja 155. február 23., az év vitatott.",
+            "source": "Szent Polikárp vértanúsága"
+        },
+        {
+            "side": "right",
+            "priority": 10,
+            "verse": 10,
+            "phrase": "az élet koszorúját",
+            "title": "Jakab levele",
+            "reference": "Jak 1,12",
+            "excerpt": "miután kiállja a próbát, megkapja az élet koszorúját"
+        },
+        {
+            "side": "left",
+            "priority": 5,
+            "verse": 12,
+            "phrase": "A pergamoni egyház",
+            "title": "Pergamon",
+            "picture": "pergamon-szinhaz",
+            "caption": "A színház, Bergama, Törökország",
+            "body": "Itt volt Ázsia tartomány első császártemploma, Kr. e. 29-től Rómának és Augustusnak szentelve.",
+            "source": "Tacitus, Évkönyvek 4,37"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "ahol a sátán trónja áll",
+            "title": "A pergamoni oltár",
+            "picture": "pergamon-oltar",
+            "caption": "Az oltár helye, Bergama, Törökország",
+            "body": "A Kr. e. 2. századi óriási oltár domborművei ma Berlinben láthatók. Sokan ezzel az oltárral azonosítják a „sátán trónját”. Mások a császárkultuszra vagy Aszklépiosz szentélyére gondolnak."
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 14,
+            "phrase": "Bileám tanításához",
+            "title": "Bálám és az angyal",
+            "reference": "Szám 25,2",
+            "excerpt": "Ezek meghívták a népet az isteneiknek bemutatott áldozatokra",
+            "picture": "rembrandt-balaam",
+            "caption": "Rembrandt, 1626"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 17,
+            "phrase": "rejtett mannát",
+            "title": "A manna gyűjtése",
+            "reference": "Kiv 16,33",
+            "excerpt": "tégy bele egy omer mannát, s állítsd az Úr elé",
+            "picture": "bacchiacca-manna",
+            "caption": "Francesco Bacchiacca, 1540–1555 között"
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 17,
+            "phrase": "új név",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1025,
+            "excerpt": "A választottak „Őbenne” élnek, de megtartják, sőt megtalálják saját mivoltukat, a saját nevüket"
+        },
+        {
+            "side": "left",
+            "priority": 4,
+            "verse": 18,
+            "phrase": "A tiatírai egyház",
+            "title": "Tiatíra",
+            "reference": "ApCsel 16,14",
+            "excerpt": "Tiatíra városából való, Lídia nevű, istenfélő bíborárus asszony",
+            "picture": "tiatira",
+            "caption": "Romok, Akhisar, Törökország",
+            "body": "Innen származott a bíborárus Lídia, akit Pál Filippiben megkeresztelt."
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 20,
+            "phrase": "Jezabel asszony",
+            "title": "Izebel királyné",
+            "reference": "1Kir 21,25",
+            "excerpt": "Acháb, mivel felesége, Izebel tévútra vitte",
+            "picture": "byam-shaw-jezabel",
+            "caption": "John Byam Liston Shaw, 1896"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 23,
+            "phrase": "a veséket és a szíveket vizsgálja",
+            "title": "Jeremiás próféta",
+            "reference": "Jer 17,10",
+            "excerpt": "Én, az Úr, aki a szíveket vizsgálom, és próbának vetem alá a veséket"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 27,
+            "phrase": "Vaspálcával fogja kormányozni",
+            "title": "2. zsoltár",
+            "reference": "Zsolt 2,9",
+            "excerpt": "Vasvesszővel verheted őket, és mint a cserépedényt, összetörheted."
+        }
+    ],
+    "pictures": {
+        "pergamon-oltar": {
+            "file": "pergamon-oltar.jpg",
+            "title": "A pergamoni oltár helye",
+            "alt": "Lépcsős kőalap maradványa fák között a hegytetőn, mögötte a mai város",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Klaus-Peter Simon",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PergamonAltar2000.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "efezus-utca": {
+            "file": "efezus-utca.jpg",
+            "title": "Efezus oszlopos utcája",
+            "alt": "Széles, márvánnyal burkolt ókori út két oldalán oszlopokkal.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Ad Meskens",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ephesus_street_scene.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "szmirna-agora": {
+            "file": "szmirna-agora.jpg",
+            "title": "Szmirna agorájának romjai",
+            "alt": "Kőtömbök és oszlopsorok egy ókori piactér romjai közt",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "CenkX",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Izmir_Agora.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tiatira": {
+            "file": "tiatira.jpg",
+            "title": "Tiatíra romjai",
+            "alt": "Faragott kövek és egy kőszarkofág fák között, háttérben mai házak",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Thyateira.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "pergamon-szinhaz": {
+            "file": "pergamon-szinhaz.jpg",
+            "title": "A pergamoni színház",
+            "alt": "Meredek hegyoldalba épített ókori színház kőpadsorai",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Bernard Gagnon",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Theatre_of_Pergamon.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "polikarp-ravenna": {
+            "file": "polikarp-ravenna.jpg",
+            "title": "Szent Polikárp, mozaik",
+            "date": "6. század",
+            "holder": "Sant’Apollinare Nuovo, Ravenna",
+            "alt": "Fehér ruhás szent dicsfénnyel, kezében koszorú",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:St_Polycarp-ApollinareNuovoRavenna.JPG",
+            "focus": [
+                50,
+                20
+            ]
+        },
+        "brueghel-paradicsom": {
+            "file": "brueghel-paradicsom.jpg",
+            "title": "A paradicsom",
+            "creator": "Ifjabb Jan Brueghel",
+            "date": "1650 körül",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "Festmény: buja erdő sokféle madárral és vadállattal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_(der_J%C3%BCngere)_(1601_-_1678)_-_Paradise_-_742_-_Gem%C3%A4ldegalerie.jpg",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "bacchiacca-manna": {
+            "file": "bacchiacca-manna.jpg",
+            "title": "A manna gyűjtése",
+            "creator": "Francesco Bacchiacca",
+            "date": "1540–1555 között",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: tarka ruhás tömeg edényekbe gyűjti a mannát nagy fák alatt, köztük zsiráf és más állatok.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Gathering_of_Manna-1540_1555-Bacchiacca.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "rembrandt-balaam": {
+            "file": "rembrandt-balaam.jpg",
+            "title": "Bálám szamara és az angyal",
+            "creator": "Rembrandt",
+            "date": "1626",
+            "holder": "Musée Cognacq-Jay, Párizs",
+            "alt": "Festmény: a szamár térdre rogy a turbános Bálám alatt, aki bottal veri, mögöttük kardot emelő angyal.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:P1150002_Cognacq-Jay_Rembrandt_anesse_de_Balaam_rwk.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "byam-shaw-jezabel": {
+            "file": "byam-shaw-jezabel.jpg",
+            "title": "Izebel",
+            "creator": "John Byam Liston Shaw",
+            "date": "1896",
+            "alt": "Vörös ruhás, ékszeres asszony tükröt tart, mellette szolgálók",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Liston_Byam_Shaw_003.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}

@@ -1,0 +1,285 @@
+{
+    "reference": "Jel 1",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 4,
+            "verse": 4,
+            "phrase": "aki van, aki volt és aki eljő",
+            "title": "Papirusz a 3–4. századból",
+            "picture": "papirusz-18",
+            "caption": "Papirusz 18, Oxürhünkhosz, Egyiptom",
+            "body": "A Jelenések könyvének egyik legrégebbi kézirattöredéke: az 1,4–7 olvasható rajta. A lap másik oldalán a Kivonulás könyvéből áll részlet.",
+            "source": "British Library, London"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 7,
+            "phrase": "közeledik a felhőkben",
+            "title": "Dániel látomása",
+            "reference": "Dán 7,13",
+            "excerpt": "íme, az ég felhőin valaki közeledik. Olyan volt, mint az Emberfia."
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 7,
+            "phrase": "akik átszúrták",
+            "title": "Zakariás próféta",
+            "reference": "Zak 12,10",
+            "excerpt": "Arra emelik majd tekintetüket, akit átszúrtak"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 8,
+            "phrase": "az alfa és az ómega",
+            "title": "Alfa és ómega",
+            "picture": "commodilla-krisztus",
+            "caption": "Commodilla-katakomba, Róma, 4. század vége",
+            "body": "Az alfa a görög ábécé első, az ómega az utolsó betűje."
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "a Patmosz nevű szigeten",
+            "title": "Patmosz",
+            "picture": "patmosz",
+            "caption": "A sziget főhelye, Chora",
+            "body": "Kis sziget az Égei-tengerben, a mai Törökország partjainál. A Szent János-kolostort 1088-ban alapították.",
+            "source": "UNESCO Világörökség"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 9,
+            "phrase": "az üldöztetésben társatok",
+            "title": "Domitianus császár",
+            "picture": "domitianus",
+            "caption": "Márványszobor, 1. század vége",
+            "body": "81 és 96 között uralkodott. Szent Ireneusz a könyvet az ő uralkodása végére teszi, a pontos kor vitatott.",
+            "source": "Szent Ireneusz, Az eretnekségek ellen 5,30,3"
+        },
+        {
+            "side": "left",
+            "priority": 5,
+            "verse": 9,
+            "phrase": "az Isten szava miatt",
+            "title": "Az Apokalipszis barlangja",
+            "picture": "apokalipszis-barlang",
+            "caption": "Kápolna a barlangban, Patmosz",
+            "body": "A hagyomány szerint János itt kapta a látomásait. A barlang a kolostorral és Chorával együtt 1999 óta világörökség.",
+            "source": "UNESCO Világörökség"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "Én, János",
+            "title": "János Patmosz szigetén",
+            "picture": "tiziano-janos-patmosz",
+            "caption": "Tiziano és műhelye, 1553–1555 körül"
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 10,
+            "phrase": "elragadtatásba estem",
+            "title": "János Patmosz szigetén",
+            "picture": "bosch-patmosz",
+            "caption": "Hieronymus Bosch, 15. század vége"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "hét arany gyertyatartót",
+            "title": "A templom hétágú gyertyatartója",
+            "picture": "titus-menora",
+            "caption": "Titus diadalíve, Róma, 81 körül",
+            "body": "Jeruzsálem elfoglalása után, 70-ben a rómaiak a templom gyertyatartóját Rómába vitték, és a diadalmenetben körbehordozták.",
+            "source": "Josephus Flavius, A zsidó háború 7,5,5"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 13,
+            "phrase": "az Emberfiához hasonlót",
+            "title": "A hét gyertyatartó látomása",
+            "picture": "durer-gyertyatartok",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 17,
+            "phrase": "az első és az utolsó",
+            "title": "Izajás próféta",
+            "reference": "Iz 44,6",
+            "excerpt": "Én vagyok az első és az utolsó, rajtam kívül nincs más isten."
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 17,
+            "phrase": "mint egy halott a lába elé rogytam",
+            "title": "János az Emberfia lábánál",
+            "picture": "angers-janos-labanal",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül",
+            "body": "A kárpitsorozatot I. Lajos, Anjou hercege rendelte. A 90 jelenetből 71 maradt meg.",
+            "source": "Château d’Angers"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 18,
+            "phrase": "a halálnak és az alvilágnak a kulcsai",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 635,
+            "excerpt": "a föltámadott Krisztusnál vannak „a halál és az alvilág kulcsai”"
+        }
+    ],
+    "pictures": {
+        "patmosz": {
+            "file": "patmosz.jpg",
+            "title": "Patmosz főhelye, Chora",
+            "alt": "Fehér házak egy dombon, fölöttük az erődszerű Szent János-kolostor",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "Chris Vlachos",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chora-of-Patmos.JPG",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "titus-menora": {
+            "file": "titus-menora.jpg",
+            "title": "A jeruzsálemi templom hétágú lámpatartója Titus diadalívén",
+            "creator": "Ismeretlen római szobrász",
+            "date": "81 körül",
+            "holder": "Titus diadalíve, Róma",
+            "alt": "Dombormű: babérkoszorús katonák vállukon viszik a hétágú lámpatartót.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png",
+            "focus": [
+                35,
+                40
+            ]
+        },
+        "domitianus": {
+            "file": "domitianus.jpg",
+            "title": "Domitianus szobra",
+            "date": "1. század vége",
+            "holder": "Musée archéologique Théo-Desplans, Vaison-la-Romaine",
+            "alt": "Páncélos férfi márványszobra talapzaton",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "maarjaara",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domitian_Vaison-la-Romaine.jpg",
+            "focus": [
+                50,
+                20
+            ]
+        },
+        "papirusz-18": {
+            "file": "papirusz-18.jpg",
+            "title": "Papirusz 18 (Jel 1,4–7)",
+            "date": "3–4. század",
+            "holder": "British Library, London",
+            "alt": "Szakadt szélű papiruszlap görög írással",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:London,_British_Library_Ms_Papyrus_2053_-_POxy1079_(Papyrus_18)_verso_Revelation_1,_4%E2%80%937.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "apokalipszis-barlang": {
+            "file": "apokalipszis-barlang.jpg",
+            "title": "Kápolna az Apokalipszis barlangjában",
+            "alt": "Ikonosztáz és ikonok egy alacsony sziklabarlangban",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Francesco Bini",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Patmos,_grotta_dell%27apocalisse,_chiesa_nella_grotta,_02.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "tiziano-janos-patmosz": {
+            "file": "tiziano-janos-patmosz.jpg",
+            "title": "Szent János evangélista Patmosz szigetén",
+            "creator": "Tiziano és műhelye",
+            "date": "1553–1555 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Festmény: égi fény felé kitárt karral hátradőlő szakállas férfi, mellette sas.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Titian_and_Workshop,_Saint_John_the_Evangelist_on_Patmos,_c._1553-1555,_NGA_43725.jpg",
+            "focus": [
+                55,
+                45
+            ]
+        },
+        "durer-gyertyatartok": {
+            "file": "durer-gyertyatartok.jpg",
+            "title": "A hét gyertyatartó látomása",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: hét magas gyertyatartó közt felhőkön trónoló alak, előtte János térdel.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Vision_of_the_Seven_Candlesticks,_probably_c._1496-1498,_NGA_848.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "commodilla-krisztus": {
+            "file": "commodilla-krisztus.jpg",
+            "title": "Krisztus az alfával és az ómegával",
+            "date": "4. század vége",
+            "holder": "Commodilla-katakomba, Róma",
+            "alt": "Szakállas Krisztus dicsfénnyel, két oldalán az alfa és az ómega betű",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Christ_with_beard.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "angers-janos-labanal": {
+            "file": "angers-janos-labanal.jpg",
+            "title": "János az Emberfia lábánál (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Hét gyertyatartó között ülő alak, szájánál kard, lábánál leborult János",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG003_F_Angers.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bosch-patmosz": {
+            "file": "bosch-patmosz.jpg",
+            "title": "Szent János Patmosz szigetén",
+            "creator": "Hieronymus Bosch",
+            "date": "15. század vége",
+            "holder": "Gemäldegalerie, Berlin",
+            "alt": "János könyvvel a térdén ül egy dombon, fölötte kék szárnyú angyal felfelé mutat",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_op_Patmos_Saint_John_on_Patmos_Berlin,_Staatlichen_Museen_zu_Berlin,_Gemaldegalerie_HR.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        }
+    }
+}

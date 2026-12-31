@@ -1,0 +1,341 @@
+{
+    "reference": "Jel 18",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "tisztátalan madár fészke",
+            "title": "Babilon romjai",
+            "reference": "Iz 13,21",
+            "excerpt": "Csak a vadállatok tanyáznak majd a helyén, s baglyok töltik meg házait.",
+            "picture": "dore-babilon-romjai",
+            "caption": "Gustave Doré, 1866"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 4,
+            "phrase": "vonuljatok ki onnét",
+            "title": "Jeremiás Babilonról",
+            "reference": "Jer 51,45",
+            "excerpt": "Menjetek ki belőle, én népem"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 7,
+            "phrase": "Királynőként trónolok",
+            "title": "Izajás Babilonról",
+            "reference": "Iz 47,8",
+            "excerpt": "Én vagyok, és rajtam kívül nincsen más, én nem leszek soha özvegy"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 8,
+            "phrase": "tűz fogja elhamvasztani",
+            "title": "Egy város eleste",
+            "picture": "martin-varos",
+            "caption": "John Martin, 19. század első fele"
+        },
+        {
+            "side": "left",
+            "priority": 6,
+            "verse": 10,
+            "phrase": "te hatalmas város",
+            "title": "Babilon romjai",
+            "picture": "babilon-1932",
+            "caption": "Irak, 1932",
+            "body": "A valódi Babilon az 1. században már nagyrészt romos volt. A legtöbb magyarázó szerint a név itt Rómát jelöli.",
+            "source": "Sztrabón, Geógraphika 16,1,5"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 10,
+            "phrase": "beteljesedett rajtad az ítélet",
+            "title": "Babilon pusztulása",
+            "picture": "angers-babilon-bukasa",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 12,
+            "phrase": "tujafát",
+            "title": "Szandarakfa",
+            "picture": "tujafa",
+            "caption": "A Tetraclinis gyökeréből faragott edény",
+            "body": "Észak-Afrikából hozták. Idősebb Plinius szerint a belőle készült asztalokért egymillió sestertiusnál is többet adtak.",
+            "source": "Idősebb Plinius, Természetrajz 13,29"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 13,
+            "phrase": "a rabszolgák testét",
+            "title": "Rabszolga nyakörve",
+            "picture": "rabszolga-nyakorv",
+            "caption": "Róma, 4–5. század",
+            "body": "Latin felirata szerint viselője megszökött. Aki visszaviszi Zoninushoz, egy aranypénzt kap.",
+            "source": "Museo Nazionale Romano"
+        },
+        {
+            "side": "left",
+            "priority": 7,
+            "verse": 13,
+            "phrase": "mirhát",
+            "title": "Mirha",
+            "picture": "mirha",
+            "caption": "Gyantaszemcsék",
+            "body": "Dél-Arábiából és Kelet-Afrikából hozták, illatszerhez és gyógyszerhez használták."
+        },
+        {
+            "side": "left",
+            "priority": 8,
+            "verse": 13,
+            "phrase": "fahéjat",
+            "title": "Fahéj",
+            "picture": "fahej",
+            "caption": "Fahéjrudak",
+            "body": "Dél-Ázsiából érkezett, arab közvetítőkön át."
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "Minden hajókormányos",
+            "title": "Hajók Ostia kikötőjében",
+            "picture": "ostia-mozaik",
+            "caption": "Mozaik, Ostia",
+            "body": "Ostia Róma kikötője volt. A mozaikok hajósok és kereskedők irodáit jelölték."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 18,
+            "phrase": "Melyik város hasonlít",
+            "title": "Tírusz pusztulása",
+            "reference": "Ez 27,32",
+            "excerpt": "Ki volt olyan, mint a büszke Tírusz, a tenger közepén?",
+            "picture": "martin-tirusz",
+            "caption": "John Martin, 1840"
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 19,
+            "phrase": "Hamut szórtak a fejükre",
+            "title": "Ezekiel Tíruszról",
+            "reference": "Ez 27,30",
+            "excerpt": "Hamut szórnak a fejükre és hamuban fetrengenek."
+        },
+        {
+            "side": "left",
+            "priority": 4,
+            "verse": 21,
+            "phrase": "malomkő nagyságú követ",
+            "title": "Római malom",
+            "picture": "ostiai-malom",
+            "caption": "Szamárhajtású malom, Ostia",
+            "body": "A nagy malmok köveit szamár forgatta körbe."
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 21,
+            "phrase": "bedobta a tengerbe",
+            "title": "Jeremiás tekercse",
+            "reference": "Jer 51,64",
+            "excerpt": "Így süllyedjen el Babilon, és ne keljen föl többé"
+        },
+        {
+            "side": "left",
+            "priority": 5,
+            "verse": 22,
+            "phrase": "fuvola",
+            "title": "Aulosz",
+            "picture": "aulosz",
+            "caption": "Római szobor, 1–3. század",
+            "body": "A görög szöveg az aulosz fúvósait említi. Ezen a nádnyelves hangszeren ünnepeken és temetésen is játszottak."
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 24,
+            "phrase": "a próféták és a szentek vére",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2642,
+            "excerpt": "Közösségben ővelük a földi Egyház is ezeket az énekeket énekli a hitben és a szorongatásban."
+        }
+    ],
+    "pictures": {
+        "rabszolga-nyakorv": {
+            "file": "rabszolga-nyakorv.jpg",
+            "title": "Zoninus rabszolgájának nyakörve",
+            "date": "4–5. század",
+            "holder": "Museo Nazionale Romano, Róma",
+            "alt": "Vaskarika, rajta feliratos bronztábla lóg",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Mark Landon",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Inscribed_bronze_slave_collar_(Rome_MNR_65043;_CIL_XV_7194).jpg",
+            "focus": [
+                45,
+                75
+            ]
+        },
+        "ostia-mozaik": {
+            "file": "ostia-mozaik.jpg",
+            "title": "Hajós mozaik Ostiában",
+            "holder": "Ostia Antica",
+            "alt": "Fekete-fehér mozaik két vitorlás hajóval, világítótoronnyal és delfinnel",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "Patrick Denker",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ostia_antica-07.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "tujafa": {
+            "file": "tujafa.jpg",
+            "title": "Szandarakfából faragott edény",
+            "alt": "Fényesre csiszolt, vörösesbarna erezett fa edény",
+            "license": "CC BY 2.5",
+            "license_url": "https://creativecommons.org/licenses/by/2.5/",
+            "attribution": "User:Huttarl",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Araar-root-burl-cup.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "ostiai-malom": {
+            "file": "ostiai-malom.jpg",
+            "title": "Szamárhajtású malom",
+            "holder": "Ostia Antica",
+            "alt": "Tölcsér alakú malomkő kúp alakú alsó kövön, téglafal előtt.",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Chris 73",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Flower_mill_at_ostia_antica_01.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "aulosz": {
+            "file": "aulosz.jpg",
+            "title": "Kettős síp egy szobron",
+            "date": "1–3. század",
+            "alt": "Dombormű: ülő, halfarkú alak kettős sípot fúj",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nereus_Playing_Flutes,_1st-3rd_Cent._AD.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "babilon-1932": {
+            "file": "babilon-1932.jpg",
+            "title": "Babilon romjai",
+            "date": "1932",
+            "alt": "Kiásott téglafalak széles romterülete",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Babylon,_1932.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "mirha": {
+            "file": "mirha.jpg",
+            "title": "Mirha",
+            "creator": "GeoTrinity",
+            "date": "2014",
+            "alt": "Fénykép: sárgásbarna gyantaszemcsék fehér háttér előtt.",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0/",
+            "attribution": "GeoTrinity",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Myrrhe.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "fahej": {
+            "file": "fahej.jpg",
+            "title": "Fahéj",
+            "alt": "Összetekeredett fahéjrudak és őrölt fahéj",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Simon A. Eugster",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_spices.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "dore-babilon-romjai": {
+            "file": "dore-babilon-romjai.jpg",
+            "title": "Izajás látomása Babilon pusztulásáról",
+            "creator": "Gustave Doré",
+            "date": "1866",
+            "holder": null,
+            "alt": "Fametszet: romba dőlt, elhagyott város oszlopcsonkokkal és ülő vadállatokkal a holdfényben.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:121.Isaiah%27s_Vision_of_the_Destruction_of_Babylon.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "martin-tirusz": {
+            "file": "martin-tirusz.jpg",
+            "title": "Tírusz pusztulása",
+            "creator": "John Martin",
+            "date": "1840",
+            "holder": "Toledo Museum of Art",
+            "alt": "Festmény: villámló, sötét ég alatt óriási hullámok borítják el a várost és a hajókat.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Destruction_of_Tyre_-_Google_Art_Project.jpg",
+            "focus": [
+                65,
+                55
+            ]
+        },
+        "martin-varos": {
+            "file": "martin-varos.jpg",
+            "title": "Egy város eleste",
+            "creator": "John Martin",
+            "date": "19. század első fele",
+            "holder": "Yale Center for British Art",
+            "alt": "Színezett rajz: füstbe és lángba borult ókori város, kapuin menekülő és harcoló tömeg.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Fall_of_a_City_-_B1977.14.4248_-_Yale_Center_for_British_Art.jpg",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "angers-babilon-bukasa": {
+            "file": "angers-babilon-bukasa.jpg",
+            "title": "Babilon pusztulása (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Összeomló város, fölötte madarak és angyalok",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG064_F_Angers.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        }
+    }
+}

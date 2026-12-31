@@ -1,0 +1,242 @@
+{
+    "reference": "Jel 4",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 2,
+            "phrase": "a trónon ült valaki",
+            "title": "A trónon ülő és a négy élőlény",
+            "picture": "pudenziana-mozaik",
+            "caption": "Santa Pudenziana, Róma, 400 körül",
+            "body": "Az egyik legrégebbi fennmaradt apszismozaik, a négy élőlény egyik első ábrázolása."
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 3,
+            "phrase": "szivárvány",
+            "title": "Ezekiel próféta",
+            "reference": "Ez 1,28",
+            "excerpt": "Olyan volt, mint a szivárvány, amely esős napokon feltűnik a felhőben"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "huszonnégy vén ült",
+            "title": "János Isten és a vének előtt",
+            "picture": "durer-huszonnegy-ven",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "üvegtenger",
+            "title": "A réz „tenger”",
+            "reference": "1Kir 7,23",
+            "excerpt": "10 könyököt tett ki az egyik peremétől a másikig",
+            "picture": "holman-rezmedence",
+            "caption": "A Holman-Biblia illusztrációja, 1890",
+            "body": "Salamon templomának udvarán állt, a medencét „tengernek” nevezték."
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 6,
+            "phrase": "négy élőlény",
+            "title": "Ezekiel látomása",
+            "reference": "Ez 1,10",
+            "excerpt": "Arcuk emberi archoz hasonlított",
+            "picture": "raffaello-ezekiel",
+            "caption": "Raffaello, 1518 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Az első élőlény oroszlánhoz hasonlított",
+            "title": "A négy evangélista jelképe",
+            "picture": "kells-negy-reszlet",
+            "caption": "Kellsi kódex, 800 körül",
+            "body": "Szent Jeromos beosztása lett általános: Máté jelképe az ember, Márké az oroszlán, Lukácsé a bika, Jánosé a sas."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 8,
+            "phrase": "Szent, szent, szent",
+            "title": "Szeráf",
+            "reference": "Iz 6,3",
+            "excerpt": "Szent, szent, szent a Seregek Ura",
+            "picture": "taull-szeraf",
+            "caption": "A taülli mester, 1123 körül"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 10,
+            "phrase": "Koszorújukat a trón elé tették",
+            "title": "Nero császár",
+            "picture": "nero-fej",
+            "caption": "Márványfej, 1. század",
+            "body": "63-ban Tiridatész, Örményország királya a fejéről levett koronáját Nero szobra elé tette le.",
+            "source": "Tacitus, Évkönyvek 15,29"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 10,
+            "phrase": "leborult a trónon ülő előtt",
+            "title": "A huszonnégy vén",
+            "picture": "moissac-timpanon",
+            "caption": "Moissac, a templom kapuzata, 12. század"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "Urunk és Istenünk",
+            "title": "Domitianus pénze",
+            "picture": "domitianus-denar",
+            "caption": "Ezüst dénár, 81–96",
+            "body": "Suetonius szerint a császár így diktált le egy körlevelet: „Urunk és istenünk ezt parancsolja.”",
+            "source": "Suetonius, Domitianus 13"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 11,
+            "phrase": "te teremtetted a mindenséget",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 295,
+            "excerpt": "Hisszük, hogy Isten szabad akaratából származik, aki a teremtményeket részesíteni akarta a maga létében, bölcsességében és jóságában"
+        }
+    ],
+    "pictures": {
+        "holman-rezmedence": {
+            "file": "holman-rezmedence.jpg",
+            "title": "A réz „tenger”",
+            "creator": "A Holman-Biblia illusztrátora",
+            "date": "1890",
+            "holder": null,
+            "alt": "Színes nyomat: nagy medence, amelyet tizenkét réz ökör tart.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holman_Molten_Sea.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "domitianus-denar": {
+            "file": "domitianus-denar.jpg",
+            "title": "Domitianus dénárja",
+            "date": "81–96",
+            "alt": "Ezüstpénz, rajta babérkoszorús férfi feje jobbra néz, körben latin felirat",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "Rasiel Suarez",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Domitian_Denarius.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "nero-fej": {
+            "file": "nero-fej.jpg",
+            "title": "Nero császár",
+            "date": "1. század",
+            "alt": "Márványfej: telt arcú, göndör hajú fiatal férfi, kissé elfordítva.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Nero_Palatino_Inv618.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "durer-huszonnegy-ven": {
+            "file": "durer-huszonnegy-ven.jpg",
+            "title": "János Isten és a vének előtt",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: nyitott kapun át látszó mennyei trón, körülötte koronás vének, lent nyugodt táj.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Saint_John_before_God_and_the_Elders,_probably_c._1496-1498,_NGA_52557.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "kells-negy-reszlet": {
+            "file": "kells-negy-reszlet.jpg",
+            "title": "A négy élőlény (részlet)",
+            "date": "800 körül",
+            "holder": "Trinity College, Dublin",
+            "alt": "Négy keretezett kép: szárnyas ember, oroszlán, bika és sas",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:KellsFol027v4Evang.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "taull-szeraf": {
+            "file": "taull-szeraf.jpg",
+            "title": "Szeráf, a négy élőlény és arkangyal",
+            "creator": "A taülli mester",
+            "date": "1123 körül",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Falfestmény: szemekkel teli szárnyú, hatszárnyú szeráf a román kori templom boltozatán.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Tetramorph_with_Seraph_and_Archangel_from_Santa_Maria_de_Ta%C3%BCll_-_Google_Art_Project.jpg",
+            "focus": [
+                38,
+                30
+            ]
+        },
+        "pudenziana-mozaik": {
+            "file": "pudenziana-mozaik.jpg",
+            "title": "Krisztus az apostolok között (részlet)",
+            "date": "400 körül",
+            "holder": "Santa Pudenziana, Róma",
+            "alt": "Aranyruhás Krisztus trónon, körülötte apostolok, fölöttük kereszt és szárnyas élőlények",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Apsis_mosaic,_Santa_Pudenziana,_Rome_photo_Sixtus_enhanced_TTaylor.jpg",
+            "focus": [
+                50,
+                65
+            ]
+        },
+        "raffaello-ezekiel": {
+            "file": "raffaello-ezekiel.jpg",
+            "title": "Ezekiel látomása",
+            "creator": "Raffaello",
+            "date": "1518 körül",
+            "holder": "Palazzo Pitti, Firenze",
+            "alt": "Festmény: aranyló felhők között az Úr kitárt karral, a négy szárnyas élőlény hordozza.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Raffaello_-_Visione_di_Ezechiele.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "moissac-timpanon": {
+            "file": "moissac-timpanon.jpg",
+            "title": "A trónon ülő Krisztus és a vének (részlet)",
+            "date": "12. század",
+            "holder": "Szent Péter-apátság, Moissac",
+            "alt": "Kőbe faragott, koronás Krisztus a négy élőlény és ülő vének között",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Séraphin-Médéric Mieusement",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Moissac_Tympan-Portal.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        }
+    }
+}

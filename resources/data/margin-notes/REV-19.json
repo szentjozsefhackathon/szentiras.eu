@@ -1,0 +1,176 @@
+{
+    "reference": "Jel 19",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 1,
+            "phrase": "nagy sokaság zengi",
+            "title": "Alleluja",
+            "reference": "Zsolt 113,1",
+            "excerpt": "Magasztaljátok, ti szolgái az Úrnak",
+            "picture": "gotch-alleluja",
+            "caption": "Thomas Cooper Gotch, 1896"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "Megkezdte uralmát",
+            "title": "Händel: Messiás",
+            "picture": "halleluja-kotta",
+            "caption": "A Halleluja-kórus Händel kéziratában, 1741",
+            "body": "A kórus szövege a Jelenések könyvéből való: 19,6; 11,15; 19,16."
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 7,
+            "phrase": "a Bárány menyegzőjének napja",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1602,
+            "excerpt": "A Szentírás a férfi és a nő Isten képére történt teremtésével kezdődik és a „Bárány menyegzőjének” látomásával"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 8,
+            "phrase": "ragyogó fehér patyolatba",
+            "title": "Izajás próféta",
+            "reference": "Iz 61,10",
+            "excerpt": "az üdvösség ruhájába öltöztetett"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 9,
+            "phrase": "menyegzői lakomájára",
+            "title": "A menyasszony kísérete",
+            "reference": "Mt 22,2",
+            "excerpt": "A mennyek országa hasonlít a királyhoz, aki menyegzőt rendezett a fiának.",
+            "picture": "fenykep-menyasszonykiseret",
+            "caption": "A Szentföldön, 1900 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 11,
+            "phrase": "egy fehér ló jelent meg",
+            "title": "A fehér ló lovasa",
+            "picture": "bambergi-feher-lovas",
+            "caption": "Bambergi Apokalipszis, 1000 körül"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 13,
+            "phrase": "Isten Igéjének",
+            "title": "János evangéliuma",
+            "reference": "Jn 1,1",
+            "excerpt": "Kezdetben volt az Ige"
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 15,
+            "phrase": "Szájából éles kard tör elő",
+            "title": "A Bölcsesség könyve",
+            "reference": "Bölcs 18,15",
+            "excerpt": "mindenható szava zord harcos módjára ott termett az égből"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 17,
+            "phrase": "az égen repülő madaraknak",
+            "title": "Fakó keselyű",
+            "reference": "Ez 39,17",
+            "excerpt": "szólj a sokfajta madárnak és a mező vadjainak",
+            "picture": "fako-keselyu",
+            "caption": "Golán-fennsík, Gamla"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 20,
+            "phrase": "elfogták a vadállatot",
+            "title": "A Lovas győzelme",
+            "picture": "angers-lovas",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        }
+    ],
+    "pictures": {
+        "fenykep-menyasszonykiseret": {
+            "file": "fenykep-menyasszonykiseret.jpg",
+            "title": "A menyasszony kísérete",
+            "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+            "date": "1900",
+            "holder": "Library of Congress, Washington",
+            "alt": "Fénykép: lovon ülő menyasszonyt kísérő menet egy falusi úton.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Costumes,_characters,_etc._Bringing_in_the_bride_LOC_matpc.05633.jpg",
+            "focus": [
+                45,
+                55
+            ]
+        },
+        "halleluja-kotta": {
+            "file": "halleluja-kotta.jpg",
+            "title": "A Halleluja-kórus kottája",
+            "creator": "Georg Friedrich Händel",
+            "date": "1741",
+            "holder": "British Library, London",
+            "alt": "Kézzel írt kottalap sok sorban",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hallelujah_score_1741.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bambergi-feher-lovas": {
+            "file": "bambergi-feher-lovas.jpg",
+            "title": "A fehér ló lovasa",
+            "creator": "",
+            "date": "1000 körül",
+            "holder": "Staatsbibliothek, Bamberg",
+            "alt": "Miniatúra a Bambergi Apokalipszisből: fent három lovas, lent kürtöt fújó angyal és nagy madarak.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:BambergApocalypseFolio048vRiderOnWhiteHorseAndBirdsOfPrey.JPG",
+            "focus": [
+                60,
+                30
+            ]
+        },
+        "gotch-alleluja": {
+            "file": "gotch-alleluja.jpg",
+            "title": "Alleluja",
+            "creator": "Thomas Cooper Gotch",
+            "date": "1896",
+            "holder": "Tate, London",
+            "alt": "Festmény: arany háttér előtt két sorban éneklő, színes ruhás lányok, kezükben kottaszalag.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Cooper_Gotch_-_Alleluia_-_Google_Art_Project.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "angers-lovas": {
+            "file": "angers-lovas.jpg",
+            "title": "A Lovas győzelme (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Fehér lovon ülő alak, szájánál kard, előtte menekülő ellenség",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG067_F_Angers.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        }
+    }
+}

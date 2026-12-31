@@ -1,0 +1,307 @@
+{
+    "reference": "Jel 21",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 1,
+            "phrase": "Új eget és új földet",
+            "title": "Izajás próféta",
+            "reference": "Iz 65,17",
+            "excerpt": "új eget és új földet teremtek"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 2,
+            "phrase": "az új Jeruzsálem",
+            "title": "Az új Jeruzsálem",
+            "picture": "angers-uj-jeruzsalem",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 3,
+            "phrase": "Velük fog lakni",
+            "title": "Ezekiel próféta",
+            "reference": "Ez 37,27",
+            "excerpt": "Köztük lesz hajlékom, és én az ő Istenük leszek, ők meg az én népem lesznek."
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 4,
+            "phrase": "Letöröl szemükről minden könnyet",
+            "title": "Izajás próféta",
+            "reference": "Iz 25,8",
+            "excerpt": "Örökre megsemmisíti a halált."
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 7,
+            "phrase": "ő az én fiam lesz",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 2788,
+            "excerpt": "az új Jeruzsálemben Ő fogja mondani a győztesnek: „Én az ő Istene leszek, ő meg az én fiam lesz”"
+        },
+        {
+            "side": "right",
+            "priority": 12,
+            "verse": 9,
+            "phrase": "a Bárány hitvesét",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 1045,
+            "excerpt": "A boldogító látás, melyben Isten a választottak számára kimeríthetetlenül föltárul, a boldogság, a béke és közösség örök forrása lesz."
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 10,
+            "phrase": "egy nagy magas hegyre",
+            "title": "János és az új Jeruzsálem",
+            "picture": "bambergi-uj-jeruzsalem",
+            "caption": "Bambergi Apokalipszis, 1000 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 12,
+            "phrase": "tizenkét kapu",
+            "title": "A mennyei Jeruzsálem csillárja",
+            "picture": "hezilo-csillar",
+            "caption": "Hezilo-csillár, Hildesheim, 11. század",
+            "body": "Az abroncs a mennyei Jeruzsálem falát formázza, tizenkét kapuval és tizenkét toronnyal."
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 14,
+            "phrase": "tizenkét apostolának",
+            "title": "Pál az Egyházról",
+            "reference": "Ef 2,20",
+            "excerpt": "Apostolokra és prófétákra alapozott épület vagytok"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 15,
+            "phrase": "arany mérőnád",
+            "title": "Ezekiel új temploma",
+            "reference": "Ez 48,31",
+            "excerpt": "A város kapui Izrael törzseinek nevét viseljék.",
+            "picture": "ezekiel-uj-templom",
+            "caption": "Metszet, 1697"
+        },
+        {
+            "side": "left",
+            "priority": 5,
+            "verse": 16,
+            "phrase": "szélessége és magassága ugyanannyi",
+            "title": "A szentek szentje",
+            "reference": "1Kir 6,20",
+            "excerpt": "20 könyök hosszú, 20 könyök széles és 20 könyök magas volt",
+            "picture": "masodik-templom",
+            "caption": "A jeruzsálemi templom makettje",
+            "body": "Salamon templomának legbelső terme kocka alakú volt."
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 16,
+            "phrase": "A város négyszögben épült",
+            "title": "A négyszögű város",
+            "picture": "facundus-jeruzsalem",
+            "caption": "Facundus Beatus-kódexe, 1047"
+        },
+        {
+            "side": "right",
+            "priority": 13,
+            "verse": 17,
+            "phrase": "Megmérte a falat",
+            "title": "Az angyal megméri a várost",
+            "picture": "angers-meres",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 19,
+            "phrase": "mindenféle drágakő",
+            "title": "A főpap öltözete",
+            "reference": "Kiv 28,21",
+            "excerpt": "tizenkét kő legyen",
+            "picture": "fopapi-oltozet",
+            "caption": "Metszet, 17. század vége",
+            "body": "A főpap melltáskáján tizenkét drágakő volt, a törzsek nevével."
+        },
+        {
+            "side": "left",
+            "priority": 4,
+            "verse": 21,
+            "phrase": "tizenkét gyöngy",
+            "title": "Római gyöngyök",
+            "picture": "romai-ekszer",
+            "caption": "Arany fülbevalók gyönggyel, Metropolitan Museum",
+            "body": "Idősebb Plinius a gyöngyöt tette a legdrágább áruk élére.",
+            "source": "Idősebb Plinius, Természetrajz 9,106"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 22,
+            "phrase": "templomot nem láttam",
+            "title": "Kövek a templomhegy lábánál",
+            "picture": "templomhegy-kovek",
+            "caption": "Jeruzsálem, a nyugati fal mellett",
+            "body": "A jeruzsálemi templomot 70-ben a rómaiak lerombolták.",
+            "source": "Josephus Flavius, A zsidó háború 6"
+        },
+        {
+            "side": "right",
+            "priority": 10,
+            "verse": 23,
+            "phrase": "sem Napra, sem Holdra",
+            "title": "Izajás próféta",
+            "reference": "Iz 60,19",
+            "excerpt": "az Úr lesz örökké tartó világosságod"
+        },
+        {
+            "side": "right",
+            "priority": 11,
+            "verse": 25,
+            "phrase": "Kapuit nem zárják be",
+            "title": "Izajás próféta",
+            "reference": "Iz 60,11",
+            "excerpt": "Kapuid mindig tárva lesznek"
+        }
+    ],
+    "pictures": {
+        "fopapi-oltozet": {
+            "file": "fopapi-oltozet.jpg",
+            "title": "Főpap ünnepi öltözetben",
+            "creator": "",
+            "date": "1669–1712",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézmetszet: turbános főpap mellvérttel, csengőkkel díszített ruhában.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hogepriester_in_liturgische_kleding_(variant_B),_RP-P-OB-44.140.jpg",
+            "focus": [
+                45,
+                2
+            ]
+        },
+        "templomhegy-kovek": {
+            "file": "templomhegy-kovek.jpg",
+            "title": "Leomlott kövek a nyugati fal lábánál",
+            "alt": "Nagy, faragott kőtömbök egymásra dőlve egy magas kőfal tövében.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:NinthAvStonesWesternWall.JPG",
+            "focus": [
+                50,
+                60
+            ]
+        },
+        "ezekiel-uj-templom": {
+            "file": "ezekiel-uj-templom.jpg",
+            "title": "Ezekiel látomása az új templomról",
+            "creator": "",
+            "date": "1697",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "Rézmetszet: két férfi áll a templom előtt, egyikük mérőrudat tart.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ezechi%C3%ABls_visioen_van_de_nieuw_te_bouwen_tempel_in_Jeruzalem,_RP-P-OB-53.925.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "angers-uj-jeruzsalem": {
+            "file": "angers-uj-jeruzsalem.jpg",
+            "title": "Az új Jeruzsálem (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Jánosra világító csillagos ég alatt tornyos város, fölötte Isten alakja felhőben",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG070_F_Angers.jpg",
+            "focus": [
+                60,
+                55
+            ]
+        },
+        "hezilo-csillar": {
+            "file": "hezilo-csillar.jpg",
+            "title": "A Hezilo-csillár",
+            "date": "11. század",
+            "holder": "Hildesheimi dóm",
+            "alt": "Alulról fényképezett nagy abroncscsillár kis tornyokkal egy templom hajójában",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "GZagatta",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Der_Heziloleuchter_im_Hildesheimer_Dom.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "facundus-jeruzsalem": {
+            "file": "facundus-jeruzsalem.jpg",
+            "title": "Az új Jeruzsálem",
+            "creator": "Facundus",
+            "date": "1047",
+            "holder": "Biblioteca Nacional de España, Madrid",
+            "alt": "Felülnézetben ábrázolt négyszögű város, tizenkét kapujában alakok, középen bárány, János és az angyal",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:B_Facundus_253v.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "bambergi-uj-jeruzsalem": {
+            "file": "bambergi-uj-jeruzsalem.jpg",
+            "title": "János és az új Jeruzsálem",
+            "date": "1000 körül",
+            "holder": "Staatsbibliothek, Bamberg",
+            "alt": "Kör alakú, tornyos város közepén bárány áll, előtte angyal nyújt kezet Jánosnak",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:BambergApocalypseFolio055rNew_Jerusalem.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "angers-meres": {
+            "file": "angers-meres.jpg",
+            "title": "Az angyal megméri a várost (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Nagy szárnyú angyal fogja János kezét, mellettük tornyos város",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG071_F_Angers.jpg",
+            "focus": [
+                55,
+                50
+            ]
+        },
+        "romai-ekszer": {
+            "file": "romai-ekszer.jpg",
+            "title": "Római fülbevalók",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Két arany fülbevaló, mindegyiken két lógó gyöngy",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Crotalia_(cropped).jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

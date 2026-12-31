@@ -1,0 +1,260 @@
+{
+    "reference": "Jel 12",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "egy asszony",
+            "title": "A napba öltözött asszony",
+            "picture": "durer-napba-oltozott",
+            "caption": "Albrecht Dürer, 1496–1498 körül"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 1,
+            "phrase": "tizenkét csillagból korona",
+            "title": "A csíksomlyói Szűz Mária",
+            "picture": "csiksomlyo-szobor",
+            "caption": "Kegyszobor, 16. század eleje",
+            "body": "A hársfából faragott, 2,27 méteres szobor a napba öltözött asszonyt ábrázolja."
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 1,
+            "phrase": "lába alatt a Hold",
+            "title": "Guadalupei Szűzanya",
+            "picture": "guadalupe",
+            "caption": "Kegykép, Mexikóváros, 16. század"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 3,
+            "phrase": "egy nagy vörös sárkány",
+            "title": "A nagy vörös sárkány és az asszony",
+            "picture": "blake-sarkany-reszlet",
+            "caption": "William Blake, 1803–1805 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 4,
+            "phrase": "a szülő asszony elé",
+            "title": "Létó menekül Püthón elől",
+            "picture": "leto-python",
+            "caption": "Görög, Kr. e. 4–3. század",
+            "body": "A görög monda szerint a Püthón kígyó üldözte a várandós Létót, Apollón anyját. Több kutató összeveti ezzel a fejezetet, a kapcsolat vitatott.",
+            "source": "Hyginus, Fabulae 140"
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 5,
+            "phrase": "Fiút szült",
+            "title": "Mária mint az Apokalipszis asszonya",
+            "reference": "Iz 66,7",
+            "excerpt": "fiúgyermeknek adott életet",
+            "picture": "rubens-asszony",
+            "caption": "Peter Paul Rubens, 1623–1624 körül"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "a pusztába menekült",
+            "title": "A Júdeai-sivatag",
+            "picture": "judeai-sivatag",
+            "caption": "A Júdeai-sivatag Jerikótól délre",
+            "body": "Jeruzsálem és a Holt-tenger között húzódik."
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 7,
+            "phrase": "Mihály és angyalai",
+            "title": "Szent Mihály",
+            "reference": "Dán 12,1",
+            "excerpt": "fölkel Mihály, a nagy fejedelem, néped fiainak oltalmazója",
+            "picture": "raffaello-mihaly",
+            "caption": "Raffaello, 1518"
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 9,
+            "phrase": "letaszították angyalait is",
+            "title": "A lázadó angyalok bukása",
+            "reference": "Lk 10,18",
+            "excerpt": "Láttam a sátánt: mint a villám, úgy bukott le az égből.",
+            "picture": "bruegel-lazado-angyalok",
+            "caption": "Id. Pieter Bruegel, 1562"
+        },
+        {
+            "side": "right",
+            "priority": 10,
+            "verse": 9,
+            "phrase": "az ősi kígyót",
+            "title": "A paradicsomi kígyó",
+            "reference": "Ter 3,15",
+            "excerpt": "Ellenkezést vetek közéd és az asszony közé"
+        },
+        {
+            "side": "right",
+            "priority": 9,
+            "verse": 14,
+            "phrase": "két nagy sasszárnyat",
+            "title": "Az Úr szava a Sínainál",
+            "reference": "Kiv 19,4",
+            "excerpt": "mintegy sasszárnyon hordoztalak benneteket"
+        },
+        {
+            "side": "right",
+            "priority": 11,
+            "verse": 15,
+            "phrase": "annyi vizet lövellt",
+            "title": "Az asszony sasszárnyakkal",
+            "picture": "angers-sasszarny",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 17,
+            "phrase": "többi gyermekével",
+            "title": "A Katolikus Egyház Katekizmusa",
+            "catechism": 501,
+            "excerpt": "Mária lelki anyasága azonban kiterjed minden emberre, akinek megváltására Jézus eljött"
+        }
+    ],
+    "pictures": {
+        "leto-python": {
+            "file": "leto-python.jpg",
+            "title": "Létó menekül Püthón elől",
+            "date": "Kr. e. 4–3. század",
+            "alt": "Agyagdombormű: nő két gyermekkel, jobbra tekergő kígyó",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leto_with_Artemis_%26_Apollo_Escaping_from_Python,_Greek,_4-3rd_Cent_BC_(10451424666).jpg",
+            "focus": [
+                60,
+                45
+            ]
+        },
+        "durer-napba-oltozott": {
+            "file": "durer-napba-oltozott.jpg",
+            "title": "A napba öltözött asszony és a sárkány",
+            "creator": "Albrecht Dürer",
+            "date": "1496–1498 körül",
+            "holder": "National Gallery of Art, Washington",
+            "alt": "Fametszet: szárnyas, csillagkoszorús asszony és a hétfejű sárkány.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Apocalyptic_Woman,_1498,_NGA_142358.jpg",
+            "focus": [
+                50,
+                55
+            ]
+        },
+        "raffaello-mihaly": {
+            "file": "raffaello-mihaly.jpg",
+            "title": "Szent Mihály legyőzi a sátánt",
+            "creator": "Raffaello",
+            "date": "1518",
+            "holder": "Louvre, Párizs",
+            "alt": "Szárnyas, páncélos angyal lándzsával egy földön fekvő alakon áll",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Le_Grand_Saint_Michel,_by_Raffaello_Sanzio,_from_C2RMF_retouched.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        },
+        "csiksomlyo-szobor": {
+            "file": "csiksomlyo-szobor.jpg",
+            "title": "A csíksomlyói Szűz Mária szobra (részlet)",
+            "date": "16. század eleje",
+            "holder": "Ferences kegytemplom, Csíksomlyó",
+            "alt": "Aranyozott Mária-szobor a gyermek Jézussal, koronával és sugarakkal",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/",
+            "attribution": "Coco_ro from Timişoara, Romania",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Cs%C3%ADksomly%C3%B3_kegytemplom_9.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "blake-sarkany-reszlet": {
+            "file": "blake-sarkany-reszlet.jpg",
+            "title": "A nagy vörös sárkány és a napba öltözött asszony (részlet)",
+            "creator": "William Blake",
+            "date": "1803–1805 körül",
+            "holder": "Brooklyn Museum",
+            "alt": "Hátulról látott, széttárt szárnyú sárkányember, lába közt sárga fényben asszony",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:The_Great_Red_Dragon_and_the_Woman_Clothed_with_the_Sun.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "guadalupe": {
+            "file": "guadalupe.jpg",
+            "title": "A guadalupei Szűzanya képe",
+            "date": "16. század",
+            "holder": "Guadalupei bazilika, Mexikóváros",
+            "alt": "Kék köpenyes Mária sugárkoszorúban, lába alatt holdsarló és angyal",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Virgen_de_guadalupe1.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "bruegel-lazado-angyalok": {
+            "file": "bruegel-lazado-angyalok.jpg",
+            "title": "A lázadó angyalok bukása",
+            "creator": "Id. Pieter Bruegel",
+            "date": "1562",
+            "holder": "Belga Királyi Szépművészeti Múzeumok, Brüsszel",
+            "alt": "Fehér ruhás angyalok karddal a zuhanó, szörnnyé változó alakok sokasága fölött.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Fall_of_the_Rebel_Angels_-_Google_Art_Project_edit.jpg",
+            "focus": [
+                50,
+                40
+            ]
+        },
+        "rubens-asszony": {
+            "file": "rubens-asszony.jpg",
+            "title": "Mária mint az Apokalipszis asszonya",
+            "creator": "Peter Paul Rubens",
+            "date": "1623–1624 körül",
+            "holder": "J. Paul Getty Museum, Los Angeles",
+            "alt": "Kék köpenyes, szárnyas Mária a gyermekkel, lent angyalok küzdenek a sárkánnyal",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Virgin_as_the_Woman_of_the_Apocalypse_-_85.PB.146_-_J._Paul_Getty_Museum.jpg",
+            "focus": [
+                58,
+                40
+            ]
+        },
+        "angers-sasszarny": {
+            "file": "angers-sasszarny.jpg",
+            "title": "Az asszony sasszárnyakkal (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Repülő szárnyas asszony, mögötte hétfejű sárkány vizet okád",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG034_F_Angers.jpg",
+            "focus": [
+                55,
+                40
+            ]
+        }
+    }
+}

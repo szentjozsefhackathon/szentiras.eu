@@ -1,0 +1,227 @@
+{
+    "reference": "Jel 5",
+    "notes": [
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "hét pecséttel volt lepecsételve",
+            "title": "Lepecsételt papirusz",
+            "picture": "pecsetes-papirusz",
+            "caption": "Arámi szerződés Elephantinéból, Kr. e. 437",
+            "body": "Az ebből a családi levéltárból való nyolc tekercsből hét még zsineggel átkötve, agyagpecséttel lezárva került elő.",
+            "source": "Brooklyn Museum"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 1,
+            "phrase": "kívül-belül teleírt könyvtekercset",
+            "title": "Ezekiel próféta",
+            "reference": "Ez 2,10",
+            "excerpt": "Kigöngyölte előttem, és kívül is, belül is tele volt írva."
+        },
+        {
+            "side": "right",
+            "priority": 6,
+            "verse": 4,
+            "phrase": "sírva fakadtam",
+            "title": "János sír",
+            "picture": "angers-janos-sir",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "left",
+            "priority": 3,
+            "verse": 5,
+            "phrase": "az oroszlán Júda törzséből",
+            "title": "Lépdelő oroszlán",
+            "reference": "Ter 49,9",
+            "excerpt": "Fiatal oroszlán lesz Júda",
+            "picture": "babiloni-oroszlan",
+            "caption": "Babilon, Kr. e. 6. század"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 5,
+            "phrase": "Dávid sarja",
+            "title": "Jessze fája",
+            "reference": "Iz 11,1",
+            "excerpt": "Vessző kél majd Izáj törzsökéből",
+            "picture": "geertgen-jessze-faja",
+            "caption": "Geertgen tot Sint Jans köre, 1500 körül"
+        },
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 6,
+            "phrase": "ott áll a Bárány",
+            "title": "A Bárány imádása",
+            "picture": "van-eyck-barany",
+            "caption": "Hubert és Jan van Eyck, 1432"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 6,
+            "phrase": "hét szeme",
+            "title": "A hétszemű Bárány",
+            "picture": "taull-barany-reszlet",
+            "caption": "Sant Climent-templom, Taüll, 1123 körül"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 8,
+            "phrase": "Hárfája volt mindegyiknek",
+            "title": "Kithara",
+            "picture": "kithara",
+            "caption": "Apollón kitharával, római szobor",
+            "body": "A görög szövegben a kithara szó áll. Ezt a húros hangszert énekhez pengették."
+        },
+        {
+            "side": "right",
+            "priority": 7,
+            "verse": 8,
+            "phrase": "a szentek imádságai",
+            "title": "141. zsoltár",
+            "reference": "Zsolt 141,2",
+            "excerpt": "Imám szálljon feléd, mint a tömjén füstje"
+        },
+        {
+            "side": "right",
+            "priority": 8,
+            "verse": 11,
+            "phrase": "tízezerszer tízezer",
+            "title": "Dániel látomása",
+            "reference": "Dán 7,10",
+            "excerpt": "Ezerszer ezren szolgáltak neki, és tízezerszer tízezren álltak előtte."
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 12,
+            "phrase": "Méltó a Bárány, akit megöltek",
+            "title": "Isten Báránya",
+            "reference": "Iz 53,7",
+            "excerpt": "Mint a juh, amelyet leölni visznek",
+            "picture": "zurbaran-barany",
+            "caption": "Francisco de Zurbarán, 1635–1640"
+        }
+    ],
+    "pictures": {
+        "pecsetes-papirusz": {
+            "file": "pecsetes-papirusz.jpg",
+            "title": "Arámi adásvételi szerződés",
+            "date": "Kr. e. 437",
+            "holder": "Brooklyn Museum",
+            "alt": "Hosszú, keskeny papiruszlap sűrű arámi írással",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Property_Sale_Document,_437_B.C.E,47.218.95a-b.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "kithara": {
+            "file": "kithara.jpg",
+            "title": "Apollón kitharával",
+            "date": "2. század",
+            "holder": "Vatikáni Múzeumok",
+            "alt": "Hosszú ruhás szobor, karjában nagy húros hangszer",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_Musagetes_Pio-Clementino_Inv310.jpg",
+            "focus": [
+                50,
+                30
+            ]
+        },
+        "babiloni-oroszlan": {
+            "file": "babiloni-oroszlan.jpg",
+            "title": "Lépdelő oroszlán a babiloni felvonulási útról",
+            "creator": "Babiloni mesterek",
+            "date": "Kr. e. 6. század",
+            "holder": "Louvre, Párizs",
+            "alt": "Mázas tégladombormű: kék mázas téglafalon aranyszínű, tátott szájú oroszlán.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Lion_passant_-_Babylone_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AO_21118.jpg",
+            "focus": [
+                45,
+                50
+            ]
+        },
+        "van-eyck-barany": {
+            "file": "van-eyck-barany.jpg",
+            "title": "A Bárány imádása (a genti oltár középső táblája)",
+            "creator": "Hubert és Jan van Eyck",
+            "date": "1432",
+            "holder": "Szent Bavo-székesegyház, Gent",
+            "alt": "Festmény: réten álló oltáron a bárány, körülötte angyalok és hódoló sokaság.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Hubert_van_Eyck_004.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "taull-barany-reszlet": {
+            "file": "taull-barany-reszlet.jpg",
+            "title": "Az Apokalipszis Báránya (részlet)",
+            "creator": "A taülli mester",
+            "date": "1123 körül",
+            "holder": "Museu Nacional d’Art de Catalunya, Barcelona",
+            "alt": "Falkép: fekvő bárány keresztes dicsfénnyel, a fején hét szemmel",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Apocalyptic_Lamb_from_Sant_Climent_de_Ta%C3%BCll_-_Google_Art_Project.jpg",
+            "focus": [
+                45,
+                35
+            ]
+        },
+        "geertgen-jessze-faja": {
+            "file": "geertgen-jessze-faja.jpg",
+            "title": "Jessze fája",
+            "creator": "Geertgen tot Sint Jans köre",
+            "date": "1500 körül",
+            "holder": "Rijksmuseum, Amszterdam",
+            "alt": "A fekvő Izájból fa nő ki, ágain színes ruhás királyok, mellette fehér ruhás apáca térdel.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:De_boom_van_Jesse,_SK-A-3901.jpg",
+            "focus": [
+                50,
+                75
+            ]
+        },
+        "zurbaran-barany": {
+            "file": "zurbaran-barany.jpg",
+            "title": "Agnus Dei (Isten Báránya)",
+            "creator": "Francisco de Zurbarán",
+            "date": "1635–1640",
+            "holder": "Museo del Prado, Madrid",
+            "alt": "Festmény: szürke asztalon összekötött lábú, élő bárány fekszik a sötét háttér előtt.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_006.jpg",
+            "focus": [
+                45,
+                45
+            ]
+        },
+        "angers-janos-sir": {
+            "file": "angers-janos-sir.jpg",
+            "title": "János sír (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Szalagot tartó angyal, mellette János és egy szakállas vén",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG006b_F_Angers.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        }
+    }
+}

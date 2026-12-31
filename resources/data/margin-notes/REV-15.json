@@ -1,0 +1,149 @@
+{
+    "reference": "Jel 15",
+    "notes": [
+        {
+            "side": "right",
+            "priority": 1,
+            "verse": 1,
+            "phrase": "Hét angyalt",
+            "title": "Hét angyal a hét csapással",
+            "picture": "beatus-het-csapas",
+            "caption": "Spanyol Beatus-kódex, 1180 körül"
+        },
+        {
+            "side": "right",
+            "priority": 2,
+            "verse": 3,
+            "phrase": "Mózesnek, az Isten szolgájának",
+            "title": "Mirjám",
+            "reference": "Kiv 15,1",
+            "excerpt": "Magasztalom az Urat, mert dicsőség övezi, a lovat és a lovast a tengerbe vetette.",
+            "picture": "feuerbach-mirjam",
+            "caption": "Anselm Feuerbach, 1862"
+        },
+        {
+            "side": "right",
+            "priority": 5,
+            "verse": 4,
+            "phrase": "Minden nemzet eljön",
+            "title": "86. zsoltár",
+            "reference": "Zsolt 86,9",
+            "excerpt": "Minden nép eljön, hogy imádjon"
+        },
+        {
+            "side": "left",
+            "priority": 2,
+            "verse": 5,
+            "phrase": "a tanúságtétel sátrának",
+            "title": "A szentsátor",
+            "reference": "Kiv 40,34",
+            "excerpt": "felhő borította be a találkozás sátorát",
+            "picture": "holman-szentsator",
+            "caption": "A Holman-Biblia illusztrációja, 1890"
+        },
+        {
+            "side": "right",
+            "priority": 3,
+            "verse": 6,
+            "phrase": "hét angyal lépett ki",
+            "title": "A hét angyal",
+            "picture": "angers-templom",
+            "caption": "Az angers-i Apokalipszis-kárpit, 1373–1382 körül"
+        },
+        {
+            "side": "left",
+            "priority": 1,
+            "verse": 7,
+            "phrase": "hét aranycsészét",
+            "title": "Phialé",
+            "picture": "phiale",
+            "caption": "Görög aranycsésze, Kr. e. 4–3. század",
+            "body": "A görög szövegben a phialé szó áll: lapos, fül nélküli csésze, amelyből az italáldozatot kiöntötték.",
+            "source": "Metropolitan Museum, New York"
+        },
+        {
+            "side": "right",
+            "priority": 4,
+            "verse": 8,
+            "phrase": "senki sem léphetett be",
+            "title": "Mózes a szentsátornál",
+            "reference": "Kiv 40,35",
+            "excerpt": "Mózes nem léphetett be a találkozás sátorába"
+        }
+    ],
+    "pictures": {
+        "phiale": {
+            "file": "phiale.jpg",
+            "title": "Arany phialé",
+            "date": "Kr. e. 4–3. század",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Aranycsésze felülnézetből, makkmintás körökkel",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "attribution": "sailko",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Met,_greek,_gold_phiale,_4-3rd_cventury_BC_01.JPG",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "holman-szentsator": {
+            "file": "holman-szentsator.jpg",
+            "title": "A szentsátor a pusztában",
+            "creator": "Az 1890-es Holman Biblia illusztrátora",
+            "date": "1890",
+            "holder": "",
+            "alt": "Színezett metszet: függönyökkel kerített udvar közepén a szentsátor, fölötte tűz és füst, körben sátrak ezrei.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Holman_The_Tabernacle_in_the_Wilderness.jpg",
+            "focus": [
+                50,
+                45
+            ]
+        },
+        "beatus-het-csapas": {
+            "file": "beatus-het-csapas.jpg",
+            "title": "Hét angyal a hét utolsó csapás csészéivel",
+            "creator": "Ismeretlen spanyol könyvfestő",
+            "date": "1180 körül",
+            "holder": "Metropolitan Museum of Art, New York",
+            "alt": "Kódexfestmény: sorban álló angyalok fölül, alattuk az oltár, rajta a kereszt és körben újabb angyalok.",
+            "license": "CC0",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Leaf_from_a_Beatus_Manuscript-_Seven_Angels_Hold_the_Cups_of_the_Seven_Last_Plagues;_The_Hymn_of_the_Lamb_MET_DT6710.jpg",
+            "focus": [
+                50,
+                50
+            ]
+        },
+        "feuerbach-mirjam": {
+            "file": "feuerbach-mirjam.jpg",
+            "title": "Mirjám",
+            "creator": "Anselm Feuerbach",
+            "date": "1862",
+            "holder": "Alte Nationalgalerie, Berlin",
+            "alt": "Festmény: zöld ruhás, sötét hajú nő nagy dobot tart, és a távolba néz.",
+            "license": "Közkincs",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Anselm_Feuerbach_-_Miriam_-_WGA07870.jpg",
+            "focus": [
+                60,
+                12
+            ]
+        },
+        "angers-templom": {
+            "file": "angers-templom.jpg",
+            "title": "A hét angyal kilép a templomból (részlet)",
+            "creator": "Jean Bondol terve, Nicolas Bataille műhelye",
+            "date": "1373–1382 körül",
+            "holder": "Château d’Angers",
+            "alt": "Felhők közt templom, előtte fehér ruhás angyalok csészét tartanak",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PMRMaeyaert",
+            "source_url": "https://commons.wikimedia.org/wiki/File:PMa_ANG055_F_Angers.jpg",
+            "focus": [
+                50,
+                35
+            ]
+        }
+    }
+}
