@@ -1,0 +1,96 @@
+{% extends "layout" %}
+
+{% set pageTitle = heading %}
+{% set pageUrl = route('kaldi1626.show', book.abbrev ~ currentChapter) %}
+{% set compareValue = pages ? pagesParameter : (compareTranslation ? compareTranslation.abbrev : '') %}
+{% set compareQuery = compareValue ? '?compare=' ~ compareValue : '' %}
+
+{% macro chapterLink(book, chapter, compareQuery, label) %}
+    {% if chapter is not null %}
+        <a class="btn btn-sm btn-outline-primary" href="{{ route('kaldi1626.show', book.abbrev ~ chapter) }}{{ compareQuery }}">{{ label|raw }}</a>
+    {% else %}
+        <span class="btn btn-sm btn-outline-primary disabled">{{ label|raw }}</span>
+    {% endif %}
+{% endmacro %}
+
+{% block canonical %}<link rel="canonical" href="{{ pageUrl }}" />{% endblock %}
+{% block meta %}{% include 'kaldi1626.meta' %}{% endblock %}
+
+{% block content %}
+<div class="kaldi1626">
+    <h1 class="h2">{{ heading }}</h1>
+
+    {% include 'bookNavigation' with { books: books, translationAbbrev: 'kaldi-1626', currentBook: book } only %}
+
+    <div class="card mb-3">
+        <div class="card-body">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+                {{ _self.chapterLink(book, previousChapter, compareQuery, '<i class="bi bi-chevron-left"></i> Előző') }}
+                <a class="fw-bold" href="{{ route('kaldi1626.show') }}">Káldi-Biblia, 1626</a>
+                {{ _self.chapterLink(book, nextChapter, compareQuery, 'Következő <i class="bi bi-chevron-right"></i>') }}
+            </div>
+            <div class="d-flex flex-wrap gap-1 justify-content-center">
+                {% for chapter in chapters %}
+                    {% if chapter == currentChapter %}
+                        <span class="btn btn-sm btn-primary disabled" aria-current="true">{{ chapter }}</span>
+                    {% else %}
+                        <a class="btn btn-sm btn-outline-secondary" href="{{ route('kaldi1626.show', book.abbrev ~ chapter) }}{{ compareQuery }}">{{ chapter }}</a>
+                    {% endif %}
+                {% endfor %}
+            </div>
+            <hr class="my-2">
+            <div class="d-flex flex-wrap align-items-center justify-content-center gap-2">
+                {% include 'kaldi1626.spellingToggle' %}
+                <span class="text-muted small"><i class="bi bi-columns-gap" aria-hidden="true"></i> Mellette:</span>
+                {% if pages %}
+                    <a class="btn btn-sm btn-primary" href="{{ pageUrl }}" aria-current="true" title="Az eredeti könyv képe – bezárás">Oldalkép <i class="bi bi-x" aria-hidden="true"></i></a>
+                {% elseif hasPages %}
+                    <a class="btn btn-sm btn-outline-primary" href="{{ pageUrl }}?compare={{ pagesParameter }}" title="Az eredeti könyv képe" rel="nofollow">Oldalkép</a>
+                {% endif %}
+                {% for translation in compareTranslations %}
+                    {% if compareTranslation and compareTranslation.abbrev == translation.abbrev %}
+                        <a class="btn btn-sm btn-primary" href="{{ pageUrl }}" aria-current="true" title="{{ translation.name }} – bezárás">{{ translation.abbrev }} <i class="bi bi-x" aria-hidden="true"></i></a>
+                    {% else %}
+                        <a class="btn btn-sm btn-outline-primary" href="{{ pageUrl }}?compare={{ translation.abbrev }}" title="{{ translation.name }}" rel="nofollow">{{ translation.abbrev }}</a>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    {% if pages %}
+        {% include 'kaldi1626.pages' %}
+    {% elseif compareTranslation %}
+        <div class="compareGridHeader">
+            <div class="compareGridHeaderCell">Káldi, 1626</div>
+            <div class="compareGridHeaderCell">{{ config_get('translations.definitions.' ~ compareTranslation.abbrev ~ '.commonName') ?: compareTranslation.name }}</div>
+        </div>
+        <div class="compareGrid">
+            {% for verse in verses %}
+                <div id="v{{ verse.verse }}" class="compareCell">{% include 'kaldi1626.verse' %}</div>
+                <div class="compareCell compareCol-secondary">
+                    {% for translated in translatedVerses[verse.verse] ?? [] %}
+                        <sup class="text-body-secondary">{{ translated.verse }}</sup> <span class="pureText">{{ translated.text }}</span>
+                    {% endfor %}
+                </div>
+            {% endfor %}
+        </div>
+        <p class="small text-body-secondary mt-2">Az 1626-os kiadás néhol máshol osztja a verseket. Ezeken a helyeken a fordítást a tartalma szerint tettük a szöveg mellé, ezért a számok eltérhetnek.</p>
+    {% else %}
+        <div class="kaldi1626Chapter">
+            {% for verse in verses %}
+                <span id="v{{ verse.verse }}">{% include 'kaldi1626.verse' %}</span>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    <div class="d-flex align-items-center justify-content-between my-3">
+        {{ _self.chapterLink(book, previousChapter, compareQuery, '<i class="bi bi-chevron-left"></i> Előző') }}
+        {{ _self.chapterLink(book, nextChapter, compareQuery, 'Következő <i class="bi bi-chevron-right"></i>') }}
+    </div>
+
+    {% include 'kaldi1626.sources' %}
+</div>
+{% endblock %}
+
+{% set js=['pages/kaldi1626'] %}

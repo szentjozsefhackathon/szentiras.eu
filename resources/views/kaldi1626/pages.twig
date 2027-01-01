@@ -1,0 +1,22 @@
+{# The text beside the photographs of the printed pages, page by page. #}
+{% for number, pageVerses in pages %}
+    <section class="kaldi1626Page" aria-label="{{ number }}. oldal">
+        <div class="kaldi1626PageText">
+            <h2 class="h6 text-body-secondary">{{ number }}. oldal</h2>
+            {% for verse in pageVerses %}
+                <span id="v{{ verse.verse }}">{% include 'kaldi1626.verse' %}</span>
+            {% endfor %}
+        </div>
+        <figure class="kaldi1626PageImage">
+            <a href="{{ route('kaldi1626.page', { page: number }) }}" target="_blank" rel="nofollow" title="A kép nagyobban, új lapon">
+                <img src="{{ route('kaldi1626.page', { page: number }) }}" alt="Az 1626-os Káldi-Biblia {{ number }}. oldala" loading="{{ loop.first ? 'eager' : 'lazy' }}">
+            </a>
+            <figcaption class="small text-body-secondary">
+                <i class="bi bi-zoom-in" aria-hidden="true"></i> Nagyításhoz kattints a képre.
+                Szent Biblia, Bécs, Formika Máté, 1626, {{ number }}. oldal (RMNy 1352).
+                MTA Könyvtár és Információs Központ, Ráth 122, <a href="https://real-r.mtak.hu/736/">REAL-R</a>.
+            </figcaption>
+        </figure>
+    </section>
+{% endfor %}
+<p class="small text-body-secondary mt-2">Az oldal alján megkezdett vers a nyomtatványban a következő oldalon folytatódik; itt egyben, a kezdeténél olvasható.</p>

@@ -1,0 +1,8 @@
+{# Needs: pageUrl, pageTitle, teaser. Keeps the pages out of the search engines until they are switched on. #}
+{% if not config_get('kaldi1626.enabled') %}
+    <meta name="robots" content="noindex">
+{% endif %}
+<meta property="og:url" content="{{ pageUrl }}">
+<meta property="og:title" content="{{ pageTitle }}">
+<meta property="og:description" content="{{ teaser }}">
+<meta property="og:image" content="{{ asset('img/biblia.jpg') }}">

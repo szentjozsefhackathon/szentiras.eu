@@ -16,6 +16,7 @@ Disallow: /login/
 Disallow: /logout
 Disallow: /logout/
 Disallow: /api/
+Disallow: /kaldi-1626-oldal/
 Disallow: /*?compare=
 Disallow: /*&compare=
 Disallow: /*?fullContext

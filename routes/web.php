@@ -12,6 +12,8 @@ use SzentirasHu\Http\Controllers\Display\GreekVerseAnalysisController;
 use SzentirasHu\Http\Controllers\Display\HebrewDictionaryController;
 use SzentirasHu\Http\Controllers\Display\HebrewReadingController;
 use SzentirasHu\Http\Controllers\Display\HebrewTextController;
+use SzentirasHu\Http\Controllers\Display\Kaldi1626Controller;
+use SzentirasHu\Http\Controllers\Display\Kaldi1626PageController;
 use SzentirasHu\Http\Controllers\Display\TextDisplayController;
 use SzentirasHu\Http\Controllers\Editor\AnonymousIdEditorController;
 use SzentirasHu\Http\Controllers\Editor\ApiKeyController;
@@ -337,6 +339,12 @@ Route::get('/WLC/elemzes/{gepi}', [HebrewTextController::class, 'verseAnalysis']
 Route::get('/WLC/szo/{usxCode}/{chapter}/{verse}/{i}', [HebrewTextController::class, 'word'])->name('hebrewText.word')->middleware('noindex')
     ->where(['usxCode' => '[A-Z0-9]{3}', 'chapter' => '\d{1,3}', 'verse' => '\d{1,3}', 'i' => '\d{1,3}']);
 Route::get('/WLC/{reference?}', [HebrewTextController::class, 'show'])->name('hebrewText.show')->middleware('cacheable')->where('reference', '[^/]+');
+
+Route::get('/kaldi-1626-oldal/{page}.jpg', [Kaldi1626PageController::class, 'show'])
+    ->withoutMiddleware('web')
+    ->whereNumber('page')
+    ->name('kaldi1626.page');
+Route::get('/kaldi-1626/{reference?}', [Kaldi1626Controller::class, 'show'])->name('kaldi1626.show')->middleware('cacheable')->where('reference', '[^/]+');
 
 /** UF is superseded by RUF (issue #71) */
 Route::get('/{UF_ABBREV}/{REFERENCE?}', fn (Request $request) => redirect(preg_replace('#^/uf#i', '/RUF', $request->getRequestUri()), 301))

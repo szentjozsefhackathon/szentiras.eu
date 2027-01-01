@@ -38,6 +38,12 @@ A honlapon megjelenített ószövetségi [héber szöveghez](/WLC) a következő
 - A szószedetet az Open Scriptures héber lexikona alapján MI modell segítségével készítjük, ezért hibák lehetnek benne, a visszajelzéseket megköszönjük.
 {% endif %}
 
+{% if config_get('kaldi1626.enabled') %}
+#### Káldi György fordítása 1626-ból
+
+Az első kiadás [betűhű újszövetségi szövege](/kaldi-1626) a Nyelvtudományi Kutatóközpont Párhuzamos Bibliakorpuszából származik, a mi megjelenítésünkhöz átalakítottuk.
+{% endif %}
+
 #### CC licenszek
 
 ##### OpenGNT
@@ -49,6 +55,11 @@ CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at [https
 
 ##### Open Scriptures Hebrew Lexicon
 CC BY 4.0 [https://github.com/openscriptures/HebrewLexicon](https://github.com/openscriptures/HebrewLexicon)
+
+{% endif %}
+{% if config_get('kaldi1626.enabled') %}
+##### Párhuzamos Bibliakorpusz
+CC BY-SA 4.0 [https://github.com/nytud/parallelbible](https://github.com/nytud/parallelbible)
 
 {% endif %}
 ##### STEPBible

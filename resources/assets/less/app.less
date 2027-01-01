@@ -1927,6 +1927,74 @@ div.illustration {
     }
 }
 
+/* A subset of Junicode with the letters of the Bible of 1626. Only its pages download it. */
+@font-face {
+    font-family: "Junicode Kaldi";
+    src: url("../fonts/Junicode-Kaldi1626.woff2") format("woff2");
+    font-display: swap;
+}
+
+.kaldi1626Original {
+    font-family: "Junicode Kaldi", Junicode, var(--book-font);
+    font-size: 1.2em;
+    line-height: 1.5;
+}
+
+.kaldi1626Normalized {
+    display: none;
+    font-family: var(--book-font);
+}
+
+.kaldi1626.showsNormalized {
+    .kaldi1626Original {
+        display: none;
+    }
+
+    .kaldi1626Normalized {
+        display: inline;
+    }
+}
+
+.kaldi1626Chapter {
+    max-width: 42rem;
+    margin-inline: auto;
+    font-size: var(--book-font-size);
+    line-height: 1.7;
+}
+
+.kaldi1626Page {
+    display: grid;
+    gap: 1rem 2rem;
+    padding-block: 1rem;
+    border-top: 1px solid var(--bs-border-color);
+
+    @media (min-width: 992px) {
+        grid-template-columns: 2fr 3fr;
+    }
+}
+
+.kaldi1626PageText {
+    font-size: var(--book-font-size);
+    line-height: 1.7;
+}
+
+.kaldi1626PageImage {
+    margin: 0;
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin-bottom: 0.5rem;
+    }
+
+    @media (min-width: 992px) {
+        position: sticky;
+        top: 1rem;
+        align-self: start;
+    }
+}
+
 /* The Hebrew reading lesson */
 .hebrewReadingSigns,
 .hebrewReadingWords {

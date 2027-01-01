@@ -7,6 +7,7 @@ use SzentirasHu\Data\Entity\Translation;
 use SzentirasHu\Data\Repository\TranslationRepository;
 use SzentirasHu\Models\GreekVerse;
 use SzentirasHu\Service\Hebrew\HebrewTextService;
+use SzentirasHu\Service\Kaldi1626\Kaldi1626TextService;
 use SzentirasHu\Service\Text\BookService;
 
 class SitemapGenerator
@@ -47,6 +48,7 @@ class SitemapGenerator
         protected TranslationRepository $translationRepository,
         protected BookService $bookService,
         protected HebrewTextService $hebrewTextService,
+        protected Kaldi1626TextService $kaldi1626TextService,
     ) {
     }
 
@@ -65,6 +67,9 @@ class SitemapGenerator
 
         if (config('hebrew.enabled')) {
             array_push($locations, ...$this->hebrewLocations());
+        }
+        if (config('kaldi1626.enabled')) {
+            array_push($locations, ...$this->kaldi1626Locations());
         }
 
         $urls = '';
@@ -87,6 +92,21 @@ class SitemapGenerator
         foreach ($this->hebrewTextService->getBooks() as $book) {
             foreach ($this->hebrewTextService->getChapters($book->usx_code) as $chapter) {
                 $locations[] = "/WLC/{$book->abbrev}{$chapter}";
+            }
+        }
+
+        return $locations;
+    }
+
+    /**
+     * @return list<string>
+     */
+    private function kaldi1626Locations(): array
+    {
+        $locations = ['/kaldi-1626'];
+        foreach ($this->kaldi1626TextService->getBooks() as $book) {
+            foreach ($this->kaldi1626TextService->getChapters($book->usx_code) as $chapter) {
+                $locations[] = "/kaldi-1626/{$book->abbrev}{$chapter}";
             }
         }
 

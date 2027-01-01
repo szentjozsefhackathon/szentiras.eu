@@ -39,6 +39,7 @@
 .home-card-old { --ground: 31 20 13; }
 .home-card-psalms { --ground: 24 19 17; }
 .home-card-translations { --ground: 13 10 9; }
+.home-card-kaldi { --ground: 17 13 9; height: auto; }
 .home-card-more { --ground: 13 18 20; height: auto; }
 
 /* A lit upper edge, as on a frame. */
@@ -484,6 +485,42 @@
     --art-space: 5.5rem;
 }
 
+/* The text stands on the dark wall of the painting, the books beside it stay uncovered. */
+.home-card-kaldi .home-card-picture img {
+    height: 100%;
+    object-fit: cover;
+    object-position: 100% 65%;
+    -webkit-mask-image: none;
+    mask-image: none;
+}
+
+.home-card-kaldi .home-card-picture::after {
+    background: none;
+}
+
+.home-card-kaldi .home-card-body {
+    min-height: 23rem;
+    padding-top: 1.1rem;
+    justify-content: center;
+    background: linear-gradient(to right, rgb(var(--ground) / 0.92), rgb(var(--ground) / 0.75) 35%, transparent 65%);
+}
+
+.home-card-kaldi h2 {
+    margin-top: auto;
+}
+
+.home-card-kaldi .home-help {
+    max-width: 27rem;
+}
+
+.home-kaldi-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    max-width: 30rem;
+    margin-top: 0.9rem;
+}
+
 .home-card-more .home-card-picture img {
     height: 100%;
     object-fit: cover;
@@ -581,6 +618,12 @@
 
 @media (max-width: 767.98px) {
     .home-card { --art-space: 12.5rem; }
+    .home-card-kaldi .home-card-picture img { height: 17rem; }
+    .home-card-kaldi .home-card-body {
+        min-height: 0;
+        padding-top: 14rem;
+        background: linear-gradient(to bottom, transparent 9rem, rgb(var(--ground) / 0.9) 14rem, rgb(var(--ground)) 17rem);
+    }
     .home-card-psalms img { height: 20rem; object-fit: cover; object-position: 50% 18%; }
     .home-more { grid-template-columns: 1fr; }
 }

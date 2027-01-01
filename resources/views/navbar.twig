@@ -59,6 +59,9 @@
                     </div>
                 </li>
                 <li class="nav-item"><a class="nav-link{{ menuPath starts with '/tervek' ? ' active' : '' }}" href="/tervek"><i class="bi bi-calendar-week sidebar-only" aria-hidden="true"></i> Olvasási tervek</a></li>
+                {% if config_get('kaldi1626.enabled') %}
+                <li class="nav-item"><a class="nav-link{{ menuPath starts with '/kaldi-1626' ? ' active' : '' }}" href="{{ route('kaldi1626.show') }}"><i class="bi bi-feather sidebar-only" aria-hidden="true"></i> Káldi-Biblia, 1626</a></li>
+                {% endif %}
                 <li class="menu-heading sidebar-only" aria-hidden="true">Továbbiak</li>
                 <li class="nav-item dropdown">
                     <a href="#" class="nav-link dropdown-toggle{{ (menuPath starts with '/tools' or menuPath starts with '/quiz') ? ' active' : '' }}" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-puzzle sidebar-only" aria-hidden="true"></i> Játékok</a>

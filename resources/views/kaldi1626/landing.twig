@@ -1,0 +1,44 @@
+{% extends "layout" %}
+
+{% set pageTitle = 'Káldi-Biblia 1626 – az Újszövetség eredeti szövege' %}
+{% set pageUrl = route('kaldi1626.show') %}
+
+{% block canonical %}<link rel="canonical" href="{{ pageUrl }}" />{% endblock %}
+{% block meta %}{% include 'kaldi1626.meta' %}{% endblock %}
+
+{% block content %}
+<div class="original-text kaldi1626">
+    <header>
+        <h1 class="h2">Káldi György Bibliája, 1626</h1>
+        <p class="original-text-lead">Az első nyomtatott teljes magyar katolikus Biblia újszövetségi része, az eredeti helyesírással.</p>
+    </header>
+
+    {% if openingVerse %}
+        <section class="original-text-opening" aria-label="A János-evangélium első verse">
+            <div class="original-text-verse"><span class="kaldi1626Original">{{ openingVerse.original }}</span></div>
+            <p class="original-text-translation">Jn 1,1</p>
+            <a class="btn btn-sm btn-primary" href="{{ route('kaldi1626.show', 'Jn1') }}">Tovább olvasom <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </section>
+    {% endif %}
+
+    <section>
+        <h2>Válassz könyvet</h2>
+        {% include 'bookNavigation' with { books: books, translationAbbrev: 'kaldi-1626' } only %}
+        <p class="original-text-note">A fejezeteknél az eredeti könyv oldalképét, a Káldi–Tárkányi (1865), a KNB vagy a SZIT fordítást is a szöveg mellé teheted, és mai helyesírásra is válthatsz. Az Ószövetség nincs meg abban a forrásban, amelyből a betűhű szöveg származik.</p>
+    </section>
+
+    <section>
+        <h2>A régi betűk</h2>
+        <dl class="row mb-0">
+            <dt class="col-3 col-md-2 kaldi1626Original">ſ</dt><dd class="col-9 col-md-10">hosszú s: <span class="kaldi1626Original">Iſten</span> = Isten</dd>
+            <dt class="col-3 col-md-2 kaldi1626Original">oͤ, uͤ</dt><dd class="col-9 col-md-10">ö és ü: <span class="kaldi1626Original">koͤnyv</span> = könyv</dd>
+            <dt class="col-3 col-md-2 kaldi1626Original">oͤ́, uͤ́</dt><dd class="col-9 col-md-10">ő és ű: <span class="kaldi1626Original">oͤ́k</span> = ők</dd>
+            <dt class="col-3 col-md-2 kaldi1626Original">ā, ē, ō</dt><dd class="col-9 col-md-10">rövidítés, a vonal az elhagyott n vagy m betűt jelzi: <span class="kaldi1626Original">mōdván</span> = mondván</dd>
+            <dt class="col-3 col-md-2 kaldi1626Original">m̃, ñ</dt><dd class="col-9 col-md-10">kettőzött m és n: <span class="kaldi1626Original">ſem̃i</span> = semmi</dd>
+            <dt class="col-3 col-md-2 kaldi1626Original">ch</dt><dd class="col-9 col-md-10">cs: <span class="kaldi1626Original">chillag</span> = csillag</dd>
+        </dl>
+    </section>
+
+    <footer class="original-text-about">{% include 'kaldi1626.sources' %}</footer>
+</div>
+{% endblock %}

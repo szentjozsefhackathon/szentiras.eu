@@ -33,6 +33,7 @@ export default defineConfig({
                 'resources/assets/js/pages/greekReading.js',
                 'resources/assets/js/pages/hebrewText.js',
                 'resources/assets/js/pages/hebrewReading.js',
+                'resources/assets/js/pages/kaldi1626.js',
                 'resources/assets/js/pages/pericope.js',
             ],
             assets: ['resources/assets/img/home/*.webp'],

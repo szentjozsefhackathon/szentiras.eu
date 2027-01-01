@@ -36,6 +36,10 @@
             </div>
         </div>
 
+        {% if config_get('kaldi1626.enabled') %}
+            {% include 'kaldi1626Tile' %}
+        {% endif %}
+
         <section class="home-card home-card-more" aria-labelledby="more-heading">
             {% include 'homeCardPicture' with { file: 'tovabbiak', width: 1600, height: 640 } only %}
             <div class="home-card-body">
