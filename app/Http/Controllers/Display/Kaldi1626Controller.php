@@ -44,7 +44,7 @@ class Kaldi1626Controller extends Controller
                 'openingVerse' => Kaldi1626Verse::query()->firstWhere(['usx_code' => 'JHN', 'chapter' => 1, 'verse' => 1]),
                 'openingPages' => array_intersect_key(self::OPENING_PAGES, $books->keyBy('usx_code')->all()),
                 'pagesParameter' => self::COMPARE_PAGES,
-                'teaser' => 'Káldi György bibliafordításának első kiadása (Bécs, 1626): az Újszövetség betűhű szövege, mai helyesírással is, a Káldi–Tárkányi, a KNB és a SZIT fordítással párhuzamosan.',
+                'teaser' => 'Káldi György bibliafordításának első kiadása (Bécs, 1626): az újszövetségi rész betűhű átírásban és mai helyesírással, a Káldi–Tárkányi, a KNB és a SZIT fordítással párhuzamosan.',
             ]);
         }
 

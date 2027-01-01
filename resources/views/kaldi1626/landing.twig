@@ -1,6 +1,6 @@
 {% extends "layout" %}
 
-{% set pageTitle = 'Káldi-Biblia 1626 – az Újszövetség eredeti szövege' %}
+{% set pageTitle = 'Káldi György Bibliája, 1626 – betűhű szöveg a könyv oldalképeivel' %}
 {% set pageUrl = route('kaldi1626.show') %}
 {% set pictures = 'resources/assets/img/kaldi1626/' %}
 
@@ -16,7 +16,7 @@
             </a>
             <div class="kaldiHero-text">
                 <h1>Káldi György Bibliája, 1626</h1>
-                <p class="kaldiHero-lead">Az első nyomtatott teljes magyar katolikus Biblia. Az Újszövetséget itt az eredeti helyesírással olvashatod, a könyv oldalképei mellett.</p>
+                <p class="kaldiHero-lead">Az első nyomtatott teljes magyar katolikus Biblia. Újszövetségi részét itt betűhűen olvashatod, ahogy 1626-ban kinyomtatták, a könyv oldalképei mellett.</p>
                 {% if openingVerse %}
                     <blockquote class="kaldiHero-verse mb-0">
                         <span class="kaldi1626Original"><img src="{{ vite_asset(pictures ~ 'k-iniciale.webp') }}" width="144" height="148" alt="K">{{ openingVerse.original|slice(1) }}</span>

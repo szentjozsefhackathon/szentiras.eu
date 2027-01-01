@@ -20,7 +20,7 @@
     </header>
 
     {% if translation.abbrev == 'KAL' and config_get('kaldi1626.enabled') %}
-        <p class="small text-body-secondary"><i class="bi bi-book" aria-hidden="true"></i> Ez az 1865-ös átdolgozás. Az Újszövetség <a href="{{ route('kaldi1626.show') }}">1626-os, eredeti szövege</a> külön oldalon olvasható.</p>
+        <p class="small text-body-secondary"><i class="bi bi-book" aria-hidden="true"></i> Ez az 1865-ös átdolgozás. Az <a href="{{ route('kaldi1626.show') }}">1626-os első kiadás</a> újszövetségi része külön oldalon olvasható.</p>
     {% endif %}
 
     {% include 'bookAbbrevList' with { 'translation' : translation } %}
