@@ -8,11 +8,11 @@
             {% endfor %}
         </div>
         <figure class="kaldi1626PageImage">
-            <a href="{{ route('kaldi1626.page', { page: number }) }}" target="_blank" rel="nofollow" title="A kép nagyobban, új lapon">
-                <img src="{{ route('kaldi1626.page', { page: number }) }}" alt="Az 1626-os Káldi-Biblia {{ number }}. oldala" loading="{{ loop.first ? 'eager' : 'lazy' }}">
+            <a href="{{ route('kaldi1626.page', { page: number }) }}" target="_blank" rel="nofollow" data-magnified draggable="false">
+                <img src="{{ route('kaldi1626.page', { page: number }) }}" draggable="false" alt="Az 1626-os Káldi-Biblia {{ number }}. oldala" loading="{{ loop.first ? 'eager' : 'lazy' }}">
             </a>
             <figcaption class="small text-body-secondary">
-                <i class="bi bi-zoom-in" aria-hidden="true"></i> Nagyításhoz kattints a képre.
+                <i class="bi bi-zoom-in" aria-hidden="true"></i> Nagyításhoz vidd az egeret a képre, vagy telefonon tartsd rajta az ujjad. Kattintásra a teljes kép új lapon nyílik meg.
                 Szent Biblia, Bécs, Formika Máté, 1626, {{ number }}. oldal (RMNy 1352).
                 MTA Könyvtár és Információs Központ, Ráth 122, <a href="https://real-r.mtak.hu/736/">REAL-R</a>.
             </figcaption>

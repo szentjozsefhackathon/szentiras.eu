@@ -485,13 +485,15 @@
     --art-space: 5.5rem;
 }
 
-/* The text stands on the dark wall of the painting, the books beside it stay uncovered. */
+/* The text stands on the dark ground, the title page of the book is beside it. */
 .home-card-kaldi .home-card-picture img {
+    width: 62%;
     height: 100%;
+    margin-left: auto;
     object-fit: cover;
-    object-position: 100% 65%;
-    -webkit-mask-image: none;
-    mask-image: none;
+    object-position: 50% 0;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 22%);
+    mask-image: linear-gradient(to right, transparent, #000 22%);
 }
 
 .home-card-kaldi .home-card-picture::after {
@@ -502,22 +504,28 @@
     min-height: 23rem;
     padding-top: 1.1rem;
     justify-content: center;
-    background: linear-gradient(to right, rgb(var(--ground) / 0.92), rgb(var(--ground) / 0.75) 35%, transparent 65%);
+    background: none;
 }
 
 .home-card-kaldi h2 {
     margin-top: auto;
 }
 
-.home-card-kaldi .home-help {
-    max-width: 27rem;
+.home-card-kaldi h2,
+.home-card-kaldi .home-help,
+.home-card-kaldi .home-card-credit {
+    max-width: min(27rem, 38%);
+}
+
+.home-card-kaldi .home-card-credit a {
+    color: inherit;
 }
 
 .home-kaldi-links {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    max-width: 30rem;
+    max-width: min(30rem, 38%);
     margin-top: 0.9rem;
 }
 
@@ -618,11 +626,19 @@
 
 @media (max-width: 767.98px) {
     .home-card { --art-space: 12.5rem; }
-    .home-card-kaldi .home-card-picture img { height: 17rem; }
+    .home-card-kaldi .home-card-picture img {
+        width: 100%;
+        height: 17rem;
+        -webkit-mask-image: linear-gradient(to bottom, #000 65%, transparent);
+        mask-image: linear-gradient(to bottom, #000 65%, transparent);
+    }
+    .home-card-kaldi h2,
+    .home-card-kaldi .home-help,
+    .home-card-kaldi .home-card-credit,
+    .home-kaldi-links { max-width: none; }
     .home-card-kaldi .home-card-body {
         min-height: 0;
-        padding-top: 14rem;
-        background: linear-gradient(to bottom, transparent 9rem, rgb(var(--ground) / 0.9) 14rem, rgb(var(--ground)) 17rem);
+        padding-top: 16.5rem;
     }
     .home-card-psalms img { height: 20rem; object-fit: cover; object-position: 50% 18%; }
     .home-more { grid-template-columns: 1fr; }

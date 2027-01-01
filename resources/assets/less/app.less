@@ -1978,8 +1978,27 @@ div.illustration {
     line-height: 1.7;
 }
 
+.kaldi1626Lens {
+    position: fixed;
+    z-index: 1080;
+    width: min(24rem, 90vw);
+    height: 13rem;
+    border: 2px solid #fff;
+    border-radius: 0.75rem;
+    background-color: #fff;
+    background-repeat: no-repeat;
+    box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.45);
+    pointer-events: none;
+}
+
 .kaldi1626PageImage {
     margin: 0;
+
+    a[data-magnified] {
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        user-select: none;
+    }
 
     img {
         display: block;

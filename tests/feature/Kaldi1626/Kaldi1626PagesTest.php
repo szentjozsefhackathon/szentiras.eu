@@ -157,6 +157,13 @@ class Kaldi1626PagesTest extends FastDatabaseTestCase
         $this->get('/kaldi-1626/Ter2?compare=NINCS')->assertOk()->assertDontSee('compareGrid', false);
     }
 
+    public function test_the_landing_page_explains_the_long_s(): void
+    {
+        $this->createVerses();
+
+        $this->get('/kaldi-1626')->assertOk()->assertSee('az s betű régi alakja, nem f és nem kettőzött s');
+    }
+
     public function test_the_menu_and_the_home_page_link_the_page_when_switched_on(): void
     {
         $this->createVerses();
