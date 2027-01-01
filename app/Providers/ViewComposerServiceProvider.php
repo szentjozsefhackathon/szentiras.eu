@@ -14,7 +14,7 @@ class ViewComposerServiceProvider extends ServiceProvider
     {
         view()->composer('menu', 'SzentirasHu\\Http\\ViewComposers\\MenuComposer');
         view()->composer('bookAbbrevList', '\\SzentirasHu\\Http\\ViewComposers\\BookAbbrevListComposer');
-        view()->composer(['bookNavigation', 'textDisplay.bookDirectory'], BookNavigationComposer::class);
+        view()->composer(['bookNavigation', 'textDisplay.bookDirectory', 'kaldi1626.books'], BookNavigationComposer::class);
     }
 
     /**

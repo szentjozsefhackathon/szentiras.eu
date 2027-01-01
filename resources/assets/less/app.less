@@ -420,6 +420,7 @@
 @import url(reading.less);
 @import url(largePrint.less);
 @import url(marginNotes.less);
+@import url(kaldi1626Landing.less);
 @import url(ground.less);
 
 /* 100% keeps the browser's configured default font size instead of overriding it with a
@@ -1991,14 +1992,14 @@ div.illustration {
     pointer-events: none;
 }
 
+.kaldi1626 a[data-magnified] {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
 .kaldi1626PageImage {
     margin: 0;
-
-    a[data-magnified] {
-        -webkit-touch-callout: none;
-        -webkit-user-select: none;
-        user-select: none;
-    }
 
     img {
         display: block;

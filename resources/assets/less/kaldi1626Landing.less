@@ -1,0 +1,283 @@
+/* The title page of the Káldi Bible of 1626: the photographs stand on the black they were taken on, so
+   the dark parts look the same in both themes. The rest follows the site's theme. */
+.kaldiLanding {
+    --ivory: #f7f1e7;
+    --ivory-soft: #cfc4b3;
+    --gold: #ecd19a;
+    --photo-ground: #0b0a09;
+    display: grid;
+    gap: 3rem;
+
+    > * {
+        min-width: 0;
+    }
+
+    h2 {
+        margin: 0 0 0.35rem;
+        font-family: var(--book-font);
+        font-size: 1.6rem;
+        font-weight: 500;
+    }
+
+    p,
+    figure {
+        margin: 0;
+    }
+
+    a:focus-visible {
+        outline: 3px solid #7bb8e0;
+        outline-offset: 2px;
+    }
+}
+
+.kaldiLanding-note {
+    max-width: 44rem;
+    color: var(--muted-text-color);
+}
+
+.kaldiHero {
+    display: grid;
+    overflow: hidden;
+    border-radius: 0.6rem;
+    background: var(--photo-ground);
+    color: var(--ivory);
+    container-type: inline-size;
+}
+
+.kaldiHero-inner {
+    display: grid;
+
+    @container (min-width: 46rem) {
+        grid-template-columns: minmax(0, 11fr) minmax(0, 12fr);
+        align-items: center;
+    }
+}
+
+.kaldiHero-book img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.kaldiHero-text {
+    display: grid;
+    justify-items: start;
+    gap: 1.25rem;
+    padding: 1.5rem 1.25rem 2rem;
+
+    @container (min-width: 46rem) {
+        padding: 2rem 2.25rem 2rem 1.5rem;
+    }
+
+    h1 {
+        margin: 0;
+        color: var(--ivory);
+        font-family: var(--book-font);
+        font-size: ~"clamp(1.9rem, 5cqi, 2.9rem)";
+        font-weight: 500;
+        line-height: 1.15;
+    }
+
+    .kaldiHero-lead {
+        color: var(--ivory-soft);
+        font-size: 1.05rem;
+    }
+}
+
+.kaldiHero-verse {
+    display: flow-root;
+    margin: 0;
+    padding: 1.25rem 0;
+    border: solid rgb(236 209 154 / 0.35);
+    border-width: 1px 0;
+
+    .kaldi1626Original {
+        font-size: ~"clamp(1.45rem, 3.4cqi, 1.9rem)";
+        line-height: 1.45;
+    }
+
+    img {
+        float: left;
+        width: 5.2rem;
+        height: auto;
+        margin: 0.35rem 0.9rem 0.2rem 0;
+        border-radius: 0.15rem;
+    }
+
+    cite {
+        display: block;
+        clear: left;
+        padding-top: 0.5rem;
+        color: var(--gold);
+        font-family: var(--book-font);
+    }
+}
+
+.kaldiHero-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+
+    a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        min-height: 2.75rem;
+        padding: 0.45rem 1.1rem;
+        border: 1px solid var(--gold);
+        border-radius: 0.4rem;
+        color: var(--gold);
+        font-weight: 600;
+        text-decoration: none;
+
+        &:hover {
+            background: rgb(236 209 154 / 0.14);
+        }
+
+        &:first-child {
+            background: var(--gold);
+            color: #2a1a04;
+
+            &:hover {
+                background: #f7e3b8;
+            }
+        }
+    }
+}
+
+.kaldiHero-credit {
+    color: var(--ivory-soft);
+    font-size: 0.8rem;
+
+    a {
+        color: var(--gold);
+    }
+}
+
+.kaldiDetails,
+.kaldiPages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1.5rem;
+    margin-top: 1.1rem;
+}
+
+.kaldiDetails {
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 0.3rem;
+    }
+
+    figcaption {
+        padding-top: 0.6rem;
+        font-size: 0.925rem;
+    }
+
+    strong {
+        display: block;
+        font-family: var(--book-font);
+        font-size: 1.1rem;
+        font-weight: 600;
+    }
+}
+
+.kaldiPages a {
+    display: block;
+    overflow: hidden;
+    border-radius: 0.4rem;
+    background: var(--photo-ground);
+    color: var(--ivory);
+    text-decoration: none;
+
+    img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+
+        @media (prefers-reduced-motion: reduce) {
+            transition: none;
+        }
+    }
+
+    &:hover img {
+        transform: scale(1.04);
+    }
+
+    span {
+        position: relative;
+        display: block;
+        padding: 0.7rem 1rem 0.8rem;
+        background: var(--photo-ground);
+        font-family: var(--book-font);
+        font-size: 1.1rem;
+    }
+
+    small {
+        display: block;
+        color: var(--ivory-soft);
+        font-family: var(--text-font);
+        font-size: 0.85rem;
+    }
+}
+
+.kaldiBooks {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 1.25rem 2rem;
+    margin-top: 1rem;
+
+    h3 {
+        margin: 0 0 0.3rem;
+        padding-bottom: 0.3rem;
+        border-bottom: 1px solid var(--bs-border-color);
+        color: var(--muted-text-color);
+        font-size: 0.9rem;
+        font-weight: 600;
+    }
+
+    ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    a {
+        display: block;
+        padding: 0.22rem 0;
+        font-family: var(--book-font);
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+.kaldiLetters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    gap: 1.25rem 2rem;
+    margin: 1rem 0 0;
+
+    > div {
+        display: grid;
+        grid-template-columns: 5.5rem 1fr;
+        gap: 0.9rem;
+        align-items: start;
+    }
+
+    dt {
+        font-size: 2.3rem;
+        font-weight: 400;
+        line-height: 1.15;
+        white-space: nowrap;
+    }
+
+    dd {
+        margin: 0;
+    }
+}

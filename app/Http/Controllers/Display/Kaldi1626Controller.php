@@ -20,6 +20,13 @@ class Kaldi1626Controller extends Controller
     /** The value of the "compare" parameter that shows the photographs of the book. */
     private const COMPARE_PAGES = 'oldalkep';
 
+    /** Pages shown on the landing page; the focus is the height of the part shown, in percent. */
+    private const OPENING_PAGES = [
+        'MAT' => ['reference' => 'Mt1', 'number' => 901, 'focus' => 9, 'title' => 'Máté evangéliumának kezdete'],
+        'LUK' => ['reference' => 'Lk2', 'number' => 953, 'focus' => 6, 'title' => 'Jézus születése Lukácsnál'],
+        'JHN' => ['reference' => 'Jn1', 'number' => 984, 'focus' => 42, 'title' => 'János evangéliumának kezdete'],
+    ];
+
     public function __construct(
         protected Kaldi1626TextService $textService,
         protected Kaldi1626PageService $pageService,
@@ -35,6 +42,8 @@ class Kaldi1626Controller extends Controller
             return view('kaldi1626.landing', [
                 'books' => $books,
                 'openingVerse' => Kaldi1626Verse::query()->firstWhere(['usx_code' => 'JHN', 'chapter' => 1, 'verse' => 1]),
+                'openingPages' => array_intersect_key(self::OPENING_PAGES, $books->keyBy('usx_code')->all()),
+                'pagesParameter' => self::COMPARE_PAGES,
                 'teaser' => 'Káldi György bibliafordításának első kiadása (Bécs, 1626): az Újszövetség betűhű szövege, mai helyesírással is, a Káldi–Tárkányi, a KNB és a SZIT fordítással párhuzamosan.',
             ]);
         }

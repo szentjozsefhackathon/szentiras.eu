@@ -36,7 +36,7 @@ export default defineConfig({
                 'resources/assets/js/pages/kaldi1626.js',
                 'resources/assets/js/pages/pericope.js',
             ],
-            assets: ['resources/assets/img/home/*.webp'],
+            assets: ['resources/assets/img/home/*.webp', 'resources/assets/img/kaldi1626/*.webp'],
             refresh: true,
         }),
     ],

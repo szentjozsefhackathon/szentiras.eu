@@ -6,6 +6,7 @@ use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Storage;
 use PHPUnit\Framework\Attributes\DataProvider;
+use SzentirasHu\Data\Entity\Book;
 use SzentirasHu\Models\Kaldi1626Verse;
 use SzentirasHu\Service\Sitemap\SitemapGenerator;
 use SzentirasHu\Test\Common\FastDatabaseTestCase;
@@ -48,6 +49,31 @@ class Kaldi1626PagesTest extends FastDatabaseTestCase
             ->assertDontSee('kaldi1626SpellingToggle', false)
             ->assertDontSee('kaldi1626Normalized', false)
             ->assertDontSee('<meta name="robots" content="noindex">', false);
+    }
+
+    public function test_landing_page_shows_the_title_page_and_shares_it(): void
+    {
+        $this->createVerses();
+
+        $this->get('/kaldi-1626')
+            ->assertOk()
+            ->assertSee('<meta property="og:image" content="'.asset('img/kaldi-1626.jpg').'">', false)
+            ->assertSee('alt="Az 1626-os Káldi-Biblia metszett címlapja"', false)
+            ->assertDontSee('Lapozz bele');
+        $this->assertFileExists(public_path('img/kaldi-1626.jpg'));
+    }
+
+    public function test_landing_page_opens_chapters_beside_the_printed_pages(): void
+    {
+        config(['kaldi1626.books' => ['Mt' => 'MAT']]);
+        Book::query()->where('abbrev', 'Kiv')->update(['usx_code' => 'MAT']);
+        $this->createVerses();
+
+        $this->get('/kaldi-1626')
+            ->assertOk()
+            ->assertSee(route('kaldi1626.show', 'Mt1').'?compare=oldalkep', false)
+            ->assertSee(route('kaldi1626.page', ['page' => 901]), false)
+            ->assertDontSee(route('kaldi1626.show', 'Jn1').'?compare=oldalkep', false);
     }
 
     public function test_a_chapter_has_both_spellings_and_navigation(): void

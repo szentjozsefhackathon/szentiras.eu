@@ -2,43 +2,89 @@
 
 {% set pageTitle = 'Káldi-Biblia 1626 – az Újszövetség eredeti szövege' %}
 {% set pageUrl = route('kaldi1626.show') %}
+{% set pictures = 'resources/assets/img/kaldi1626/' %}
 
 {% block canonical %}<link rel="canonical" href="{{ pageUrl }}" />{% endblock %}
 {% block meta %}{% include 'kaldi1626.meta' %}{% endblock %}
 
 {% block content %}
-<div class="original-text kaldi1626">
-    <header>
-        <h1 class="h2">Káldi György Bibliája, 1626</h1>
-        <p class="original-text-lead">Az első nyomtatott teljes magyar katolikus Biblia újszövetségi része, az eredeti helyesírással.</p>
+<div class="kaldi1626 kaldiLanding">
+    <header class="kaldiHero">
+        <div class="kaldiHero-inner">
+            <a class="kaldiHero-book" href="{{ vite_asset(pictures ~ 'cimlap.webp') }}" target="_blank" title="A címlap nagyban" data-magnified draggable="false">
+                <img src="{{ vite_asset(pictures ~ 'cimlap.webp') }}" width="1400" height="2072" fetchpriority="high" draggable="false" alt="Az 1626-os Káldi-Biblia metszett címlapja">
+            </a>
+            <div class="kaldiHero-text">
+                <h1>Káldi György Bibliája, 1626</h1>
+                <p class="kaldiHero-lead">Az első nyomtatott teljes magyar katolikus Biblia. Az Újszövetséget itt az eredeti helyesírással olvashatod, a könyv oldalképei mellett.</p>
+                {% if openingVerse %}
+                    <blockquote class="kaldiHero-verse mb-0">
+                        <span class="kaldi1626Original"><img src="{{ vite_asset(pictures ~ 'k-iniciale.webp') }}" width="144" height="148" alt="K">{{ openingVerse.original|slice(1) }}</span>
+                        <cite>Jn 1,1</cite>
+                    </blockquote>
+                    <div class="kaldiHero-links">
+                        <a href="{{ route('kaldi1626.show', 'Jn1') }}">Tovább olvasom <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                        <a href="#konyvek">Könyvek</a>
+                    </div>
+                {% endif %}
+                <p class="kaldiHero-credit">Szent Biblia, Bécs, Formika Máté, 1626 (RMNy 1352). MTA Könyvtár és Információs Központ, Ráth 122, <a href="https://real-r.mtak.hu/736/">REAL-R</a></p>
+            </div>
+        </div>
     </header>
 
-    {% if openingVerse %}
-        <section class="original-text-opening" aria-label="A János-evangélium első verse">
-            <div class="original-text-verse"><span class="kaldi1626Original">{{ openingVerse.original }}</span></div>
-            <p class="original-text-translation">Jn 1,1</p>
-            <a class="btn btn-sm btn-primary" href="{{ route('kaldi1626.show', 'Jn1') }}">Tovább olvasom <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+    {% if openingPages is not empty %}
+        <section>
+            <h2>Lapozz bele</h2>
+            <p class="kaldiLanding-note">Az oldalkép a szöveg mellett látszik, és nagyítani is lehet.</p>
+            <div class="kaldiPages">
+                {% for page in openingPages %}
+                    <a href="{{ route('kaldi1626.show', page.reference) }}?compare={{ pagesParameter }}" rel="nofollow">
+                        <img src="{{ route('kaldi1626.page', { page: page.number }) }}" alt="" loading="lazy" decoding="async" style="object-position: 50% {{ page.focus }}%">
+                        <span>{{ page.title }} <small>{{ page.number }}. oldal</small></span>
+                    </a>
+                {% endfor %}
+            </div>
         </section>
     {% endif %}
 
-    <section>
+    <section id="konyvek">
         <h2>Válassz könyvet</h2>
-        {% include 'bookNavigation' with { books: books, translationAbbrev: 'kaldi-1626' } only %}
-        <p class="original-text-note">A fejezeteknél az eredeti könyv oldalképét, a Káldi–Tárkányi (1865), a KNB vagy a SZIT fordítást is a szöveg mellé teheted, és mai helyesírásra is válthatsz. Az Ószövetség nincs meg abban a forrásban, amelyből a betűhű szöveg származik.</p>
+        <p class="kaldiLanding-note">A fejezeteknél a Káldi–Tárkányi (1865), a KNB vagy a SZIT fordítást is a szöveg mellé teheted, és mai helyesírásra is válthatsz. Az Ószövetség nincs meg abban a forrásban, amelyből a betűhű szöveg származik.</p>
+        {% include 'kaldi1626.books' with { books: books } only %}
+    </section>
+
+    <section>
+        <h2>A címlap képei</h2>
+        <div class="kaldiDetails">
+            <figure>
+                <img src="{{ vite_asset(pictures ~ 'vedoszentek.webp') }}" width="900" height="402" loading="lazy" alt="Mária a gyermek Jézussal, két oldalán három-három szent">
+                <figcaption><strong>Magyarország védőszentjei</strong> Középen Mária, körülötte a felirat: Patrona Hungariae. Balra Gellért, Adalbert és Márton, jobbra István, László és Imre. A latin idézet alattuk: <a href="/KNB/Zsolt19,8">Zsolt 19,8</a>.</figcaption>
+            </figure>
+            <figure>
+                <img src="{{ vite_asset(pictures ~ 'mozes-david.webp') }}" width="900" height="402" loading="lazy" alt="Mózes a kőtáblákkal és Dávid a hárfával, köztük a könyv címe">
+                <figcaption><strong>Mózes és Dávid</strong> Mózes a kőtáblákat tartja, Dávid hárfázik. A cím szerint a fordítás „régi deák”, vagyis régi latin szövegből készült.</figcaption>
+            </figure>
+            <figure>
+                <img src="{{ vite_asset(pictures ~ 'evangelistak.webp') }}" width="900" height="402" loading="lazy" alt="A négy evangélista írás közben, köztük a nyomdász neve és az évszám">
+                <figcaption><strong>A négy evangélista</strong> Jelképeikkel: Máté az angyallal, Márk az oroszlánnal, Lukács az ökörrel, János a sassal. Köztük a nyomdász neve és az évszám.</figcaption>
+            </figure>
+        </div>
     </section>
 
     <section>
         <h2>A régi betűk</h2>
-        <dl class="row mb-0">
-            <dt class="col-3 col-md-2 kaldi1626Original">ſ</dt><dd class="col-9 col-md-10">az s betű régi alakja, nem f és nem kettőzött s: <span class="kaldi1626Original">Iſten</span> = Isten, <span class="kaldi1626Original">ſzent</span> = szent. Általában a szó elején és belsejében áll, a szó végén a ma is használt s: <span class="kaldi1626Original">Jéſus</span> = Jézus</dd>
-            <dt class="col-3 col-md-2 kaldi1626Original">oͤ, uͤ</dt><dd class="col-9 col-md-10">ö és ü: <span class="kaldi1626Original">koͤnyv</span> = könyv</dd>
-            <dt class="col-3 col-md-2 kaldi1626Original">oͤ́, uͤ́</dt><dd class="col-9 col-md-10">ő és ű: <span class="kaldi1626Original">oͤ́k</span> = ők</dd>
-            <dt class="col-3 col-md-2 kaldi1626Original">ā, ē, ō</dt><dd class="col-9 col-md-10">rövidítés, a vonal az elhagyott n vagy m betűt jelzi: <span class="kaldi1626Original">mōdván</span> = mondván</dd>
-            <dt class="col-3 col-md-2 kaldi1626Original">m̃, ñ</dt><dd class="col-9 col-md-10">kettőzött m és n: <span class="kaldi1626Original">ſem̃i</span> = semmi</dd>
-            <dt class="col-3 col-md-2 kaldi1626Original">ch</dt><dd class="col-9 col-md-10">cs: <span class="kaldi1626Original">chillag</span> = csillag</dd>
+        <dl class="kaldiLetters">
+            <div><dt class="kaldi1626Original">ſ</dt><dd>az s betű régi alakja, nem f és nem kettőzött s: <span class="kaldi1626Original">Iſten</span> = Isten, <span class="kaldi1626Original">ſzent</span> = szent. Általában a szó elején és belsejében áll, a szó végén a ma is használt s: <span class="kaldi1626Original">Jéſus</span> = Jézus</dd></div>
+            <div><dt class="kaldi1626Original">oͤ, uͤ</dt><dd>ö és ü: <span class="kaldi1626Original">koͤnyv</span> = könyv</dd></div>
+            <div><dt class="kaldi1626Original">oͤ́, uͤ́</dt><dd>ő és ű: <span class="kaldi1626Original">oͤ́k</span> = ők</dd></div>
+            <div><dt class="kaldi1626Original">ā, ē, ō</dt><dd>rövidítés, a vonal az elhagyott n vagy m betűt jelzi: <span class="kaldi1626Original">mōdván</span> = mondván</dd></div>
+            <div><dt class="kaldi1626Original">m̃, ñ</dt><dd>kettőzött m és n: <span class="kaldi1626Original">ſem̃i</span> = semmi</dd></div>
+            <div><dt class="kaldi1626Original">ch</dt><dd>cs: <span class="kaldi1626Original">chillag</span> = csillag</dd></div>
         </dl>
     </section>
 
     <footer class="original-text-about">{% include 'kaldi1626.sources' %}</footer>
 </div>
 {% endblock %}
+
+{% set js=['pages/kaldi1626'] %}

@@ -31,7 +31,7 @@ export function lensLayout({ x, y, image, lens, viewport, aboveFinger = false, z
  * A quick swipe still scrolls the page, and a tap still opens the image.
  */
 export function initKaldi1626Magnifier() {
-    const links = document.querySelectorAll('.kaldi1626PageImage a[data-magnified]');
+    const links = document.querySelectorAll('.kaldi1626 a[data-magnified]');
     if (links.length === 0) {
         return;
     }
