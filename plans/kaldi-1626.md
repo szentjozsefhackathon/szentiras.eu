@@ -85,7 +85,7 @@ A héber oldal (`/WLC`) mintáját követi: külön tábla, külön vezérlő, a
 2. **Betöltés:** `szentiras:import-kaldi-1626`. Könyvnevek átváltása USX-re, a `Mt 16,39` kihagyása, ellenőrzött versszám.
 3. **Megjelenítés:** egy szolgáltatás alakítja a jelölt szöveget olvashatóvá (`@@`, `==`, szóközök, `ˊ`), egységtesztekkel.
 4. **Versek párosítása:** a `HebrewVersification` mintájára, eltéréslistával a `config/kaldi1626.php`-ban.
-5. **Oldalképek:** a PDF egyszeri kézi letöltése, csak a szükséges oldalak kibontása, egy méretben az S3-ra. Az adatbázisba nem kerül kép.
+5. **Oldalképek:** a PDF egyszeri kézi letöltése, csak a szükséges oldalak kibontása, egy méretben a privát tárolóba. Az adatbázisba nem kerül kép.
 6. **Oldalszámok hozzárendelése:** ez a legtöbb munka, mert a korpuszban nincs oldaltörés. Gépi felismerés keresi meg minden oldal első versét, a korpusz szövegével egyeztetve. A bizonytalan oldalakat szemmel ellenőrizzük.
 7. **Keresők:** az aloldal saját canonical címmel a sitemapbe kerül.
 
@@ -119,7 +119,9 @@ Döntés (2027-01-01): külön engedélyt nem kérünk. A REAL-R szabályzata no
 
 ## Élesítés
 
+Éles 2027-01-01 óta (fd6804a).
+
 1. Migráció.
 2. `php artisan szentiras:import-kaldi-1626` (megismételhető).
-3. Az oldalképek (`901.jpg` …) feltöltése a tároló `kaldi1626/pages` mappájába, majd `php artisan szentiras:import-kaldi-1626-pages --disk=s3`. A képek a PDF beágyazott JPEG-jei, `mutool show -b -e` paranccsal kinyerve; PDF-oldal = oldalszám + 28. A 946–947. oldal a PDF-ben JPEG2000, ezeket `mutool draw` alakítja át.
+3. Az oldalképek (`901.jpg` …) helyben: `php artisan szentiras:import-kaldi-1626-pages`, majd az elkészült `storage/app/private/kaldi1626/page-images` mappa átmásolása az éles app konténerbe (www-data-ként). A képek a PDF beágyazott JPEG-jei, `mutool show -b -e` paranccsal kinyerve; PDF-oldal = oldalszám + 28. A 946–947. oldal a PDF-ben JPEG2000, ezeket `mutool draw` alakítja át.
 4. Ellenőrzés a `/kaldi-1626` címen, majd `KALDI1626_ENABLED=true`. Addig az oldal `noindex`, és sehonnan nem mutat rá link.
