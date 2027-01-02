@@ -1,0 +1,108 @@
+{
+    "name": "A tékozló fiú",
+    "alternative_names": [
+        "A tékozló fiú példabeszéde",
+        "Az irgalmas atya"
+    ],
+    "reference": "Lk 15,11-32",
+    "key_verse": "Lk 15,20",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "swan-tekozlo-fiu",
+            "reference": "Lk 15,17",
+            "excerpt": "én meg éhen halok itt"
+        },
+        {
+            "placement": "after",
+            "picture": "murillo-tekozlo-hazater",
+            "heading": "Murillo festménye Sevillából",
+            "body": "Murillo a sevillai Irgalmasság Testvérület (Hermandad de la Caridad) megrendelésére festette; ő maga is a tagja volt. A testvérület egyik feladata a ruhátlanok felruházása volt.\nBalra a hizlalt borjút vezetik, jobbra a ruhát hozzák.",
+            "reference": "Lk 15,22",
+            "excerpt": "Hozzátok hamar a legdrágább ruhát, és adjátok rá."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "quotation",
+            "title": "Az elsőszülött része",
+            "verse": "15,12",
+            "phrase": "az örökség rám eső részét",
+            "reference": "MTörv 21,17",
+            "excerpt": "mindenből, amije csak van, két részt juttatva neki"
+        },
+        {
+            "kind": "quotation",
+            "title": "Sirák fia az örökségről",
+            "verse": "15,12",
+            "phrase": "szétosztotta köztük vagyonát",
+            "reference": "Sir 33,20-24",
+            "excerpt": "Amikor betelik napjaidnak száma, halálod óráján oszd szét örökséged."
+        },
+        {
+            "kind": "quotation",
+            "title": "Tisztátalan állat",
+            "verse": "15,15",
+            "phrase": "a sertéseket őrizni",
+            "reference": "MTörv 14,8",
+            "excerpt": "Továbbá a sertést is, mert bár hasított patájú, de nem kérődző, tartsátok tisztátalannak.",
+            "picture": "durer-tekozlo-fiu"
+        },
+        {
+            "kind": "fact",
+            "title": "Szentjánoskenyér",
+            "verse": "15,16",
+            "phrase": "azzal az eledellel",
+            "body": "A görög szó „szarvacskát” jelent. A legtöbben a szentjánoskenyérfa hüvelyes termésével azonosítják.",
+            "picture": "szentjanoskenyer"
+        },
+        {
+            "kind": "quotation",
+            "title": "A fáraó szavai Mózeshez",
+            "verse": "15,18",
+            "phrase": "vétkeztem az ég ellen",
+            "reference": "Kiv 10,16",
+            "excerpt": "Vétettem az Úr ellen, Istenetek ellen és ellenetek."
+        },
+        {
+            "kind": "fact",
+            "title": "Rembrandt festménye",
+            "verse": "15,20",
+            "phrase": "megesett rajta a szíve",
+            "body": "A 262 × 205 centiméteres vászon Rembrandt utolsó művei közé tartozik. A 18. század óta az Ermitázs gyűjteményében van.",
+            "picture": "rembrandt-tekozlo-fiu"
+        },
+        {
+            "kind": "quotation",
+            "title": "Ézsau és Jákob",
+            "verse": "15,20",
+            "phrase": "a nyakába borult",
+            "reference": "Ter 33,4",
+            "excerpt": "Ézsau eléje sietett, megölelte, nyakába borult és sírt."
+        },
+        {
+            "kind": "fact",
+            "title": "A ruha",
+            "verse": "15,22",
+            "phrase": "a legdrágább ruhát",
+            "body": "Guercino 1619-es festményén a fiú leveti régi ingét, egy szolga tiszta ruhát és sarut hoz.",
+            "picture": "guercino-tekozlo-ruha"
+        },
+        {
+            "kind": "quotation",
+            "title": "József gyűrűje",
+            "verse": "15,22",
+            "phrase": "húzzatok gyűrűt",
+            "reference": "Ter 41,42",
+            "excerpt": "Azután a fáraó levette pecsétgyűrűjét az ujjáról, és József ujjára húzta"
+        },
+        {
+            "kind": "fact",
+            "title": "Zeneszó",
+            "verse": "15,25",
+            "phrase": "a zeneszót",
+            "body": "A görög szövegben a szümfónia szó áll. Az Újszövetségben csak itt fordul elő."
+        }
+    ]
+}

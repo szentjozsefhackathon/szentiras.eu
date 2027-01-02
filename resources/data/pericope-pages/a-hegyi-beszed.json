@@ -1,0 +1,155 @@
+{
+    "name": "A hegyi beszéd",
+    "reference": "Mt 5,1-7,29",
+    "key_verse": "Mt 5,3",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "lorrain-hegyi-beszed-nagy",
+            "reference": "Mt 5,1",
+            "excerpt": "A tömeg láttára fölment a hegyre és leült."
+        },
+        {
+            "placement": "after",
+            "picture": "brueghel-hegyi-beszed",
+            "heading": "Id. Jan Brueghel képe",
+            "body": "A rézlemezre festett kép 26,7 × 36,8 centiméteres. Krisztus kis alakja a tömeg közepén, a fák alatt áll.",
+            "reference": "Mt 7,28",
+            "excerpt": "A nép ámult tanításán"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Só a Holt-tengertől",
+            "verse": "5,13",
+            "phrase": "a föld sója",
+            "body": "A sót az ókorban is a Holt-tenger vidékéről nyerték. Ízesítettek, tartósítottak vele, és az áldozatokhoz is előírták.",
+            "reference": "Lev 2,13",
+            "excerpt": "Sózz meg minden áldozatot, amelyet felajánlasz",
+            "picture": "holt-tengeri-so"
+        },
+        {
+            "kind": "fact",
+            "title": "Város a hegyen",
+            "verse": "5,14",
+            "phrase": "A hegyen épült várost",
+            "body": "Hipposz romjai a Galileai-tó keleti partja fölötti hegytetőn vannak. Az evangélium nem nevez meg várost.",
+            "picture": "hipposz-hegy"
+        },
+        {
+            "kind": "fact",
+            "title": "Olajlámpa",
+            "verse": "5,15",
+            "phrase": "ha világot gyújtanának",
+            "body": "Az agyaglámpa testébe felül öntötték az olajat, a kanóc a csőrén égett.",
+            "picture": "olajlampa"
+        },
+        {
+            "kind": "fact",
+            "title": "A Sixtus-kápolna freskója",
+            "verse": "5,17",
+            "phrase": "a törvényt",
+            "body": "Cosimo Rosselli freskójával szemben, a kápolna másik oldalán Mózes átveszi a törvény tábláit. A jobb oldalon Jézus egy leprást gyógyít meg (Mt 8,1–4).",
+            "picture": "rosselli-hegyi-beszed"
+        },
+        {
+            "kind": "fact",
+            "title": "Az i betű",
+            "verse": "5,18",
+            "phrase": "egy i betű vagy egy vesszőcske",
+            "body": "A jód a héber ábécé legkisebb betűje. A „vesszőcske” görög szava „szarvacskát” jelent, a betűk apró vonásaira utal.",
+            "picture": "izajas-53"
+        },
+        {
+            "kind": "fact",
+            "title": "Az utolsó fillér",
+            "verse": "5,26",
+            "phrase": "az utolsó fillért",
+            "body": "A görög szövegben kodrantész áll, a legkisebb római pénz, a quadrans neve. A képen Poncius Pilátus egyik bronzpénze látható.",
+            "picture": "pilatus-penz"
+        },
+        {
+            "kind": "fact",
+            "title": "Hammurapi törvényei",
+            "verse": "5,38",
+            "phrase": "Szemet szemért",
+            "body": "A babiloni törvénykönyv 196. pontja is szemet rendel szemért. A sztélét 1901-ben találták meg Szúzában.",
+            "reference": "Kiv 21,24",
+            "picture": "hammurapi-reszlet"
+        },
+        {
+            "kind": "fact",
+            "title": "Egy mérföld",
+            "verse": "5,41",
+            "phrase": "egy mérföldnyire kényszerít",
+            "body": "A római mérföld ezer kettős lépés volt, kb. másfél kilométer. A „kényszerít” görög szava a hatósági igénybevételt jelentette. Ugyanez a szó áll cirenei Simonnál is (Mt 27,32).",
+            "picture": "merfoldko"
+        },
+        {
+            "kind": "quotation",
+            "title": "A leviták könyvében",
+            "verse": "5,43",
+            "phrase": "Szeresd felebarátodat",
+            "reference": "Lev 19,18",
+            "excerpt": "Szeresd embertársadat úgy, mint magadat."
+        },
+        {
+            "kind": "fact",
+            "title": "Az ég madarai",
+            "verse": "6,26",
+            "phrase": "az ég madarait",
+            "body": "Lukácsnál ugyanez a mondás a hollókról szól.",
+            "reference": "Lk 12,24",
+            "picture": "hollo"
+        },
+        {
+            "kind": "fact",
+            "title": "A mezők liliomai",
+            "verse": "6,28",
+            "phrase": "a mezők liliomait",
+            "body": "A görög szó nem biztos, hogy a mai liliomot jelöli. Sokan a képen látható koronás szellőrózsára gondolnak.",
+            "picture": "szellorozsa"
+        },
+        {
+            "kind": "fact",
+            "title": "Gabonamérő",
+            "verse": "7,2",
+            "phrase": "Amilyen mértékkel mértek",
+            "body": "A gabonát nem súlyra, hanem űrmértékkel mérték.",
+            "picture": "gabonamero"
+        },
+        {
+            "kind": "quotation",
+            "title": "Tóbit tanácsa fiának",
+            "verse": "7,12",
+            "phrase": "Amit akartok",
+            "reference": "Tób 4,15",
+            "excerpt": "Amit magadnak nem szeretnél, azt másnak se tedd."
+        },
+        {
+            "kind": "quotation",
+            "title": "Jeremiás próféta a két útról",
+            "verse": "7,13",
+            "phrase": "széles az út",
+            "reference": "Jer 21,8",
+            "excerpt": "Nézzétek, elétek tárom az élet útját és a halál útját!"
+        },
+        {
+            "kind": "fact",
+            "title": "Máriatövis",
+            "verse": "7,16",
+            "phrase": "bogáncsról fügét",
+            "body": "A Galilea szántóföldjein ma is gyakori tövises növény.",
+            "picture": "mariatovis"
+        },
+        {
+            "kind": "fact",
+            "title": "Öt nagy beszéd",
+            "verse": "7,28",
+            "phrase": "befejezte ezeket a beszédeket",
+            "body": "Máté evangéliumában a hegyi beszéd az első az öt nagy beszéd közül. Mind az öt hasonló mondattal zárul (Mt 11,1; 13,53; 19,1; 26,1)."
+        }
+    ]
+}

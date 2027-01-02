@@ -1680,5 +1680,234 @@
             40,
             50
         ]
+    },
+    "swan-tekozlo-fiu": {
+        "file": "swan-tekozlo-fiu.jpg",
+        "title": "A tékozló fiú",
+        "creator": "John Macallan Swan",
+        "date": "1888",
+        "holder": "Tate, London",
+        "alt": "Festmény: sötét domboldalon, pipacsok között háttal ülő, félmeztelen férfi a fejéhez emeli a kezét, mellette sertések.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:John_Macallan_Swan_-_The_Prodigal_Son,_1888.jpg",
+        "focus": [
+            52,
+            45
+        ]
+    },
+    "murillo-tekozlo-hazater": {
+        "file": "murillo-tekozlo-hazater.jpg",
+        "title": "A tékozló fiú hazatérése",
+        "creator": "Bartolomé Esteban Murillo",
+        "date": "1667–1670",
+        "holder": "National Gallery of Art, Washington",
+        "alt": "Festmény: idős apa átöleli az előtte térdelő, rongyos fiút; jobbra szolgák tálcán ruhát hoznak, balra borjút vezetnek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Return_of_the_Prodigal_Son_1667-1670_Murillo.jpg",
+        "focus": [
+            42,
+            35
+        ]
+    },
+    "lorrain-hegyi-beszed-nagy": {
+        "file": "lorrain-hegyi-beszed-nagy.jpg",
+        "title": "A hegyi beszéd",
+        "creator": "Claude Lorrain",
+        "date": "1656 körül",
+        "holder": "Frick Collection, New York",
+        "alt": "Festmény: fákkal benőtt sziklás hegy, a tetején kis csoport, lent pásztorok, juhok és hallgatók, a háttérben víz és hegyek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lorrain,_Claude_-_The_Sermon_on_the_Mount_(Frick_Collection;_c._1656).jpg",
+        "focus": [
+            38,
+            40
+        ]
+    },
+    "brueghel-hegyi-beszed": {
+        "file": "brueghel-hegyi-beszed.jpg",
+        "title": "A hegyi beszéd",
+        "creator": "Id. Jan Brueghel",
+        "date": "1598",
+        "holder": "J. Paul Getty Museum, Los Angeles",
+        "alt": "Festmény: nagy lombos fák alatt sűrű, színes ruhás tömeg, jobbra kilátás a vízre és a hegyekre.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Elder_-_The_Sermon_on_the_Mount_-_Google_Art_Project.jpg",
+        "focus": [
+            50,
+            65
+        ]
+    },
+    "rosselli-hegyi-beszed": {
+        "file": "rosselli-hegyi-beszed.jpg",
+        "title": "A hegyi beszéd",
+        "creator": "Cosimo Rosselli",
+        "date": "1481–1482",
+        "holder": "Sixtus-kápolna, Vatikán",
+        "alt": "Freskó: Jézus dombon állva beszél a körülötte ülő és álló tömeghez, jobbra meggyógyít egy térdelő leprást.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cosimo_Rosselli_Sermone_della_Montagna.jpg",
+        "focus": [
+            38,
+            45
+        ]
+    },
+    "durer-tekozlo-fiu": {
+        "file": "durer-tekozlo-fiu.jpg",
+        "title": "A tékozló fiú a sertések közt",
+        "creator": "Albrecht Dürer",
+        "date": "1496 körül",
+        "holder": "National Gallery of Art, Washington",
+        "alt": "Rézmetszet: falusi udvaron térdelő férfi disznók között.",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_The_Prodigal_Son,_c._1496,_NGA_6577.jpg",
+        "focus": [
+            50,
+            75
+        ],
+        "attribution": "National Gallery of Art, Washington"
+    },
+    "szentjanoskenyer": {
+        "file": "szentjanoskenyer.jpg",
+        "title": "A szentjánoskenyérfa termése",
+        "alt": "Sötétbarna, hosszú hüvelyek.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Felagund",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Carob_ripe_fruit.JPG",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "guercino-tekozlo-ruha": {
+        "file": "guercino-tekozlo-ruha.jpg",
+        "title": "A tékozló fiú hazatérése",
+        "creator": "Guercino",
+        "date": "1619",
+        "holder": "Kunsthistorisches Museum, Bécs",
+        "alt": "Az apa a háttal álló, félmeztelen fiúra ad ruhát, jobbról szolga tartja az új öltözetet.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Francesco_Barbieri,_gen._Il_Guercino_-_Gleichnis_vom_verlorenen_Sohn_-_GG_253_-_Kunsthistorisches_Museum.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "holt-tengeri-so": {
+        "file": "holt-tengeri-so.jpg",
+        "title": "Sóképződmény a Holt-tenger partján",
+        "alt": "Göröngyös, gömb alakú fehér sótömb.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Anagoria",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20211122_Salt_Structure_at_the_Dead_Sea,_Ein_Bokek,_Israel_anagoria.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "hipposz-hegy": {
+        "file": "hipposz-hegy.jpg",
+        "title": "Hipposz hegye",
+        "alt": "Lapos tetejű hegy a romokkal, mögötte párás tó, elöl száraz domboldal.",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "attribution": "Abraham ofm",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hippos_od_strony_Golanu.JPG",
+        "focus": [
+            55,
+            50
+        ]
+    },
+    "izajas-53": {
+        "file": "izajas-53.jpg",
+        "title": "A Nagy Izajás-tekercs részlete (Iz 52–53)",
+        "date": "Kr. e. 2. század",
+        "holder": "Izrael Múzeum, Jeruzsálem",
+        "alt": "Megbarnult pergamen sűrű héber kézírással.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg",
+        "focus": [
+            50,
+            30
+        ]
+    },
+    "pilatus-penz": {
+        "file": "pilatus-penz.jpg",
+        "title": "Poncius Pilátus bronzpénze",
+        "date": "26–36",
+        "alt": "Bronzérme spirális végű pálcával (lituus), körülötte görög felirat.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Pontius_Pilate_Jerusalem_mint_26_36_AD.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "hammurapi-reszlet": {
+        "file": "hammurapi-reszlet.jpg",
+        "title": "Hammurapi sztéléje (részlet)",
+        "date": "Kr. e. 18. század",
+        "holder": "Louvre, Párizs",
+        "alt": "Fekete kőoszlop teteje: álló király a trónon ülő isten előtt, alatta ékírás.",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "attribution": "Mbzt",
+        "source_url": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+        "focus": [
+            50,
+            45
+        ]
+    },
+    "merfoldko": {
+        "file": "merfoldko.jpg",
+        "title": "Római mérföldkő",
+        "alt": "Fénykép: szögletes kőoszlop latin felirattal, mögötte bokrok.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Ingsoc",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Domitianus_Milestone.JPG",
+        "focus": [
+            50,
+            40
+        ]
+    },
+    "hollo": {
+        "file": "hollo.jpg",
+        "title": "Holló",
+        "alt": "Fekete holló egy fatörzsön.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Corvus_corax_(FWS).jpg",
+        "focus": [
+            35,
+            50
+        ]
+    },
+    "gabonamero": {
+        "file": "gabonamero.jpg",
+        "title": "Bronz gabonamérő Herculaneumból",
+        "date": "50–79",
+        "holder": "Museo Archeologico Nazionale, Nápoly",
+        "alt": "Hengeres bronzedény, a szájánál kereszt alakú merevítővel.",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "attribution": "Tyler Bell",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Modius_(grain_measure)_with_inscriptions_(51357279746).jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "mariatovis": {
+        "file": "mariatovis.jpg",
+        "title": "Máriatövis",
+        "alt": "Tüskés szélű, fehéren erezett zöld levelek fű között.",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20190525Silybum_marianum1.jpg",
+        "focus": [
+            50,
+            50
+        ],
+        "attribution": "AnRo0002"
     }
 }
