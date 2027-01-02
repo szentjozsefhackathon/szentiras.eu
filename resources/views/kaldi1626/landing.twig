@@ -1,6 +1,6 @@
 {% extends "layout" %}
 
-{% set pageTitle = 'Káldi György Bibliája, 1626 – betűhű szöveg a könyv oldalképeivel' %}
+{% set pageTitle = 'Káldi-Biblia 1626 online – betűhű szöveg a könyv oldalképeivel' %}
 {% set pageUrl = route('kaldi1626.show') %}
 {% set pictures = 'resources/assets/img/kaldi1626/' %}
 
@@ -8,26 +8,26 @@
 {% block meta %}{% include 'kaldi1626.meta' %}{% endblock %}
 
 {% block content %}
-<div class="kaldi1626 kaldiLanding">
-    <header class="kaldiHero">
-        <div class="kaldiHero-inner">
-            <a class="kaldiHero-book" href="{{ vite_asset(pictures ~ 'cimlap.webp') }}" target="_blank" title="A címlap nagyban" data-magnified draggable="false">
+<div class="kaldi1626 bookLanding">
+    <header class="bookHero">
+        <div class="bookHero-inner">
+            <a class="bookHero-book" href="{{ vite_asset(pictures ~ 'cimlap.webp') }}" target="_blank" title="A címlap nagyban" data-magnified draggable="false">
                 <img src="{{ vite_asset(pictures ~ 'cimlap.webp') }}" width="1400" height="2072" fetchpriority="high" draggable="false" alt="Az 1626-os Káldi-Biblia metszett címlapja">
             </a>
-            <div class="kaldiHero-text">
+            <div class="bookHero-text">
                 <h1>Káldi György Bibliája, 1626</h1>
-                <p class="kaldiHero-lead">Az első nyomtatott teljes magyar katolikus Biblia. Újszövetségi részét itt betűhűen olvashatod, ahogy 1626-ban kinyomtatták, a könyv oldalképei mellett.</p>
+                <p class="bookHero-lead">Az első nyomtatott teljes magyar katolikus Biblia. Újszövetségi részét itt betűhűen olvashatod, ahogy 1626-ban kinyomtatták, a könyv oldalképei mellett.</p>
                 {% if openingVerse %}
-                    <blockquote class="kaldiHero-verse mb-0">
+                    <blockquote class="bookHero-verse mb-0">
                         <span class="kaldi1626Original"><img src="{{ vite_asset(pictures ~ 'k-iniciale.webp') }}" width="144" height="148" alt="K">{{ openingVerse.original|slice(1) }}</span>
                         <cite>Jn 1,1</cite>
                     </blockquote>
-                    <div class="kaldiHero-links">
+                    <div class="bookHero-links">
                         <a href="{{ route('kaldi1626.show', 'Jn1') }}">Tovább olvasom <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
                         <a href="#konyvek">Könyvek</a>
                     </div>
                 {% endif %}
-                <p class="kaldiHero-credit">Szent Biblia, Bécs, Formika Máté, 1626 (RMNy 1352). MTA Könyvtár és Információs Központ, Ráth 122, <a href="https://real-r.mtak.hu/736/">REAL-R</a></p>
+                <p class="bookHero-credit">Szent Biblia, Bécs, Formika Máté, 1626 (RMNy 1352). MTA Könyvtár és Információs Központ, Ráth 122, <a href="https://real-r.mtak.hu/736/">REAL-R</a></p>
             </div>
         </div>
     </header>
@@ -35,7 +35,7 @@
     {% if openingPages is not empty %}
         <section>
             <h2>Lapozz bele</h2>
-            <p class="kaldiLanding-note">Az oldalkép a szöveg mellett látszik, és nagyítani is lehet.</p>
+            <p class="bookLanding-note">Az oldalkép a szöveg mellett látszik, és nagyítani is lehet.</p>
             <div class="kaldiPages">
                 {% for page in openingPages %}
                     <a href="{{ route('kaldi1626.show', page.reference) }}?compare={{ pagesParameter }}" rel="nofollow">
@@ -49,13 +49,13 @@
 
     <section id="konyvek">
         <h2>Válassz könyvet</h2>
-        <p class="kaldiLanding-note">A fejezeteknél a Káldi–Tárkányi (1865), a KNB vagy a SZIT fordítást is a szöveg mellé teheted, és mai helyesírásra is válthatsz. Az Ószövetség nincs meg abban a forrásban, amelyből a betűhű szöveg származik.</p>
-        {% include 'kaldi1626.books' with { books: books } only %}
+        <p class="bookLanding-note">A fejezeteknél a Káldi–Tárkányi (1865), a KNB vagy a SZIT fordítást is a szöveg mellé teheted, és mai helyesírásra is válthatsz. Az Ószövetség nincs meg abban a forrásban, amelyből a betűhű szöveg származik.</p>
+        {% include 'partials.bookList' with { books: books, basePath: '/kaldi-1626', label: 'A Káldi-Biblia könyvei' } only %}
     </section>
 
     <section>
         <h2>A címlap képei</h2>
-        <div class="kaldiDetails">
+        <div class="bookDetails">
             <figure>
                 <img src="{{ vite_asset(pictures ~ 'vedoszentek.webp') }}" width="900" height="402" loading="lazy" alt="Mária a gyermek Jézussal, két oldalán három-három szent">
                 <figcaption><strong>Magyarország védőszentjei</strong> Középen Mária, körülötte a felirat: Patrona Hungariae. Balra Gellért, Adalbert és Márton, jobbra István, László és Imre. A latin idézet alattuk: <a href="/KNB/Zsolt19,8">Zsolt 19,8</a>.</figcaption>
@@ -83,7 +83,7 @@
         </dl>
     </section>
 
-    <footer class="original-text-about">{% include 'kaldi1626.sources' %}</footer>
+    <footer class="bookLanding-about">{% include 'kaldi1626.sources' %}</footer>
 </div>
 {% endblock %}
 

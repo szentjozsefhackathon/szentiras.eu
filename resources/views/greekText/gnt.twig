@@ -1,6 +1,6 @@
 {% extends "layout" %}
 
-{% set pageTitle = book.name ~ (currentChapter is not null ? ' ' ~ currentChapter ~ '. fejezet' : '') ~ ' – Görög Újszövetségi Szentírás' %}
+{% set pageTitle = heading ~ ' – Görög Újszövetség' %}
 
 {% block canonical %}
     {% set gntPath = '/GNT/' ~ book.abbrev ~ currentChapter %}
@@ -20,7 +20,7 @@
     {% set compareQuery = (compareTranslation is defined and compareTranslation) ? '?compare=' ~ compareTranslation.abbrev : '' %}
     {% set highlightedGreekVerseGepis = highlightedGreekVerseGepis|default([]) %}
 
-    <h1 class="h2">Görög Újszövetség</h1>
+    <h1 class="h2">{{ heading }}</h1>
 
     {# Translation switcher #}
     <div class="card mb-2">

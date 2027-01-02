@@ -33,6 +33,7 @@ class SitemapGenerator
         '/kereses',
         '/ai-search',
         '/forditasok',
+        '/gorog-szotar',
         '/tervek',
         '/tools',
         '/tools/memorygame',

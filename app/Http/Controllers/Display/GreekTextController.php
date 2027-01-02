@@ -2,6 +2,7 @@
 
 namespace SzentirasHu\Http\Controllers\Display;
 
+use SzentirasHu\Data\BookCommonNames;
 use SzentirasHu\Data\Entity\Book;
 use SzentirasHu\Data\Entity\Translation;
 use SzentirasHu\Data\Repository\TranslationRepository;
@@ -103,10 +104,10 @@ class GreekTextController extends Controller
             return view('greekText.landing', [
                 'translation' => $translation,
                 'books' => $books,
-                'teaser' => 'Teljes görög Újszövetség és görög–magyar szószedet, görög újszövetségi szentírás, újszövetségi szótár',
+                'teaser' => 'A görög Újszövetség teljes szövege online: kattints bármelyik szóra, és megjelenik a magyar jelentése és nyelvtani elemzése. A görög Biblia szövege magyar fordítással párhuzamosan is olvasható.',
                 'firstVerse' => $firstVerse,
                 'openingTranslation' => $firstVerse === null ? null : $this->landingService->firstVerseTranslation('JHN'),
-                'knownPassages' => $this->landingService->knownPassages($books, config('greek.known_passages')),
+                'knownPassages' => $this->landingService->knownPassages($books, config('greek.known_passages'), $this->plainVerse(...)),
             ]);
         }
 
@@ -167,8 +168,10 @@ class GreekTextController extends Controller
         );
 
         if ($currentChapter !== null) {
-            $teaser = "{$book->name}, {$currentChapter}. fejezet görög szövege – Görög Újszövetség";
+            $heading = BookCommonNames::leadingName($book)." {$currentChapter}. fejezet görögül";
+            $teaser = "{$heading}: az eredeti szöveg a görög Újszövetségből, minden szó magyar jelentésével és nyelvtani elemzésével. Magyar fordítással párhuzamosan is olvasható.";
         } else {
+            $heading = BookCommonNames::leadingName($book).' görögül';
             $teaser = "{$book->name} görög szövege az Újszövetségből – Görög Újszövetség";
         }
 
@@ -189,6 +192,7 @@ class GreekTextController extends Controller
             'previousChapter' => $previousChapter,
             'nextChapter' => $nextChapter,
             'translationLinks' => $translationLinks,
+            'heading' => $heading,
             'teaser' => $teaser,
             'compareTranslation' => $compareTranslation,
             'compareVerseContainers' => $compareVerseContainers,
@@ -196,5 +200,12 @@ class GreekTextController extends Controller
             'scrollTo' => $scrollTo,
             'gntReferencePath' => $gntReferencePath,
         ]);
+    }
+
+    private function plainVerse(string $usxCode, int $chapter, int $verse): ?string
+    {
+        $text = GreekVerse::query()->firstWhere(['usx_code' => $usxCode, 'chapter' => $chapter, 'verse' => $verse])?->text;
+
+        return $text === null ? null : trim(str_replace('¶', '', $text));
     }
 }

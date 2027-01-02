@@ -69,6 +69,7 @@ class SitemapTest extends TestCase
 
         $response->assertSee('<loc>' . url('/info') . '</loc>', false);
         $response->assertSee('<loc>' . url('/forditasok') . '</loc>', false);
+        $response->assertSee('<loc>' . url('/gorog-szotar') . '</loc>', false);
         $response->assertSee('<loc>' . url('/tervek') . '</loc>', false);
         $response->assertSee('<loc>' . url('/tools') . '</loc>', false);
         $response->assertSee('<loc>' . url('/rolunk') . '</loc>', false);

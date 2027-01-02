@@ -8,5 +8,6 @@ return [
         ['usx' => 'MAT', 'place' => '5,3-12', 'title' => 'Nyolc boldogság'],
         ['usx' => 'LUK', 'place' => '1,46-55', 'title' => 'Magnificat'],
         ['usx' => '1CO', 'place' => '13', 'title' => 'Szeretethimnusz'],
+        ['usx' => 'PHP', 'place' => '2,6-11', 'title' => 'Krisztus-himnusz'],
     ],
 ];

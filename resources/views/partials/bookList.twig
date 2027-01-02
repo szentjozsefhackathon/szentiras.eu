@@ -1,12 +1,12 @@
-{# Needs: books. The testaments come from BookNavigationComposer. #}
-<nav class="kaldiBooks" aria-label="A Káldi-Biblia könyvei">
+{# Needs: books, basePath, label. The testaments come from BookNavigationComposer. #}
+<nav class="bookList" aria-label="{{ label }}">
     {% for testament in testaments %}
         {% for part in testament.groups %}
             <div>
                 <h3>{{ part.group.label() }}</h3>
                 <ul>
                     {% for item in part.books %}
-                        <li><a href="/kaldi-1626/{{ item.abbrev }}">{{ item.name }}</a></li>
+                        <li><a href="{{ basePath }}/{{ item.abbrev }}">{{ item.name }}</a></li>
                     {% endfor %}
                 </ul>
             </div>

@@ -2,6 +2,8 @@
 
 {% set pageTitle = 'Héber Biblia online – magyar fordítással és szótárral' %}
 
+{% set pictures = 'resources/assets/img/hebrew/' %}
+
 {% block canonical %}<link rel="canonical" href="{{ route('hebrewText.show') }}" />{% endblock %}
 
 {% block meta %}
@@ -9,26 +11,40 @@
     <meta property="og:url" content="{{ route('hebrewText.show') }}">
     <meta property="og:title" content="{{ pageTitle }}">
     <meta property="og:description" content="{{ teaser }}">
-    <meta property="og:image" content="{{ asset('img/biblia.jpg') }}">
+    <meta property="og:image" content="{{ asset('img/heber-biblia.jpg') }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A Leningrádi kódex aranyozott díszlapja (részlet)">
 {% endblock %}
 
 {% block content %}
 
     {% set openingVerse %}{% if firstVerse %}<div class="hebrewText" dir="rtl" lang="he">{% include 'hebrewText.clickableHebrewText' with {'words': firstVerse.annotatedWords()} only %}</div>{% endif %}{% endset %}
+    {% set credit %}Díszlap a Leningrádi kódexből (474r), 1008 körül. Orosz Nemzeti Könyvtár, Szentpétervár, Firkovics B 19 A. <a href="https://commons.wikimedia.org/wiki/File:Leningrad_Codex_Folio_474a.jpg">Wikimedia Commons</a>, közkincs{% endset %}
     {% set about %}{% include 'hebrewText.sources' %}{% endset %}
 
     {% include 'partials.originalTextLanding' with {
-        heading: 'Héber Biblia: az Ószövetség eredeti szövege',
-        lead: 'A teljes Tanakh héberül és arámiul, szavanként magyarázva.',
+        heading: 'Héber Biblia',
+        lead: 'Az Ószövetség eredeti szövege: a teljes Tanakh héberül és arámiul, minden szó magyar jelentésével.',
+        picture: { layout: 'framed', file: pictures ~ 'leningradi-kodex-diszlap.webp', width: 1200, height: 1230, alt: 'Aranyozott díszlap a Leningrádi kódexből: héber feliratok körben és csillag alakban' },
+        credit: credit,
         openingVerse: firstVerse ? openingVerse : null,
         openingReference: 'Ter 1,1',
         openingTranslation: openingTranslation,
         readUrl: route('hebrewText.show', 'Ter1'),
-        translationAbbrev: 'WLC',
+        basePath: '/WLC',
         books: books,
+        booksLabel: 'A héber Biblia könyvei',
         booksNote: 'A deuterokanonikus könyvek, valamint Dániel és Eszter görög részei nincsenek a héber szövegben.',
         passagesHeading: 'Ismert részek héberül',
         knownPassages: knownPassages,
+        language: { class: 'hebrewText', lang: 'he', dir: 'rtl' },
+        manuscriptHeading: 'A Leningrádi kódex',
+        details: [
+            { file: pictures ~ 'teremtes-kezdete.webp', alt: 'A Teremtés könyvének első sorai a Leningrádi kódexben', title: 'A Teremtés könyvének első sorai', text: 'Az itt olvasható szöveg alapja a Leningrádi kódex, a héber Biblia legrégebbi teljes kézirata. Kairóban készült 1008 körül.' },
+            { file: pictures ~ 'maszora.webp', alt: 'Apró betűs jegyzetek a héber szöveg hasábjai fölött és mellett', title: 'Jegyzetek a margón', text: 'A maszóra a szöveg pontos másolását segítette. A hasábok mellett álló ל azt jelzi, hogy az adott szóalak máshol nem fordul elő.' },
+            { file: pictures ~ 'masolo.webp', alt: 'A másoló bejegyzése a díszlap közepén', title: 'A másoló neve', text: 'A díszlap közepén a másoló nevezi meg magát: Smuél ben Jaakov. A felirat szerint ő írta a szöveget, ő látta el magánhangzójelekkel és maszórával.' },
+        ],
         tools: [
             { icon: 'bi-alphabet', title: 'Héber betűk és olvasás kezdőknek', text: 'Hét rövid lépés, ha még egy betűt sem ismersz.', url: route('hebrewReading.index') },
             { icon: 'bi-journal-text', title: 'Bibliai héber–magyar szótár', text: 'Az Ószövetség szavai, jelentéssel és előfordulásokkal.', url: route('hebrewDictionary.index') },

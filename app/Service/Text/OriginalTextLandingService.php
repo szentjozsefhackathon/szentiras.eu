@@ -18,22 +18,29 @@ class OriginalTextLandingService
     ) {}
 
     /**
-     * The well-known passages, limited to the books that have a text.
+     * The well-known passages, limited to the books that have a text, each with its first verse.
      *
      * @param  iterable<Book>  $books
      * @param  list<array{usx: string, place: string, title: string}>  $passages
-     * @return list<array{title: string, reference: string}>
+     * @param  callable(string, int, int): ?string  $verseText  The original text of a verse by USX code, chapter and verse
+     * @return list<array{title: string, reference: string, label: string, opening: ?string}>
      */
-    public function knownPassages(iterable $books, array $passages): array
+    public function knownPassages(iterable $books, array $passages, callable $verseText): array
     {
         $abbrevs = (new Collection($books))->pluck('abbrev', 'usx_code');
 
         return collect($passages)
             ->filter(static fn (array $passage): bool => $abbrevs->has($passage['usx']))
-            ->map(static fn (array $passage): array => [
-                'title' => $passage['title'],
-                'reference' => $abbrevs[$passage['usx']].$passage['place'],
-            ])
+            ->map(static function (array $passage) use ($abbrevs, $verseText): array {
+                [$chapter, $verses] = array_pad(explode(',', $passage['place'], 2), 2, '1');
+
+                return [
+                    'title' => $passage['title'],
+                    'reference' => $abbrevs[$passage['usx']].$passage['place'],
+                    'label' => "{$abbrevs[$passage['usx']]} {$passage['place']}",
+                    'opening' => $verseText($passage['usx'], (int) $chapter, (int) $verses),
+                ];
+            })
             ->values()
             ->all();
     }

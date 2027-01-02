@@ -1,6 +1,8 @@
 {% extends "layout" %}
 
-{% set pageTitle = 'Görög Újszövetség és magyar újszövetségi szószedet, magyarázatokkal' %}
+{% set pageTitle = 'Görög Újszövetség online – görög Biblia magyar szótárral' %}
+
+{% set pictures = 'resources/assets/img/greek/' %}
 
 {% block canonical %}<link rel="canonical" href="{{ url('/GNT') }}" />{% endblock %}
 
@@ -8,12 +10,16 @@
     <meta property="og:url" content="{{ url('/GNT') }}">
     <meta property="og:title" content="{{ pageTitle }}">
     <meta property="og:description" content="{{ teaser }}">
-    <meta property="og:image" content="{{ asset('img/biblia.jpg') }}">
+    <meta property="og:image" content="{{ asset('img/gorog-ujszovetseg.jpg') }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A 66-os papirusz, János evangéliumának görög kézirata">
 {% endblock %}
 
 {% block content %}
 
     {% set openingVerse %}{% if firstVerse %}<div class="greek" lang="grc">{% include 'greekText.clickableGreekText' with {'words': firstVerse.annotatedWords, 'preserveBreaks': false} only %}</div>{% endif %}{% endset %}
+    {% set credit %}A 66-os papirusz (P. Bodmer II) János evangéliumával, hagyományos keltezése 200 körül. Bodmer Könyvtár, Cologny. <a href="https://commons.wikimedia.org/wiki/File:Geneva,_Bodmer_Lab_Ms_Papyrus_66_(P.Bodmer_II_-_PB_2)_fol._1r.jpg">Wikimedia Commons</a>, közkincs{% endset %}
     {% set about %}
         <p>
             A görög szöveg az OpenGNT, amely a Nestle–Aland-kiadáshoz (NA27/NA28) áll a lehető legközelebb. A görög–magyar
@@ -27,15 +33,25 @@
 
     {% include 'partials.originalTextLanding' with {
         heading: 'Görög Újszövetség',
-        lead: 'Az Újszövetség eredeti szövege, szavanként magyarázva.',
+        lead: 'Az Újszövetség eredeti szövege görögül, minden szó magyar jelentésével és nyelvtani elemzésével.',
+        picture: { layout: 'bleeding', file: pictures ~ 'papirusz-66.webp', width: 1600, height: 1022, alt: 'A 66-os papirusz egymásra fektetett lapjai, legfelül János evangéliumának kezdete' },
+        credit: credit,
         openingVerse: firstVerse ? openingVerse : null,
         openingReference: 'Jn 1,1',
         openingTranslation: openingTranslation,
         readUrl: '/GNT/Jn1',
-        translationAbbrev: 'GNT',
+        basePath: '/GNT',
         books: books,
+        booksLabel: 'Az Újszövetség könyvei',
         passagesHeading: 'Ismert részek görögül',
         knownPassages: knownPassages,
+        language: { class: 'greek', lang: 'grc', dir: 'ltr' },
+        manuscriptHeading: 'Korai kéziratok',
+        details: [
+            { file: pictures ~ 'janos-elso-lapja.webp', alt: 'János evangéliumának első lapja a 66-os papiruszon', title: 'János evangéliumának első lapja', text: 'A 66-os papirusz tetején a cím áll: „Evangélium János szerint”. A szavak közt nincs szóköz.' },
+            { file: pictures ~ 'lukacs-vege-janos-eleje.webp', alt: 'Lukács evangéliumának vége és János evangéliumának eleje a 75-ös papiruszon', title: 'Két evangélium egy lapon', text: 'A 75-ös papiruszon Lukács evangéliumának vége után ugyanazon a lapon kezdődik János evangéliuma.' },
+            { file: pictures ~ 'miatyank.webp', alt: 'A Miatyánk görög szövege a 75-ös papiruszon', title: 'A Miatyánk', text: 'Lukács szövege (Lk 11,2-4) a 75-ös papiruszon, amely a Vatikáni Apostoli Könyvtárban van.' },
+        ],
         tools: [
             { icon: 'bi-journal-text', title: 'Görög–magyar szótár', text: 'Az Újszövetség szavai, jelentéssel és előfordulásokkal.', url: route('greekDictionary.index') },
             { icon: 'bi-search', title: 'Görög kereső', text: 'Görög szóra, magyar jelentésre vagy latin átírással.', url: '/kereses?greek=1' },

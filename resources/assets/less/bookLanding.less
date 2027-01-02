@@ -1,6 +1,6 @@
-/* The title page of the Káldi Bible of 1626: the photographs stand on the black they were taken on, so
-   the dark parts look the same in both themes. The rest follows the site's theme. */
-.kaldiLanding {
+/* The opening pages of the Káldi Bible of 1626 and of the Greek and the Hebrew text: the photographs
+   stand on black, so the dark parts look the same in both themes. The rest follows the site's theme. */
+.bookLanding {
     --ivory: #f7f1e7;
     --ivory-soft: #cfc4b3;
     --gold: #ecd19a;
@@ -30,12 +30,12 @@
     }
 }
 
-.kaldiLanding-note {
+.bookLanding-note {
     max-width: 44rem;
     color: var(--muted-text-color);
 }
 
-.kaldiHero {
+.bookHero {
     display: grid;
     overflow: hidden;
     border-radius: 0.6rem;
@@ -44,7 +44,7 @@
     container-type: inline-size;
 }
 
-.kaldiHero-inner {
+.bookHero-inner {
     display: grid;
 
     @container (min-width: 46rem) {
@@ -53,13 +53,39 @@
     }
 }
 
-.kaldiHero-book img {
+.bookHero-book img {
     display: block;
     width: 100%;
     height: auto;
 }
 
-.kaldiHero-text {
+/* A picture with a margin of its own, for one that is less tall than the text. */
+.bookHero-framed {
+    padding: 1.25rem 1.25rem 0;
+
+    @container (min-width: 46rem) {
+        padding: 1.5rem 0.75rem 1.5rem 1.5rem;
+    }
+}
+
+/* A wide object photographed on black: it reaches beyond the left edge, and its ground melts into the hero. */
+.bookHero-bleeding {
+    min-width: 0;
+
+    img {
+        mix-blend-mode: lighten;
+    }
+
+    @container (min-width: 46rem) {
+        img {
+            width: 138%;
+            max-width: none;
+            margin-left: -38%;
+        }
+    }
+}
+
+.bookHero-text {
     display: grid;
     justify-items: start;
     gap: 1.25rem;
@@ -78,13 +104,13 @@
         line-height: 1.15;
     }
 
-    .kaldiHero-lead {
+    .bookHero-lead {
         color: var(--ivory-soft);
         font-size: 1.05rem;
     }
 }
 
-.kaldiHero-verse {
+.bookHero-verse {
     display: flow-root;
     margin: 0;
     padding: 1.25rem 0;
@@ -113,7 +139,7 @@
     }
 }
 
-.kaldiHero-links {
+.bookHero-links {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
@@ -145,7 +171,7 @@
     }
 }
 
-.kaldiHero-credit {
+.bookHero-credit {
     color: var(--ivory-soft);
     font-size: 0.8rem;
 
@@ -154,7 +180,7 @@
     }
 }
 
-.kaldiDetails,
+.bookDetails,
 .kaldiPages {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
@@ -162,7 +188,7 @@
     margin-top: 1.1rem;
 }
 
-.kaldiDetails {
+.bookDetails {
     img {
         display: block;
         width: 100%;
@@ -224,9 +250,9 @@
     }
 }
 
-.kaldiBooks {
+.bookList {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11.5rem), 1fr));
     gap: 1.25rem 2rem;
     margin-top: 1rem;
 
@@ -279,5 +305,151 @@
 
     dd {
         margin: 0;
+    }
+}
+
+/* A verse in the hero whose words can be clicked. */
+.bookHero-original {
+    display: grid;
+    gap: 0.75rem;
+    justify-self: stretch;
+    padding: 1.1rem 0;
+    border: solid rgb(236 209 154 / 0.35);
+    border-width: 1px 0;
+
+    .greek,
+    .hebrewText {
+        font-size: ~"clamp(1.7rem, 4cqi, 2.3rem)";
+        line-height: 1.6;
+    }
+
+    .greek {
+        font-family: var(--book-font);
+    }
+
+    .greekWord.clickable-greek {
+        &:hover,
+        &:focus {
+            background-color: rgb(236 209 154 / 0.28);
+        }
+
+        &.mark {
+            background-color: var(--gold);
+            color: #2a1a04;
+        }
+    }
+}
+
+.bookHero-translation {
+    color: var(--ivory-soft);
+    font-family: var(--book-font);
+
+    cite {
+        color: var(--gold);
+        font-style: normal;
+        white-space: nowrap;
+    }
+}
+
+.bookHero-hint {
+    font-size: 0.925rem;
+
+    .bi {
+        color: var(--gold);
+    }
+}
+
+/* Well-known passages, each with its first verse in the original language. */
+.bookPassages,
+.bookTools {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 1rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        position: relative;
+        padding: 1rem 1.15rem;
+        border: 1px solid var(--bs-border-color);
+        border-radius: 0.5rem;
+
+        &:hover,
+        &:focus-within {
+            border-color: var(--link-color);
+        }
+    }
+
+    h3 {
+        margin: 0;
+        font-family: var(--book-font);
+        font-size: 1.1rem;
+        font-weight: 600;
+
+        /* The whole tile opens the page. */
+        a::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+        }
+    }
+}
+
+.bookPassages {
+    li {
+        display: grid;
+        align-content: start;
+        gap: 0.6rem;
+    }
+
+    small {
+        color: var(--muted-text-color);
+    }
+
+    .bookPassages-opening {
+        display: -webkit-box;
+        overflow: hidden;
+        font-family: var(--book-font);
+        font-size: 1.15rem;
+        line-height: 1.75;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 3;
+
+        &.hebrewText {
+            font-family: "Ezra SIL", "SBL Hebrew", "Taamey Frank CLM", "Noto Serif Hebrew", "Times New Roman", serif;
+            font-size: 1.5rem;
+        }
+    }
+}
+
+.bookTools {
+    li {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        align-content: start;
+        column-gap: 0.9rem;
+    }
+
+    .bi {
+        grid-row: span 2;
+        font-size: 1.5rem;
+    }
+
+    p {
+        color: var(--muted-text-color);
+    }
+}
+
+.bookLanding-about {
+    display: grid;
+    gap: 0.4rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--bs-border-color);
+    color: var(--muted-text-color);
+    font-size: 0.875rem;
+
+    .small {
+        font-size: inherit;
     }
 }

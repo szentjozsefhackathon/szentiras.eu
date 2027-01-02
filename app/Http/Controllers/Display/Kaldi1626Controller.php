@@ -4,6 +4,7 @@ namespace SzentirasHu\Http\Controllers\Display;
 
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\Request;
+use SzentirasHu\Data\BookCommonNames;
 use SzentirasHu\Data\Entity\Book;
 use SzentirasHu\Data\UsxCodes;
 use SzentirasHu\Http\Controllers\Controller;
@@ -44,7 +45,7 @@ class Kaldi1626Controller extends Controller
                 'openingVerse' => Kaldi1626Verse::query()->firstWhere(['usx_code' => 'JHN', 'chapter' => 1, 'verse' => 1]),
                 'openingPages' => array_intersect_key(self::OPENING_PAGES, $books->keyBy('usx_code')->all()),
                 'pagesParameter' => self::COMPARE_PAGES,
-                'teaser' => 'Káldi György bibliafordításának első kiadása (Bécs, 1626): az újszövetségi rész betűhű átírásban és mai helyesírással, a Káldi–Tárkányi, a KNB és a SZIT fordítással párhuzamosan.',
+                'teaser' => 'A Káldi-Biblia online: Káldi György bibliafordításának első kiadása (Bécs, 1626). Az újszövetségi rész betűhű átírásban és mai helyesírással, a Káldi–Tárkányi, a KNB és a SZIT fordítással párhuzamosan.',
             ]);
         }
 
@@ -72,6 +73,7 @@ class Kaldi1626Controller extends Controller
 
         return view('kaldi1626.chapter', [
             'heading' => $heading,
+            'pageTitle' => BookCommonNames::leadingName($book)." {$currentChapter}. fejezet – Káldi-Biblia, 1626",
             'books' => $books,
             'book' => $book,
             'chapters' => $chapters,

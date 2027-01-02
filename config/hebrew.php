@@ -50,6 +50,7 @@ return [
         ['usx' => 'GEN', 'place' => '1', 'title' => 'A teremtés'],
         ['usx' => 'EXO', 'place' => '20,2-17', 'title' => 'Tízparancsolat'],
         ['usx' => 'NUM', 'place' => '6,24-26', 'title' => 'Ároni áldás'],
+        ['usx' => 'DEU', 'place' => '6,4-9', 'title' => 'Halld, Izrael!'],
         ['usx' => 'PSA', 'place' => '23', 'title' => '23. zsoltár'],
         ['usx' => 'PSA', 'place' => '119', 'title' => '119. zsoltár'],
     ],

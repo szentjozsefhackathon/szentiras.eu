@@ -47,7 +47,7 @@ class HebrewTextController extends Controller
         if ($reference === null) {
             return view('hebrewText.landing', [
                 'books' => $books,
-                'knownPassages' => $this->landingService->knownPassages($books, config('hebrew.known_passages')),
+                'knownPassages' => $this->landingService->knownPassages($books, config('hebrew.known_passages'), $this->plainVerse(...)),
                 'firstVerse' => HebrewVerse::query()->where(['usx_code' => 'GEN', 'chapter' => 1, 'verse' => 1])->first(),
                 'openingTranslation' => $this->landingService->firstVerseTranslation('GEN'),
                 'teaser' => 'A héber Biblia (Tanakh) teljes szövege online: kattints bármelyik szóra, és megjelenik a magyar jelentése és nyelvtani elemzése. Párhuzamosan olvasható magyar fordításokkal.',
@@ -101,6 +101,20 @@ class HebrewTextController extends Controller
                 : $this->hebrewTextService->getTranslatedChapter($compareTranslation, $book->usx_code, $currentChapter),
             'teaser' => "{$heading}: az eredeti szöveg a héber Bibliából, minden szó magyar jelentésével és nyelvtani elemzésével. Magyar fordítással párhuzamosan is olvasható.",
         ]);
+    }
+
+    /**
+     * The verse without cantillation marks and without the letter that marks the end of a section.
+     */
+    private function plainVerse(string $usxCode, int $chapter, int $verse): ?string
+    {
+        $words = HebrewVerse::query()->firstWhere(['usx_code' => $usxCode, 'chapter' => $chapter, 'verse' => $verse])?->annotatedWords();
+        if ($words === null) {
+            return null;
+        }
+        $text = implode('', array_map(static fn (array $word): string => $word['plain'].$word['plain_after'].($word['joined'] ? '' : ' '), $words));
+
+        return preg_replace('/׃\s*[פס]$/u', '׃', trim($text));
     }
 
     /**

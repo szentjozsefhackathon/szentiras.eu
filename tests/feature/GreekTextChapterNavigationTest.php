@@ -146,8 +146,8 @@ class GreekTextChapterNavigationTest extends TestCase
         $response = $this->get('/GNT/Mt1');
 
         $response->assertStatus(200);
-        $response->assertSee('Evangélium Máté szerint', false);
-        $response->assertSee('1. fejezet', false);
+        $response->assertSee('<title>Máté evangéliuma 1. fejezet görögül – Görög Újszövetség</title>', false);
+        $response->assertSee('<h1 class="h2">Máté evangéliuma 1. fejezet görögül</h1>', false);
         $response->assertSee('canonical', false);
         $response->assertSee('/GNT/Mt1', false);
     }

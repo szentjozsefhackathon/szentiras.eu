@@ -1,6 +1,5 @@
 {% extends "layout" %}
 
-{% set pageTitle = heading %}
 {% set pageUrl = route('kaldi1626.show', book.abbrev ~ currentChapter) %}
 {% set compareValue = pages ? pagesParameter : (compareTranslation ? compareTranslation.abbrev : '') %}
 {% set compareQuery = compareValue ? '?compare=' ~ compareValue : '' %}

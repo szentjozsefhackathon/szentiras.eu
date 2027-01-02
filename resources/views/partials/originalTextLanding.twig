@@ -1,46 +1,61 @@
 {#
   The opening page of the Greek and of the Hebrew text.
-  Needs: heading, lead, openingVerse (HTML), openingReference, readUrl, translationAbbrev, books,
-         passagesHeading, knownPassages, tools (icon, title, text, url)
+  Needs: heading, lead, picture (file, width, height, alt, layout: framed or bleeding), credit (HTML), openingVerse (HTML), openingReference,
+         readUrl, basePath, books, booksLabel, passagesHeading, knownPassages, language (class, lang, dir),
+         manuscriptHeading, details (file, alt, title, text), tools (icon, title, text, url)
   Optional: openingTranslation, booksNote, about (HTML)
 #}
-<div class="original-text">
-    <header>
-        <h1 class="h2">{{ heading }}</h1>
-        <p class="original-text-lead">{{ lead }}</p>
+<div class="bookLanding">
+    <header class="bookHero">
+        <div class="bookHero-inner">
+            <div class="bookHero-book bookHero-{{ picture.layout }}">
+                <img src="{{ vite_asset(picture.file) }}" width="{{ picture.width }}" height="{{ picture.height }}" fetchpriority="high" alt="{{ picture.alt }}">
+            </div>
+            <div class="bookHero-text">
+                <h1>{{ heading }}</h1>
+                <p class="bookHero-lead">{{ lead }}</p>
+                {% if openingVerse %}
+                    <div class="bookHero-original">
+                        {{ openingVerse|raw }}
+                        {% if openingTranslation %}
+                            <p class="bookHero-translation">{{ openingTranslation.text }} <cite>{{ openingReference }}, {{ openingTranslation.abbrev }}</cite></p>
+                        {% endif %}
+                        <p class="bookHero-hint"><i class="bi bi-hand-index-thumb" aria-hidden="true"></i> <strong>Kattints egy szóra:</strong> megjelenik a jelentése és a nyelvtani elemzése.</p>
+                    </div>
+                    <div class="bookHero-links">
+                        <a href="{{ readUrl }}">Tovább olvasom <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                        <a href="#konyvek">Könyvek</a>
+                    </div>
+                {% endif %}
+                <p class="bookHero-credit">{{ credit|raw }}</p>
+            </div>
+        </div>
     </header>
-
-    {% if openingVerse %}
-        <section class="original-text-opening" aria-label="Az első vers">
-            <div class="original-text-verse">{{ openingVerse|raw }}</div>
-            {% if openingTranslation %}
-                <p class="original-text-translation">{{ openingTranslation.text }} <span class="text-nowrap">({{ openingReference }}, {{ openingTranslation.abbrev }})</span></p>
-            {% endif %}
-            <p class="original-text-hint"><i class="bi bi-hand-index-thumb" aria-hidden="true"></i> <strong>Kattints egy szóra:</strong> megjelenik a jelentése és a nyelvtani elemzése.</p>
-            <a class="btn btn-primary" href="{{ readUrl }}">Tovább olvasom <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-        </section>
-    {% endif %}
-
-    <section>
-        <h2>Válassz könyvet</h2>
-        {% include 'bookNavigation' with { books: books, translationAbbrev: translationAbbrev } only %}
-        <p class="original-text-note">A fejezeteknél magyar fordítást is tehetsz a szöveg mellé.{% if booksNote|default('') %} {{ booksNote }}{% endif %}</p>
-    </section>
 
     {% if knownPassages is not empty %}
         <section>
             <h2>{{ passagesHeading }}</h2>
-            <ul class="original-text-passages">
+            <ul class="bookPassages">
                 {% for passage in knownPassages %}
-                    <li><a href="/{{ translationAbbrev }}/{{ passage.reference }}">{{ passage.title }}</a></li>
+                    <li>
+                        <h3><a href="{{ basePath }}/{{ passage.reference }}">{{ passage.title }}</a></h3>
+                        {% if passage.opening %}<p class="bookPassages-opening {{ language.class }}" lang="{{ language.lang }}" dir="{{ language.dir }}">{{ passage.opening }}</p>{% endif %}
+                        <small>{{ passage.label }}</small>
+                    </li>
                 {% endfor %}
             </ul>
         </section>
     {% endif %}
 
+    <section id="konyvek">
+        <h2>Válassz könyvet</h2>
+        <p class="bookLanding-note">A fejezeteknél magyar fordítást is tehetsz a szöveg mellé.{% if booksNote|default('') %} {{ booksNote }}{% endif %}</p>
+        {% include 'partials.bookList' with { books: books, basePath: basePath, label: booksLabel } only %}
+    </section>
+
     <section>
         <h2>Segítség a szöveghez</h2>
-        <ul class="original-text-tools">
+        <ul class="bookTools">
             {% for tool in tools %}
                 <li>
                     <i class="bi {{ tool.icon }}" aria-hidden="true"></i>
@@ -51,5 +66,17 @@
         </ul>
     </section>
 
-    <footer class="original-text-about">{{ about|raw }}</footer>
+    <section>
+        <h2>{{ manuscriptHeading }}</h2>
+        <div class="bookDetails">
+            {% for detail in details %}
+                <figure>
+                    <img src="{{ vite_asset(detail.file) }}" width="900" height="675" loading="lazy" decoding="async" alt="{{ detail.alt }}">
+                    <figcaption><strong>{{ detail.title }}</strong> {{ detail.text }}</figcaption>
+                </figure>
+            {% endfor %}
+        </div>
+    </section>
+
+    <footer class="bookLanding-about">{{ about|raw }}</footer>
 </div>

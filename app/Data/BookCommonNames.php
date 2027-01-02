@@ -2,6 +2,8 @@
 
 namespace SzentirasHu\Data;
 
+use SzentirasHu\Data\Entity\Book;
+
 /**
  * The names people search the books by ("Máté evangéliuma", "Jelenések könyve"), independent
  * of the translation. A translation's own book name ("Az evangélium Máté szerint") stays the
@@ -107,6 +109,14 @@ class BookCommonNames
         }
 
         return $primary;
+    }
+
+    /**
+     * The popular name of a book of a Catholic translation: "Máté evangéliuma" for "Evangélium Máté szerint".
+     */
+    public static function leadingName(Book $book): string
+    {
+        return self::titleNameFor($book->usx_code, $book->name, false) ?? self::withoutArticle($book->name);
     }
 
     /**

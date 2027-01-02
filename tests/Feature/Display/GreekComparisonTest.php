@@ -204,7 +204,7 @@ class GreekComparisonTest extends FastDatabaseTestCase
         $response->assertSee('href="https://ujszov.szentiras.eu"', false);
     }
 
-    public function test_gnt_landing_opens_with_a_clickable_verse_and_the_coloured_book_buttons(): void
+    public function test_gnt_landing_opens_with_a_clickable_verse_and_lists_the_books(): void
     {
         $this->createGreekBook();
         $this->createGreekVerse(1, 1, 'Ἐν ἀρχῇ');
@@ -214,10 +214,12 @@ class GreekComparisonTest extends FastDatabaseTestCase
 
         $this->get('/GNT')
             ->assertOk()
-            ->assertSee('<h1 class="h2">Görög Újszövetség</h1>', false)
+            ->assertSee('<title>Görög Újszövetség online – görög Biblia magyar szótárral</title>', false)
+            ->assertSee('<h1>Görög Újszövetség</h1>', false)
+            ->assertSee('<meta property="og:image" content="'.asset('img/gorog-ujszovetseg.jpg').'">', false)
             ->assertSee('data-usx="JHN" data-chapter="1" data-verse="1" data-i="1"', false)
             ->assertSee('id="greekWordOffcanvas"', false)
-            ->assertSee('<ul class="book-group-gospels"', false)
+            ->assertSee('<nav class="bookList"', false)
             ->assertSee('<a href="/GNT/Mt6,9-13">Miatyánk</a>', false)
             ->assertSee('<a href="/GNT/Lk1,46-55">Magnificat</a>', false)
             ->assertSee(route('greekDictionary.index'));
