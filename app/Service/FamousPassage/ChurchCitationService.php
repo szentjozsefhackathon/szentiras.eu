@@ -51,18 +51,29 @@ class ChurchCitationService
                 $units = [...$this->magisterClient->unitsCiting($passage->key_verse, $key)['units'], ...$units];
             }
 
-            $citations = $this->select($units, $group['shown']);
+            $precise = array_filter($units, fn (array $unit): bool => $this->isPrecise((string) $unit['cites'], $passage->reference));
+            $imprecise = count(array_unique(array_column(array_diff_key($units, $precise), 'id')));
+            $citations = $this->select(array_values($precise), $group['shown']);
             if ($citations !== []) {
                 $groups[] = [
                     'key' => $key,
                     'title' => $group['title'],
-                    'total' => max($citing['total'], count($citations)),
+                    'total' => max($citing['total'] - $imprecise, count($citations)),
                     'citations' => $citations,
                 ];
             }
         }
 
         return $groups;
+    }
+
+    /**
+     * A unit that cites only a whole chapter ("Mk 1") may be about another part of it, so it
+     * belongs only to a passage that is a whole chapter itself.
+     */
+    private function isPrecise(string $cites, string $reference): bool
+    {
+        return str_contains($cites, ',') || ! str_contains($reference, ',');
     }
 
     /**

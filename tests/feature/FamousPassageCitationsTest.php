@@ -89,6 +89,21 @@ class FamousPassageCitationsTest extends FastDatabaseTestCase
         $this->assertSame('Ferenc pápa', $encyclicals['citations'][0]['author']);
     }
 
+    public function test_units_citing_only_the_whole_chapter_are_left_out_of_a_part_of_it(): void
+    {
+        $passage = FamousPassage::factory()->create(['reference' => 'Ter 2,2-3', 'key_verse' => null]);
+        $this->fakeMagister(['Ter 2,2-3' => ['KEK' => $this->answer(2, [
+            $this->unit('KEK 345', 'A szombat a hat nap művének befejezése és megszentelése (Ter 2,3).', 'Ter 2,3'),
+            $this->unit('KEK 371', 'Isten a férfit és a nőt egymás számára teremtette (vö. Ter 2).', 'Ter 2'),
+        ])]]);
+
+        $this->artisan('szentiras:famous-passage-citations')->assertSuccessful();
+
+        $catechism = $passage->refresh()->church_citations[0];
+        $this->assertSame(1, $catechism['total']);
+        $this->assertSame(['KEK 345'], array_column($catechism['citations'], 'id'));
+    }
+
     public function test_magister_failure_leaves_the_stored_citations_and_fails(): void
     {
         $passage = FamousPassage::factory()->create(['church_citations' => [['key' => 'KEK', 'title' => 'Régi', 'total' => 1, 'citations' => []]]]);
@@ -115,8 +130,8 @@ class FamousPassageCitationsTest extends FastDatabaseTestCase
 
         $this->get('/szakasz/a-hetedik-nap')
             ->assertOk()
-            ->assertSee('<h2 class="h4">Az Egyház dokumentumaiban</h2>', false)
-            ->assertSee('<blockquote class="mb-1">A szombat a hat nap művének befejezése.</blockquote>', false)
+            ->assertSee('<h2>Az Egyház dokumentumaiban</h2>', false)
+            ->assertSee('<blockquote>A szombat a hat nap művének befejezése.</blockquote>', false)
             ->assertSee('href="https://katolikus.hu/dokumentumtar/kek-067-120#K0345"', false)
             ->assertSee('href="'.self::MAGISTER_PUBLIC_URL.'/?q=Ter%202&amp;forras=KEK"', false)
             ->assertSee('Mind a 12 hely a Hittékában');
@@ -131,11 +146,24 @@ class FamousPassageCitationsTest extends FastDatabaseTestCase
 
         $this->get('/szakasz/a-hetedik-nap')
             ->assertOk()
-            ->assertSee('<blockquote class="mb-1">A szombat a hat nap művének befejezése.</blockquote>', false)
+            ->assertSee('<blockquote>A szombat a hat nap művének befejezése.</blockquote>', false)
             ->assertSee('href="https://katolikus.hu/dokumentumtar/kek-067-120#K0345"', false)
             ->assertSee('Összesen 12 helyen idézik.')
             ->assertDontSee('Hittéka')
             ->assertDontSee(self::MAGISTER_PUBLIC_URL);
+    }
+
+    public function test_only_the_first_quotations_are_open(): void
+    {
+        $citation = fn (int $number): array => ['id' => "KEK {$number}", 'label' => "KEK {$number}", 'author' => '', 'docType' => '', 'year' => '', 'url' => null, 'cites' => 'Ter 2,3', 'quote' => "Idézet {$number}."];
+        FamousPassage::factory()->pericope()->create(['church_citations' => [
+            ['key' => 'KEK', 'title' => 'A Katolikus Egyház Katekizmusa', 'total' => 4, 'citations' => array_map($citation, [1, 2, 3, 4])],
+        ]]);
+
+        $this->get('/szakasz/a-hetedik-nap')
+            ->assertOk()
+            ->assertSeeInOrder(['Idézet 1.', 'Idézet 2.', '<summary>További 2 idézet</summary>', 'Idézet 3.', 'Idézet 4.', '</details>'], false)
+            ->assertDontSee('helyen idézik');
     }
 
     private function createPassageWithTwelveCitations(): void

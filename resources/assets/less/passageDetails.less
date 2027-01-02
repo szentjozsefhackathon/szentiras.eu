@@ -1,0 +1,179 @@
+/* Below the text of a passage: its key verse in the translations, and where the Church's documents quote it. */
+section.passageTranslations,
+section.passageChurch {
+    container-type: inline-size;
+
+    h2 {
+        margin: 0 0 1.25rem;
+        font: 400 clamp(1.5rem, 3cqi, 2rem) / 1.25 var(--book-font);
+        text-wrap: balance;
+    }
+
+    h3,
+    p,
+    figure,
+    blockquote {
+        margin: 0;
+    }
+
+    blockquote {
+        padding: 0;
+        border: 0;
+        background: none;
+        color: var(--text-color);
+        font: 1.1rem/1.6 var(--book-font);
+    }
+}
+
+.translationCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    gap: 1rem;
+
+    a {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1.15rem 1.25rem 1rem;
+        border: 1px solid var(--bs-border-color);
+        border-radius: 0.6rem;
+        background: ~"color-mix(in srgb, #fff 45%, var(--background-color))";
+        color: var(--text-color);
+        text-decoration: none;
+
+        &:hover,
+        &:focus-visible {
+            border-color: var(--link-color);
+
+            span {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    span {
+        margin-top: auto;
+        color: var(--muted-text-color);
+        font-size: 0.875rem;
+    }
+
+    strong {
+        margin-right: 0.35rem;
+        color: var(--link-color);
+    }
+}
+
+:root[data-theme="dark"] .translationCards a {
+    background: ~"color-mix(in srgb, #fff 5%, var(--background-color))";
+}
+
+.passageChurch .passageSection-lead {
+    max-width: 44rem;
+    margin-bottom: 2rem;
+    color: var(--muted-text-color);
+}
+
+/* The source beside its quotations on wide screens, above them on narrow ones. */
+.churchGroup {
+    display: grid;
+    gap: 1.25rem;
+    padding: 1.75rem 0;
+    border-top: 1px solid var(--bs-border-color);
+
+    &:last-child {
+        padding-bottom: 0;
+    }
+
+    @container (min-width: 46rem) {
+        grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+        gap: 3rem;
+    }
+
+    h3 {
+        font: 400 1.25rem/1.35 var(--book-font);
+        text-wrap: balance;
+    }
+
+    header p,
+    header a {
+        display: block;
+        margin-top: 0.4rem;
+        color: var(--muted-text-color);
+        font-size: 0.875rem;
+    }
+
+    > div {
+        display: grid;
+        gap: 1.75rem;
+        max-width: 44rem;
+    }
+
+    details .churchQuote {
+        margin-top: 1.75rem;
+    }
+
+    summary {
+        width: fit-content;
+        padding: 0.5rem 1.1rem;
+        border: 1px solid var(--bs-border-color);
+        border-radius: 2rem;
+        color: var(--link-color);
+        cursor: pointer;
+        list-style: none;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &::after {
+            content: "";
+            display: inline-block;
+            width: 0.45rem;
+            height: 0.45rem;
+            margin: 0 0 0.2rem 0.6rem;
+            border: solid currentColor;
+            border-width: 0 1.5px 1.5px 0;
+            transform: rotate(45deg);
+        }
+
+        &:hover {
+            border-color: currentColor;
+        }
+    }
+
+    details[open] > summary::after {
+        margin-bottom: -0.05rem;
+        transform: rotate(225deg);
+    }
+}
+
+.churchQuote figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+
+    a,
+    strong {
+        margin-right: 0.5rem;
+        font-weight: 600;
+    }
+
+    span {
+        color: var(--muted-text-color);
+    }
+
+    .cites {
+        white-space: nowrap;
+    }
+}
+
+.famous-passage .passageTranslations,
+.famous-passage .passageChurch {
+    margin-top: 3rem;
+}
+
+@media print {
+    .churchGroup summary {
+        display: none;
+    }
+}

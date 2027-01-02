@@ -27,9 +27,6 @@ class GuideSitemapGenerator
         }
 
         $famousPassages = FamousPassage::query()->active()->with(['scenes.picture', 'notes.picture'])->get();
-        if ($famousPassages->isNotEmpty()) {
-            $urls .= '  <url><loc>'.htmlspecialchars(route('famousPassages.index'), ENT_XML1)."</loc></url>\n";
-        }
         if ($famousPassages->contains(fn (FamousPassage $passage): bool => $passage->hasPublicPicturePage())) {
             $urls .= '  <url><loc>'.htmlspecialchars(route('famousPassages.pictures'), ENT_XML1)."</loc></url>\n";
         }

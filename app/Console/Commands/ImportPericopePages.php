@@ -20,7 +20,7 @@ use SzentirasHu\Service\FamousPassage\PictureImporter;
  * holds the captions and licenses, every other file is one page. The picture files are read from
  * the "pericope-pictures" folder of a disk.
  *
- * The introduction and the explanation (content, Markdown) are replaced only when the file has them.
+ * The key verse, the introduction and the explanation (content, Markdown) are replaced only when the file has them.
  *
  * Quotations are given as references. A page is refused when an excerpt or a linked phrase is
  * not word for word in the text of the site.
@@ -114,7 +114,7 @@ class ImportPericopePages extends Command
             $passage->fill($attributes);
         }
         $passage->occasion = $page['occasion'] ?? null;
-        $passage->fill(array_intersect_key($page, array_flip(['introduction', 'content'])));
+        $passage->fill(array_intersect_key($page, array_flip(['key_verse', 'introduction', 'content'])));
         if ($this->option('publish')) {
             $passage->is_active = true;
             $passage->is_illustrated = true;
@@ -169,6 +169,9 @@ class ImportPericopePages extends Command
             return ["A hely nem található: {$page['reference']}."];
         }
 
+        if (isset($page['key_verse']) && ! $this->pericopePageService->canQuote($page['key_verse'], null)) {
+            $problems[] = "A kulcsvers nem található: {$page['key_verse']}.";
+        }
         foreach ([...$page['scenes'], ...$page['notes']] as $item) {
             $label = $item['title'] ?? $item['picture'] ?? $item['reference'] ?? 'jelenet';
             if (isset($item['reference']) && ! $this->pericopePageService->canQuote($item['reference'], $item['excerpt'] ?? null)) {

@@ -2,6 +2,7 @@
 
 namespace SzentirasHu\Test;
 
+use Illuminate\Support\Facades\Http;
 use SzentirasHu\Models\FamousPassage;
 use SzentirasHu\Service\Editor\EditorService;
 use SzentirasHu\Test\Common\FastDatabaseTestCase;
@@ -34,8 +35,10 @@ class FamousPassagePageTest extends FastDatabaseTestCase
         $this->get('/szakasz/a-hetedik-nap')
             ->assertOk()
             ->assertSee('Ter 2,3 különböző fordításokban')
-            ->assertSee('<a href="/TESTTRANS/Ter2" class="small">Translation Name 1 (TESTTRANS)', false)
-            ->assertSee('<a href="/TESTTRANS2/1Móz2" class="small">Translation Name 2 (TESTTRANS2)', false);
+            ->assertSeeInOrder([
+                '<a href="/TESTTRANS/Ter2">', '<blockquote>', '<strong>TESTTRANS</strong> Translation Name 1',
+                '<a href="/TESTTRANS2/1Móz2">', '<blockquote>', '<strong>TESTTRANS2</strong> Translation Name 2',
+            ], false);
     }
 
     public function test_seo_title_and_description_override_the_defaults(): void
@@ -62,15 +65,18 @@ class FamousPassagePageTest extends FastDatabaseTestCase
             ->assertSee('Ez az oldal még nem nyilvános');
     }
 
-    public function test_list_shows_active_passages_in_order(): void
+    public function test_old_list_leads_to_the_picture_pages_which_also_link_the_passages_without_pictures(): void
     {
+        Http::fake();
+        FamousPassage::factory()->pericope()->create(['slug' => 'kepes', 'name' => 'Képes rész']);
         FamousPassage::factory()->create(['slug' => 'masodik', 'name' => 'Második rész', 'position' => 2]);
         FamousPassage::factory()->create(['slug' => 'elso', 'name' => 'Első rész', 'position' => 1]);
         FamousPassage::factory()->inactive()->create(['slug' => 'vazlat', 'name' => 'Vázlat rész', 'position' => 0]);
 
-        $this->get('/szakasz')
+        $this->get('/szakasz')->assertMovedPermanently()->assertRedirect('/szakaszok-kepekkel');
+        $this->get('/szakaszok-kepekkel')
             ->assertOk()
-            ->assertSeeInOrder(['Első rész', 'Második rész'])
+            ->assertSeeInOrder(['Még kép nélkül', 'Első rész', 'Második rész'])
             ->assertDontSee('Vázlat rész');
     }
 
@@ -98,7 +104,7 @@ class FamousPassagePageTest extends FastDatabaseTestCase
 
     public function test_visitors_find_the_list_in_the_menu_and_on_the_information_page(): void
     {
-        $listLink = 'href="'.route('famousPassages.index').'"';
+        $listLink = 'href="'.route('famousPassages.pictures').'"';
 
         $this->get('/')
             ->assertOk()
@@ -138,7 +144,7 @@ class FamousPassagePageTest extends FastDatabaseTestCase
 
         $this->get('/sitemap-guides.xml')
             ->assertOk()
-            ->assertSee('<loc>'.url('/szakasz').'</loc>', false)
+            ->assertDontSee('<loc>'.url('/szakasz').'</loc>', false)
             ->assertSee('<loc>'.url('/szakasz/a-hetedik-nap').'</loc>', false)
             ->assertDontSee('/szakasz/vazlat', false);
     }

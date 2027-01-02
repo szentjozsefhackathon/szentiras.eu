@@ -102,7 +102,7 @@ Route::get('/informaciok', '\SzentirasHu\Http\Controllers\Home\InfoController@in
 Route::get('/rolunk', '\SzentirasHu\Http\Controllers\Home\InfoController@about');
 Route::get('/utmutatok', [GuideController::class, 'index'])->name('guides.index');
 Route::get('/utmutatok/{guide}', [GuideController::class, 'show'])->name('guides.show');
-Route::get('/szakasz', [FamousPassageController::class, 'index'])->name('famousPassages.index');
+Route::permanentRedirect('/szakasz', '/szakaszok-kepekkel');
 Route::get('/szakasz/{famousPassage}', [FamousPassageController::class, 'show'])->name('famousPassages.show');
 Route::get('/szakaszok-kepekkel', [FamousPassageController::class, 'pictures'])->name('famousPassages.pictures');
 Route::get('/kepek/{uuid}/{size}.jpg', [PictureController::class, 'show'])

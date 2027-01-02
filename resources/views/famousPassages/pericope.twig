@@ -45,10 +45,13 @@
     {{ vite('resources/assets/css/pericope.css')|raw }}
 {% endblock %}
 
-{% block bodyClass %}{% endblock %}
-
 {% block page %}
-<div class="container">{% include 'navbar' %}</div>
+<div class="container site-layout pericope-menu">
+    <div class="site-sidebar">
+        {% include 'navbar' %}
+        <div class="site-left-column site-left-column-wide-only">{% include 'menu' %}</div>
+    </div>
+</div>
 <main class="pericope">
     {% if not isPublic %}
         <p class="pericope-draft">Ez az oldal még nem nyilvános, csak a szerkesztők látják.</p>
@@ -125,26 +128,25 @@
         </section>
     {% endfor %}
 
-    {% if passage.is_famous %}
-        <div class="pericope-details">
-            {% if passage.introduction %}<p class="lead">{{ passage.introduction }}</p>{% endif %}
-            {% include 'famousPassages._details' %}
-        </div>
-    {% endif %}
+    <div class="pericope-details">
+        {% if passage.introduction %}<p class="lead">{{ passage.introduction }}</p>{% endif %}
+        {% include 'famousPassages._details' %}
+    </div>
 
     <nav class="pericope-end" aria-label="Tovább">
+        {% if related is not empty %}
+            <h2>Kapcsolódó képes oldalak</h2>
+            <div class="pictureCards">
+                {% for item in related %}
+                    {% include 'famousPassages._card' with item only %}
+                {% endfor %}
+            </div>
+        {% endif %}
         <p class="actions">
             <a class="pericope-button" href="#szoveg">Vissza a szöveghez</a>
             <a class="pericope-button" href="{{ normalUrl }}">Normál nézet</a>
+            <a class="pericope-button" href="{{ route('famousPassages.pictures') }}">Az összes képes oldal</a>
         </p>
-        {% if page.related is not empty %}
-            <h2>Ugyanebből a részből</h2>
-            <ul>
-                {% for related in page.related %}
-                    <li><a href="{{ route('famousPassages.show', related) }}">{{ related.name }} ({{ related.reference }})</a></li>
-                {% endfor %}
-            </ul>
-        {% endif %}
     </nav>
 </main>
 

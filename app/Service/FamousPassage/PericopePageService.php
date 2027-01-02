@@ -57,6 +57,21 @@ class PericopePageService
     }
 
     /**
+     * Other pages to go on with: the overlapping ones first, then those of the same book, the nearest chapter first.
+     *
+     * @param Collection<int, FamousPassage> $overlapping
+     * @return Collection<int, FamousPassage>
+     */
+    public function pagesToGoOnWith(FamousPassage $passage, Collection $overlapping, int $limit = 3): Collection
+    {
+        $sameBook = $this->publicPages()
+            ->filter(fn (FamousPassage $other): bool => $other->usx_code === $passage->usx_code && $other->id !== $passage->id)
+            ->sortBy(fn (FamousPassage $other): int => max(0, $other->chapter_from - $passage->chapter_to, $passage->chapter_from - $other->chapter_to));
+
+        return $overlapping->concat($sameBook)->unique('id')->take($limit)->values();
+    }
+
+    /**
      * The public picture page of exactly this reference, given in any translation's notation.
      */
     public function findExact(CanonicalReference $reference, Translation $translation): ?FamousPassage

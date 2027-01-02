@@ -3,6 +3,7 @@
 namespace SzentirasHu\Test;
 
 use Illuminate\Support\Carbon;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Storage;
 use SzentirasHu\Models\DailyReading;
 use SzentirasHu\Models\FamousPassage;
@@ -55,6 +56,17 @@ class PericopePageTest extends FastDatabaseTestCase
             ->assertSee('<a class="pericope-button" href="/TESTTRANS/Ter2,3-4">Normál nézet</a>', false);
     }
 
+    public function test_page_has_the_menu_of_the_site_and_the_key_verse_in_every_translation(): void
+    {
+        $this->createPericope(['key_verse' => 'Ter 2,3']);
+
+        $this->get('/szakasz/pihenes')
+            ->assertOk()
+            ->assertSee('<body class="has-sidebar">', false)
+            ->assertSeeInOrder(['class="site-sidebar"', 'id="quickSearchForm"', '<main class="pericope">', 'Ter 2,3 különböző fordításokban', '<strong>TESTTRANS2</strong>'], false)
+            ->assertDontSee('class="dropdown-item active"', false);
+    }
+
     public function test_page_has_its_own_address_title_and_share_picture(): void
     {
         $passage = $this->createPericope();
@@ -71,6 +83,7 @@ class PericopePageTest extends FastDatabaseTestCase
 
     public function test_search_engines_may_index_the_page_and_get_its_structured_data(): void
     {
+        Http::fake();
         $passage = $this->createPericope();
         $picture = $passage->scenes()->first()->picture;
         $this->app['env'] = 'production';
@@ -172,6 +185,16 @@ class PericopePageTest extends FastDatabaseTestCase
         $this->get('/TESTTRANS/Ter2')->assertOk()->assertSee($banner, false);
     }
 
+    public function test_a_link_to_the_first_verse_leaves_room_for_the_picture_above_it(): void
+    {
+        $this->createPericope(['reference' => 'Ter 2,4']);
+
+        $response = $this->get('/TESTTRANS/Ter2')->assertOk();
+
+        $response->assertSee('class="verse-anchor under-picture-banner"', false);
+        $this->assertSame(1, substr_count($response->getContent(), 'under-picture-banner"'));
+    }
+
     public function test_part_of_the_passage_leads_to_the_picture_page_without_redirecting(): void
     {
         $this->createPericope();
@@ -243,35 +266,106 @@ class PericopePageTest extends FastDatabaseTestCase
     {
         $this->createPericope();
 
-        $this->get('/szakasz')->assertOk()->assertDontSee('A pihenés');
         $this->get('/')->assertOk()->assertDontSee('Nevezetes szentírási szakaszok</h2>', false);
         $this->get('/TESTTRANS/Ter2')->assertOk()->assertDontSee('magyarázat és fordítások</a>', false);
     }
 
     public function test_menu_leads_to_the_list_of_public_picture_pages_in_bible_order(): void
     {
+        Http::fake();
         $picture = $this->createPericope()->scenes()->first()->picture;
         FamousPassage::factory()->pericope()->create(['slug' => 'kivonulas', 'name' => 'A kivonulás', 'reference' => 'Kiv 1,1', 'usx_code' => 'EXO', 'chapter_from' => 1, 'chapter_to' => 1]);
         FamousPassage::factory()->pericope()->create(['slug' => 'temetes', 'name' => 'A temetés', 'reference' => 'Ter 50,9', 'chapter_from' => 50, 'chapter_to' => 50]);
         FamousPassage::factory()->pericope()->create(['slug' => 'vazlat', 'name' => 'Vázlat', 'reference' => 'Ter 2,4', 'is_active' => false]);
         FamousPassage::factory()->create(['slug' => 'nevezetes', 'name' => 'Csak nevezetes', 'reference' => 'Ter 2,3']);
 
-        $this->get('/szakasz')->assertSee('href="'.url('/szakaszok-kepekkel').'"', false);
+        $this->get('/tervek')->assertSee('href="'.url('/szakaszok-kepekkel').'"', false);
         $this->get('/szakaszok-kepekkel')
             ->assertOk()
             ->assertSeeInOrder(['A pihenés', 'Ter 2,3-4', 'Próbaünnep', 'A temetés', 'A kivonulás'])
             ->assertSee('src="'.$picture->url('small').'"', false)
             ->assertDontSee('Vázlat')
-            ->assertDontSee('Csak nevezetes');
+            ->assertSeeInOrder(['Még kép nélkül', 'Csak nevezetes']);
         $this->get('/sitemap-guides.xml')->assertSee('<loc>'.url('/szakaszok-kepekkel').'</loc>', false);
     }
 
     public function test_list_without_public_picture_pages_is_empty(): void
     {
+        Http::fake();
         $this->createPericope(['is_active' => false]);
 
         $this->get('/szakaszok-kepekkel')->assertOk()->assertSee('Jelenleg nincs elérhető szakasz.');
         $this->get('/sitemap-guides.xml')->assertDontSee('/szakaszok-kepekkel', false);
+    }
+
+    public function test_list_can_be_searched_without_accents_by_name_place_occasion_and_painter(): void
+    {
+        $this->createPericope(['alternative_names' => ['Isten megpihen']]);
+        FamousPassage::factory()->pericope()->create(['slug' => 'kivonulas', 'name' => 'A kivonulás', 'alternative_names' => [], 'reference' => 'Kiv 1,1', 'occasion' => 'Húsvét', 'usx_code' => 'EXO', 'chapter_from' => 1, 'chapter_to' => 1]);
+
+        foreach (['pihenes', 'PIHENÉS a', 'megpihen', 'Ter2,3', 'ter 2', 'próbaunnep', 'regi mester'] as $search) {
+            $this->get('/szakaszok-kepekkel?'.http_build_query(['q' => $search]))
+                ->assertOk()
+                ->assertSee('A pihenés')
+                ->assertDontSee('A kivonulás')
+                ->assertSee('1 szakasz')
+                ->assertDontSee('class="bookHero"', false)
+                ->assertSee('<link rel="canonical" href="'.url('/szakaszok-kepekkel').'" />', false);
+        }
+        $this->get('/szakaszok-kepekkel?q=nincsilyen')->assertOk()->assertSee('Nincs ilyen szakasz.');
+        $this->get('/szakaszok-kepekkel?q[]=tomb&csoport[]=tomb')->assertOk()->assertSee('A kivonulás');
+    }
+
+    public function test_list_can_be_narrowed_to_feasts(): void
+    {
+        Http::fake();
+        $this->createPericope();
+        FamousPassage::factory()->pericope()->create(['slug' => 'kivonulas', 'name' => 'A kivonulás', 'reference' => 'Kiv 1,1', 'occasion' => null, 'usx_code' => 'EXO', 'chapter_from' => 1, 'chapter_to' => 1]);
+
+        $this->get('/szakaszok-kepekkel?csoport=unnepek')
+            ->assertOk()
+            ->assertSee('csoport=unnepek" aria-current="true"', false)
+            ->assertSee('A pihenés')
+            ->assertDontSee('A kivonulás');
+        $this->get('/szakaszok-kepekkel')->assertSee('A kivonulás')->assertSee('csoport=unnepek', false)->assertDontSee('csoport=evangeliumok', false);
+    }
+
+    public function test_list_is_divided_into_pages(): void
+    {
+        Http::fake();
+        foreach (range(1, 13) as $verse) {
+            FamousPassage::factory()->pericope()->create(['slug' => "szakasz-{$verse}", 'name' => "Szakasz {$verse}.", 'reference' => "Ter 2,{$verse}"]);
+        }
+
+        $this->get('/szakaszok-kepekkel')->assertOk()->assertSee('Szakasz 12.')->assertDontSee('Szakasz 13.')->assertSee('1 / 2');
+        foreach ([2, 99] as $page) {
+            $this->get("/szakaszok-kepekkel?page={$page}")
+                ->assertOk()
+                ->assertSee('Szakasz 13.')
+                ->assertDontSee('Szakasz 12.')
+                ->assertDontSee('class="bookHero"', false)
+                ->assertSee('<link rel="canonical" href="'.url('/szakaszok-kepekkel').'?page=2" />', false);
+        }
+    }
+
+    public function test_list_opens_with_the_page_of_the_next_feast(): void
+    {
+        Carbon::setTestNow('2026-12-26');
+        Http::fake([
+            '*/2026-12-27.json' => Http::response(['celebration' => [[
+                'celebrationKey' => 0,
+                'level' => 5,
+                'name' => 'Próbaünnep',
+                'parts' => [['short_title' => 'evangélium', 'ref' => 'Ter 50,9']],
+            ]]]),
+            '*' => Http::response([], 404),
+        ]);
+        $this->createPericope();
+        FamousPassage::factory()->pericope()->create(['slug' => 'temetes', 'name' => 'A temetés', 'reference' => 'Ter 50,9', 'chapter_from' => 50, 'chapter_to' => 50]);
+
+        $this->get('/szakaszok-kepekkel')
+            ->assertOk()
+            ->assertSeeInOrder(['class="bookHero"', 'December 27., vasárnap', '<h2>A temetés</h2>', 'href="'.url('/szakasz/temetes').'"', 'id="szakaszok"'], false);
     }
 
     public function test_overlapping_pericopes_link_to_each_other_and_share_their_notes(): void
@@ -281,10 +375,25 @@ class PericopePageTest extends FastDatabaseTestCase
 
         $this->get('/szakasz/aldas')
             ->assertOk()
-            ->assertSee('A pihenés (Ter 2,3-4)</a>', false)
+            ->assertSeeInOrder(['Kapcsolódó képes oldalak', 'href="'.url('/szakasz/pihenes').'"', 'A pihenés <small>Ter 2,3-4</small>'], false)
             ->assertSee('Tény a számról.')
             ->assertDontSee('Tény a könyvről.')
             ->assertDontSee('Párhuzam');
+    }
+
+    public function test_page_leads_on_to_the_nearest_pages_of_the_same_book(): void
+    {
+        $this->createPericope();
+        $create = fn (array $attributes) => FamousPassage::factory()->pericope()->create($attributes);
+        $create(['slug' => 'temetes', 'name' => 'A temetés', 'reference' => 'Ter 50,9', 'chapter_from' => 50, 'chapter_to' => 50]);
+        $create(['slug' => 'aldas', 'name' => 'Az áldás', 'reference' => 'Ter 2,7']);
+        $create(['slug' => 'kivonulas', 'name' => 'A kivonulás', 'reference' => 'Kiv 1,1', 'usx_code' => 'EXO', 'chapter_from' => 1, 'chapter_to' => 1]);
+
+        $this->get('/szakasz/pihenes')
+            ->assertOk()
+            ->assertSeeInOrder(['Kapcsolódó képes oldalak', 'Az áldás', 'A temetés'])
+            ->assertDontSee('A kivonulás');
+        $this->get('/szakasz/kivonulas')->assertOk()->assertDontSee('Kapcsolódó képes oldalak');
     }
 
     public function test_home_page_offers_the_picture_page_of_todays_reading(): void

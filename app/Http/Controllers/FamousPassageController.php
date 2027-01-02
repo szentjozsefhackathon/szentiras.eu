@@ -3,12 +3,15 @@
 namespace SzentirasHu\Http\Controllers;
 
 use Illuminate\Contracts\View\View;
+use Illuminate\Http\Request;
 use Illuminate\Support\Str;
+use SzentirasHu\Data\Enum\PicturePageGroup;
 use SzentirasHu\Models\FamousPassage;
 use SzentirasHu\Models\Picture;
 use SzentirasHu\Service\Editor\EditorService;
 use SzentirasHu\Service\FamousPassage\FamousPassageService;
 use SzentirasHu\Service\FamousPassage\PericopePageService;
+use SzentirasHu\Service\FamousPassage\PicturePageListService;
 use SzentirasHu\Service\Text\TextService;
 use SzentirasHu\Service\Text\TranslationService;
 
@@ -26,20 +29,27 @@ class FamousPassageController extends Controller
         protected PericopePageService $pericopePageService,
     ) {}
 
-    public function index(): View
+    /**
+     * The list of picture pages; the hero with the next feast is only on the first, unfiltered page.
+     */
+    public function pictures(Request $request, PicturePageListService $picturePageListService): View
     {
-        return view('famousPassages.index', [
-            'passages' => FamousPassage::query()->active()->famous()->get(),
-        ]);
-    }
+        $search = is_string($request->query('q')) ? Str::limit(trim($request->query('q')), 100, '') : '';
+        $group = is_string($request->query('csoport')) ? PicturePageGroup::tryFrom($request->query('csoport')) : null;
+        $passages = $this->pericopePageService->publicPages();
+        $pages = $picturePageListService->paginate($passages, $search, $group, $request->integer('page', 1));
+        $isFiltered = $search !== '' || $group !== null;
 
-    public function pictures(): View
-    {
         return view('famousPassages.pictures', [
-            'pages' => $this->pericopePageService->publicPages()->map(fn (FamousPassage $passage): array => [
-                'passage' => $passage,
-                'picture' => $this->pericopePageService->sharePicture($passage),
-            ]),
+            'pages' => $pages,
+            'search' => $search,
+            'group' => $group,
+            'groups' => $picturePageListService->groupsOf($passages),
+            'isEmpty' => $passages->isEmpty(),
+            'featured' => $isFiltered || $pages->currentPage() > 1 ? null : $picturePageListService->featured($passages),
+            'withoutPictures' => FamousPassage::query()->active()->where('is_illustrated', false)->get(),
+            'canonicalUrl' => route('famousPassages.pictures', ! $isFiltered && $pages->currentPage() > 1 ? ['page' => $pages->currentPage()] : []),
+            'pageUrl' => route('famousPassages.pictures', array_filter(['q' => $search, 'csoport' => $group?->value])).($isFiltered ? '&' : '?').'page=',
         ]);
     }
 
@@ -84,7 +94,8 @@ class FamousPassageController extends Controller
             'passage' => $famousPassage,
             'page' => $page,
             'isPublic' => $famousPassage->hasPublicPicturePage(),
-            'translationRows' => $famousPassage->is_famous ? $this->famousPassageService->translationRows($famousPassage) : [],
+            'related' => $this->pericopePageService->pagesToGoOnWith($famousPassage, $page['related'])->map(fn (FamousPassage $related): array => ['passage' => $related, 'picture' => $this->pericopePageService->sharePicture($related)]),
+            'translationRows' => $this->famousPassageService->translationRows($famousPassage),
             'magisterUrl' => $this->magisterUrl(),
             'normalUrl' => $this->famousPassageService->defaultUrl($famousPassage->reference),
             'translation' => $this->translationService->getDefaultTranslation(),

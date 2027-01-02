@@ -51,6 +51,16 @@ class ImportPericopePagesTest extends FastDatabaseTestCase
         ), 0, 2));
     }
 
+    public function test_key_verse_is_stored_when_it_exists(): void
+    {
+        $this->writePage([...$this->page(), 'key_verse' => 'Ter 2,3']);
+        $this->import()->assertSuccessful();
+        $this->assertSame('Ter 2,3', FamousPassage::query()->where('slug', 'pihenes')->firstOrFail()->key_verse);
+
+        $this->writePage([...$this->page(), 'key_verse' => 'Ter 2,99']);
+        $this->import()->expectsOutputToContain('A kulcsvers nem található')->assertFailed();
+    }
+
     public function test_share_picture_carries_the_name_of_the_site_in_its_bottom_left_corner(): void
     {
         $white = imagecreatetruecolor(1200, 630);

@@ -7,6 +7,8 @@
     --quotation-highlight: #f7e6e1;
     --rule: #dcdcdc;
     --band: #5a1f16;
+    --article-width: 36rem;
+    container-type: inline-size;
     --text-size: calc(var(--book-font-size, 1rem) * 1.25);
     color: var(--text-color);
     font-family: var(--text-font);
@@ -116,6 +118,12 @@
     min-height: max(560px, calc(100svh - 70px));
 }
 
+/* Beside the fixed menu nothing stands above the first picture. */
+@media (min-width: 992px) {
+    .pericope-menu { padding: 0 !important; }
+    .scene-first { min-height: max(560px, 100vh); }
+}
+
 .scene picture {
     position: absolute;
     inset: 0;
@@ -149,22 +157,22 @@
 /* Beside the picture on wide screens: the picture keeps two thirds of the width, so paintings
    are cropped less and the text never covers a face. */
 .scene-text {
-    width: 31vw;
+    width: 31cqi;
     max-width: 30rem;
-    margin: auto 2.5vw;
+    margin: auto 2.5cqi;
     padding: 4rem 0 5rem;
 }
 
 .scene-right picture { right: 33%; }
-.scene-right .scene-text { margin-left: calc(67% + 1vw); }
+.scene-right .scene-text { margin-left: calc(67% + 1cqi); }
 .scene-right picture::after { background: linear-gradient(90deg, transparent 72%, #14100d 100%), linear-gradient(0deg, rgb(20 16 13 / 85%), transparent 16%); }
 .scene-left picture { left: 33%; }
-.scene-left .scene-text { width: 28vw; margin-right: auto; }
+.scene-left .scene-text { width: 28cqi; margin-right: auto; }
 .scene-left picture::after { background: linear-gradient(270deg, transparent 72%, #14100d 100%), linear-gradient(0deg, rgb(20 16 13 / 85%), transparent 16%); }
 
 .scene-top .scene-text,
 .scene-bottom .scene-text {
-    width: min(52rem, 80vw);
+    width: min(52rem, 80cqi);
     max-width: none;
     margin-inline: auto;
 }
@@ -193,7 +201,7 @@
 }
 
 .scene blockquote {
-    font: clamp(1.45rem, 2.15vw, 2.3rem) / 1.35 var(--book-font);
+    font: clamp(1.45rem, 2.15cqi, 2.3rem) / 1.35 var(--book-font);
     text-wrap: pretty;
 }
 
@@ -215,7 +223,7 @@
     position: absolute;
     right: 1.25rem;
     bottom: 0.9rem;
-    left: max(1.25rem, 2vw);
+    left: max(1.25rem, 2cqi);
     color: #d8ccbd;
 }
 
@@ -224,12 +232,12 @@
     position: absolute;
     z-index: 1;
     bottom: 2.6rem;
-    left: max(1.25rem, 2vw);
-    font: clamp(1.4rem, 2vw, 2rem) / 1.2 var(--book-font);
+    left: max(1.25rem, 2cqi);
+    font: clamp(1.4rem, 2cqi, 2rem) / 1.2 var(--book-font);
     text-shadow: 0 0 1rem #14100d, 0 0 0.25rem #14100d;
 }
 
-.scene-left .brand { right: max(1.25rem, 2vw); left: auto; }
+.scene-left .brand { right: max(1.25rem, 2cqi); left: auto; }
 
 .pericope .credit a { color: inherit; text-decoration: underline; }
 
@@ -253,11 +261,11 @@
 }
 
 .passage > header h1 { flex-basis: 100%; }
-.passage > header h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); }
+.passage > header h2 { font-size: clamp(1.6rem, 2.4cqi, 2.1rem); }
 .passage > header .pericope-button { border-color: var(--rule); }
 
 .passage article {
-    max-width: 36rem;
+    max-width: var(--article-width);
     margin: 0 auto;
 }
 
@@ -339,7 +347,7 @@
 
 /* Below this width the notes open as pop-ups from their phrases; those without a phrase, and
    every note when scripts do not run, are listed under the text. */
-@media (max-width: 1199.98px) {
+@container (max-width: 1079.98px) {
     .notes {
         display: grid;
         gap: 2rem;
@@ -351,12 +359,13 @@
     .has-popups .notes:not(:has(.note:not(.is-linked))) { display: none; }
 }
 
-@media (min-width: 1200px) {
+@container (min-width: 1080px) {
     .columns {
         position: relative;
         max-width: 84rem;
         margin: auto;
-        --note-width: calc((100% - 36rem) / 2 - 2.75rem);
+        --note-width: calc((100% - var(--article-width)) / 2 - var(--note-gap));
+        --note-gap: 2.75rem;
     }
 
     .has-popups article { position: sticky; }
@@ -382,8 +391,16 @@
     }
 }
 
+/* Beside the fixed menu of a laptop the text gives some of its width to the notes. */
+@container (min-width: 1080px) and (max-width: 1239.98px) {
+    .columns {
+        --article-width: 33rem;
+        --note-gap: 2rem;
+    }
+}
+
 /* Large print leaves no room for margins at any width. */
-@media (min-width: 1200px) {
+@container (min-width: 1080px) {
     :root[data-large-print] .notes {
         grid-template-columns: minmax(0, 1fr);
         max-width: 36rem;
@@ -399,14 +416,14 @@
     display: grid;
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
     align-items: center;
-    gap: clamp(1.75rem, 5vw, 5rem);
+    gap: clamp(1.75rem, 5cqi, 5rem);
     max-width: 78rem;
     margin: auto;
-    padding: clamp(3.5rem, 11vh, 8rem) 5vw;
+    padding: clamp(3.5rem, 11vh, 8rem) 5cqi;
 }
 
 .closing { background: rgb(120 140 150 / 12%); }
-.closing h2 { font-size: clamp(1.4rem, 2.2vw, 2rem); }
+.closing h2 { font-size: clamp(1.4rem, 2.2cqi, 2rem); }
 .closing p { margin-top: 1rem; font-size: 1.05rem; }
 .closing img { display: block; width: 100%; height: auto; max-height: 80vh; object-fit: contain; object-position: left; }
 .closing .credit { margin-top: 0.6rem; color: var(--muted-text-color); }
@@ -424,59 +441,40 @@
 
 .closing-quotation p,
 .closing-quotation cite a { margin-top: 0; color: #f0c9b4; }
-.closing-quotation blockquote { font-size: clamp(1.35rem, 2.3vw, 2.1rem); line-height: 1.5; }
+.closing-quotation blockquote { font-size: clamp(1.35rem, 2.3cqi, 2.1rem); line-height: 1.5; }
 
-/* Translations, Church documents and explanation of a famous passage: one column, as wide as the
-   text above, with the spacing that the scenes and notes do without. */
-.pericope-details {
-    max-width: 38.5rem;
-    margin: auto;
-    padding: clamp(3rem, 9vh, 6rem) 1.25rem 1rem;
+/* Translations, Church documents and explanation: as wide as the pictures' captions above, on alternating grounds. */
+.pericope-details > * {
+    padding: clamp(3rem, 9vh, 6rem) max(1.25rem, calc((100% - 70rem) / 2), 5cqi);
+}
+
+.pericope-details > .lead {
+    padding-bottom: 0;
+    font: 1.3rem/1.6 var(--book-font);
+}
+
+.pericope-details .passageChurch {
+    background: rgb(120 140 150 / 12%);
+}
+
+.pericope-details .passageExplanation {
+    max-width: none;
+    padding-inline: max(1.25rem, calc((100% - 38rem) / 2));
     line-height: 1.7;
 }
 
-.pericope-details > section { margin: 0 0 3.5rem !important; }
-.pericope-details > .lead { margin-bottom: 3.5rem; font: 1.3rem/1.6 var(--book-font); }
-.pericope-details p { margin-bottom: 1rem; }
-
-.pericope-details h2 {
-    margin-bottom: 1rem;
-    font-size: clamp(1.5rem, 2.2vw, 1.85rem);
-}
-
-.pericope-details h3 {
-    margin: 2rem 0 0.75rem !important;
-    font: 600 1.05rem/1.4 var(--text-font);
-}
-
-.pericope-details .markdown-content { max-width: none; }
-.pericope-details .markdown-content * + h2 { margin-top: 3rem; }
-.pericope-details .markdown-content ul { margin: 0 0 1.25rem; }
-
-.pericope-details .list-group {
-    border-radius: 0;
-    box-shadow: none !important;
-}
-
-.pericope-details .list-group-item {
-    padding: 0.9rem 0 !important;
-    border: 0;
-    border-top: 1px solid var(--rule);
-    background: none;
-    color: inherit;
-}
-
-.pericope-details .list-group-item blockquote { font: 1.1rem/1.6 var(--book-font); }
+.pericope-details .passageExplanation p { margin-bottom: 1rem; }
+.pericope-details .passageExplanation h2 { margin-bottom: 1rem; font-size: clamp(1.5rem, 2.2cqi, 1.85rem); }
+.pericope-details .passageExplanation * + h2 { margin-top: 3rem; }
+.pericope-details .passageExplanation ul { margin: 0 0 1.25rem; }
 
 .pericope-end {
-    max-width: 78rem;
-    margin: auto;
-    padding: 2.5rem 5vw 3.5rem;
+    padding: clamp(2.5rem, 7vh, 4.5rem) max(1.25rem, calc((100% - 70rem) / 2), 5cqi) 3.5rem;
 }
 
 .pericope-end .pericope-button { border-color: var(--rule); }
-.pericope-end h2 { margin: 2rem 0 0.5rem; font-size: 1.25rem; }
-.pericope-end ul { margin: 0; padding-left: 1.25rem; line-height: 1.9; }
+.pericope-end h2 { font-size: clamp(1.4rem, 2.2cqi, 1.85rem); }
+.pericope-end .pictureCards { margin: 1.25rem 0 2.5rem; }
 
 /* The pop-up: a sheet at the bottom on phones, a centred window on wide screens */
 .pericope-dialog {
@@ -515,7 +513,7 @@
 }
 
 /* On phones and tablets the picture is above the text and fades into it. */
-@media (max-width: 1000px) {
+@container (max-width: 1000px) {
     .scene .scene-text {
         width: auto;
         max-width: 40rem;
@@ -537,8 +535,6 @@
         grid-template-columns: minmax(0, 1fr);
         padding-inline: 1.25rem;
     }
-
-    .pericope-end { padding-inline: 1.25rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

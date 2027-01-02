@@ -1,13 +1,15 @@
 {% extends 'layout.twig' %}
-{% set pageTitle = 'Szentírási szakaszok képekkel és háttérrel | Szentírás' %}
-{% set teaser = 'Szentírási szakaszok festményekkel, fényképekkel, párhuzamos helyekkel és rövid háttéradatokkal.' %}
+{% set pageTitle = 'Nevezetes szentírási szakaszok képekkel és háttérrel | Szentírás' %}
+{% set teaser = 'Nevezetes szentírási szakaszok festményekkel, fényképekkel, párhuzamos helyekkel, több fordításban és egyházi dokumentumok idézeteivel.' %}
+
+{% block canonical %}<link rel="canonical" href="{{ canonicalUrl }}" />{% endblock %}
 
 {% block meta %}
-    {% set sharePicture = pages is empty ? null : pages|first.picture %}
+    {% set sharePicture = featured ? featured.picture : (pages.items is empty ? null : (pages.items|first).picture) %}
     <meta property="og:site_name" content="Szentírás.eu">
     <meta property="og:locale" content="hu_HU">
-    <meta property="og:url" content="{{ route('famousPassages.pictures') }}">
-    <meta property="og:title" content="Szentírási szakaszok képekkel és háttérrel">
+    <meta property="og:url" content="{{ canonicalUrl }}">
+    <meta property="og:title" content="Nevezetes szentírási szakaszok képekkel és háttérrel">
     <meta property="og:description" content="{{ teaser }}">
     {% if sharePicture %}
         <meta property="og:image" content="{{ sharePicture.url('share') }}">
@@ -18,33 +20,70 @@
     {% endif %}
 {% endblock %}
 
-{% block pageHeader %}
-<div class="page-header mb-4">
-    <h1>Szakaszok képekkel és háttérrel</h1>
-    <p class="text-muted">Szentírási szakaszok festményekkel, fényképekkel, párhuzamos helyekkel és rövid háttéradatokkal.</p>
+{% block content %}
+<div class="bookLanding">
+    {% if featured %}
+        <header class="bookHero">
+            <div class="bookHero-inner">
+                {% if featured.picture %}
+                    <a class="bookHero-painting" href="{{ route('famousPassages.show', featured.passage) }}" tabindex="-1" aria-hidden="true">
+                        <img src="{{ featured.picture.url('large') }}" alt="" width="{{ featured.picture.width }}" height="{{ featured.picture.height }}" fetchpriority="high" style="object-position: {{ featured.picture.focus_x }}% {{ featured.picture.focus_y }}%">
+                    </a>
+                {% endif %}
+                <div class="bookHero-text">
+                    <h1>Szakaszok képekkel és háttérrel</h1>
+                    <p class="bookHero-lead">{{ teaser }}</p>
+                    <div class="bookHero-next">
+                        {% if featured.day %}<p>{{ featured.day }}{% if featured.passage.occasion %}<br>{{ featured.passage.occasion }}{% endif %}</p>{% endif %}
+                        <h2>{{ featured.passage.name }}</h2>
+                        <cite>{{ featured.passage.reference }}</cite>
+                    </div>
+                    <div class="bookHero-links">
+                        <a href="{{ route('famousPassages.show', featured.passage) }}">Megnyitom <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+                        <a href="#szakaszok">Az összes szakasz</a>
+                    </div>
+                    {% if featured.picture %}<p class="bookHero-credit">{{ featured.picture.caption() }}{% if featured.picture.attribution %} · Fotó: {{ featured.picture.attribution }}{% endif %}{% if featured.picture.license_url %} · <a href="{{ featured.picture.license_url }}">{{ featured.picture.license }}</a>{% endif %}</p>{% endif %}
+                </div>
+            </div>
+        </header>
+    {% endif %}
+
+    <section id="szakaszok">
+        {% if featured %}<h2>Az összes szakasz</h2>{% else %}<h1>Szakaszok képekkel és háttérrel</h1>{% endif %}
+        {% if isEmpty %}
+            <p class="bookLanding-note">Jelenleg nincs elérhető szakasz.</p>
+        {% else %}
+            <form class="pictureSearch" action="{{ route('famousPassages.pictures') }}" method="get" role="search">
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span>
+                    <input type="search" name="q" value="{{ search }}" maxlength="100" class="form-control" autocomplete="off"
+                           placeholder="Szakasz, hely, ünnep vagy festő" aria-label="Keresés a képes szakaszok között">
+                    <button class="btn btn-primary" type="submit">Keresés</button>
+                </div>
+                {% if group %}<input type="hidden" name="csoport" value="{{ group.value }}">{% endif %}
+            </form>
+            <div id="pictureResults">
+                <nav class="pictureGroups" aria-label="Szűkítés">
+                    {% set query = search ? { q: search } : {} %}
+                    <a href="{{ route('famousPassages.pictures', query) }}"{% if not group %} aria-current="true"{% endif %}>Mind</a>
+                    {% for option in groups %}
+                        <a href="{{ route('famousPassages.pictures', query|merge({ csoport: option.value })) }}"{% if group == option %} aria-current="true"{% endif %}>{{ option.label() }}</a>
+                    {% endfor %}
+                </nav>
+                <p class="bookLanding-note" role="status">{{ pages.total() == 0 ? 'Nincs ilyen szakasz.' : pages.total() ~ ' szakasz' }}</p>
+                <div class="pictureCards">
+                    {% for page in pages.items() %}
+                        {% include 'famousPassages._card' with page only %}
+                    {% endfor %}
+                </div>
+                {% include 'partials.simplePagination' with { paginator: pages, pageUrl: pageUrl } %}
+            </div>
+        {% endif %}
+        {% if featured and withoutPictures is not empty %}
+            <p class="bookLanding-note">Még kép nélkül: {% for passage in withoutPictures %}<a href="{{ route('famousPassages.show', passage) }}">{{ passage.name }} ({{ passage.reference }})</a>{{ loop.last ? '' : ' · ' }}{% endfor %}</p>
+        {% endif %}
+    </section>
 </div>
 {% endblock %}
 
-{% block content %}
-{% if pages is empty %}
-    <div class="alert alert-info">
-        Jelenleg nincs elérhető szakasz.
-    </div>
-{% else %}
-    <div class="list-group shadow-sm">
-        {% for page in pages %}
-            <a href="{{ route('famousPassages.show', page.passage) }}" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
-                {% if page.picture %}
-                    <img src="{{ page.picture.url('small') }}" alt="" width="112" height="84" loading="lazy" class="rounded flex-shrink-0" style="object-fit: cover; object-position: {{ page.picture.focus_x }}% {{ page.picture.focus_y }}%">
-                {% endif %}
-                <span class="d-flex flex-column align-items-start gap-1 flex-grow-1">
-                    <strong>{{ page.passage.name }}</strong>
-                    <span class="small text-muted">{{ page.passage.reference }}</span>
-                    {% if page.passage.occasion %}<span class="small text-muted">{{ page.passage.occasion }}</span>{% endif %}
-                </span>
-                <i class="bi bi-chevron-right text-muted"></i>
-            </a>
-        {% endfor %}
-    </div>
-{% endif %}
-{% endblock %}
+{% set js=['pages/pictureList'] %}

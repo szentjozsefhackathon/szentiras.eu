@@ -1,0 +1,5 @@
+{# A picture page as a card. Expects: passage, picture #}
+<a href="{{ route('famousPassages.show', passage) }}">
+    {% if picture %}<img src="{{ picture.url('small') }}" alt="" loading="lazy" decoding="async" style="object-position: {{ picture.focus_x }}% {{ picture.focus_y }}%">{% endif %}
+    <span>{{ passage.name }} <small>{{ passage.reference }}</small>{% if passage.occasion %} <small>{{ passage.occasion }}</small>{% endif %}</span>
+</a>
