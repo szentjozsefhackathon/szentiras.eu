@@ -10,16 +10,24 @@ use SzentirasHu\Data\Entity\VerseCardAsset;
 use SzentirasHu\Data\Entity\VerseCardSession;
 use SzentirasHu\Jobs\SearchAndPrepareCandidates;
 use SzentirasHu\Services\PixabayClient;
+use SzentirasHu\Services\PixabayImageStorage;
 use SzentirasHu\Test\Common\TestCase;
 
 class SearchAndPrepareCandidatesTest extends TestCase
 {
     use RefreshDatabase;
 
+    private PixabayImageStorage $imageStorage;
+
+    /**
+     * The storage does not download anything, it only says that the pictures are there.
+     */
     protected function setUp(): void
     {
         parent::setUp();
         Queue::fake();
+        $this->imageStorage = Mockery::mock(PixabayImageStorage::class)->makePartial();
+        $this->imageStorage->shouldReceive('downloadIfMissing')->andReturn(true)->byDefault();
     }
 
     /** @test */
@@ -32,7 +40,7 @@ class SearchAndPrepareCandidatesTest extends TestCase
 
         $mockClient = Mockery::mock(PixabayClient::class);
         $job = new SearchAndPrepareCandidates($session->id);
-        $job->handle($mockClient);
+        $job->handle($mockClient, $this->imageStorage);
 
         $session->refresh();
         $this->assertEquals('expired', $session->status);
@@ -53,7 +61,7 @@ class SearchAndPrepareCandidatesTest extends TestCase
         $mockClient = Mockery::mock(PixabayClient::class);
         $mockClient->shouldReceive('search')
             ->with(Mockery::on(function ($params) {
-                return $params['q'] === 'nature peace love' && $params['page'] === 1;
+                return $params['q'] === 'peace, love' && $params['page'] === 1;
             }))
             ->once()
             ->andReturn([
@@ -94,7 +102,7 @@ class SearchAndPrepareCandidatesTest extends TestCase
         $this->app->instance(PixabayClient::class, $mockClient);
 
         $job = new SearchAndPrepareCandidates($session->id);
-        $job->handle($mockClient);
+        $job->handle($mockClient, $this->imageStorage);
 
         $session->refresh();
         $this->assertEquals('downloading', $session->status);
@@ -106,6 +114,7 @@ class SearchAndPrepareCandidatesTest extends TestCase
         $this->assertEquals(12345, $assets[0]->pixabay_id);
         $this->assertEquals('artist1', $assets[0]->pixabay_user);
         $this->assertEquals('https://pixabay.com/large/12345.jpg', $assets[0]->remote_url);
+        $this->assertEquals('pixabay-images/345/12345.web.jpg', $assets[0]->path);
 
         // Ensure DownloadCandidateImage jobs were dispatched
         Queue::assertPushed(\SzentirasHu\Jobs\DownloadCandidateImage::class, 4);
@@ -146,7 +155,7 @@ class SearchAndPrepareCandidatesTest extends TestCase
         $this->app->instance(PixabayClient::class, $mockClient);
 
         $job = new SearchAndPrepareCandidates($session->id);
-        $job->handle($mockClient);
+        $job->handle($mockClient, $this->imageStorage);
 
         $session->refresh();
         // Should skip duplicate and create 4 new assets (total 5)
@@ -182,7 +191,7 @@ class SearchAndPrepareCandidatesTest extends TestCase
         $this->app->instance(PixabayClient::class, $mockClient);
 
         $job = new SearchAndPrepareCandidates($session->id);
-        $job->handle($mockClient);
+        $job->handle($mockClient, $this->imageStorage);
 
         $session->refresh();
         $this->assertEquals('failed', $session->status);
@@ -213,7 +222,7 @@ class SearchAndPrepareCandidatesTest extends TestCase
         $this->app->instance(PixabayClient::class, $mockClient);
 
         $job = new SearchAndPrepareCandidates($session->id);
-        $job->handle($mockClient);
+        $job->handle($mockClient, $this->imageStorage);
 
         $session->refresh();
         $this->assertEquals('failed', $session->status);
@@ -262,7 +271,7 @@ class SearchAndPrepareCandidatesTest extends TestCase
         $this->app->instance(PixabayClient::class, $mockClient);
 
         $job = new SearchAndPrepareCandidates($session->id);
-        $job->handle($mockClient);
+        $job->handle($mockClient, $this->imageStorage);
 
         $session->refresh();
         $this->assertEquals('downloading', $session->status);

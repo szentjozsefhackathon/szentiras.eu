@@ -2,6 +2,8 @@
 
 namespace SzentirasHu\Test\Display;
 
+use Illuminate\Support\Facades\Cache;
+use SzentirasHu\Data\Entity\Verse;
 use SzentirasHu\Test\Common\FastDatabaseTestCase;
 
 class AccessibilityControlsTest extends FastDatabaseTestCase
@@ -206,8 +208,6 @@ class AccessibilityControlsTest extends FastDatabaseTestCase
             'aria-label="Versszámozás megjelenítése vagy elrejtése"',
             'aria-label="Hivatkozások megjelenítése vagy elrejtése"',
             'aria-label="Címsorok megjelenítése vagy elrejtése"',
-            'aria-label="Segédeszközök megjelenítése vagy elrejtése"',
-            'aria-label="Fordítások összehasonlítása"',
         ] as $accessibleName) {
             $response->assertSee($accessibleName, false);
         }
@@ -229,7 +229,27 @@ class AccessibilityControlsTest extends FastDatabaseTestCase
             '/class="dropdown-menu[^"]*readingPreferences.*id="toggleNumv".*<span>Versszámozás<\/span>.*id="toggleXrefs".*<span>Hivatkozások<\/span>.*id="toggleHeadings".*<span>Címsorok<\/span>.*data-preference="font"/s',
             $response->getContent(),
         );
-        $this->assertSame(1, substr_count($response->getContent(), 'id="toggleAiTools"'));
+        $response->assertDontSee('toggleAiTools', false)->assertSee('id="togglePlaces"', false);
+    }
+
+    public function test_every_verse_number_leads_to_the_tools_of_the_verse(): void
+    {
+        $this->get('/TESTTRANS/Ter2')->assertOk()
+            ->assertSee('<span class="verse-number" data-verse="3" data-link="TESTTRANS/Ter2,3">', false)
+            ->assertSee('id="versePopoverHint"', false)
+            ->assertDontSee('has-note', false);
+    }
+
+    public function test_the_note_of_a_verse_opens_from_its_number_without_a_sign_in_the_text(): void
+    {
+        $note = Verse::query()->where('book_id', 99101)->where('chapter', 2)->where('numv', 3)->firstOrFail()->replicate();
+        $note->forceFill(['tip' => 2001, 'verse' => 'Jegyzet a pihenésről.'])->save();
+        Cache::flush();
+
+        $response = $this->get('/TESTTRANS/Ter2')->assertOk();
+
+        $response->assertSeeInOrder(['class="verse-number has-note" data-verse="3"', '<template><p class="popover-footnote">Jegyzet a pihenésről.</p></template>'], false);
+        $this->assertSame(1, substr_count($response->getContent(), 'has-note'));
     }
 
     public function test_the_breadcrumb_stands_above_the_title_and_is_not_repeated_over_the_text(): void

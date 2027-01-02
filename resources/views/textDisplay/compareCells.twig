@@ -7,7 +7,7 @@
   - verseCell: renders a single parsed verse (number, text/poem/inline-heading parts, xrefs,
     place icon), reusing the numv/xrefs/placeIcon macros from parsedVerseContainer.twig.
   - greekCell: renders a single Greek verse with clickable words, matching the markup used by
-    the reading page so the word panel and AI-tools toggle keep working.
+    the reading page so the word panel keeps working.
 #}
 {% macro verseCell(verse, translation, verseToPlaces, highlightedGepis) %}
     {% import 'textDisplay.parsedVerseContainer' as pv %}

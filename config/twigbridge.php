@@ -198,6 +198,7 @@ return [
             'last',
             'mix',
             'isEditor',
+            'translationName' => ['callback' => 'SzentirasHu\Data\TranslationNames::nameOf'],
             'request'
         ],
 

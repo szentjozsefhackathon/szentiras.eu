@@ -54,7 +54,7 @@ class TranslationLinkService
                 $translation->id,
                 $translation->abbrev,
                 $translation->abbrev === 'GNT'
-                    ? "/GNT/{$reference->toString()}"
+                    ? '/GNT/'.str_replace(' ', '', $reference->toString())
                     : $this->translationUrl($reference, $displayedTranslation, $translation),
                 true
             ))

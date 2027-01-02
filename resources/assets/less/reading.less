@@ -52,9 +52,7 @@
 }
 
 /* Lines the text of the frameless controls up with the edge of the text. */
-.reading-header .translationButtons,
 .reading-actions,
-.reading-footer .translationButtons,
 .share-tools {
     margin-left: -0.55rem;
 }
@@ -65,7 +63,6 @@
 }
 
 .reading-tool,
-.translation-link,
 .reading-toggle {
     display: inline-flex;
     align-items: center;
@@ -102,15 +99,96 @@
     }
 }
 
-.translation-link {
-    padding-inline: 0.55rem;
+/* Which text is on the page: the only control of the header with a frame, as the others depend on it. */
+.translation-switcher {
+    display: inline-block;
+    text-align: left;
+}
 
-    &[aria-current] {
-        color: var(--text-color);
-        font-weight: 600;
-        text-decoration: underline 2px var(--link-color);
-        text-underline-offset: 0.45em;
+.translation-switcher-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.5rem;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid color-mix(in srgb, var(--text-color) 40%, transparent);
+    border-radius: 0.5rem;
+    background: color-mix(in srgb, var(--text-color) 6%, transparent);
+    color: var(--text-color);
+    font-family: var(--text-font);
+    font-size: 0.9375rem;
+    font-weight: 600;
+
+    small {
+        color: var(--muted-text-color);
+        font-weight: 400;
     }
+
+    &:hover,
+    &.show {
+        border-color: var(--link-color);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--link-color);
+        outline-offset: 1px;
+    }
+}
+
+.reading-version {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.4rem;
+}
+
+/* On phones all the controls flow on, so that none of them is left alone in a row. */
+@media (max-width: 767.98px) {
+    .reading-controls {
+        justify-content: flex-start;
+        gap: 0.25rem 0.2rem;
+    }
+
+    .reading-controls .reading-version,
+    .reading-controls .reading-actions {
+        display: contents;
+    }
+}
+
+/* The same text elsewhere, at the end of a chapter. */
+.other-texts,
+.share-heading {
+    font-family: var(--text-font);
+}
+
+.other-texts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin-bottom: 1.1rem;
+    font-size: 0.9375rem;
+
+    a {
+        padding: 0.25rem 0;
+    }
+}
+
+.other-texts h2,
+.share-heading {
+    flex: 1 0 100%;
+    margin: 0;
+    color: var(--muted-text-color);
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+/* A link to a verse or heading shows the picture button standing above it too. */
+.verse-anchor.under-picture-banner {
+    scroll-margin-top: 13rem;
+}
+
+.parsedVerses .picture-banner + :is(h1, h2, h3, h4, h5, h6, .heading) {
+    scroll-margin-top: 10rem;
 }
 
 .reading-toggle {
@@ -542,4 +620,11 @@ main .commentary-panel {
     @media print, (prefers-contrast: more) {
         display: none;
     }
+}
+
+.verse-hint {
+    margin: 0.75rem 0 0;
+    color: var(--muted-text-color);
+    font-family: var(--text-font);
+    font-size: 0.875rem;
 }

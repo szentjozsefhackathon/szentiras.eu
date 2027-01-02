@@ -213,6 +213,18 @@ class Kaldi1626PagesTest extends FastDatabaseTestCase
         $this->assertStringNotContainsString('kaldi-1626', app(SitemapGenerator::class)->generate());
     }
 
+    public function test_the_chapter_of_a_translation_links_to_the_same_chapter_of_1626(): void
+    {
+        $link = 'href="'.route('kaldi1626.show', 'Ter2').'"';
+        $this->get('/TESTTRANS/Ter2')->assertOk()->assertDontSee($link, false);
+
+        $this->createVerses();
+        $this->get('/TESTTRANS/Ter2')->assertOk()->assertSee($link, false);
+
+        config(['kaldi1626.enabled' => false]);
+        $this->get('/TESTTRANS/Ter2')->assertOk()->assertDontSee($link, false);
+    }
+
     /**
      * @return array<string, list<string>> The numbers of the translated verses by the cells of 1626
      */

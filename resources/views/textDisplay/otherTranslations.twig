@@ -1,0 +1,36 @@
+{#
+  The same text elsewhere, by full names: the closing part of a chapter.
+  Needs: translationLinks, currentAbbrev. The names come from TranslationNamesComposer.
+  Optional: kaldi1626Url, fullContext, mediaEnabled
+#}
+{% from 'macros' import urlParams %}
+{% set translations = [] %}
+{% set originals = [] %}
+{% for group in translationLinkGroups %}
+    {% for item in group.items %}
+        {% if item.abbrev in ['GNT', 'WLC'] %}
+            {% set originals = originals|merge([item]) %}
+        {% elseif item.abbrev != currentAbbrev %}
+            {% set translations = translations|merge([item]) %}
+        {% endif %}
+    {% endfor %}
+{% endfor %}
+{% if translations is not empty %}
+    <nav class="other-texts" aria-labelledby="other-translations-heading">
+        <h2 id="other-translations-heading">Ugyanez más fordításban</h2>
+        {% for item in translations %}
+            <a href="{{ item.link }}{{ urlParams(_context) }}" title="{{ item.title }}">{{ item.name }}</a>
+        {% endfor %}
+    </nav>
+{% endif %}
+{% if originals is not empty or kaldi1626Url|default(null) %}
+    <nav class="other-texts" aria-labelledby="original-texts-heading">
+        <h2 id="original-texts-heading">Eredeti nyelven, régi kiadásban</h2>
+        {% for item in originals %}
+            <a href="{{ item.link }}"><i class="bi-translate" aria-hidden="true"></i> {{ item.title }}</a>
+        {% endfor %}
+        {% if kaldi1626Url|default(null) %}
+            <a href="{{ kaldi1626Url }}"><i class="bi-feather" aria-hidden="true"></i> Káldi-Biblia, 1626, betűhűen</a>
+        {% endif %}
+    </nav>
+{% endif %}

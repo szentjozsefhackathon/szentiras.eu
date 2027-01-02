@@ -7,6 +7,7 @@ use Illuminate\Testing\TestResponse;
 use SzentirasHu\Data\Entity\Book;
 use SzentirasHu\Data\Entity\Translation;
 use SzentirasHu\Data\Entity\Verse;
+use SzentirasHu\Data\TranslationNames;
 use SzentirasHu\Models\GreekVerse;
 use SzentirasHu\Models\HebrewVerse;
 use SzentirasHu\Test\Common\FastDatabaseTestCase;
@@ -54,14 +55,14 @@ class TranslationLinksTest extends FastDatabaseTestCase
     private function assertHasButton(TestResponse $response, string $abbreviation, string $link): void
     {
         $this->assertMatchesRegularExpression(
-            '~<a [^>]*href="'.preg_quote($link, '~').'">'.preg_quote($abbreviation, '~').'</a>~',
+            '~<a [^>]*href="'.preg_quote($link, '~').'"[^>]* data-translation="'.preg_quote($abbreviation, '~').'"~',
             $response->getContent(),
         );
     }
 
     private function assertHasNoButton(TestResponse $response, string $abbreviation): void
     {
-        $response->assertDontSee(">{$abbreviation}</a>", false);
+        $response->assertDontSee("data-translation=\"{$abbreviation}\"", false);
         $response->assertDontSee('fordításban nem elérhető');
     }
 
@@ -73,6 +74,21 @@ class TranslationLinksTest extends FastDatabaseTestCase
         $this->assertHasButton($response, 'WLC', '/WLC/Ter2,3');
         $this->assertHasNoButton($response, 'GNT');
         $response->assertSee('compare=TESTTRANS2', false)->assertDontSee('compare=WLC', false);
+    }
+
+    public function test_the_switcher_says_which_text_is_shown_by_its_name(): void
+    {
+        $this->get('/TESTTRANS/Ter2')->assertOk()
+            ->assertSee('aria-label="Fordítás: TESTTRANS. Másik választása"', false)
+            ->assertSee('aria-label="Fordítások összehasonlítása"', false)
+            ->assertSee('data-translation="TESTTRANS" aria-current="true"', false);
+        $this->get('/TESTTRANS/Ter50')->assertOk()->assertDontSee('Fordítások összehasonlítása');
+
+        $link = ['id' => 1, 'link' => 'X/Mt5', 'comparable' => true];
+        $groups = TranslationNames::groupLinks([['abbrev' => 'GNT'] + $link, ['abbrev' => 'UJ'] + $link, ['abbrev' => 'SZIT'] + $link]);
+        $this->assertSame(['Katolikus', 'Eredeti nyelven', 'Egyéb'], array_column($groups, 'name'));
+        $this->assertSame('Szent István Társulat', $groups[0]['items'][0]['name']);
+        $this->assertSame('UJ', $groups[2]['items'][0]['name']);
     }
 
     public function test_book_page_links_to_the_hebrew_book(): void
@@ -123,7 +139,8 @@ class TranslationLinksTest extends FastDatabaseTestCase
 
         $response = $this->get('/TESTTRANS/Mt1')->assertOk();
 
-        $this->assertHasButton($response, 'GNT', '/GNT/Mt 1');
+        $this->assertHasButton($response, 'GNT', '/GNT/Mt1');
+        $response->assertSee('Görög Újszövetség, szavanként magyarázva</a>', false);
         $this->assertHasNoButton($response, 'WLC');
         $this->assertHasNoButton($response, 'TESTTRANS2');
     }
@@ -137,7 +154,7 @@ class TranslationLinksTest extends FastDatabaseTestCase
         $this->assertHasButton($response, 'TESTTRANS', '/TESTTRANS/Ter2,3');
         $this->assertHasButton($response, 'TESTTRANS2', '/TESTTRANS2/1Móz2');
         $this->assertHasNoButton($response, 'GNT');
-        $response->assertSee('<span class="btn btn-sm btn-secondary disabled">WLC</span>', false);
+        $this->assertMatchesRegularExpression('~data-translation="WLC" aria-current="true"~', $response->getContent());
 
         $response = $this->get('/WLC/Ter50')->assertOk();
         $this->assertHasButton($response, 'TESTTRANS', '/TESTTRANS/Ter50');

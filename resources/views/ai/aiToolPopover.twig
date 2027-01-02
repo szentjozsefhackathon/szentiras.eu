@@ -27,10 +27,10 @@
 
 <ul class="nav nav-tabs ai-tools" role="tablist">
     <li class="nav-item" role="presentation">
-      <button class="nav-link active" id="parallel-tab" data-bs-toggle="tab" data-bs-target="#parallel{{ gepi }}" type="button" role="tab" aria-controls="home" aria-selected="true">Fordítások</button>
+      <button class="nav-link active" id="parallel-tab" data-bs-toggle="tab" data-bs-target="#parallel{{ gepi }}" type="button" role="tab" aria-controls="home" aria-selected="true">{{ greekText ? 'Fordítások és görög' : (hebrewText|default(null) ? 'Fordítások és héber' : 'Fordítások') }}</button>
     </li>
     <li class="nav-item" role="presentation">
-      <button class="nav-link" id="similar-tab" data-bs-toggle="tab" data-bs-target="#similar{{ gepi }}" type="button" role="tab" aria-controls="profile" aria-selected="false">MI párhuzamok</button>
+      <button class="nav-link" id="similar-tab" data-bs-toggle="tab" data-bs-target="#similar{{ gepi }}" type="button" role="tab" aria-controls="profile" aria-selected="false">Hasonló versek (MI)</button>
     </li>
   </ul>
   
@@ -74,7 +74,7 @@
       {% endif %}
     </div>
     <div class="tab-pane scrollable-content" id="similar{{ gepi }}" role="tabpanel" aria-labelledby="similar-tab" tabindex="0">
-      <div><a href="/{{ pureTexts[0].text }}/{{ pureText[0].reference }}">{{ pureTexts[0].reference }}</a>
+      <div><a href="/{{ pureTexts[0].translationAbbrev }}/{{ pureTexts[0].reference }}">{{ pureTexts[0].reference }}</a>
       <span class="pureText">{{ pureTexts[0].text }}</span>
       </div>
       

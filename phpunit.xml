@@ -6,6 +6,7 @@
     </testsuite>
     <testsuite name="Application Test Suite">
       <directory>./tests/feature</directory>
+      <directory>./tests/Feature</directory>
     </testsuite>
   </testsuites>
   <php>

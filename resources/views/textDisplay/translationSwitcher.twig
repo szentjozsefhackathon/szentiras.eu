@@ -1,0 +1,24 @@
+{#
+  Says in which translation or language the text is shown, and offers the others by name.
+  Needs: translationLinks, currentAbbrev. The names come from TranslationNamesComposer.
+  Optional: fullContext, mediaEnabled (kept in the links)
+#}
+{% from 'macros' import urlParams %}
+{% set currentName = currentAbbrev %}
+{% for group in translationLinkGroups %}{% for item in group.items %}{% if item.abbrev == currentAbbrev %}{% set currentName = item.name %}{% endif %}{% endfor %}{% endfor %}
+<div class="dropdown translation-switcher">
+    <button type="button" class="translation-switcher-button dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Fordítás: {{ currentName }}. Másik választása">
+        <i class="bi-book" aria-hidden="true"></i>
+        <span>{{ currentName }}</span>
+        {% if currentName != currentAbbrev %}<small>{{ currentAbbrev }}</small>{% endif %}
+    </button>
+    <div class="dropdown-menu translation-menu">
+        {% for group in translationLinkGroups %}
+            <h6 class="dropdown-header">{{ group.name }}</h6>
+            {% for item in group.items %}
+                {% set isCurrent = item.abbrev == currentAbbrev %}
+                <a class="dropdown-item{{ isCurrent ? ' active' }}" href="{{ item.link }}{{ urlParams(_context) }}" title="{{ item.title }}" data-translation="{{ item.abbrev }}"{{ isCurrent ? ' aria-current="true"' }}><span class="translation-abbrev">{{ item.abbrev }}</span> <span>{{ item.name }}</span></a>
+            {% endfor %}
+        {% endfor %}
+    </div>
+</div>

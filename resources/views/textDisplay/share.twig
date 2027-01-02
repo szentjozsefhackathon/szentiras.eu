@@ -2,12 +2,13 @@
 
 {% macro social(link, icon, color, label) %}
     <a href="{{ link }}" class="reading-tool" onclick="javascript:window.open(this.href,
-  '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;"><i class="bi-{{ icon }}" style="color: {{ color }}"></i><span class="d-none d-md-inline"> {{ label }}</span></a>
+  '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;"><i class="bi-{{ icon }}" style="color: {{ color }}"></i><span> {{ label }}</span></a>
 {% endmacro %}
+<h2 class="share-heading">Megosztás, nyomtatás</h2>
 <div class="share-tools">
-  <button data-bs-view="/verse-card/dialog/{{ canonicalUrl }}{{ fullContext ? '?fullContext' }}" rel="nofollow" data-bs-target="#verseCardModal" data-bs-toggle="modal" id="verseCardLink" class="reading-tool"><i class="bi-image"></i><span class="d-none d-md-inline"> Igés kártya</span></button>
-  <a href="javascript:void(0)" data-bs-view="/pdf/dialog/{{ canonicalUrl }}{{ fullContext ? '?fullContext' }}" rel="nofollow" data-bs-target="#pdfModal" data-bs-toggle="modal" id="pdfLink" class="reading-tool"><i class="bi-printer"></i><span class="d-none d-md-inline"> Nyomtatás/PDF</span></a>
-  <a href="javascript:void(0)" data-bs-view="/qr/dialog/{{ fullCanonicalUrl }}{{ fullContext ? '?fullContext' }}" rel="nofollow" data-bs-target="#qrModal" data-bs-toggle="modal" id="qrLink" class="reading-tool"><i class="bi-qr-code"></i><span class="d-none d-md-inline">  QR-kód</span></a>
+  <button data-bs-view="/verse-card/dialog/{{ canonicalUrl }}{{ fullContext ? '?fullContext' }}" rel="nofollow" data-bs-target="#verseCardModal" data-bs-toggle="modal" id="verseCardLink" class="reading-tool"><i class="bi-image"></i><span> Igés kártya</span></button>
+  <a href="javascript:void(0)" data-bs-view="/pdf/dialog/{{ canonicalUrl }}{{ fullContext ? '?fullContext' }}" rel="nofollow" data-bs-target="#pdfModal" data-bs-toggle="modal" id="pdfLink" class="reading-tool"><i class="bi-printer"></i><span> Nyomtatás/PDF</span></a>
+  <a href="javascript:void(0)" data-bs-view="/qr/dialog/{{ fullCanonicalUrl }}{{ fullContext ? '?fullContext' }}" rel="nofollow" data-bs-target="#qrModal" data-bs-toggle="modal" id="qrLink" class="reading-tool"><i class="bi-qr-code"></i><span>  QR-kód</span></a>
     {{ _self.social('http://www.facebook.com/share.php?title=' ~ teaser ~ '&u=' ~ fullCanonicalUrl, 'facebook', '#3b5999', 'Facebook') }}
     {{ _self.social('https://twitter.com/share?lang=hu&text=' ~ teaser ~ '&url=' ~ fullCanonicalUrl, 'twitter-x', '#55acee', 'Twitter') }}
 </div>

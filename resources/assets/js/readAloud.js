@@ -17,7 +17,6 @@ const SPEAKING_CLASS = 'speaking';
  */
 const IGNORED_CLASSES = [
     'numv',
-    'numvai',
     'numchapter',
     'xref',
     'footnote',

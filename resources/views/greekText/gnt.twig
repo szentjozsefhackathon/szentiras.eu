@@ -25,15 +25,7 @@
     {# Translation switcher #}
     <div class="card mb-2">
         <div class="card-body text-center">
-            <div class="d-flex flex-wrap justify-content-center gap-1">
-                {% for otherTranslation in translationLinks %}
-                    {% if otherTranslation.abbrev != 'GNT' %}
-                        <a class="btn btn-sm btn-outline-primary" role="button" href="{{ otherTranslation.link starts with '/' ? otherTranslation.link : '/' ~ otherTranslation.link }}">{{ otherTranslation.abbrev }}</a>
-                    {% else %}
-                        <a href="#" class="btn btn-sm btn-secondary disabled"  >{{ otherTranslation.abbrev }}</a>
-                    {% endif %}
-                {% endfor %}
-            </div>
+            {% include 'textDisplay.translationSwitcher' with { translationLinks: translationLinks, currentAbbrev: 'GNT' } only %}
             <div class="d-flex flex-wrap justify-content-center gap-1 mt-2">
                 <a href="/kereses?greek=1" class="btn btn-sm btn-outline-secondary" role="button"><i class="bi bi-search"></i> Görög kereső</a>
                 <a href="{{ route('greekDictionary.index') }}" class="btn btn-sm btn-outline-secondary" role="button"><i class="bi bi-journal-text"></i> Görög szótár</a>
@@ -78,13 +70,13 @@
                 <span class="text-muted small"><i class="bi bi-columns-gap"></i> Párhuzamos olvasás fordítással:</span>
                 <div class="dropdown">
                     <button type="button" class="btn btn-sm {% if compareTranslation %}btn-primary{% else %}btn-outline-primary{% endif %} dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
-                        {{ compareTranslation ? compareTranslation.abbrev : 'Fordítás választása' }}
+                        {{ compareTranslation ? translationName(compareTranslation.abbrev) : 'Fordítás választása' }}
                     </button>
                     <ul class="dropdown-menu">
                         {% for otherTranslation in translationLinks %}
                             {% if otherTranslation.abbrev != 'GNT' %}
                                 <li><a class="dropdown-item {% if compareTranslation and compareTranslation.abbrev == otherTranslation.abbrev %}active{% endif %}" href="{{ gntChapterPath }}?compare={{ otherTranslation.abbrev }}">
-                                    {{ otherTranslation.abbrev }}
+                                    {{ translationName(otherTranslation.abbrev) }}
                                 </a></li>
                             {% endif %}
                         {% endfor %}
@@ -128,12 +120,7 @@
                 {% set displayedChapter = greekVerse.chapter %}
             {% endif %}
             <span id="v_{{ greekVerse.usx_code }}_{{ greekVerse.chapter }}_{{ greekVerse.verse }}" class="greek-verse{{ mark ? ' mark' : '' }}">
-                <span class="numv hidden"><sup>{{ greekVerse.verse }}</sup></span>
-                {% if book %}
-                <a class="numvai" data-bs-placement="auto" tabindex="0" data-bs-custom-class="ai-tool-popover" data-link="{{ translation.abbrev }}/{{ book.abbrev }}{{ greekVerse.chapter }},{{ greekVerse.verse }}">
-                    <span class="numvai">{{ greekVerse.verse }}&nbsp;</span>
-                </a>
-                {% endif %}
+                <span class="verse-number"{% if book %} data-verse="{{ greekVerse.verse }}" data-link="{{ translation.abbrev }}/{{ book.abbrev }}{{ greekVerse.chapter }},{{ greekVerse.verse }}"{% endif %}><span class="numv"><sup>{{ greekVerse.verse }}</sup></span></span>
                 {% include 'greekText.verseAnalysisToggle' with {'greekVerse': greekVerse} %}
                 <span id="greek-verse-text-{{ greekVerse.gepi }}" class="verse-text">{% include 'greekText.clickableGreekText' with {'words': greekVerse.annotatedWords} %}</span>
             </span>
@@ -167,11 +154,6 @@
 {% block extramenu %}
     <div class="reading-toggles">
         {% include 'textDisplay.displayToggles' %}
-        <button type="button" class="reading-toggle" id="toggleAiTools" aria-pressed="false" aria-label="Segédeszközök megjelenítése vagy elrejtése">
-            <i class="bi-tools" aria-hidden="true"></i>
-            <span>Segédeszközök</span>
-            <i class="bi-check-lg reading-toggle-mark" aria-hidden="true"></i>
-        </button>
     </div>
 {% endblock %}
 

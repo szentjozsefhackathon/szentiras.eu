@@ -1,19 +1,7 @@
-{% macro numv(verse, mark = false) -%}
+{% macro numv(verse, mark = false, bannerClass = '') -%}
     {%- set verseUrl = '/' ~ verse.book.translation.abbrev ~ '/' ~ verse.book.abbrev ~ verse.chapter ~ '#v_' ~ verse.gepi -%}
-    <a id="v_{{ verse.gepi }}" class="verse-anchor" href="{{ verseUrl }}" title="{{ verse.book.abbrev }} {{ verse.chapter }},{{ verse.numv }}" aria-label="{{ verse.book.name }} {{ verse.chapter }},{{ verse.numv }}"></a>
-{% if verse.footnotes is not empty %}
-    {% set currentFootnote %}
-    <p class='popover-footnote'>
-    {% for footnote in verse.footnotes %}
-        {{ footnote.text }}<br>
-    {% endfor %}
-    </p>
-    {% endset %}
-    <a tabindex="0" class="footnote" data-bs-placement="auto" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-html="true" data-bs-content="{{ currentFootnote }}" tabindex="0"><span class="numv footnote"><sup>{{ verse.numv }}</sup></span></a>
-{%- else -%}
-     <span class="numv {{ mark ? 'mark' : '' }}"><sup>{{ verse.numv }}</sup></span>
-{%- endif -%}
-<a class="numvai" data-bs-placement="auto" tabindex="0" data-bs-custom-class="ai-tool-popover" data-link="{{ verse.book.translation.abbrev }}/{{ verse.book.abbrev}}{{ verse.chapter }},{{ verse.numv }}"><span class="numvai hidden" data-numv="{{ verse.numv }}"></span></a>
+    <a id="v_{{ verse.gepi }}" class="verse-anchor{{ bannerClass }}" href="{{ verseUrl }}" title="{{ verse.book.abbrev }} {{ verse.chapter }},{{ verse.numv }}" aria-label="{{ verse.book.name }} {{ verse.chapter }},{{ verse.numv }}"></a>
+<span class="verse-number{{ verse.footnotes is not empty ? ' has-note' }}" data-verse="{{ verse.numv }}" data-link="{{ verse.book.translation.abbrev }}/{{ verse.book.abbrev }}{{ verse.chapter }},{{ verse.numv }}"><span class="numv {{ mark ? 'mark' : '' }}"><sup>{{ verse.numv }}</sup></span>{% if verse.footnotes is not empty %}<template>{% for footnote in verse.footnotes %}<p class="popover-footnote">{{ footnote.text }}</p>{% endfor %}</template>{% endif %}</span>
 {%- endmacro %}
 
 {% macro xrefs(verse, translation, mark, hideXrefs = false) %}
@@ -36,14 +24,13 @@
         {% for place in verseToPlaces[gepi] %}
             {% set placeNames = placeNames|merge([place.name]) %}
         {% endfor %}
-        <button class="place-icon ai-tool-element hidden btn btn-link p-0 border-0"
-                style="background: none; color: inherit; text-decoration: none; cursor: pointer;"
+        <button type="button" class="place-icon hidden"
                 data-bs-toggle="modal"
                 data-bs-target="#placeModal"
                 data-place-ids="{{ verseToPlaces[gepi]|default([])|map(arrow => arrow.place_id)|join(',') }}"
                 title="Helyek: {{ placeNames|join(', ') }}"
                 aria-label="Helyek: {{ placeNames|join(', ') }}">
-            <i class="bi bi-geo-alt-fill" style="color: #28a745; margin-left: 0.25rem;" aria-hidden="true"></i>
+            <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
         </button>
     {%- endif %}
 {%- endmacro %}
@@ -55,7 +42,9 @@
 {%- for verse in verseContainer.parsedVerses -%}
     {%- set mark= verse.gepi in highlightedGepis -%}
     {%- set phraseLinks = (noteLinks ?? {})[verse.gepi] ?? {} -%}
-    {%- for page in (picturePagesByVerse ?? {})[verse.gepi] ?? [] -%}
+    {%- set versePicturePages = (picturePagesByVerse ?? {})[verse.gepi] ?? [] -%}
+    {%- set bannerClass = versePicturePages is empty ? '' : ' under-picture-banner' -%}
+    {%- for page in versePicturePages -%}
         {% set lastWrittenWasInline = false %}
         {% include 'picturePageBanner' with { passage: page.passage, picture: page.picture, isSmall: not page.isLarge, eager: page.isEager } only %}
     {%- endfor -%}
@@ -77,7 +66,7 @@
         {% if versePart.poem %}
             {% if (lastChapterNumber != verse.chapter) and verse.numv == 1 %}{% if lastWrittenWasInline %}<br>{% endif %}{% set lastChapterNumber = verse.chapter %}<span class="numchapter">{{ verse.chapter }}</span>{% endif %}
             {% if not inPoem %}<p class="poem {{ mark ? 'mark' : '' }}">{% set inPoem = true %}{%endif%}
-            {%- if not verseNumberWritten %}{{ _self.numv(verse, mark) }}{% set verseNumberWritten = true %}{% endif %}
+            {%- if not verseNumberWritten %}{{ _self.numv(verse, mark, bannerClass) }}{% set verseNumberWritten = true %}{% endif %}
             {% set lastWrittenWasInline = true %}{{ versePart.content|replace(phraseLinks)|raw }}{% if versePart.last %}{{ _self.xrefs(verse, translation, mark, hideXrefs) }}{{ _self.placeIcon(verse, verseToPlaces) }}</p>{%else%}<br>{%endif%}
         {% elseif  versePart.heading %}
             {%- if inPoem %}</p>{% set inPoem =false %}{% endif -%}
@@ -91,7 +80,7 @@
             {% if (lastChapterNumber != verse.chapter) and verse.numv == 1 %}{% if lastWrittenWasInline %}<br>{% endif %}{% set lastChapterNumber = verse.chapter %}
             <span class="numchapter">{{ verse.chapter }}</span>{% endif -%}
             {%- if inPoem %}</p>{% set inPoem =false %}{% endif -%}
-            {%- if not verseNumberWritten %}{{ _self.numv(verse, mark) }}{% set verseNumberWritten=true %}{% endif -%}
+            {%- if not verseNumberWritten %}{{ _self.numv(verse, mark, bannerClass) }}{% set verseNumberWritten=true %}{% endif -%}
             {% set lastWrittenWasInline = true %}<span class="{{ mark ? 'mark' : '' }}">{{ versePart.content|replace(phraseLinks)|raw }} </span>
             {%- if versePart.last %}{{ _self.xrefs(verse, translation, mark, hideXrefs) }}{{ _self.placeIcon(verse, verseToPlaces) }}{% endif -%}
             {%- if versePart.newline %}<br>{% endif -%}

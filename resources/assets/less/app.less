@@ -540,7 +540,7 @@ a.leadChapterLink {
     background-color: #fff;
 
     a.xref,
-    a.footnote {
+    .has-note .numv {
         text-decoration: underline;
     }
 }
@@ -619,22 +619,62 @@ a.xref {
     cursor: pointer;
 }
 
-a.footnote {
-    outline: none;
-
-    .numv {
-        color: var(--footnote-link-color);
-        font-style: italic;
-    }
-
+/* A place in the text, shown if the reader turns it on. The padding makes it easier to hit with a finger. */
+.place-icon {
+    padding: 0.2rem 0.15rem;
+    border: 0;
+    background: none;
+    font-size: 0.85em;
+    line-height: 1;
     cursor: pointer;
-    text-decoration: none;
+}
 
-    &:hover {
-        .numv {
-            color: var(--footnote-hover-color);
-        }
+.place-icon {
+    color: #1e7e34;
+}
+
+:root[data-theme="dark"] .place-icon {
+    color: #6fcf86;
+}
+
+/* The only sign of a note in the text: italics are lost at this size, the weight is not. */
+.passage-text .has-note .numv {
+    color: var(--footnote-link-color);
+    font-weight: 800;
+
+    sup {
+        font-size: 0.82em;
     }
+}
+
+.verse-note {
+    max-height: 40vh;
+    overflow-y: auto;
+    margin-right: 1.25rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--bs-border-color);
+
+    h6 {
+        font-size: 0.8125rem;
+        font-weight: 600;
+    }
+}
+
+.verse-number.is-clickable {
+    padding: 0.3rem 0.1rem;
+    border-radius: 0.25rem;
+    cursor: pointer;
+
+    &:hover,
+    &[aria-describedby] {
+        background-color: color-mix(in srgb, var(--link-color) 20%, transparent);
+    }
+}
+
+.verse-number.is-clickable:focus-visible,
+.place-icon:focus-visible {
+    outline: 2px solid var(--link-color);
 }
 
 p.popover-footnote {
@@ -682,15 +722,6 @@ p.popover-footnote {
         background-color: rgba(255, 255, 0, 0.25);
         color: black;
     }
-
-    span.numvai {
-        color: #5a8fc0;
-        cursor: pointer;
-        font-weight: bold;
-        font-family: var(--text-font);
-    }
-
-
 }
 
 .translationButtons {
@@ -1005,7 +1036,9 @@ blockquote.searchResult {
     .btn-close {
         width: 0.5em;
         height: 0.5em;
-        float: right;
+        position: absolute;
+        top: 0.7rem;
+        right: 0.8rem;
     }
 
     .scrollable-content {

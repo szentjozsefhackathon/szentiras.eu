@@ -1,9 +1,0 @@
-{% from 'macros' import urlParams %}
-
-{% for otherTranslation in translationLinks %}
-    {% if otherTranslation.id != translation.id %}
-        <a class="translation-link" href="{{ otherTranslation.link starts with '/' ? otherTranslation.link : '/' ~ otherTranslation.link }}{{ urlParams(_context) }}">{{ otherTranslation.abbrev }}</a>
-    {% else %}
-        <span class="translation-link" aria-current="true">{{ otherTranslation.abbrev }}</span>
-    {% endif %}
-{% endfor %}

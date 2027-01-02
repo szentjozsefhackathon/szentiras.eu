@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\Session;
 use Illuminate\Support\Str;
 use Redirect;
 use SzentirasHu\Http\Controllers\Controller;
+use SzentirasHu\Service\Kaldi1626\Kaldi1626TextService;
 use SzentirasHu\Service\MarginNote\MarginNoteService;
 use SzentirasHu\Service\Reference\CanonicalReference;
 use SzentirasHu\Service\Reference\ChapterRequestGuard;
@@ -87,7 +88,7 @@ class TextDisplayController extends Controller
      * @var \SzentirasHu\Service\Ai\CommentaryService
      */
     private $commentaryService;
-    function __construct(TranslationRepository $translationRepository, BookRepository $bookRepository, VerseRepository $verseRepository, ReadingPlanRepository $readingPlanRepository, ReferenceService $referenceService, TextService $textService, NumberingSchemeService $numberingSchemeService, CommentaryService $commentaryService, protected BookService $bookService, protected TranslationService $translationService, protected EditorService $editorService, protected ChapterRequestGuard $chapterRequestGuard, protected CacheTagCollector $cacheTagCollector, protected PericopePageService $pericopePageService, protected TranslationLinkService $translationLinkService, protected PsalmNumberingService $psalmNumberingService, protected MarginNoteService $marginNoteService)
+    function __construct(TranslationRepository $translationRepository, BookRepository $bookRepository, VerseRepository $verseRepository, ReadingPlanRepository $readingPlanRepository, ReferenceService $referenceService, TextService $textService, NumberingSchemeService $numberingSchemeService, CommentaryService $commentaryService, protected BookService $bookService, protected TranslationService $translationService, protected EditorService $editorService, protected ChapterRequestGuard $chapterRequestGuard, protected CacheTagCollector $cacheTagCollector, protected PericopePageService $pericopePageService, protected TranslationLinkService $translationLinkService, protected PsalmNumberingService $psalmNumberingService, protected MarginNoteService $marginNoteService, protected Kaldi1626TextService $kaldi1626TextService)
     {
         $this->translationRepository = $translationRepository;
         $this->bookRepository = $bookRepository;
@@ -571,6 +572,7 @@ class TextDisplayController extends Controller
                 'canGenerateCommentary' => $this->canGenerateCommentary(),
                 'commentaryGenerationPossible' => $this->commentaryGenerationPossible(),
                 'translationLinks' => $this->translationLinkService->getLinks($canonicalRef, $translation, $translations),
+                'kaldi1626Url' => $this->kaldi1626Url($verseContainers),
                 'compareTranslation' => $compareTranslation,
                 'compareVerseContainers' => $compareVerseContainers,
                 'compareGreekVerses' => $compareGreekVerses,
@@ -580,6 +582,20 @@ class TextDisplayController extends Controller
             // as this doesn't look like a valid reference
             abort(404);
         }
+    }
+
+    /**
+     * The chapter in the Káldi Bible of 1626, only for a page of a single passage.
+     *
+     * @param VerseContainer[] $verseContainers
+     */
+    private function kaldi1626Url(array $verseContainers): ?string
+    {
+        $verse = count($verseContainers) === 1 ? ($verseContainers[0]->getParsedVerses()[0] ?? null) : null;
+
+        return $verse === null
+            ? null
+            : $this->kaldi1626TextService->chapterUrl($verseContainers[0]->book->usx_code, (int) $verse->chapter);
     }
 
     /**

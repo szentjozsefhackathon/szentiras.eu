@@ -48,6 +48,19 @@ class Kaldi1626TextService
     }
 
     /**
+     * The page of a chapter, null if there is no such page or the pages are switched off.
+     */
+    public function chapterUrl(string $usxCode, int $chapter): ?string
+    {
+        $book = config('kaldi1626.enabled') ? $this->getBooks()->firstWhere('usx_code', $usxCode) : null;
+        if ($book === null || ! Kaldi1626Verse::query()->where(['usx_code' => $usxCode, 'chapter' => $chapter])->exists()) {
+            return null;
+        }
+
+        return route('kaldi1626.show', "{$book->abbrev}{$chapter}");
+    }
+
+    /**
      * The translations that can be read beside the text, in the order of the configuration.
      *
      * @return Collection<int, Translation>

@@ -1,56 +1,11 @@
 import initPdfModal from '../pdfDialog.js';
 import { VerseCardDialog } from '../verseCardDialog.js';
-import { initGreekWordPanel, wordExplanationUrl } from '../greekWordPanel.js';
-import { applyHebrewAccents } from '../hebrewAccents.js';
+import { initGreekWordPanel } from '../greekWordPanel.js';
+import { initVersePopovers } from '../versePopover.js';
 import { initVerseAnalysisToggles } from '../verseAnalysis.js';
 import { initReadAloud } from '../readAloud.js';
 import { initMarginNotes } from '../marginNotes.js';
 import { showPlaceMap } from '../placeMap.js';
-
-/**
- * Toggles the inline word-by-word Hungarian translation for a single Greek verse
- * displayed on the reading page. When turned on, the first meaning of every Greek
- * word is inserted right after the word in the normal text flow, in a smaller font.
- */
-function toggleVerseWordTranslation(usx, chapter, verse) {
-    const selector = `.parsedVerses .greekWord.clickable-greek[data-usx="${usx}"][data-chapter="${chapter}"][data-verse="${verse}"]`;
-    const words = document.querySelectorAll(selector);
-    if (words.length === 0) {
-        return;
-    }
-
-    const alreadyOn = [...words].some(word => {
-        const next = word.nextElementSibling;
-        return next && next.classList.contains('word-translation');
-    });
-
-    if (alreadyOn) {
-        words.forEach(word => {
-            const next = word.nextElementSibling;
-            if (next && next.classList.contains('word-translation')) {
-                next.remove();
-            }
-        });
-        return;
-    }
-
-    fetch(`/ai-greek-verse/${usx}/${chapter}/${verse}`)
-        .then(response => response.json())
-        .then(data => {
-            words.forEach(word => {
-                const meaning = data[word.dataset.i];
-                if (meaning && !(word.nextElementSibling && word.nextElementSibling.classList.contains('word-translation'))) {
-                    const span = document.createElement('span');
-                    span.className = 'word-translation';
-                    span.textContent = meaning;
-                    word.insertAdjacentElement('afterend', span);
-                }
-            });
-        })
-        .catch(e => {
-            console.log('Error loading word translations', e);
-        });
-}
 
 /** Shows on a switch whether the part of the page it controls is visible. */
 function setPressed(button, isPressed) {
@@ -67,19 +22,25 @@ const initToggler = function () {
         },
         {
             storageKey: 'hideNumbers',
-            selector: '.numv, .numchapter',
+            selector: '.verse-number, .numv, .numchapter',
             toggleButton: '#toggleNumv'
         },
         {
             storageKey: 'hideXrefs',
             selector: '.xref',
             toggleButton: '#toggleXrefs'
+        },
+        {
+            storageKey: 'hidePlaces',
+            selector: '.place-icon',
+            hiddenByDefault: true,
+            toggleButton: '#togglePlaces'
         }
     ];
 
     toggles.forEach(function (toggle) {
         var state = localStorage.getItem(toggle.storageKey);
-        if (state === 'true') {
+        if (state === 'true' || (state === null && toggle.hiddenByDefault)) {
             $(toggle.selector).addClass('hidden');
             setPressed(toggle.toggleButton, false);
         } else {
@@ -95,174 +56,13 @@ const initToggler = function () {
                 setPressed(toggle.toggleButton, false);
                 localStorage.setItem(toggle.storageKey, 'true');
             } else {
-                // special treatment for numv beacuse of the ai
-                if (localStorage.getItem("aiToolsState") == 'true' && toggle.toggleButton == '#toggleNumv') {
-                    $(".numchapter").removeClass('hidden');
-                    $(".numchapter").fadeIn(delay);
-                } else {
-                    $(toggle.selector).removeClass('hidden');
-                    $(toggle.selector).fadeIn(delay);
-                }
+                $(toggle.selector).removeClass('hidden');
+                $(toggle.selector).fadeIn(delay);
                 setPressed(toggle.toggleButton, true);
                 localStorage.setItem(toggle.storageKey, 'false');
             }
         });
     });
-
-    // Check if we're on the Greek New Testament page
-    var isGreekPage = $('.parsedVerses.greek').length > 0;
-
-    if (isGreekPage) {
-        // Always enable AI tools for Greek New Testament page
-        ai(true);
-        localStorage.setItem('aiToolsState', 'true');
-
-        // Disable the toggle functionality on Greek page only
-        $('#toggleAiTools').click(function (e) {
-            e.preventDefault();
-            e.stopPropagation();
-            // Keep AI tools always on - do nothing when clicked
-            return false;
-        });
-    } else {
-        // Normal behavior for other pages
-        var aiState = localStorage.getItem('aiToolsState');
-        if (aiState === 'true') {
-            ai(true);
-        } else {
-            ai(false);
-        }
-
-        $('#toggleAiTools').click(function (e) {
-            e.preventDefault();
-            if ($('#toggleAiTools').hasClass('active')) {
-                ai(false);
-            } else {
-                ai(true);
-            }
-        });
-    }
-
-    // Initialize place icons visibility based on AI tools state
-    if (localStorage.getItem('aiToolsState') !== 'true') {
-        $('button.ai-tool-element').addClass('hidden');
-    }
-
-    function ai(turnOn) {
-        async function getPopoverContent(aiTrigger) {
-            if (!aiTrigger.dataset.loaded) {
-                aiTrigger.classList.add('loading');
-                fetch(`/ai-tool/${aiTrigger.getAttribute("data-link")}`)
-                    .then(response => response.json())
-                    .then(data => {
-                        const popover = new bootstrap.Popover(aiTrigger, {
-                            trigger: 'manual',
-                            html: true,
-                            placement: "bottom",
-                            content: data,
-                            sanitize: false
-                        });
-                        aiTrigger.classList.remove('loading');
-                        aiTrigger.dataset.loaded = true;
-                        aiTrigger.addEventListener("shown.bs.popover", () => {
-                            popover.tip.querySelector('.btn-close').addEventListener("click", () => {
-                                popover.hide();
-                            });
-                            const wordTranslationButton = popover.tip.querySelector('.toggle-word-translation');
-                            if (wordTranslationButton) {
-                                wordTranslationButton.addEventListener("click", () => {
-                                    popover.hide();
-                                    toggleVerseWordTranslation(
-                                        wordTranslationButton.dataset.usx,
-                                        wordTranslationButton.dataset.chapter,
-                                        wordTranslationButton.dataset.verse
-                                    );
-                                });
-                            }
-                            const filterRadios = popover.tip.querySelectorAll('.btn-check[name^="similarFilter"]');
-                            filterRadios.forEach(radio => {
-                                radio.addEventListener('change', function () {
-                                    const filterValue = this.value;
-                                    popover.tip.querySelectorAll('.similars-container').forEach(container => {
-                                        container.style.display = container.dataset.filter === filterValue ? 'block' : 'none';
-                                    });
-                                });
-                            });
-                            const tooltipTriggerList = popover.tip.querySelectorAll(".quality[data-bs-toggle='tooltip']");
-                            const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
-                            applyHebrewAccents(popover.tip);
-                            const greekWords = popover.tip.querySelectorAll('.greekWord');
-                            [...greekWords].map(greekWord => {
-                                greekWord.addEventListener("click", (event) => {
-                                    const span = event.target;
-                                    const section = $(span).closest('.greekSection');
-                                    section.find('.greekWord').removeClass('mark');
-                                    $(span).addClass('mark');
-                                    section.find('.explanation').html('<span class="spinner-border spinner-border-sm"></span>');
-                                    fetch(wordExplanationUrl(span))
-                                        .then(response => response.json())
-                                        .then(data => {
-                                            section.find('.explanation').html(data);
-                                            applyHebrewAccents(section.find('.explanation')[0]);
-                                            const tooltipTriggerList = section.find('.explanation')[0].querySelectorAll("[data-bs-toggle='tooltip']");
-                                            const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
-                                            section.find('a.find-all').on('click', (event) => {
-                                                $('#interstitial').show();
-                                            });
-                                        })
-                                        .catch((e) => {
-                                            section.find('.explanation').html('');
-                                        });
-
-                                });
-                            });
-                        });
-                        popover.show();
-                    })
-                    .catch((e) => {
-                        console.log("Error loading content", e);
-
-                        setTimeout(() => { }, 1000);
-                        aiTrigger.dataset.loaded = true;
-                    });
-            } else {
-                const popover = bootstrap.Popover.getInstance(aiTrigger);
-                popover.show();
-            }
-        }
-
-        if (turnOn) {
-            $('.parsedVerses span.numvai').each(function () {
-                if (this.textContent.length === 0) {
-                    this.textContent = this.dataset.numv + ' ';
-                }
-            });
-            $('.parsedVerses span.numv').addClass('hidden');
-            $('.parsedVerses span.numvai').removeClass('hidden');
-            $('button.ai-tool-element').removeClass('hidden');
-            setPressed('#toggleAiTools', true);
-            localStorage.setItem('aiToolsState', 'true');
-            const aiTriggers = document.querySelectorAll("a.numvai");
-            [...aiTriggers].map(aiTrigger => {
-                let popover = bootstrap.Popover.getInstance(aiTrigger);
-                if (!popover) {
-                    $(aiTrigger).off();
-                    $(aiTrigger).on("click", () => {
-                        getPopoverContent(aiTrigger);
-                    });
-                }
-            });
-        } else {
-            if (localStorage.getItem("hideNumbers") != 'true') {
-                $('.parsedVerses span.numv').removeClass('hidden');
-            }
-            $('.parsedVerses span.numvai').addClass('hidden');
-            $('button.ai-tool-element').addClass('hidden');
-            setPressed('#toggleAiTools', false);
-            localStorage.setItem('aiToolsState', 'false');
-        }
-    }
-
 }
 
 function xrefPopovers() {
@@ -420,6 +220,7 @@ function initVerseCardModal() {
 
 initMarginNotes();
 initToggler();
+initVersePopovers();
 footnotePopovers();
 xrefPopovers();
 initQrModal();

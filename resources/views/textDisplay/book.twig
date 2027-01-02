@@ -36,7 +36,7 @@ Fejezetválasztás <span class="caret"></span></button>
             </ul>
         </div>
         <div class="buttons">
-            {% include 'textDisplay.translationButtons' with { 'translations': translations, 'translation': translation, 'link': book.abbrev } %}
+            {% include 'textDisplay.translationSwitcher' with { 'currentAbbrev': translation.abbrev } %}
         </div>
     </div>
 

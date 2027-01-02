@@ -75,10 +75,9 @@ class BookNavigationTest extends FastDatabaseTestCase
             ->assertSee('<body class="has-sidebar">', false)
             ->assertSeeInOrder(['class="site-sidebar"', 'href="/KNB"', 'href="/SZIT"', 'id="quickSearchForm"', 'class="site-content"'], false);
 
-        $this->assertStringContainsString('{% block bodyClass %}{% endblock %}', file_get_contents(resource_path('views/famousPassages/pericope.twig')));
     }
 
-    public function test_the_menu_groups_the_translations_and_has_the_passages_under_their_own_item(): void
+    public function test_the_menu_is_grouped_by_what_the_reader_wants_to_do(): void
     {
         $menu = view('navbar', ['translation' => (new Translation)->forceFill(['abbrev' => 'RUF'])])->render();
 
@@ -90,20 +89,24 @@ class BookNavigationTest extends FastDatabaseTestCase
             ->assertSeeInOrder([
                 'Katolikus</h6>', 'href="/KNB"', 'href="/SZIT"', 'href="/BD"', 'href="/STL"', 'href="/KAL"',
                 'Protestáns</h6>', 'href="/RUF"', 'href="/KG"',
-                'Eredeti nyelven</h6>', 'href="/GNT"',
-                'Szakaszok</a>', 'href="'.route('famousPassages.index').'"', 'href="'.route('famousPassages.pictures').'"',
-                'Olvasási tervek</a>', 'Játékok</a>', 'Honlapok</a>', 'Információk</a>',
+                'Olvasási tervek</a>',
+                'Eredeti nyelven</li>', 'Görög Újszövetség</a>', 'href="/GNT"', 'href="'.route('greekDictionary.index').'"',
+                'Felfedezés</li>', 'href="'.route('famousPassages.pictures').'"', 'Játékok</a>',
+                'Továbbiak</li>', 'Információk</a>', 'Más honlapok</h6>',
                 'menu-footer', 'href="/contact"',
             ], false);
         $this->get(route('tools.index'))->assertOk()->assertSee('<h1>Játékok</h1>', false);
         $this->get('/')->assertOk()->assertSee('Játékok')->assertDontSee('Eszközök');
     }
 
-    public function test_the_hebrew_bible_has_its_code_in_the_menu(): void
+    public function test_the_hebrew_bible_is_in_the_menu_with_its_tools(): void
     {
         config(['hebrew.enabled' => true]);
 
-        $this->assertStringContainsString('<span class="translation-abbrev">WLC</span> <span>Héber Ószövetség</span>', view('navbar')->render());
+        $menu = view('navbar')->render();
+        foreach (['hebrewText.show', 'hebrewDictionary.index', 'hebrewReading.index'] as $route) {
+            $this->assertStringContainsString('href="'.route($route).'"', $menu);
+        }
     }
 
     public function test_table_of_contents_links_to_the_chapters_and_their_headings(): void

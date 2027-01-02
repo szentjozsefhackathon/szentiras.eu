@@ -102,32 +102,36 @@
             {% include 'textDisplay.accessibilityToolbar' %}
         </div>
         <div class="reading-controls">
-        <nav class="translationButtons" aria-label="Fordítások">
-            {% include 'textDisplay.translationButtons' %}
-        </nav>
-        <div class="reading-actions">
+        <nav class="reading-version" aria-label="Fordítások">
+            {% include 'textDisplay.translationSwitcher' with { 'currentAbbrev': translation.abbrev } %}
+            {% set comparableLinks = translationLinks|filter(link => link.comparable and link.id != translation.id) %}
+            {% if compareTranslation or comparableLinks is not empty %}
             <div class="dropdown">
                 <button type="button" class="reading-tool dropdown-toggle {{ compareTranslation ? 'active' }}" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Fordítások összehasonlítása">
                     <i class="bi-layout-split" aria-hidden="true"></i> Összehasonlítás
                 </button>
-                <ul class="dropdown-menu">
+                <div class="dropdown-menu translation-menu">
                     {% if compareTranslation %}
-                        <li><span class="dropdown-item-text"><strong>{{ compareTranslation.name }}</strong></span></li>
-                        <li><hr class="dropdown-divider"></li>
-                        <li><a class="dropdown-item" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ (mediaEnabled ? '?media' : '')) }}">
-                            <i class="bi-x"></i> Összehasonlítás bezárása
-                        </a></li>
+                        <h6 class="dropdown-header">Mellette: {{ compareTranslation.name }}</h6>
+                        <a class="dropdown-item" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ (mediaEnabled ? '?media' : '')) }}">
+                            <i class="bi-x-lg" aria-hidden="true"></i> Összehasonlítás bezárása
+                        </a>
                     {% else %}
-                        {% for otherTranslation in translationLinks %}
-                            {% if otherTranslation.id != translation.id and otherTranslation.comparable %}
-                                <li><a class="dropdown-item" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ '?compare=' ~ otherTranslation.abbrev ~ (mediaEnabled ? '&media' : '')) }}">
-                                    {{ otherTranslation.abbrev }}
-                                </a></li>
-                            {% endif %}
+                        <h6 class="dropdown-header">Melyik legyen mellette?</h6>
+                        {% for otherTranslation in comparableLinks %}
+                            <a class="dropdown-item" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ '?compare=' ~ otherTranslation.abbrev ~ (mediaEnabled ? '&media' : '')) }}"><span class="translation-abbrev">{{ otherTranslation.abbrev }}</span> <span>{{ translationName(otherTranslation.abbrev) }}</span></a>
                         {% endfor %}
                     {% endif %}
-                </ul>
+                </div>
             </div>
+            {% endif %}
+            {% for originalText in translationLinks|filter(link => link.abbrev in ['GNT', 'WLC']) %}
+                <a class="reading-tool" href="{{ originalText.link }}" title="Az eredeti szöveg, szavanként magyarázva">
+                    <i class="bi-translate" aria-hidden="true"></i> {{ originalText.abbrev == 'GNT' ? 'Görögül' : 'Héberül' }}
+                </a>
+            {% endfor %}
+        </nav>
+        <div class="reading-actions">
             {% if fullContext %}
                 <a class="reading-tool active" id="fullContextButton" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ (mediaEnabled ? '?media' : '')) }}" title="Csak a hivatkozás szövegének megjelenítése">
                     <i class="bi-chevron-contract" aria-hidden="true"></i> Csak a hivatkozott szöveg</a>
@@ -135,9 +139,13 @@
                 <a class="reading-tool" id="fullContextButton" rel="nofollow" href="{{ url('/' ~ canonicalUrl ~ '?fullContext' ~ (mediaEnabled ? '&media' : '' )) }}" title="Teljes szövegkörnyezet megjelenítése">
                     <i class="bi-chevron-expand" aria-hidden="true"></i> Teljes szövegkörnyezet</a>
             {% endif %}
-            <button type="button" class="reading-tool" id="toggleAiTools" aria-pressed="false" title="Szómagyarázat, hasonló versek és helyek a versszámokra kattintva" aria-label="Segédeszközök megjelenítése vagy elrejtése">
-                <i class="bi-tools" aria-hidden="true"></i> Segédeszközök
-            </button>
+            {% set placeIds = [] %}
+            {% for containerPlaces in parsedPlaces %}{% for place in containerPlaces %}{% if place.place_id not in placeIds %}{% set placeIds = placeIds|merge([place.place_id]) %}{% endif %}{% endfor %}{% endfor %}
+            {% if placeIds is not empty %}
+                <button type="button" class="reading-tool" data-bs-toggle="modal" data-bs-target="#placeModal" data-place-ids="{{ placeIds|join(',') }}" title="A szövegben említett helyek térképen">
+                    <i class="bi-geo-alt" aria-hidden="true"></i> Térkép
+                </button>
+            {% endif %}
             {% if hasMedia %}
                 {% set mediaLabel = mediaEnabled ? 'Illusztrációk elrejtése' : 'Illusztrációk megjelenítése' %}
                 {% set mediaParams = mediaEnabled ? (fullContext ? '?fullContext' : '') : '?media' ~ (fullContext ? '&fullContext' : '') %}
@@ -154,6 +162,9 @@
             <p class="small mb-0 mt-2"><a href="{{ route('famousPassages.show', relatedPicturePage) }}"><i class="bi bi-image"></i> {{ relatedPicturePage.name }} ({{ relatedPicturePage.reference }}): képekkel és háttérrel</a></p>
         {% endfor %}
     </header>
+    {# Stands here until the reader has opened a verse once, see versePopover.js #}
+    <p class="verse-hint" id="versePopoverHint"><i class="bi-hand-index" aria-hidden="true"></i> Kattints egy versszámra: ugyanaz a vers más fordításokban és eredeti nyelven, meg a hasonló versek. A kék számú versekhez jegyzet is van.</p>
+    <script>try { if (localStorage.getItem('versePopoverOpened')) { document.getElementById('versePopoverHint').remove(); } } catch (e) {}</script>
     <span id="data" {% if scrollTo %} data-scroll-to="{{ scrollTo }}" {% endif %}></span>
     {% if isComparing %}
         {{ include('textDisplay.verseContainers', { 'compareMode': true }) }}
@@ -188,9 +199,7 @@
         <hr>
     {% endif %}
     <footer class="reading-footer">
-        <nav class="translationButtons" aria-label="Ugyanez más fordításban">
-            {{ include('textDisplay.translationButtons') }}
-        </nav>
+        {% include 'textDisplay.otherTranslations' with { 'currentAbbrev': translation.abbrev } %}
         {{ include('textDisplay.share') }}
         {% include 'textDisplay.relatedLinks' with { 'extraClass': 'd-lg-none' } %}
         {% if backgroundPicture %}

@@ -28,14 +28,8 @@
     <h1 class="h2">{{ heading }}</h1>
 
     <div class="card mb-2">
-        <div class="card-body d-flex flex-wrap justify-content-center gap-1">
-            {% for translationLink in translationLinks %}
-                {% if translationLink.abbrev == 'WLC' %}
-                    <span class="btn btn-sm btn-secondary disabled">WLC</span>
-                {% else %}
-                    <a class="btn btn-sm btn-outline-primary" role="button" href="{{ translationLink.link }}">{{ translationLink.abbrev }}</a>
-                {% endif %}
-            {% endfor %}
+        <div class="card-body text-center">
+            {% include 'textDisplay.translationSwitcher' with { translationLinks: translationLinks, currentAbbrev: 'WLC' } only %}
         </div>
     </div>
 

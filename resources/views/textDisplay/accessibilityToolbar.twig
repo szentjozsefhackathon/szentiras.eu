@@ -38,7 +38,7 @@
         <div class="dropdown-menu dropdown-menu-end readingPreferences p-3" aria-labelledby="readingPreferencesButton">
             <fieldset class="mb-3">
                 <legend class="h6">A szöveg mellett látszik</legend>
-                {% include 'textDisplay.displayToggles' %}
+                {% include 'textDisplay.displayToggles' with { 'hasPlaces': true } %}
             </fieldset>
 
             <fieldset class="mb-3">
