@@ -137,7 +137,6 @@ class HebrewTextController extends Controller
             'hebrewWord' => $annotatedWord['strong'] === null
                 ? null
                 : HebrewWord::query()->with('meanings')->firstWhere('strong', $annotatedWord['strong']),
-            'idPrefix' => "hebrew_meaning_{$hebrewVerse->gepi}_{$i}",
         ])->render());
     }
 

@@ -1783,10 +1783,6 @@ div.illustration {
     }
 }
 
-.hebrewWordPanel .hebrewText {
-    line-height: 1.4;
-}
-
 .hebrewChapter {
     font-size: var(--book-font-size);
 }
@@ -2060,31 +2056,162 @@ div.illustration {
     }
 }
 
-.greekSection {
-    .greekWord {
-        cursor: pointer;
+.greekSection .greekWord {
+    cursor: pointer;
+}
+
+/* The explanation of a Greek or Hebrew word, in the side panel and in the pop-up of a verse: the word
+   as it stands in the text, its dictionary form, its meanings, then the background in smaller print. */
+.word-entry {
+    font-family: var(--text-font);
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    color: var(--text-color);
+
+    /* The Hebrew font has no bold letters, and the points run together in the ones the browser draws. */
+    font-synthesis-weight: none;
+
+    &.hebrewEntry {
+        font-family: "Ezra SIL Inline", var(--text-font);
     }
 
-    .nav-link {
-        padding: 0px 6px 0px 6px;
+    p {
+        margin: 0;
     }
 
-    .meaning {
-        padding: 0px 6px 0px 6px;
+    h6 {
+        margin: 0 0 0.25rem;
+        font-family: var(--text-font);
+        font-size: 0.8125rem;
+        font-weight: 600;
+        line-height: 1.4;
+        color: var(--muted-text-color);
     }
 
-    .meaning-panel {
-        padding: 2px;
-        margin: 2px;
-        background-color: white;
-        box-shadow: 0 0 2px rgba(0, 0, 0, 0.1);
-        border: 1px solid #ddd;
+    .explanation & {
+        margin-top: 0.5rem;
+        padding-top: 0.75rem;
+        border-top: 1px solid var(--bs-border-color);
     }
 }
 
-:root[data-theme="dark"] .greekSection .meaning-panel {
-    background-color: #333;
-    border-color: #555;
+.word-entry-word {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.75rem;
+    font-family: var(--book-font);
+    font-size: 1.75rem;
+    line-height: 1.3;
+
+    .hebrewText {
+        font-size: 2.25rem;
+        line-height: 1.4;
+    }
+
+    .badge {
+        font-family: var(--text-font);
+        font-size: 0.75rem;
+    }
+}
+
+.word-entry-grammar,
+.word-entry-parts {
+    color: var(--muted-text-color);
+}
+
+.word-entry-parts {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: baseline;
+    gap: 0.125rem 0.75rem;
+    margin: 0.25rem 0 0;
+
+    dt {
+        font-size: 1.375rem;
+        font-weight: normal;
+        line-height: 1.4;
+        color: var(--text-color);
+    }
+
+    dd {
+        margin: 0;
+    }
+}
+
+.word-entry-lemma {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 1rem;
+    margin-top: 0.875rem;
+    padding: 0.625rem 0.75rem;
+    border-radius: 0.5rem;
+    background-color: ~"color-mix(in srgb, var(--text-color) 6%, transparent)";
+
+    .word-entry-form {
+        margin-right: 0.375rem;
+        font-weight: 600;
+    }
+
+    .word-entry-transliteration {
+        font-style: italic;
+        color: var(--muted-text-color);
+    }
+
+    p {
+        flex-basis: 100%;
+    }
+
+    .find-all {
+        font-size: 0.875rem;
+    }
+}
+
+.word-entry-section {
+    margin-top: 1.125rem;
+}
+
+.word-entry-meanings {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding-left: 1.5rem;
+
+    &.is-single {
+        padding-left: 0;
+        list-style: none;
+    }
+
+    li::marker {
+        color: var(--muted-text-color);
+    }
+
+    strong {
+        display: block;
+        font-size: 1.0625rem;
+        line-height: 1.4;
+    }
+}
+
+.word-entry-background {
+    padding-top: 0.875rem;
+    border-top: 1px solid var(--bs-border-color);
+    font-size: 0.875rem;
+
+    & + & {
+        margin-top: 0.875rem;
+    }
+}
+
+.word-entry-source {
+    font-size: 0.8125rem;
+    color: var(--muted-text-color);
+
+    .word-entry & {
+        margin-top: 1.125rem;
+    }
 }
 
 .label {

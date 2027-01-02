@@ -39,6 +39,12 @@ function initTooltips(container, selector) {
     container.querySelectorAll(selector).forEach((element) => new bootstrap.Tooltip(element));
 }
 
+/** Brings the verse in the original language to the top of the box, so that the explanation below it is in sight. */
+function scrollToSection(section) {
+    const container = section.closest('.scrollable-content');
+    container.scrollTop += section.getBoundingClientRect().top - container.getBoundingClientRect().top;
+}
+
 function explainWord(word) {
     const section = word.closest('.greekSection');
     const explanation = section.querySelector('.explanation');
@@ -49,7 +55,7 @@ function explainWord(word) {
         .then((html) => {
             explanation.innerHTML = html;
             applyHebrewAccents(explanation);
-            initTooltips(explanation, "[data-bs-toggle='tooltip']");
+            scrollToSection(section);
             section.querySelectorAll('a.find-all').forEach((link) => link.addEventListener('click', () => $('#interstitial').show()));
         })
         .catch(() => {

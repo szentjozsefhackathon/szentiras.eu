@@ -37,8 +37,6 @@ export function initGreekWordPanel() {
             .then(data => {
                 contentEl.innerHTML = data;
                 applyHebrewAccents(contentEl);
-                const tooltipTriggerList = contentEl.querySelectorAll("[data-bs-toggle='tooltip']");
-                [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el));
                 contentEl.querySelectorAll('a.find-all').forEach(link => {
                     link.addEventListener('click', () => {
                         $('#interstitial').show();

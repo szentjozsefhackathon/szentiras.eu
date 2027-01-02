@@ -174,7 +174,6 @@ class AiController extends Controller
                 'printed' => $printed,
                 'dictEntry' => $dictEntry,
                 'meanings' => $meanings,
-                'gepi' => $greekVerse->gepi
             ]
         )->render();
         return response()->json($view);

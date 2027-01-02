@@ -213,7 +213,10 @@ class HebrewPagesTest extends FastDatabaseTestCase
         $html = $this->get('/WLC/szo/GEN/1/1/1')->assertOk()->json();
 
         $this->assertStringContainsString('teremt: magyarázat', $html);
-        $this->assertStringContainsString('id="hebrew_meaning_GEN_1_1_1_1"', $html);
+        $this->assertStringContainsString('<strong>létrehoz</strong>', $html);
+        $this->assertStringContainsString('Jelentései', $html);
+        $this->assertStringNotContainsString('Eredete', $html);
+        $this->assertStringNotContainsString('Megjegyzés', $html);
         $this->assertStringNotContainsString('shape', $html);
     }
 

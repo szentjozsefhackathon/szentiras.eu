@@ -1,0 +1,9 @@
+{#
+  The dictionary form of a Greek or Hebrew word, with the link to all its occurrences.
+  Expects: form, transliteration, occurrencesUrl
+#}
+<div class="word-entry-lemma">
+    <h6>Szótári alak</h6>
+    <a href="{{ occurrencesUrl }}" class="find-all"><i class="bi bi-search" aria-hidden="true"></i> Minden előfordulás</a>
+    <p><span class="word-entry-form">{{ form }}</span> <span class="word-entry-transliteration">{{ transliteration }}</span></p>
+</div>

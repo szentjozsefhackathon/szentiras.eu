@@ -1,5 +1,12 @@
-<div>
-    <b>{{ printed }}</b> - <small>{{  morphology }}</small><br>
-    {{  strongWord.lemma }} ({{ strongWord.transliteration }}) - <a href="/ai-greek/find-all/{{ strongWord.number }}" class="find-all"><i class="bi bi-search"></i> Minden előfordulás</a>
+<div class="word-entry" lang="hu">
+    <header class="word-entry-head">
+        <div class="word-entry-word" lang="grc">{{ printed }}</div>
+        <p class="word-entry-grammar">{{ morphology }}</p>
+    </header>
+    {% if strongWord %}
+        {% include 'ai.wordLemma' with {'form': dictEntry.paradigm|default(strongWord.lemma), 'transliteration': strongWord.transliteration, 'occurrencesUrl': '/ai-greek/find-all/' ~ strongWord.number} %}
+    {% endif %}
+    {% if dictEntry %}
+        {% include 'ai.dictionaryEntry' with {'entry': dictEntry} %}
+    {% endif %}
 </div>
-{% include 'ai.dictionaryEntry' with {'entry': dictEntry, 'idPrefix': 'meaning_' ~ gepi ~ '_' ~ dictEntry.strong_word_number} %}

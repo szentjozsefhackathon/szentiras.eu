@@ -1,31 +1,27 @@
 {#
   The Hungarian entry of a Greek or Hebrew word.
-  Expects: entry (paradigm, etymology, notes), meanings, idPrefix (unique for the panel on the page)
+  Expects: entry (etymology, notes), meanings
 #}
-<div class="meaning-panel"><i class="bi bi-robot" data-bs-toggle="tooltip" title="MI által generált tartalom"></i>
-    {{ entry.paradigm }}
-    <ul class="nav nav-tabs">
-        {% for meaning in meanings %}
-        <li class="nav-item">
-          <button class="nav-link {{ loop.index == 1 ? 'active' : '' }}" data-bs-toggle="tab" data-bs-target="#{{ idPrefix }}_{{ meaning.order }}">{{ meaning.meaning }}</button>
-        </li>
-        {% endfor %}
-      </ul>
-      <div class="tab-content border-start border-bottom border-end">
-        {% for meaning in meanings %}
-        <div class="tab-pane {{ loop.index == 1 ? 'active' : '' }} meaning" id="{{ idPrefix }}_{{ meaning.order }}" role="tabpanel">
-          {{ meaning.explanation }}
-        </div>
-        {% endfor %}
-      </div>
-      {% if entry.etymology %}
-      <div class="etymology">
-        <i class="bi bi-tree"></i> {{ entry.etymology }}
-      </div>
-      {% endif %}
-      <div>
-        {% if entry.notes %}
-        <i class="bi-sticky"></i> {{ entry.notes }}
-        {% endif %}
-      </div>
-</div>
+{% if meanings is not empty %}
+    <section class="word-entry-section">
+        <h6>{{ meanings|length > 1 ? 'Jelentései' : 'Jelentése' }}</h6>
+        <ol class="word-entry-meanings{{ meanings|length > 1 ? '' : ' is-single' }}">
+            {% for meaning in meanings %}
+                <li><strong>{{ meaning.meaning }}</strong> <span>{{ meaning.explanation }}</span></li>
+            {% endfor %}
+        </ol>
+    </section>
+{% endif %}
+{% if entry.etymology %}
+    <section class="word-entry-section word-entry-background">
+        <h6>Eredete</h6>
+        <p>{{ entry.etymology }}</p>
+    </section>
+{% endif %}
+{% if entry.notes %}
+    <section class="word-entry-section word-entry-background">
+        <h6>Megjegyzés</h6>
+        <p>{{ entry.notes }}</p>
+    </section>
+{% endif %}
+<p class="word-entry-source"><i class="bi bi-robot" aria-hidden="true"></i> MI által generált szócikk</p>

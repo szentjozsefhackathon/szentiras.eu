@@ -5,8 +5,10 @@ namespace SzentirasHu\Test;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Cache;
 use SzentirasHu\Data\Entity\Book;
+use SzentirasHu\Models\DictionaryEntry;
 use SzentirasHu\Models\DictionaryMeaning;
 use SzentirasHu\Models\GreekVerse;
+use SzentirasHu\Models\StrongWord;
 use SzentirasHu\Test\Common\TestCase;
 
 class GreekWordPanelTest extends TestCase
@@ -137,6 +139,53 @@ class GreekWordPanelTest extends TestCase
             1 => 'származás',
             2 => null,
         ]);
+    }
+
+    private function createVerseWithDictionaryWord(): void
+    {
+        $this->createGreekBook();
+        GreekVerse::query()->where('gepi', 'MAT_1_1')->update(['json' => json_encode([
+            ['word' => 'Βίβλος', 'strong' => '976', 'morphology' => 'N-NSF'],
+        ])]);
+
+        $strongWord = new StrongWord();
+        $strongWord->number = 976;
+        $strongWord->lemma = 'βίβλος';
+        $strongWord->transliteration = 'biblos';
+        $strongWord->normalized = 'biblos';
+        $strongWord->save();
+    }
+
+    public function test_word_panel_shows_every_part_of_the_entry_under_its_own_heading(): void
+    {
+        $this->createVerseWithDictionaryWord();
+        $this->createDictionaryMeaning(976, 2, 'irat');
+        $this->createDictionaryMeaning(976, 1, 'könyv');
+        $entry = new DictionaryEntry();
+        $entry->strong_word_number = 976;
+        $entry->paradigm = 'βίβλος, -ου, ἡ';
+        $entry->etymology = 'a papirusz nevéből';
+        $entry->notes = 'az evangélium első szava';
+        $entry->source = 'test';
+        $entry->save();
+
+        $html = $this->get('/ai-greek/MAT/1/1/0')->assertOk()->json();
+
+        $this->assertMatchesRegularExpression(
+            '~Βίβλος.*Szótári alak.*find-all/976.*βίβλος, -ου, ἡ.*biblos.*Jelentései.*<strong>könyv</strong>.*<strong>irat</strong>.*Eredete.*a papirusz nevéből.*Megjegyzés.*az evangélium első szava.*MI által generált~su',
+            $html,
+        );
+    }
+
+    public function test_word_panel_shows_the_lemma_of_a_word_without_an_entry(): void
+    {
+        $this->createVerseWithDictionaryWord();
+
+        $html = $this->get('/ai-greek/MAT/1/1/0')->assertOk()->json();
+
+        $this->assertStringContainsString('βίβλος', $html);
+        $this->assertStringNotContainsString('Jelentés', $html);
+        $this->assertStringNotContainsString('MI által generált', $html);
     }
 
     public function test_verse_word_translations_returns_404_for_unknown_verse(): void
