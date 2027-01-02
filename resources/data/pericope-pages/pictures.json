@@ -1429,5 +1429,256 @@
             50,
             60
         ]
+    },
+    "bellini-bemutatas": {
+        "file": "bellini-bemutatas.jpg",
+        "title": "Jézus bemutatása a templomban",
+        "creator": "Giovanni Bellini",
+        "date": "1460 körül",
+        "holder": "Fondazione Querini Stampalia, Velence",
+        "alt": "Festmény: Mária márványpárkány mögött átnyújtja a bepólyált gyermeket a hosszú szakállú Simeonnak, körülöttük József és további alakok.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Didier Descouens",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(Venice)_Presentazione_di_Ges%C3%B9_al_Tempio_by_Giovanni_Bellini_-_Pinacoteca_Querini_Stampalia.jpg",
+        "focus": [
+            50,
+            38
+        ]
+    },
+    "de-gelder-simeon": {
+        "file": "de-gelder-simeon.jpg",
+        "title": "Simeon éneke",
+        "creator": "Arent de Gelder",
+        "date": "1700 körül",
+        "holder": "Mauritshuis, Hága",
+        "alt": "Festmény: fátylas, szakállas Simeon fölfelé tekint, ölében a gyermek Jézus, mellette összetett kézzel Mária.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arent_de_Gelder_-_Simeon%27s_Song_of_Praise_-_1047_-_Mauritshuis.jpg",
+        "focus": [
+            45,
+            35
+        ]
+    },
+    "lochner-gyertyaszentelo": {
+        "file": "lochner-gyertyaszentelo.jpg",
+        "title": "Jézus bemutatása a templomban",
+        "creator": "Stefan Lochner",
+        "date": "1447",
+        "holder": "Hessisches Landesmuseum, Darmstadt",
+        "alt": "Aranyhátterű oltárkép: Mária az oltár előtt térdel, a főpapi ruhás Simeon tartja a gyermeket, elöl gyerekek állnak gyertyával.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Stefan_Lochner_001.jpg",
+        "focus": [
+            55,
+            65
+        ]
+    },
+    "maes-ima-nagy": {
+        "file": "maes-ima-nagy.jpg",
+        "title": "Imádkozó öregasszony",
+        "creator": "Nicolaes Maes",
+        "date": "1656 körül",
+        "holder": "Rijksmuseum, Amszterdam",
+        "alt": "Festmény: szerényen terített asztalnál csukott szemmel, összetett kézzel imádkozó asszony.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oude_vrouw_in_gebed,_bekend_als_%E2%80%98Het_gebed_zonder_end%E2%80%99_Rijksmuseum_SK-C-535.jpeg",
+        "focus": [
+            45,
+            28
+        ]
+    },
+    "zurbaran-alamizsna-nagy": {
+        "file": "zurbaran-alamizsna-nagy.jpg",
+        "title": "Fray Martín de Vizcaya alamizsnát oszt",
+        "creator": "Francisco de Zurbarán",
+        "date": "1639",
+        "holder": "Guadalupe monostora",
+        "alt": "Festmény: fehér ruhás szerzetes kenyeret oszt a kapuban összegyűlt szegényeknek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_-_Friar_Mart%C3%ADn_de_Vizcaya_Giving_Alms.jpg",
+        "focus": [
+            50,
+            42
+        ]
+    },
+    "falat-hamvazoszerda": {
+        "file": "falat-hamvazoszerda.jpg",
+        "title": "Hamvazószerda",
+        "creator": "Julian Fałat",
+        "date": "1881",
+        "alt": "Akvarell: ősz pap hamut hint a korlátnál térdelő hívek fejére.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fa%C5%82at_Julian,_Popielec.jpg",
+        "focus": [
+            50,
+            40
+        ]
+    },
+    "durer-fajdalmas-anya": {
+        "file": "durer-fajdalmas-anya.jpg",
+        "title": "A fájdalmas anya",
+        "creator": "Albrecht Dürer",
+        "date": "1495–1498 körül",
+        "holder": "Alte Pinakothek, München",
+        "alt": "Festmény: kék ruhás, fehér kendős Mária keresztbe tett kézzel, a mellére kard irányul.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Maria_als_Schmerzensmutter_(Alte_Pinakothek).jpg",
+        "focus": [
+            50,
+            2
+        ]
+    },
+    "rembrandt-anna-olvas": {
+        "file": "rembrandt-anna-olvas.jpg",
+        "title": "Olvasó öregasszony, valószínűleg Anna prófétaasszony",
+        "creator": "Rembrandt",
+        "date": "1631",
+        "holder": "Rijksmuseum, Amszterdam",
+        "alt": "Festmény: vörös köpenyes, kendős öregasszony nagy könyvet olvas, ujjával a sorokat követi.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oude_lezende_vrouw,_waarschijnlijk_de_profetes_Hanna_Rijksmuseum_SK-A-3066.jpeg",
+        "focus": [
+            55,
+            32
+        ]
+    },
+    "brandl-simeon": {
+        "file": "brandl-simeon.jpg",
+        "title": "Simeon a gyermek Jézussal",
+        "creator": "Petr Brandl",
+        "date": "1725 körül",
+        "alt": "Festmény: ősz szakállú Simeon fölfelé tekint, karjában az alvó gyermek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Petr_Brandl_-_Simeon_with_Infant_Jesus_-_Google_Art_Project.jpg",
+        "focus": [
+            50,
+            20
+        ]
+    },
+    "romai-maszkok": {
+        "file": "romai-maszkok.jpg",
+        "title": "Színházi maszkok, római mozaik",
+        "date": "2. század",
+        "holder": "Musei Capitolini, Róma",
+        "alt": "Mozaik: egy tragikus női és egy nevető, borostyánkoszorús maszk egymás mellett.",
+        "license": "Közkincs",
+        "attribution": "Carole Raddato",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mosaic_depicting_theatrical_masks_of_Tragedy_and_Comedy_(Thermae_Decianae).jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "olajos-uveg": {
+        "file": "olajos-uveg.jpg",
+        "title": "Római üvegfiola illatos olajhoz",
+        "alt": "Hosszú nyakú, zöldes, áttetsző üvegfiola.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Cyborian",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Roman_glass_unguentarium.jpg",
+        "focus": [
+            50,
+            92
+        ]
+    },
+    "fabritius-farizeus-vamos": {
+        "file": "fabritius-farizeus-vamos.jpg",
+        "title": "A farizeus és a vámos (részlet)",
+        "creator": "Barent Fabritius",
+        "date": "1661",
+        "holder": "Rijksmuseum, Amszterdam",
+        "alt": "Festmény: az oltár előtt térdelő farizeus hátrafelé mutat, az oszlop mögött a vámos lehajtott fejjel imádkozik.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:De_Farizee%C3%ABr_en_de_tollenaar_Rijksmuseum_SK-A-2959.jpeg",
+        "focus": [
+            45,
+            50
+        ]
+    },
+    "de-gelder-hanna": {
+        "file": "de-gelder-hanna.jpg",
+        "title": "Hanna bemutatja Sámuelt Élinek",
+        "creator": "Arent de Gelder",
+        "date": "1710 körül",
+        "holder": "Agnes Etherington Art Centre, Kingston",
+        "alt": "Festmény: vörös-arany ruhás Éli ül a templomban, lábához kisfiú lép, mögötte szülei egy báránnyal.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arent_de_Gelder_-_Hannah_Presenting_Samuel_to_Eli,_circa_1710.jpg",
+        "focus": [
+            65,
+            40
+        ]
+    },
+    "izajas-tekercs": {
+        "file": "izajas-tekercs.jpg",
+        "title": "A nagy Izajás-tekercs Kumránból",
+        "creator": "Ismeretlen másoló",
+        "date": "Kr. e. 2. század vége",
+        "holder": "Izrael Múzeum, Jeruzsálem",
+        "alt": "Kézirat: kiterített bőrtekercs egymás melletti szöveghasábokkal.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "dou-imadkozo": {
+        "file": "dou-imadkozo.jpg",
+        "title": "Imádkozó öregember",
+        "creator": "Gerrit Dou",
+        "date": "1670",
+        "holder": "Leiden Collection, New York",
+        "alt": "Festmény: fehér szakállú férfi lehajtott fejjel, összekulcsolt kézzel.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gerrit_Dou_-_Old_Man_Praying_-_GD-107_-_Leiden_Collection.jpg",
+        "focus": [
+            50,
+            25
+        ]
+    },
+    "turoszi-sekel": {
+        "file": "turoszi-sekel.jpg",
+        "title": "Türoszi sékel",
+        "date": "Kr. e. 2–1. század",
+        "alt": "Ezüstérme babérkoszorús férfifejjel, pontsor szegéllyel.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Francesco Bini",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Monete_fenicie,_tyros,_Shekel_in_argento,_con_testa_laureata_del_dio_melquart,_II-I_secolo_ac.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "vadgerle": {
+        "file": "vadgerle.jpg",
+        "title": "Vadgerle",
+        "alt": "Rozsdabarna szárnyú gerle ül egy dróton.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Charles J. Sharp",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Turtle_dove_(Streptopelia_turtur_turtur)_Hungary.jpg",
+        "focus": [
+            65,
+            60
+        ]
+    },
+    "kurtoles-helye": {
+        "file": "kurtoles-helye.jpg",
+        "title": "A „kürtölés helyére” felirat",
+        "date": "1. század",
+        "holder": "Izrael Múzeum, Jeruzsálem",
+        "alt": "Faragott kőtömb bevésett héber betűkkel.",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "attribution": "Andrey Zeigarnik from Raanana, Israel",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Trumpeting_place_Zeigarnik.jpg",
+        "focus": [
+            40,
+            50
+        ]
     }
 }

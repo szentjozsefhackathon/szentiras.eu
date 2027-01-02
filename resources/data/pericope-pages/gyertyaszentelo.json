@@ -1,0 +1,147 @@
+{
+    "name": "Jézus bemutatása a templomban",
+    "alternative_names": [
+        "Gyertyaszentelő Boldogasszony",
+        "Simeon éneke",
+        "Simeon és Anna"
+    ],
+    "reference": "Lk 2,22-40",
+    "key_verse": "Lk 2,30-32",
+    "occasion": "Urunk bemutatása (Gyertyaszentelő Boldogasszony)",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "bellini-bemutatas",
+            "reference": "Lk 2,22",
+            "excerpt": "felvitték Jeruzsálembe, hogy bemutassák az Úrnak"
+        },
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "de-gelder-simeon",
+            "reference": "Lk 2,30",
+            "excerpt": "mert látta szemem üdvösségedet"
+        },
+        {
+            "placement": "after",
+            "body": "Az ünnep olvasmánya Malakiás könyvéből:",
+            "reference": "Mal 3,1",
+            "excerpt": "Hamarosan belép szentélyébe az Úr, akit kerestek"
+        },
+        {
+            "placement": "after",
+            "picture": "lochner-gyertyaszentelo",
+            "heading": "Az ünnep története",
+            "body": "Jeruzsálemben már a 4. század végén megünnepelték. Egeria zarándoknő útinaplója írja le, aki a 380-as években járt ott.\nA gyertyás körmenet később kapcsolódott hozzá. Stefan Lochner 1447-ben festett képén a gyerekek gyertyát tartanak."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "A negyvenedik nap",
+            "verse": "2,22",
+            "phrase": "tisztulásnak",
+            "body": "Fiú születése után a tisztulás hét, majd további harminchárom napig tartott. Ezért van az ünnep karácsony után a negyvenedik napon.",
+            "reference": "Lev 12,4",
+            "excerpt": "De ő még harminchárom napig maradjon otthon, hogy megtisztuljon vérétől."
+        },
+        {
+            "kind": "fact",
+            "title": "A templom",
+            "verse": "2,22",
+            "phrase": "Jeruzsálembe",
+            "body": "Heródes Kr. e. 20 körül kezdte átépíttetni a templomot.",
+            "source": "Josephus Flavius: A zsidók története, 15. könyv",
+            "picture": "masodik-templom"
+        },
+        {
+            "kind": "fact",
+            "title": "Az elsőszülött",
+            "verse": "2,23",
+            "phrase": "elsőszülött fiú",
+            "body": "Az elsőszülött fiút öt ezüst sékelért váltották ki. A Misna szerint ezt türoszi pénzben számolták.",
+            "source": "Misna, Bekhorot 8,7",
+            "reference": "Szám 18,16",
+            "excerpt": "A kiváltásra legkorábban egy hónapos korban kerüljön sor, 5 sékel áron",
+            "picture": "turoszi-sekel"
+        },
+        {
+            "kind": "quotation",
+            "title": "A szegények áldozata",
+            "verse": "2,24",
+            "phrase": "egy pár gerlicét vagy két galambfiókát",
+            "reference": "Lev 12,8",
+            "excerpt": "Ha nincs annyi pénze, hogy egy bárányt vegyen, akkor hozzon két gerlét vagy két galambot",
+            "picture": "vadgerle"
+        },
+        {
+            "kind": "quotation",
+            "title": "Izrael vigasza",
+            "verse": "2,25",
+            "phrase": "Izrael vigaszát",
+            "reference": "Iz 40,1",
+            "picture": "izajas-tekercs"
+        },
+        {
+            "kind": "fact",
+            "title": "Simeon éneke",
+            "verse": "2,29",
+            "phrase": "Most bocsásd el",
+            "body": "Latin kezdőszavaival: Nunc dimittis. Az egyház minden este elimádkozza a zsolozsma befejező imaórájában.",
+            "picture": "brandl-simeon"
+        },
+        {
+            "kind": "quotation",
+            "title": "A pogányok világossága",
+            "verse": "2,32",
+            "phrase": "világosságul a pogányok",
+            "reference": "Iz 49,6",
+            "excerpt": "a nemzetek világosságává tettelek, hogy üdvösségem eljusson a föld határáig.",
+            "picture": "olajlampa"
+        },
+        {
+            "kind": "quotation",
+            "title": "A botlás köve",
+            "verse": "2,34",
+            "phrase": "sokak romlására",
+            "reference": "Iz 8,14",
+            "excerpt": "Ő a szentély, a botlás köve és a botránkozás sziklája"
+        },
+        {
+            "kind": "fact",
+            "title": "A tőr",
+            "verse": "2,35",
+            "phrase": "tőr járja át",
+            "body": "A görög szó, a romfaia nagy, széles kardot jelent.",
+            "reference": "Jn 19,25",
+            "excerpt": "Jézus keresztje alatt ott állt anyja",
+            "picture": "durer-fajdalmas-anya"
+        },
+        {
+            "kind": "fact",
+            "title": "Prófétaasszonyok",
+            "verse": "2,36",
+            "phrase": "prófétaasszony",
+            "body": "Az Ószövetség Mirjamot, Debórát és Huldát is prófétaasszonynak nevezi.",
+            "picture": "rembrandt-anna-olvas"
+        },
+        {
+            "kind": "fact",
+            "title": "Názáret",
+            "verse": "2,39",
+            "phrase": "Názáretbe",
+            "body": "Kis falu volt Galileában. Az Ószövetség nem említi.",
+            "picture": "maria-kutja"
+        },
+        {
+            "kind": "quotation",
+            "title": "A gyermek Sámuel",
+            "verse": "2,40",
+            "phrase": "nőtt és erősödött",
+            "reference": "1Sám 2,26",
+            "excerpt": "A kis Sámuel azonban gyarapodott bölcsességben, korban és kegyelemben az Úr és az emberek előtt.",
+            "picture": "de-gelder-hanna"
+        }
+    ]
+}

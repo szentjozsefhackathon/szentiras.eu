@@ -1,0 +1,129 @@
+{
+    "name": "Alamizsna, imádság, böjt",
+    "alternative_names": [
+        "Hamvazószerda evangéliuma",
+        "Ne tudja a bal kezed, mit tesz a jobb"
+    ],
+    "reference": "Mt 6,1-6.16-18",
+    "key_verse": "Mt 6,6",
+    "occasion": "Hamvazószerda",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "maes-ima-nagy",
+            "reference": "Mt 6,6",
+            "excerpt": "Te, amikor imádkozol, menj be a szobába, zárd be az ajtót, s imádkozzál titokban mennyei Atyádhoz!"
+        },
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "zurbaran-alamizsna-nagy",
+            "reference": "Mt 6,3",
+            "excerpt": "Te úgy adj alamizsnát, hogy ne tudja a bal kezed, mit tesz a jobb."
+        },
+        {
+            "placement": "after",
+            "body": "Hamvazószerda olvasmánya Joel könyvéből:",
+            "reference": "Joel 2,12-13"
+        },
+        {
+            "placement": "after",
+            "picture": "falat-hamvazoszerda",
+            "heading": "A hamvazás",
+            "body": "A hamu az előző évi virágvasárnapon megszentelt barkából készül. A pap a hívek fejére hinti, vagy keresztet rajzol vele a homlokukra.",
+            "reference": "Ter 3,19",
+            "excerpt": "Mert por vagy, és a porba térsz vissza."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Alamizsna",
+            "verse": "6,2",
+            "phrase": "alamizsnát adsz",
+            "body": "A szó a görög eleémoszünéből származik, jelentése: irgalmasság.",
+            "reference": "Tób 12,8",
+            "excerpt": "Jobb alamizsnát adni, mint aranyat gyűjteni."
+        },
+        {
+            "kind": "fact",
+            "title": "Kürtszó",
+            "verse": "6,2",
+            "phrase": "ne kürtöltess",
+            "body": "Nem maradt fenn adat arról, hogy alamizsnaosztáskor valóban kürtöltek volna, a mondást ezért sokan képes beszédnek tartják. A templomban a papok kürtszóval jelezték a szombat kezdetét. Erre utal ez a jeruzsálemi kőfelirat: „a kürtölés helyére”.",
+            "source": "Josephus Flavius: A zsidó háború, 4. könyv",
+            "picture": "kurtoles-helye"
+        },
+        {
+            "kind": "fact",
+            "title": "Képmutatók",
+            "verse": "6,2",
+            "phrase": "képmutatók",
+            "body": "A görög szó, a hüpokritész eredetileg színészt is jelentett. Az ókori színészek álarcban játszottak.",
+            "picture": "romai-maszkok"
+        },
+        {
+            "kind": "fact",
+            "title": "Megkapták jutalmukat",
+            "verse": "6,2",
+            "phrase": "megkapták jutalmukat",
+            "body": "A görög igét a nyugtákon használták: azt igazolta, hogy a teljes összeget átvették."
+        },
+        {
+            "kind": "fact",
+            "title": "A titkok kamrája",
+            "verse": "6,4",
+            "phrase": "titokban marad",
+            "body": "A Misna szerint volt a templomban egy kamra, ahová az adakozók titokban vitték az adományt, és ahonnan az elszegényedett családok titokban kaptak segítséget.",
+            "source": "Misna, Sekalim 5,6",
+            "picture": "masodik-templom"
+        },
+        {
+            "kind": "quotation",
+            "title": "A farizeus és a vámos",
+            "verse": "6,5",
+            "phrase": "az emberek szeme láttára szeretnek imádkozni",
+            "reference": "Lk 18,11",
+            "excerpt": "A farizeus odaállt előre, és így imádkozott magában",
+            "picture": "fabritius-farizeus-vamos"
+        },
+        {
+            "kind": "fact",
+            "title": "A szoba",
+            "verse": "6,6",
+            "phrase": "menj be a szobába",
+            "body": "A görög szó, a tameion belső kamrát, éléskamrát jelent. Elizeus próféta is zárt ajtó mögött imádkozik:",
+            "reference": "2Kir 4,33",
+            "picture": "dou-imadkozo"
+        },
+        {
+            "kind": "fact",
+            "title": "Böjti napok",
+            "verse": "6,16",
+            "phrase": "böjtöltök",
+            "body": "Sok zsidó hetente kétszer, hétfőn és csütörtökön böjtölt. Egy korai keresztény irat, a Didakhé szerdát és pénteket ír elő.",
+            "source": "Didakhé 8,1",
+            "reference": "Lk 18,12",
+            "excerpt": "Kétszer böjtölök hetenként"
+        },
+        {
+            "kind": "quotation",
+            "title": "Milyen böjtöt kíván az Úr?",
+            "verse": "6,16",
+            "phrase": "komorrá változtatják arcukat",
+            "reference": "Iz 58,7",
+            "excerpt": "Törd meg az éhezőnek kenyeredet, és a hajléktalan szegényt fogadd be házadba."
+        },
+        {
+            "kind": "fact",
+            "title": "Olaj a fejre",
+            "verse": "6,17",
+            "phrase": "kend meg fejedet",
+            "body": "Az olaj a mindennapi testápoláshoz tartozott, gyászban és böjtben elhagyták. Dávid a gyász után:",
+            "reference": "2Sám 12,20",
+            "excerpt": "megmosdott, bekente magát olajjal, és más ruhát öltött",
+            "picture": "olajos-uveg"
+        }
+    ]
+}
