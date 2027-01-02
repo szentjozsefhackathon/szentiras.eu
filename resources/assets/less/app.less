@@ -729,7 +729,7 @@ p.popover-footnote {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.1rem;
+    gap: 0.5rem;
     font-family: var(--text-font);
 
     .buttons {
@@ -988,9 +988,77 @@ div.bookChapterSelector {
     display: inline-block;
 
     .dropdown-menu {
+        max-width: calc(100vw - 1.5rem);
         max-height: 400px;
         overflow-y: auto;
     }
+
+    .dropdown-item {
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
+
+.book-introductions {
+    display: grid;
+    gap: 0.6rem;
+    max-width: 48rem;
+
+    details {
+        border: 1px solid color-mix(in srgb, var(--text-color) 22%, transparent);
+        border-radius: 0.6rem;
+        background-color: color-mix(in srgb, var(--text-color) 5%, transparent);
+    }
+
+    summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.7rem 1rem;
+        border-radius: inherit;
+        cursor: pointer;
+        list-style: none;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &::after {
+            content: "";
+            flex: none;
+            width: 0.5rem;
+            height: 0.5rem;
+            border: solid var(--muted-text-color);
+            border-width: 0 1.5px 1.5px 0;
+            transform: translateY(-0.15rem) rotate(45deg);
+        }
+
+        &:hover {
+            background-color: color-mix(in srgb, var(--text-color) 6%, transparent);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--link-color);
+            outline-offset: 1px;
+        }
+    }
+
+    summary h2 {
+        margin: 0;
+        font-family: var(--text-font);
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.4;
+    }
+
+    details[open] > summary::after {
+        transform: translateY(0.1rem) rotate(225deg);
+    }
+}
+
+.book-introduction-text {
+    padding: 0.25rem 1rem 1rem;
 }
 
 div.quality {

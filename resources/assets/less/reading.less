@@ -623,8 +623,16 @@ main .commentary-panel {
 }
 
 .verse-hint {
-    margin: 0.75rem 0 0;
+    display: flex;
+    gap: 0.6rem;
+    width: fit-content;
+    max-width: 42rem;
+    margin: 1rem auto;
+    padding: 0.5rem 0.9rem;
+    border: 1px solid color-mix(in srgb, var(--text-color) 18%, transparent);
+    border-radius: 0.5rem;
     color: var(--muted-text-color);
     font-family: var(--text-font);
     font-size: 0.875rem;
+    line-height: 1.45;
 }

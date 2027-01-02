@@ -60,12 +60,12 @@ class BookIntroductionDisplayTest extends FastDatabaseTestCase
         $response->assertOk();
         $response->assertSeeInOrder([
             '<section id="bevezetes"',
-            '<summary class="fw-semibold">Bevezetés a Törvény öt könyvéhez</summary>',
-            '<summary><h2 class="h5 d-inline">Bevezetés a könyvhöz</h2></summary>',
+            '<summary><h2>Bevezetés a Törvény öt könyvéhez</h2></summary>',
+            '<summary><h2>Bevezetés a könyvhöz</h2></summary>',
             '<h3 class="h6 mt-3">Az ősatyák</h3>',
         ], false);
         $response->assertSee('A teremtés <em>kezdetén</em> (vö. <a href="/TESTTRANS/Kiv20">Kiv 20</a>).', false);
-        $this->assertSame(2, substr_count($response->getContent(), '<details class="mb-3">'));
+        $this->assertSame(2, substr_count($response->getContent(), '<summary><h2>'));
         $response->assertDontSee('<details open', false);
     }
 

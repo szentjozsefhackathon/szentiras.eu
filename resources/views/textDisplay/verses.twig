@@ -163,7 +163,7 @@
         {% endfor %}
     </header>
     {# Stands here until the reader has opened a verse once, see versePopover.js #}
-    <p class="verse-hint" id="versePopoverHint"><i class="bi-hand-index" aria-hidden="true"></i> Kattints egy versszámra: ugyanaz a vers más fordításokban és eredeti nyelven, meg a hasonló versek. A kék számú versekhez jegyzet is van.</p>
+    <p class="verse-hint" id="versePopoverHint"><i class="bi-hand-index" aria-hidden="true"></i> <span>Kattints egy versszámra: más fordítások, eredeti nyelv, hasonló versek. A kék számú versekhez jegyzet is van.</span></p>
     <script>try { if (localStorage.getItem('versePopoverOpened')) { document.getElementById('versePopoverHint').remove(); } } catch (e) {}</script>
     <span id="data" {% if scrollTo %} data-scroll-to="{{ scrollTo }}" {% endif %}></span>
     {% if isComparing %}
