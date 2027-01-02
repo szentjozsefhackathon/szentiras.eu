@@ -948,5 +948,486 @@
             50,
             50
         ]
+    },
+    "vannini-janos-andras": {
+        "file": "vannini-janos-andras.jpg",
+        "title": "Keresztelő Szent János Krisztusra mutat",
+        "creator": "Ottavio Vannini, befejezte Antonio Ruggieri",
+        "date": "1640-es évek",
+        "holder": "Santi Michele e Gaetano templom, Firenze",
+        "alt": "Festmény: vörös köpenyes Keresztelő János a hátrébb ülő Jézusra mutat, mögötte két férfi figyel.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ottavio_vannini,_san_giovanni_che_indica_il_Cristo_a_Sant%27Andrea.jpg",
+        "focus": [
+            15,
+            6
+        ]
+    },
+    "zurbaran-barany-nagy": {
+        "file": "zurbaran-barany-nagy.jpg",
+        "title": "Isten Báránya (Agnus Dei)",
+        "creator": "Francisco de Zurbarán",
+        "date": "1635–1640 körül",
+        "holder": "San Diego Museum of Art",
+        "alt": "Festmény: megkötött lábú, fehér gyapjas bárány fekszik egy szürke asztalon, sötét háttér előtt.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Agnus_Dei_(The_Lamb_of_God),_by_Francisco_de_Zurbaran,_c._1635-1640_-_San_Diego_Museum_of_Art_-_DSC06627.JPG",
+        "focus": [
+            40,
+            60
+        ]
+    },
+    "domenichino-janos-tanitvanyai": {
+        "file": "domenichino-janos-tanitvanyai.jpg",
+        "title": "Keresztelő János megmutatja Jézust a tanítványoknak",
+        "creator": "Domenichino",
+        "date": "1622–1628",
+        "holder": "Sant’Andrea della Valle, Róma",
+        "alt": "Falkép aranyozott keretben: fa alatt ülő Keresztelő János a távolban járó Jézusra mutat, mellette két tanítvány.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Sailko",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sant%27andrea_della_valle,_affreschi_del_domenichino_08.JPG",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "dura-david-folkenese": {
+        "file": "dura-david-folkenese.jpg",
+        "title": "Sámuel fölkeni Dávidot",
+        "date": "3. század közepe",
+        "holder": "Nemzeti Múzeum, Damaszkusz",
+        "alt": "Ókori falkép: fehér ruhás, nagy alakú Sámuel olajosszarut tart a bíborruhás Dávid fölé, mellette a testvérei állnak.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dura_Synagogue_WC3_David_anointed_by_Samuel.jpg",
+        "focus": [
+            40,
+            35
+        ]
+    },
+    "okori-napora": {
+        "file": "okori-napora.jpg",
+        "title": "Ókori napóra",
+        "holder": "Jaffai múzeum",
+        "alt": "Kőtömbbe vájt, sugárirányú vonalakkal beosztott félkör alakú mélyedés.",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "attribution": "Bukvoed",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yafo-museum-4058.jpg",
+        "focus": [
+            50,
+            40
+        ]
+    },
+    "duccio-meghivas": {
+        "file": "duccio-meghivas.jpg",
+        "title": "Péter és András apostol meghívása",
+        "creator": "Duccio di Buoninsegna",
+        "date": "1308–1311",
+        "holder": "National Gallery of Art, Washington",
+        "alt": "Aranyhátterű táblakép: a sziklás parton álló Jézus kinyújtja kezét a bárkában álló két halász felé, hálójukban halak.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna,_The_Calling_of_the_Apostles_Peter_and_Andrew,_1308-1311,_NGA_282.jpg",
+        "focus": [
+            10,
+            40
+        ]
+    },
+    "cortona-meghivas": {
+        "file": "cortona-meghivas.jpg",
+        "title": "Szent Péter és Szent András meghívása",
+        "creator": "Pietro da Cortona",
+        "date": "1626–1630 körül",
+        "alt": "Festmény: tágas öböl felhős ég alatt, a parton álló Jézus a két bárkában ülő halászokra mutat.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pietro_da_Cortona_-_Calling_of_St._Peter_and_St._Andrew.jpg",
+        "focus": [
+            45,
+            75
+        ]
+    },
+    "massijs-elizeus": {
+        "file": "massijs-elizeus.jpg",
+        "title": "Elizeus meghívása",
+        "creator": "Jan Massijs",
+        "date": "1572",
+        "holder": "Szépművészeti Királyi Múzeum, Antwerpen",
+        "alt": "Festmény: dombos táj, az úton Illés a köpenyét nyújtja a szántó Elizeusnak, mellettük ökrök.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Massijs_-_The_Calling_of_Elisha.jpg",
+        "focus": [
+            50,
+            70
+        ]
+    },
+    "makhairosz": {
+        "file": "makhairosz.jpg",
+        "title": "Makhairosz várának dombja Jordániában",
+        "alt": "Kopár, lapos tetejű hegy, oldalában kanyargó út.",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "attribution": "Carole Raddato",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Machaerus,_Jordan_(35007094725).jpg",
+        "focus": [
+            50,
+            40
+        ]
+    },
+    "priene-felirat": {
+        "file": "priene-felirat.jpg",
+        "title": "A priénéi naptárfelirat második része",
+        "date": "Kr. e. 9",
+        "holder": "Állami Múzeumok, Berlin",
+        "alt": "Sűrű görög betűsorokkal televésett kőtábla, jobb felső sarka letört.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Priene_Calendar_Inscription_II,_32-60.png",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "ginoszar-napkelte": {
+        "file": "ginoszar-napkelte.jpg",
+        "title": "Napkelte a Galileai-tónál, Ginoszárban",
+        "date": "2019",
+        "alt": "Sima víztükör hajnali fényben, a tóba hosszú móló nyúlik.",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/",
+        "attribution": "Reuven Slomi, PikiWiki Israel",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_61174_sunrise_in_ginosar.jpg",
+        "focus": [
+            60,
+            55
+        ]
+    },
+    "magdalai-ko": {
+        "file": "magdalai-ko.jpg",
+        "title": "A magdalai kő másolata",
+        "holder": "Jigal Alon Központ, Ginoszár",
+        "alt": "Faragott, lábakon álló kőtömb, oldalán hétágú gyertyatartó két korsó között.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Oren Rozen",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ginosar_090926_Magdala_Stone.jpg",
+        "focus": [
+            45,
+            50
+        ]
+    },
+    "aram-varazstal": {
+        "file": "aram-varazstal.jpg",
+        "title": "Arám ráolvasás egy nippuri tálban",
+        "date": "4–5. század",
+        "holder": "Musée royal de Mariemont, Belgium",
+        "alt": "Agyagtál, belsejét körben futó, tintával írt arám sorok borítják.",
+        "license": "CC0",
+        "attribution": "Vassil",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Coupe_Aram%C3%A9en_Nippur_Mus%C3%A9e_Mariemont_08112015.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "bridges-peter-anyosa": {
+        "file": "bridges-peter-anyosa.jpg",
+        "title": "Krisztus meggyógyítja Simon Péter anyósát",
+        "creator": "John Bridges",
+        "date": "1839",
+        "holder": "Birmingham Museum of Art, Alabama",
+        "alt": "Festmény: vörös ruhás Jézus az ágyban fekvő asszony felé nyúl, körülöttük a család és a tanítványok.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Healing_the_Mother_of_Simon_Peter%E2%80%99s_Wife_by_John_Bridges.jpg",
+        "focus": [
+            32,
+            25
+        ]
+    },
+    "rembrandt-peter-anyosa": {
+        "file": "rembrandt-peter-anyosa.jpg",
+        "title": "Péter anyósának meggyógyítása",
+        "creator": "Rembrandt",
+        "date": "1650-es évek vége",
+        "holder": "Fondation Custodia, Párizs",
+        "alt": "Tollrajz: a lehajoló Jézus két kezénél fogva segíti föl a földön ülő asszonyt.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Healing_of_the_Mother-in-Law_of_Saint_Peter,_5794.jpg",
+        "focus": [
+            50,
+            40
+        ]
+    },
+    "kinneret-napkelte": {
+        "file": "kinneret-napkelte.jpg",
+        "title": "Napkelte a Galileai-tó fölött",
+        "date": "2021",
+        "alt": "Hajnali fényben csillogó tó, a víz fölött két madár repül.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Elai1948",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%D7%96%D7%A8%D7%99%D7%97%D7%94_%D7%A2%D7%9C_%D7%94%D7%9B%D7%A0%D7%A8%D7%AA.jpg",
+        "focus": [
+            60,
+            50
+        ]
+    },
+    "hitda-peter-anyosa": {
+        "file": "hitda-peter-anyosa.jpg",
+        "title": "Péter anyósának meggyógyítása, miniatúra a Hitda-kódexből",
+        "date": "1020 körül",
+        "holder": "Egyetemi és Tartományi Könyvtár, Darmstadt",
+        "alt": "Középkori miniatúra: az ülő Jézus megfogja az előtte álló asszony kezét, mögöttük a tanítványok.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Meister_des_Hitda-Evangeliars_002.jpg",
+        "focus": [
+            50,
+            45
+        ]
+    },
+    "broeck-betegek": {
+        "file": "broeck-betegek.jpg",
+        "title": "Krisztus betegeket gyógyít",
+        "creator": "Crispin van den Broeck",
+        "date": "1577",
+        "holder": "Royal Collection",
+        "alt": "Festmény: Jézus egy előtte térdelő beteg fejére teszi a kezét, körülötte fekvő és várakozó betegek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Crispin_van_den_Broeck_(1524-91)_-_Christ_Healing_the_Sick_-_RCIN_405524_-_Royal_Collection.jpg",
+        "focus": [
+            45,
+            45
+        ]
+    },
+    "tissot-hegyen-imadkozik": {
+        "file": "tissot-hegyen-imadkozik.jpg",
+        "title": "Jézus egyedül megy föl egy hegyre imádkozni",
+        "creator": "James Tissot",
+        "date": "1886–1894",
+        "holder": "Brooklyn Museum",
+        "alt": "Festmény: éjszakai hegytetőn fehér ruhás, széttárt karú alak imádkozik.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Jesus_Goes_Up_Alone_onto_a_Mountain_to_Pray_(J%C3%A9sus_monte_seul_sur_une_montagne_pour_prier)_-_James_Tissot_-_overall.jpg",
+        "focus": [
+            50,
+            3
+        ]
+    },
+    "rembrandt-vihar": {
+        "file": "rembrandt-vihar.jpg",
+        "title": "Vihar a Galileai-tengeren",
+        "creator": "Rembrandt",
+        "date": "1633",
+        "holder": "Isabella Stewart Gardner Museum, Boston (1990-ben ellopták)",
+        "alt": "Festmény: hullámok dobálják a megdőlő vitorlás bárkát, a tanítványok a vitorlával küzdenek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+        "focus": [
+            50,
+            85
+        ]
+    },
+    "ingres-kulcsok": {
+        "file": "ingres-kulcsok.jpg",
+        "title": "Jézus átadja a kulcsokat Szent Péternek",
+        "creator": "Jean-Auguste-Dominique Ingres",
+        "date": "1820",
+        "holder": "Musée Ingres Bourdelle, Montauban",
+        "alt": "Festmény: kék köpenyes Jézus az égre mutat, a sárga köpenyes Péter előtte térdel, mögöttük a többi apostol.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ingres,_Jean_-_Jesus_Returning_the_Keys_to_St._Peter_-_1820.jpg",
+        "focus": [
+            50,
+            12
+        ]
+    },
+    "hirszenberg-szombat": {
+        "file": "hirszenberg-szombat.jpg",
+        "title": "Szombati pihenő",
+        "creator": "Samuel Hirszenberg",
+        "date": "1894",
+        "holder": null,
+        "alt": "Festmény: szegényes szobában, ablak mellett ülő család a szombati asztalnál, egyikük olvas.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sabbath_Rest_-_Samuel_Hirszenberg_-_Google_Arts_%26_Culture.jpg",
+        "focus": [
+            40,
+            40
+        ]
+    },
+    "gierymski-szombat": {
+        "file": "gierymski-szombat.jpg",
+        "title": "Zsidók imádsága szombaton",
+        "creator": "Maksymilian Gierymski",
+        "date": "1871",
+        "holder": "Oblastní galerie, Liberec",
+        "alt": "Festmény: felhős esti ég alatt, egy domb tövében imádkozó emberek sötét csoportja.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gierymski-Modlitwa_%C5%BByd%C3%B3w_w_dzie%C5%84_sabatu.jpg",
+        "focus": [
+            55,
+            60
+        ]
+    },
+    "gottlieb-kafarnaum": {
+        "file": "gottlieb-kafarnaum.jpg",
+        "title": "Krisztus tanít Kafarnaumban",
+        "creator": "Maurycy Gottlieb",
+        "date": "1878–1879",
+        "holder": "Nemzeti Múzeum, Varsó",
+        "alt": "Festmény: oszlopos zsinagógában Jézus felemelt kézzel beszél az emelvényen, körülötte férfiak és asszonyok hallgatják.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Christ_teaching_in_Capernaum_-_MP_431_-_National_Museum_in_Warsaw.jpg",
+        "focus": [
+            40,
+            35
+        ]
+    },
+    "gottlieb-toramasolo": {
+        "file": "gottlieb-toramasolo.jpg",
+        "title": "Tóramásoló",
+        "creator": "Maurycy Gottlieb",
+        "date": "1876",
+        "holder": "Nemzeti Múzeum, Wrocław",
+        "alt": "Festmény: gyertyafénynél kalapos férfi hajol az asztal fölé, és pergamenre ír.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Torah_Scribe.jpg",
+        "focus": [
+            62,
+            38
+        ]
+    },
+    "betszaida": {
+        "file": "betszaida.jpg",
+        "title": "Az et-Tell-i városkapu romjai",
+        "alt": "Bazaltfalak, előttük álló kőtábla szarvas alakkal.",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "attribution": "Chmee2",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Bethsaida_village_in_summer_2011_(7).JPG",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "gamla-zsinagoga": {
+        "file": "gamla-zsinagoga.jpg",
+        "title": "A gamlai zsinagóga",
+        "date": "Kr. e. 1. – Kr. u. 1. század",
+        "alt": "Oszlopcsonkokkal szegélyezett terem lépcsős kőpadokkal, mögötte hegy.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Davidbena",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Synagogue_at_Gamla.jpg",
+        "focus": [
+            50,
+            55
+        ]
+    },
+    "kafarnaumi-zsinagoga": {
+        "file": "kafarnaumi-zsinagoga.jpg",
+        "title": "A kafarnaumi zsinagóga romjai",
+        "alt": "Fehér kőből épült romos csarnok oszlopokkal.",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "David Shankbone",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "halovetes": {
+        "file": "halovetes.jpg",
+        "title": "Halász hálót vet Ginoszárnál",
+        "date": "1938–1940",
+        "holder": "Ginoszár kibuc archívuma, PikiWiki Israel",
+        "alt": "Fekete-fehér fénykép: sapkás halász levegőbe dobott hálója a víz fölött.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:92959_kibbutz_ginosar_PikiWiki_Israel.jpg",
+        "focus": [
+            50,
+            40
+        ]
+    },
+    "halojavitas": {
+        "file": "halojavitas.jpg",
+        "title": "Halászok a hálóval Én-Gévnél",
+        "date": "1937–1940",
+        "holder": "PikiWiki Israel",
+        "alt": "Fekete-fehér fénykép: három férfi hajol a kavicsos parton fekvő halászháló fölé.",
+        "license": "Közkincs",
+        "attribution": "Naftali Oppenheim",
+        "source_url": "https://commons.wikimedia.org/wiki/File:95239_kibbutz_ein_gev_PikiWiki_Israel.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "ginoszari-barka": {
+        "file": "ginoszari-barka.jpg",
+        "title": "A ginoszári bárka",
+        "holder": "Jigal Alon Központ, Ginoszár",
+        "alt": "Sötét, bordázatos ókori fahajó roncsa fémállványon, múzeumi teremben.",
+        "license": "CC0",
+        "attribution": "Yong Woo Park",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Sea_of_Galilee_Boat_1st_Century_AD_at_Yigal_Allon_Centre_Ginosar_Israel.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "peter-haza": {
+        "file": "peter-haza.jpg",
+        "title": "Péter háza és a fölé épült mai templom Kafarnaumban",
+        "alt": "Modern, lábakon álló templom, alatta ókori kőfalak.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Hoshvilim",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Capernaum,_Israel_10.jpg",
+        "focus": [
+            50,
+            70
+        ]
+    },
+    "lambach-ordoguzes": {
+        "file": "lambach-ordoguzes.jpg",
+        "title": "Krisztus megszállottat gyógyít a kafarnaumi zsinagógában, falkép",
+        "date": "11. század",
+        "holder": "Lambach apátsága, Ausztria",
+        "alt": "Kopott középkori falkép: középen Jézus áll, két oldalán férfiak csoportja nézi.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christus_heilt_einen_Besessenen.jpg",
+        "focus": [
+            50,
+            40
+        ]
+    },
+    "bouts-isten-baranya": {
+        "file": "bouts-isten-baranya.jpg",
+        "title": "Íme, az Isten Báránya",
+        "creator": "Dieric Bouts",
+        "date": "1462–1464 körül",
+        "holder": "Alte Pinakothek, München",
+        "alt": "Festmény: folyó túlpartján álló Jézusra mutat Keresztelő János, előtte egy férfi térdel.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dieric_Bouts-Ecce_Agnus_Dei.jpg",
+        "focus": [
+            50,
+            45
+        ]
+    },
+    "tissot-janos-andras-hivasa": {
+        "file": "tissot-janos-andras-hivasa.jpg",
+        "title": "János és András meghívása",
+        "creator": "James Tissot",
+        "date": "1886–1894",
+        "holder": "Brooklyn Museum",
+        "alt": "Festmény: köves völgyben haladó Jézus után két férfi siet.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Calling_of_Saint_John_and_Saint_Andrew_(Vocation_de_Saint_Jean_et_de_Saint_Andr%C3%A9)_-_James_Tissot_-_overall.jpg",
+        "focus": [
+            50,
+            60
+        ]
     }
 }

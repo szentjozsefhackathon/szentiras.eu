@@ -1,0 +1,110 @@
+{
+    "name": "Péter anyósának meggyógyítása",
+    "alternative_names": [
+        "Simon anyósának gyógyulása",
+        "Jézus hajnalban imádkozik"
+    ],
+    "reference": "Mk 1,29-39",
+    "occasion": "Évközi 5. vasárnap, B év",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "bridges-peter-anyosa",
+            "reference": "Mk 1,31",
+            "excerpt": "Odament hát hozzá, s kézen fogva fölsegítette."
+        },
+        {
+            "placement": "before",
+            "side": "top",
+            "picture": "kinneret-napkelte",
+            "reference": "Mk 1,35",
+            "excerpt": "Hajnaltájban, amikor még sötét volt, Jézus elindult, és kiment egy elhagyatott helyre imádkozni."
+        },
+        {
+            "placement": "after",
+            "body": "A vasárnap olvasmánya Jób könyvéből:",
+            "reference": "Jób 7,6-7"
+        },
+        {
+            "placement": "after",
+            "picture": "rembrandt-peter-anyosa",
+            "heading": "Rembrandt rajza",
+            "body": "Tollrajz barna tintával, az 1650-es évek végéről. Ma Párizsban, a Fondation Custodia gyűjteményében őrzik."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Simon és András háza",
+            "verse": "1,29",
+            "phrase": "Simon és András házába",
+            "body": "A hagyomány szerint ez Péter háza Kafarnaumban. Az 5. század második felében nyolcszögű templomot építettek fölé. Ma modern templom áll a romok felett.",
+            "picture": "peter-haza"
+        },
+        {
+            "kind": "quotation",
+            "title": "Péter felesége",
+            "verse": "1,30",
+            "phrase": "Simon anyósa",
+            "reference": "1Kor 9,5",
+            "body": "Pál apostol is említi, hogy Péter, arám nevén Kéfás, nős volt:"
+        },
+        {
+            "kind": "fact",
+            "title": "Fölsegítette",
+            "verse": "1,31",
+            "phrase": "fölsegítette",
+            "body": "A görög ige, az egeiró azt is jelenti: föltámaszt. Ugyanez a szó áll a húsvéti hírben.",
+            "reference": "Mk 16,6",
+            "excerpt": "Feltámadt, nincs itt!",
+            "picture": "hitda-peter-anyosa"
+        },
+        {
+            "kind": "fact",
+            "title": "Szolgált",
+            "verse": "1,31",
+            "phrase": "szolgált nekik",
+            "body": "A görög ige a diakoneó, ebből származik a diakónus szó. Jézus ugyanezzel az igével beszél a saját küldetéséről.",
+            "reference": "Mk 10,45",
+            "excerpt": "Hisz az Emberfia nem azért jött, hogy szolgáljanak neki, hanem hogy ő szolgáljon"
+        },
+        {
+            "kind": "fact",
+            "title": "Napnyugta után",
+            "verse": "1,32",
+            "phrase": "Napnyugta után",
+            "body": "A zsidó nap estétől estéig tart. Napnyugtakor véget ért a szombat, utána már szabad volt terhet vinni.",
+            "reference": "Neh 13,19",
+            "excerpt": "semmiféle terhet ne hozzanak be szombaton",
+            "picture": "gierymski-szombat"
+        },
+        {
+            "kind": "quotation",
+            "title": "A betegek",
+            "verse": "1,34",
+            "phrase": "Sok beteget meggyógyított",
+            "reference": "Mt 8,17",
+            "excerpt": "Magára vállalta bajainkat és hordozta betegségeinket.",
+            "body": "Máté ennél a jelenetnél Izajás prófétát idézi:",
+            "picture": "broeck-betegek"
+        },
+        {
+            "kind": "quotation",
+            "title": "Reggeli imádság",
+            "verse": "1,35",
+            "phrase": "imádkozni",
+            "reference": "Zsolt 5,4",
+            "excerpt": "Uram, virradatkor már hallod kiáltozásomat",
+            "picture": "tissot-hegyen-imadkozik"
+        },
+        {
+            "kind": "fact",
+            "title": "Galilea zsinagógái",
+            "verse": "1,39",
+            "phrase": "a zsinagógákban",
+            "body": "Gamla zsinagógája az egyik legrégebbi, amelyet feltártak. A falak mentén kőpadok futnak körbe. A várost 67-ben pusztították el a rómaiak.",
+            "picture": "gamla-zsinagoga"
+        }
+    ]
+}

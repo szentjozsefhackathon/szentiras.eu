@@ -1,0 +1,99 @@
+{
+    "name": "Az első tanítványok",
+    "alternative_names": [
+        "Íme, az Isten Báránya",
+        "András és János meghívása"
+    ],
+    "reference": "Jn 1,35-42",
+    "occasion": "Évközi 2. vasárnap, B év",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "vannini-janos-andras",
+            "reference": "Jn 1,36",
+            "excerpt": "Nézzétek, az Isten Báránya!"
+        },
+        {
+            "placement": "before",
+            "side": "top",
+            "picture": "zurbaran-barany-nagy",
+            "reference": "Jel 5,6",
+            "excerpt": "a trón és a négy élőlény és a huszonnégy vén között ott áll a Bárány, mintha leölték volna"
+        },
+        {
+            "placement": "after",
+            "body": "A vasárnap olvasmánya Sámuel első könyvéből:",
+            "reference": "1Sám 3,10",
+            "excerpt": "„Sámuel, Sámuel!” És Sámuel így válaszolt: „Beszélj, szolgád figyel!”"
+        },
+        {
+            "placement": "after",
+            "picture": "domenichino-janos-tanitvanyai",
+            "heading": "András temploma Rómában",
+            "body": "A jelenet a római Sant’Andrea della Valle templom szentélyének boltozatán is látható. Domenichino az 1620-as években festette itt András apostol életének képeit."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "quotation",
+            "title": "A bárány",
+            "verse": "1,36",
+            "phrase": "az Isten Báránya",
+            "reference": "Iz 53,7",
+            "excerpt": "Mint a juh, amelyet leölni visznek, vagy amint a bárány elnémul nyírója előtt, ő sem nyitotta ki a száját.",
+            "picture": "bouts-isten-baranya"
+        },
+        {
+            "kind": "fact",
+            "title": "Jézus első szavai",
+            "verse": "1,38",
+            "phrase": "Mit akartok?",
+            "body": "János evangéliumában ez Jézus első megszólalása.",
+            "picture": "tissot-janos-andras-hivasa"
+        },
+        {
+            "kind": "fact",
+            "title": "Rabbi",
+            "verse": "1,38",
+            "phrase": "Rabbi",
+            "body": "Héber megszólítás, szó szerint: „nagyom”, „mesterem”. János görögül író evangélista, ezért lefordítja az olvasóinak."
+        },
+        {
+            "kind": "fact",
+            "title": "A tizedik óra",
+            "verse": "1,39",
+            "phrase": "A tizedik óra",
+            "body": "A nappalt napkeltétől napnyugtáig tizenkét órára osztották. A tizedik óra e szerint délután négy óra körül volt. Az időt napórával mérték.",
+            "picture": "okori-napora"
+        },
+        {
+            "kind": "quotation",
+            "title": "András városa",
+            "verse": "1,40",
+            "phrase": "András",
+            "reference": "Jn 1,44",
+            "picture": "betszaida"
+        },
+        {
+            "kind": "fact",
+            "title": "Messiás",
+            "verse": "1,41",
+            "phrase": "Messiást",
+            "body": "Héber szó, jelentése: fölkent. Görögül: Khrisztosz. Olajjal a királyokat kenték föl, így Dávidot is. A falkép egy 3. századi zsinagógából való, a szíriai Dura-Európoszból.",
+            "reference": "1Sám 16,13",
+            "excerpt": "Erre fogta az olajosszarut, és fölkente testvérei körében.",
+            "picture": "dura-david-folkenese"
+        },
+        {
+            "kind": "fact",
+            "title": "Kéfa",
+            "verse": "1,42",
+            "phrase": "Kéfa",
+            "body": "Arám szó, jelentése: szikla. A Péter név a görög petrosz, „kő” szóból származik.",
+            "reference": "Mt 16,18",
+            "excerpt": "Péter vagy, erre a sziklára építem egyházamat",
+            "picture": "ingres-kulcsok"
+        }
+    ]
+}

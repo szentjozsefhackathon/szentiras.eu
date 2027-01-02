@@ -239,6 +239,9 @@
     scroll-margin-top: 0;
 }
 
+/* The sheet of the normal view reaches over the container's gutters on phones; there is no container here. */
+.pericope .passage { margin-inline: 0; }
+
 .passage > header {
     display: flex;
     flex-wrap: wrap;

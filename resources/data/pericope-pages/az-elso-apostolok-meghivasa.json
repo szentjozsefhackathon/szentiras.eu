@@ -1,0 +1,105 @@
+{
+    "name": "Az első apostolok meghívása",
+    "alternative_names": [
+        "Emberek halászai",
+        "Péter és András meghívása"
+    ],
+    "reference": "Mk 1,14-20",
+    "occasion": "Évközi 3. vasárnap, B év",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "duccio-meghivas",
+            "reference": "Mk 1,17",
+            "excerpt": "Gyertek, kövessetek, és emberek halászává teszlek benneteket."
+        },
+        {
+            "placement": "before",
+            "side": "top",
+            "picture": "cortona-meghivas",
+            "reference": "Mk 1,18",
+            "excerpt": "Rögtön otthagyták hálójukat és követték."
+        },
+        {
+            "placement": "after",
+            "body": "A vasárnap olvasmánya Jónás könyvéből:",
+            "reference": "Jón 3,5"
+        },
+        {
+            "placement": "after",
+            "picture": "massijs-elizeus",
+            "heading": "Elizeus meghívása",
+            "body": "Illés próféta szántás közben hívja meg Elizeust.",
+            "reference": "1Kir 19,19-20"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "János elfogatása",
+            "verse": "1,14",
+            "phrase": "János elfogatása",
+            "body": "Heródes Antipász fogatta el. Josephus Flavius szerint a Holt-tengertől keletre fekvő Makhairosz várába vitték, és ott ölték meg.",
+            "source": "Josephus Flavius: A zsidók története, 18. könyv",
+            "picture": "makhairosz"
+        },
+        {
+            "kind": "fact",
+            "title": "Evangélium",
+            "verse": "1,14",
+            "phrase": "evangéliumát",
+            "body": "Görög szó, jelentése: jó hír. Egy Kr. e. 9-ben kelt kisázsiai felirat is ezt a szót használja, többes számban, Augustus császár születésnapjáról.",
+            "picture": "priene-felirat"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az idők teljessége",
+            "verse": "1,15",
+            "phrase": "Beteljesedett az idő",
+            "reference": "Gal 4,4",
+            "excerpt": "De amikor elérkezett az idők teljessége, az Isten elküldte Fiát"
+        },
+        {
+            "kind": "fact",
+            "title": "A Galileai-tó",
+            "verse": "1,16",
+            "phrase": "Galileai-tó",
+            "body": "Édesvizű tó, 21 km hosszú, és legföljebb 13 km széles. Tükre több mint 200 méterrel a tengerszint alatt van.",
+            "picture": "ginoszar-napkelte"
+        },
+        {
+            "kind": "fact",
+            "title": "Hálóvetés",
+            "verse": "1,16",
+            "phrase": "hálót vetnek",
+            "body": "A görög szöveg igéje a kézzel dobott hálóra utal. Ezzel a 20. században is halásztak a tavon.",
+            "picture": "halovetes"
+        },
+        {
+            "kind": "quotation",
+            "title": "Halászok",
+            "verse": "1,17",
+            "phrase": "emberek halászává",
+            "reference": "Jer 16,16",
+            "excerpt": "Íme, sok halászt küldök – mondja az Úr –, hogy kihalásszák őket"
+        },
+        {
+            "kind": "fact",
+            "title": "A háló rendbetétele",
+            "verse": "1,19",
+            "phrase": "a hálót szedték rendbe",
+            "body": "Halászok a Galileai-tó partján, Én-Gév kibucnál, 1937 és 1940 között.",
+            "picture": "halojavitas"
+        },
+        {
+            "kind": "fact",
+            "title": "A bárka",
+            "verse": "1,20",
+            "phrase": "a bárkában",
+            "body": "1986-ban, alacsony vízállásnál, két halász talált rá erre a hajóra a tó iszapjában. A Kr. e. 1. és a Kr. u. 1. század közé keltezik.",
+            "source": "Izraeli Régiségügyi Hatóság",
+            "picture": "ginoszari-barka"
+        }
+    ]
+}

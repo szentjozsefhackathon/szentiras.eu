@@ -1,0 +1,105 @@
+{
+    "name": "Jézus a kafarnaumi zsinagógában",
+    "alternative_names": [
+        "A kafarnaumi megszállott meggyógyítása"
+    ],
+    "reference": "Mk 1,21-28",
+    "occasion": "Évközi 4. vasárnap, B év",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "gottlieb-kafarnaum",
+            "reference": "Mk 1,22",
+            "excerpt": "úgy tanított, mint akinek hatalma van, nem úgy, mint az írástudók."
+        },
+        {
+            "placement": "before",
+            "side": "bottom",
+            "picture": "lambach-ordoguzes",
+            "reference": "Mk 1,25",
+            "excerpt": "Hallgass, és menj ki belőle!"
+        },
+        {
+            "placement": "after",
+            "body": "A vasárnap olvasmánya a második törvénykönyvből:",
+            "reference": "MTörv 18,15"
+        },
+        {
+            "placement": "after",
+            "picture": "magdalai-ko",
+            "heading": "A magdalai kő",
+            "body": "2009-ben a Galileai-tó partján, Magdalában egy Kr. u. 70 előtti zsinagógát tártak fel. Középső termében állt ez a faragott kőtömb.\nRajta a hétágú gyertyatartó egyik legkorábbi ismert ábrázolása látható. A kő rendeltetése vitatott."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Kafarnaum",
+            "verse": "1,21",
+            "phrase": "Kafarnaumba",
+            "body": "Halászfalu a Galileai-tó északnyugati partján. Máté szerint Jézus Názáretet elhagyva itt telepedett le.",
+            "reference": "Mt 4,13"
+        },
+        {
+            "kind": "quotation",
+            "title": "A szombat",
+            "verse": "1,21",
+            "phrase": "szombaton",
+            "reference": "Kiv 20,8",
+            "picture": "hirszenberg-szombat"
+        },
+        {
+            "kind": "fact",
+            "title": "A zsinagóga",
+            "verse": "1,21",
+            "phrase": "zsinagógába",
+            "body": "A fehér mészkő romok az ásatók szerint a 4–5. századból valók, ezt a keltezést nem minden kutató fogadja el. Alattuk egy korábbi, 1. századi zsinagóga maradványait azonosították.",
+            "picture": "kafarnaumi-zsinagoga"
+        },
+        {
+            "kind": "fact",
+            "title": "Írástudók",
+            "verse": "1,22",
+            "phrase": "írástudók",
+            "body": "Mózes törvényének ismerői és magyarázói. A törvény tekercseit a zsidó közösségekben ma is kézzel másolják.",
+            "picture": "gottlieb-toramasolo"
+        },
+        {
+            "kind": "fact",
+            "title": "A tisztátalan lélek",
+            "verse": "1,23",
+            "phrase": "tisztátalan lélektől",
+            "body": "A démonoktól az egész ókori Keleten tartottak. Mezopotámiában a 4–7. században arám ráolvasással teleírt tálakat ástak el a házaknál, hogy távol tartsák őket.",
+            "picture": "aram-varazstal"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az Isten Szentje",
+            "verse": "1,24",
+            "phrase": "Az Isten Szentje",
+            "reference": "Jn 6,69",
+            "excerpt": "Mi hittünk, és tudjuk, hogy te vagy az Isten Szentje.",
+            "body": "Simon Péter ugyanezzel a névvel szólítja meg Jézust Kafarnaumban:"
+        },
+        {
+            "kind": "fact",
+            "title": "Hallgass",
+            "verse": "1,25",
+            "phrase": "Hallgass",
+            "body": "A görög ige alapjelentése: fölteszi a szájkosarat. Márk ugyanezt az igét használja, amikor Jézus a viharos tónak parancsol.",
+            "reference": "Mk 4,39",
+            "excerpt": "Csendesedj! Némulj el!",
+            "picture": "rembrandt-vihar"
+        },
+        {
+            "kind": "quotation",
+            "title": "Ki ez?",
+            "verse": "1,27",
+            "phrase": "Ki ez?",
+            "reference": "Mk 4,41",
+            "excerpt": "Ki ez – kérdezték egymástól –, hogy még a szél és a víz is engedelmeskedik neki?",
+            "body": "A tanítványok a vihar lecsendesítése után:"
+        }
+    ]
+}
