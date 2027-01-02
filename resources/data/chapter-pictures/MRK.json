@@ -18,20 +18,6 @@
         "16": "carracci-szent-asszonyok"
     },
     "pictures": {
-        "gottlieb-kafarnaum": {
-            "file": "gottlieb-kafarnaum.jpg",
-            "title": "Krisztus tanít Kafarnaumban",
-            "creator": "Maurycy Gottlieb",
-            "date": "1878–1879",
-            "holder": "Nemzeti Múzeum, Varsó",
-            "alt": "Festmény: oszlopos zsinagógában Jézus felemelt kézzel beszél az emelvényen, körülötte férfiak és asszonyok hallgatják.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Maurycy_Gottlieb_-_Christ_teaching_in_Capernaum_-_MP_431_-_National_Museum_in_Warsaw.jpg",
-            "focus": [
-                40,
-                35
-            ]
-        },
         "van-dyck-bena": {
             "file": "van-dyck-bena.jpg",
             "title": "Krisztus meggyógyítja a bénát",

@@ -350,34 +350,6 @@
                 35
             ]
         },
-        "hirszenberg-szombat": {
-            "file": "hirszenberg-szombat.jpg",
-            "title": "Szombati pihenő",
-            "creator": "Samuel Hirszenberg",
-            "date": "1894",
-            "holder": null,
-            "alt": "Festmény: szegényes szobában, ablak mellett ülő család a szombati asztalnál, egyikük olvas.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Sabbath_Rest_-_Samuel_Hirszenberg_-_Google_Arts_%26_Culture.jpg",
-            "focus": [
-                40,
-                40
-            ]
-        },
-        "gierymski-szombat": {
-            "file": "gierymski-szombat.jpg",
-            "title": "Zsidók imádsága szombaton",
-            "creator": "Maksymilian Gierymski",
-            "date": "1871",
-            "holder": "Oblastní galerie, Liberec",
-            "alt": "Festmény: felhős esti ég alatt, egy domb tövében imádkozó emberek sötét csoportja.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Gierymski-Modlitwa_%C5%BByd%C3%B3w_w_dzie%C5%84_sabatu.jpg",
-            "focus": [
-                55,
-                60
-            ]
-        },
         "oppenheim-szombat": {
             "file": "oppenheim-szombat.jpg",
             "title": "Szombati pihenő az utcán",

@@ -72,20 +72,6 @@
                 95
             ]
         },
-        "rembrandt-vihar": {
-            "file": "rembrandt-vihar.jpg",
-            "title": "Vihar a Galileai-tengeren",
-            "creator": "Rembrandt",
-            "date": "1633",
-            "holder": "Isabella Stewart Gardner Museum, Boston (1990-ben ellopták)",
-            "alt": "Festmény: hullámok dobálják a megdőlő vitorlás bárkát, a tanítványok a vitorlával küzdenek.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
-            "focus": [
-                50,
-                85
-            ]
-        },
         "caravaggio-mate-elhivasa": {
             "file": "caravaggio-mate-elhivasa.jpg",
             "title": "Szent Máté elhívása",
@@ -140,20 +126,6 @@
             "focus": [
                 50,
                 45
-            ]
-        },
-        "ingres-kulcsok": {
-            "file": "ingres-kulcsok.jpg",
-            "title": "Jézus átadja a kulcsokat Szent Péternek",
-            "creator": "Jean-Auguste-Dominique Ingres",
-            "date": "1820",
-            "holder": "Musée Ingres Bourdelle, Montauban",
-            "alt": "Festmény: kék köpenyes Jézus az égre mutat, a sárga köpenyes Péter előtte térdel, mögöttük a többi apostol.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Ingres,_Jean_-_Jesus_Returning_the_Keys_to_St._Peter_-_1820.jpg",
-            "focus": [
-                50,
-                12
             ]
         },
         "raffaello-szinevaltozas": {
