@@ -1,0 +1,115 @@
+{
+    "name": "A világ teremtése",
+    "alternative_names": [
+        "Az első teremtéstörténet",
+        "Kezdetkor teremtette Isten az eget és a földet"
+    ],
+    "reference": "Ter 1,1-2,3",
+    "key_verse": "Ter 1,1",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "tintoretto-allatok",
+            "reference": "Ter 1,20",
+            "excerpt": "A vizek teljenek meg élőlények sokaságával"
+        },
+        {
+            "placement": "after",
+            "picture": "michelangelo-adam-teremtese",
+            "heading": "A Sixtus-kápolna mennyezete",
+            "body": "Michelangelo II. Gyula pápa megbízásából festette a mennyezetet, 1508 és 1512 között. A középső kilenc mezőn Mózes első könyvének jelenetei láthatók, ez az egyik.",
+            "reference": "Ter 1,27",
+            "excerpt": "Isten megteremtette az embert, saját képmására"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "A könyv héber neve",
+            "verse": "1,1",
+            "phrase": "Kezdetkor",
+            "body": "A könyvet héberül az első szaváról nevezik: Berésít. A Teremtés könyve elnevezés a tartalmára utal."
+        },
+        {
+            "kind": "quotation",
+            "title": "János evangéliumának kezdete",
+            "verse": "1,1",
+            "phrase": "teremtette Isten",
+            "reference": "Jn 1,1-3",
+            "excerpt": "Kezdetben volt az Ige"
+        },
+        {
+            "kind": "fact",
+            "title": "Babiloni teremtéseposz",
+            "verse": "1,2",
+            "phrase": "a mélységeket",
+            "body": "Az Enúma elis hét agyagtáblára írt babiloni költemény az ég és a föld keletkezéséről. Ezt a példányát Ninivében, Assurbanipal király könyvtárában találták meg.",
+            "picture": "enuma-elis"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az Úr szavára",
+            "verse": "1,3",
+            "phrase": "Legyen világosság",
+            "reference": "Zsolt 33,6",
+            "excerpt": "Az Úr szavára lettek az egek, s szája leheletére az ég seregei."
+        },
+        {
+            "kind": "quotation",
+            "title": "Estétől estéig",
+            "verse": "1,5",
+            "phrase": "este lett és reggel",
+            "reference": "Lev 23,32",
+            "excerpt": "a hónap kilencedik napjának estéjétől a következő estéig tartózkodjatok a munkától."
+        },
+        {
+            "kind": "quotation",
+            "title": "A tied a nappal",
+            "verse": "1,16",
+            "phrase": "a két nagy világítót",
+            "reference": "Zsolt 74,16",
+            "excerpt": "A tied a nappal, a tied az éj, te helyezted el a napot és a holdat.",
+            "picture": "michelangelo-nap-hold"
+        },
+        {
+            "kind": "fact",
+            "title": "Tintoretto festménye",
+            "verse": "1,20",
+            "phrase": "röpködjenek madarak",
+            "body": "Az oldal nyitóképe a velencei Szentháromság-testvérület (Scuola della Trinità) székházába készült, egy Mózes első könyvéről szóló sorozat részeként."
+        },
+        {
+            "kind": "quotation",
+            "title": "Sokrétű mű",
+            "verse": "1,21",
+            "phrase": "a nagy tengeri állatokat",
+            "reference": "Zsolt 104,24",
+            "excerpt": "Milyen sokrétű a te műved, Uram!"
+        },
+        {
+            "kind": "quotation",
+            "title": "Mi az ember?",
+            "verse": "1,26",
+            "phrase": "Teremtsünk embert",
+            "reference": "Zsolt 8,4-5",
+            "excerpt": "Mi az ember, hogy megemlékezel róla"
+        },
+        {
+            "kind": "quotation",
+            "title": "Jézus válasza a farizeusoknak",
+            "verse": "1,27",
+            "phrase": "férfinak és nőnek",
+            "reference": "Mt 19,4",
+            "excerpt": "Nem olvastátok, hogy a Teremtő kezdetben férfinak és nőnek teremtette őket"
+        },
+        {
+            "kind": "quotation",
+            "title": "A szombat parancsa",
+            "verse": "2,3",
+            "phrase": "megszentelte a hetedik napot",
+            "reference": "Kiv 20,11",
+            "excerpt": "Az Úr a hetedik napot megáldotta és megszentelte."
+        }
+    ]
+}

@@ -1,0 +1,76 @@
+{
+    "name": "Gyertek hozzám mindnyájan",
+    "alternative_names": [
+        "Jöjjetek hozzám mindnyájan, akik elfáradtatok"
+    ],
+    "reference": "Mt 11,25-30",
+    "key_verse": "Mt 11,28",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "repin-hajovontatok-nagy",
+            "reference": "Mt 11,28",
+            "excerpt": "Gyertek hozzám mindnyájan, akik elfáradtatok"
+        },
+        {
+            "placement": "after",
+            "picture": "scheffer-christus-consolator",
+            "heading": "Krisztus, a vigasztaló",
+            "body": "Scheffer 1837-ben kiállított nagy képének kisebb változata. Az eredetit Van Gogh is csodálta.\nEz a kép évtizedekre eltűnt. 2007-ben egy minnesotai templom szertárában találták meg.",
+            "reference": "Lk 4,18",
+            "excerpt": "Elküldött, hogy hirdessem a foglyoknak a szabadulást"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "quotation",
+            "title": "Ugyanez Lukácsnál",
+            "verse": "11,25",
+            "phrase": "a kicsinyeknek kinyilatkoztattad",
+            "reference": "Lk 10,21",
+            "excerpt": "Abban az órában Jézus kitörő örömmel dicsőítette az Istent a Szentlélekben"
+        },
+        {
+            "kind": "quotation",
+            "title": "Aki az Atya ölén van",
+            "verse": "11,27",
+            "phrase": "az Atyát sem ismeri senki",
+            "reference": "Jn 1,18",
+            "excerpt": "Istent nem látta soha senki"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az írástudók terhei",
+            "verse": "11,28",
+            "phrase": "akik terhet hordoztok",
+            "reference": "Mt 23,4",
+            "excerpt": "Elviselhetetlenül nehéz terheket hordanak össze, és raknak az emberek vállára"
+        },
+        {
+            "kind": "quotation",
+            "title": "A bölcsesség igája",
+            "verse": "11,29",
+            "phrase": "igámat",
+            "reference": "Sir 51,26",
+            "excerpt": "Hajtsátok nyakatokat az igája alá",
+            "picture": "fenykep-jarom"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az alázatos király",
+            "verse": "11,29",
+            "phrase": "alázatos szívű",
+            "reference": "Zak 9,9",
+            "excerpt": "igaz és győzedelmes, alázatos, szamáron jő"
+        },
+        {
+            "kind": "quotation",
+            "title": "A jó út",
+            "verse": "11,29",
+            "phrase": "lelketek nyugalmát",
+            "reference": "Jer 6,16",
+            "excerpt": "Akkor majd megtaláljátok lelketek nyugalmát."
+        }
+    ]
+}

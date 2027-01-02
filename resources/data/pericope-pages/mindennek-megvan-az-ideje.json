@@ -1,0 +1,89 @@
+{
+    "name": "Mindennek megvan az órája",
+    "alternative_names": [
+        "Mindennek megvan az ideje",
+        "Mindennek rendelt ideje van"
+    ],
+    "reference": "Préd 3,1-15",
+    "key_verse": "Préd 3,1",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "van-gogh-magveto-nagy",
+            "reference": "Préd 3,2",
+            "excerpt": "ideje az ültetésnek"
+        },
+        {
+            "placement": "after",
+            "picture": "poussin-tanc-nagy",
+            "heading": "Tánc az idő zenéjére",
+            "body": "A kör négy alakját Szegénységnek, Munkának, Gazdagságnak és Gyönyörnek nevezik. Az Idő lanton játszik nekik.\nA képet Giulio Rospigliosi rendelte meg, aki később IX. Kelemen néven pápa lett.",
+            "reference": "Préd 3,4",
+            "excerpt": "ideje a jajgatásnak és ideje a táncnak"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "A prédikátor",
+            "verse": "3,1",
+            "phrase": "Mindennek megvan az órája",
+            "body": "A könyv héber neve Kohelet. A szó a „gyülekezet” szóval rokon, pontos jelentése vitatott. Számos zsidó közösségben a sátoros ünnepen olvassák fel."
+        },
+        {
+            "kind": "fact",
+            "title": "Élet, halál, idő",
+            "verse": "3,2",
+            "phrase": "a halálnak",
+            "body": "Philippe de Champaigne csendéletén három tárgy áll egymás mellett: tulipán, koponya és homokóra.",
+            "picture": "champaigne-vanitas"
+        },
+        {
+            "kind": "fact",
+            "title": "Tizennégy pár",
+            "verse": "3,3",
+            "phrase": "Ideje az ölésnek",
+            "body": "A 2–8. versben tizennégy ellentétpár áll. A héber szövegben az „idő” szó (ét) huszonnyolcszor fordul elő."
+        },
+        {
+            "kind": "fact",
+            "title": "Dal a szövegre",
+            "verse": "3,8",
+            "phrase": "ideje a békének",
+            "body": "Pete Seeger a fejezet első nyolc versére írta a Turn! Turn! Turn! című dalt. A The Byrds felvétele 1965-ben az amerikai slágerlista első helyére került."
+        },
+        {
+            "kind": "quotation",
+            "title": "Sirák fia az időről",
+            "verse": "3,11",
+            "phrase": "a maga idejében",
+            "reference": "Sir 39,16",
+            "excerpt": "A maga idején kell mindent megtudni."
+        },
+        {
+            "kind": "quotation",
+            "title": "Kenyér és bor",
+            "verse": "3,13",
+            "phrase": "eszik, iszik",
+            "reference": "Préd 9,7",
+            "excerpt": "Rajta hát, edd vidáman a kenyeredet, és idd jókedvűen a borodat!"
+        },
+        {
+            "kind": "quotation",
+            "title": "A könyv befejezése",
+            "verse": "3,14",
+            "phrase": "féljünk tőle",
+            "reference": "Préd 12,13",
+            "excerpt": "Féld az Istent, és tartsd meg a parancsait!"
+        },
+        {
+            "kind": "quotation",
+            "title": "Semmi sem új",
+            "verse": "3,15",
+            "phrase": "már rég megvolt",
+            "reference": "Préd 1,9",
+            "excerpt": "semmi sem új a nap alatt."
+        }
+    ]
+}

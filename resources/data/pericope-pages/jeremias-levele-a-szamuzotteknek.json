@@ -1,0 +1,109 @@
+{
+    "name": "Jeremiás levele a száműzötteknek",
+    "alternative_names": [
+        "Tudom, milyen terveket gondoltam el felőletek"
+    ],
+    "reference": "Jer 29,1-14",
+    "key_verse": "Jer 29,11",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "bendemann-szamuzetes-nagy",
+            "reference": "Jer 29,4",
+            "excerpt": "azoknak, akiket Jeruzsálemből Babilonba hurcoltak"
+        },
+        {
+            "placement": "after",
+            "picture": "rembrandt-jeremias",
+            "heading": "Rembrandt Jeremiása",
+            "body": "Rembrandt 1630-ban festette a képet. A háttérben Jeruzsálem ég; a várost Kr. e. 587-ben vagy 586-ban pusztították el a babiloniak, évekkel a levél után.",
+            "reference": "Jer 29,14",
+            "excerpt": "Jóra fordítom sorsotokat"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Babilon",
+            "verse": "29,1",
+            "phrase": "Babilonba",
+            "body": "A város romjai Bagdadtól délre, az Eufrátesz mellett vannak.",
+            "picture": "babilon-1932"
+        },
+        {
+            "kind": "fact",
+            "title": "Jojachin király",
+            "verse": "29,2",
+            "phrase": "Jechonja király",
+            "body": "Másik nevén Jojachin. Ez a Babilonban talált tábla olajadagokat sorol fel: Júda királya és öt fia is kapott belőlük.",
+            "reference": "2Kir 24,15",
+            "picture": "jojachin-tabla"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az elhurcolt mesteremberek",
+            "verse": "29,2",
+            "phrase": "a kovácsokkal",
+            "reference": "2Kir 24,14-16",
+            "excerpt": "ezenkívül az összes kovácsot és lakatost"
+        },
+        {
+            "kind": "fact",
+            "title": "Safán családja",
+            "verse": "29,3",
+            "phrase": "Safán fia",
+            "body": "Safán másik fiának, Gemarjának Jeremiás könyve szerint kamrája volt a templomnál. „Gemarjáhú, Safán fia” feliratú pecsétlenyomatot 1982-ben találtak Jeruzsálemben.",
+            "reference": "Jer 36,10"
+        },
+        {
+            "kind": "quotation",
+            "title": "Jeremiás meghívása",
+            "verse": "29,5",
+            "phrase": "Építsetek házakat",
+            "reference": "Jer 1,10",
+            "excerpt": "építs és ültess"
+        },
+        {
+            "kind": "fact",
+            "title": "Júda városa Babilóniában",
+            "verse": "29,6",
+            "phrase": "sokasodnotok kell ott",
+            "body": "Babilóniai agyagtáblák Kr. e. 572-től említenek egy Ál-Jáhúdu, azaz „Júda városa” nevű települést. Júdai családok szerződései maradtak fenn rajtuk."
+        },
+        {
+            "kind": "quotation",
+            "title": "Imádság az elöljárókért",
+            "verse": "29,7",
+            "phrase": "imádkozzatok érte",
+            "reference": "1Tim 2,1-2",
+            "excerpt": "a királyokért és az összes elöljárókért"
+        },
+        {
+            "kind": "quotation",
+            "title": "Dániel a hetven évről",
+            "verse": "29,10",
+            "phrase": "hetven esztendő",
+            "reference": "Dán 9,2",
+            "excerpt": "Jeruzsálem pusztulása hetven évig tart."
+        },
+        {
+            "kind": "quotation",
+            "title": "Keressetek",
+            "verse": "29,13",
+            "phrase": "Ha kerestek, megtaláltok",
+            "reference": "Mt 7,7",
+            "excerpt": "keressetek és találtok"
+        },
+        {
+            "kind": "fact",
+            "title": "Kürosz hengere",
+            "verse": "29,14",
+            "phrase": "visszahozlak titeket",
+            "body": "Kürosz perzsa király Kr. e. 539-ben foglalta el Babilont. Az agyaghenger szerint elhurcolt népeket engedett haza; Júdát nem említi.",
+            "reference": "Ezd 1,2-3",
+            "excerpt": "Menjen föl Jeruzsálembe, amely Júdeában van",
+            "picture": "kurosz-henger"
+        }
+    ]
+}

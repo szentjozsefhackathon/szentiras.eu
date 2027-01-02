@@ -98,20 +98,6 @@
                 50
             ]
         },
-        "champaigne-vanitas": {
-            "file": "champaigne-vanitas.jpg",
-            "title": "Vanitas-csendélet",
-            "creator": "Philippe de Champaigne",
-            "date": "1646 körül",
-            "holder": "Musée de Tessé, Le Mans",
-            "alt": "Festmény: kőlapon tulipán, koponya és homokóra egymás mellett.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_Still-Life_with_a_Skull.JPG",
-            "focus": [
-                45,
-                45
-            ]
-        },
         "courbet-kotorok": {
             "file": "courbet-kotorok.jpg",
             "title": "A kőtörők",

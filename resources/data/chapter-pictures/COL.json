@@ -34,20 +34,6 @@
                 35
             ]
         },
-        "rembrandt-pal-iroasztal": {
-            "file": "rembrandt-pal-iroasztal.jpg",
-            "title": "Pál apostol",
-            "creator": "Rembrandt és műhelye",
-            "date": "1657 körül",
-            "holder": "National Gallery of Art, Washington",
-            "alt": "Festmény: íróasztalánál homlokát kezére támasztó, tollat tartó öregember.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg",
-            "focus": [
-                50,
-                30
-            ]
-        },
         "velazquez-megfeszitett": {
             "file": "velazquez-megfeszitett.jpg",
             "title": "A megfeszített Krisztus",

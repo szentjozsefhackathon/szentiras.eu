@@ -1909,5 +1909,547 @@
             50
         ],
         "attribution": "AnRo0002"
+    },
+    "michelangelo-adam-teremtese": {
+        "file": "michelangelo-adam-teremtese.jpg",
+        "title": "Ádám teremtése",
+        "creator": "Michelangelo",
+        "date": "1511 körül",
+        "holder": "Sixtus-kápolna, Vatikán",
+        "alt": "Freskó: a földön fekvő Ádám és az angyaloktól körülvett Teremtő egymás felé nyújtja a kezét.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg",
+        "focus": [
+            50,
+            45
+        ]
+    },
+    "tintoretto-allatok": {
+        "file": "tintoretto-allatok.jpg",
+        "title": "Az állatok teremtése",
+        "creator": "Tintoretto",
+        "date": "1550–1553",
+        "holder": "Gallerie dell’Accademia, Velence",
+        "alt": "Festmény: a Teremtő a víz fölött lebeg, előtte madarak repülnek és halak úsznak, mögötte a szárazföld állatai.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jacopo_Tintoretto_%E2%80%94_Creation_of_the_Animals.jpg",
+        "focus": [
+            54,
+            40
+        ]
+    },
+    "enuma-elis": {
+        "file": "enuma-elis.jpg",
+        "title": "Az Enúma elis egyik táblájának töredéke",
+        "date": "Kr. e. 7. század",
+        "holder": "British Museum, London",
+        "alt": "Keskeny, sűrű ékírással borított agyagtábla-töredék.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Zunkir",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Enuma_Elish_K.3473.jpg",
+        "focus": [
+            50,
+            30
+        ]
+    },
+    "friedrich-eletkorok-nagy": {
+        "file": "friedrich-eletkorok-nagy.jpg",
+        "title": "Az életkorok",
+        "creator": "Caspar David Friedrich",
+        "date": "1834 körül",
+        "holder": "Museum der bildenden Künste, Lipcse",
+        "alt": "Festmény: esti tengerparton öregember, férfi, nő és két gyerek, a vízen öt vitorlás hajó.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Die_Lebensstufen_(ca._1834).jpg",
+        "focus": [
+            45,
+            55
+        ]
+    },
+    "cole-gyermekkor-nagy": {
+        "file": "cole-gyermekkor-nagy.jpg",
+        "title": "Az élet útja: Gyermekkor",
+        "creator": "Thomas Cole",
+        "date": "1842",
+        "holder": "National Gallery of Art, Washington",
+        "alt": "Festmény: sziklabarlangból kiinduló folyón aranyszínű csónak, benne kisgyermek, mögötte angyal áll.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_The_Voyage_of_Life_Childhood,_1842_(National_Gallery_of_Art).jpg",
+        "focus": [
+            6,
+            60
+        ]
+    },
+    "scheffer-megkisertes": {
+        "file": "scheffer-megkisertes.jpg",
+        "title": "Krisztus megkísértése",
+        "creator": "Ary Scheffer",
+        "date": "1854",
+        "alt": "Festmény: sziklacsúcson fehér ruhás Krisztus fölfelé mutat, mellette szárnyas kísértő mutat lefelé.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ary_Scheffer_-_The_Temptation_of_Christ_(1854).jpg",
+        "focus": [
+            50,
+            35
+        ]
+    },
+    "van-gogh-magveto-nagy": {
+        "file": "van-gogh-magveto-nagy.jpg",
+        "title": "A magvető",
+        "creator": "Vincent van Gogh",
+        "date": "1888",
+        "holder": "Kröller-Müller Múzeum, Otterlo",
+        "alt": "Festmény: fölszántott földön magot szóró férfi, mögötte sárga gabona és nagy, sárga nap.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Sower_-_painting_by_Van_Gogh.jpg",
+        "focus": [
+            65,
+            45
+        ]
+    },
+    "poussin-tanc-nagy": {
+        "file": "poussin-tanc-nagy.jpg",
+        "title": "Tánc az idő zenéjére",
+        "creator": "Nicolas Poussin",
+        "date": "1634–1636 körül",
+        "holder": "Wallace Collection, London",
+        "alt": "Festmény: négy alak kört alkotva táncol, jobbra szárnyas öregember lanton játszik, fönt az égen szekér.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_dance_to_the_music_of_time_c._1640.jpg",
+        "focus": [
+            45,
+            55
+        ]
+    },
+    "bendemann-szamuzetes-nagy": {
+        "file": "bendemann-szamuzetes-nagy.jpg",
+        "title": "Gyászoló zsidók a száműzetésben",
+        "creator": "Eduard Bendemann",
+        "date": "1832",
+        "holder": "Wallraf-Richartz-Museum, Köln",
+        "alt": "Festmény: fa alatt ülő, leláncolt férfi lanttal, körülötte szomorú asszonyok és gyerekek, a háttérben folyó és város.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jews_Mourning_in_Exile_-_Eduard_Bendemann_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-6071_(without_frame).jpg",
+        "focus": [
+            60,
+            50
+        ]
+    },
+    "jojachin-tabla": {
+        "file": "jojachin-tabla.jpg",
+        "title": "Agyagtábla Jojachin király nevével",
+        "date": "Kr. e. 6. század eleje",
+        "holder": "Vorderasiatisches Museum, Berlin",
+        "alt": "Ékírással borított, törött szélű, barna agyagtábla.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Osama Shukir Muhammed Amin",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Clay_tablet._The_Akkadian_cuneiform_inscription_lists_certain_rations_and_mentions_the_name_of_Jeconiah_(Jehoiachin),_King_of_Judah_and_the_Babylonian_captivity._From_Babylon,_Iraq._C._580_BCE._Vorderasiatisches_Museum,_Berlin.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "kurosz-henger": {
+        "file": "kurosz-henger.jpg",
+        "title": "Kürosz hengere",
+        "date": "Kr. e. 539–530",
+        "holder": "British Museum, London",
+        "alt": "Hordó alakú agyaghenger, oldalán sűrű ékírásos sorok.",
+        "license": "CC0",
+        "attribution": "Daderot",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder,_Babylon,_Iraq,_mid_500s_BC,_cuneiform_on_clay_-_British_Museum_-_DSC01316.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "repin-hajovontatok-nagy": {
+        "file": "repin-hajovontatok-nagy.jpg",
+        "title": "Hajóvontatók a Volgán",
+        "creator": "Ilja Repin",
+        "date": "1870–1873",
+        "holder": "Állami Orosz Múzeum, Szentpétervár",
+        "alt": "Festmény: homokos parton rongyos férfiak csoportja mellszíjjal húz egy hajót.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_(1844-1930)_-_Volga_Boatmen_(1870-1873).jpg",
+        "focus": [
+            40,
+            50
+        ]
+    },
+    "scheffer-christus-consolator": {
+        "file": "scheffer-christus-consolator.jpg",
+        "title": "Krisztus, a vigasztaló",
+        "creator": "Ary Scheffer",
+        "date": "1851",
+        "holder": "Minneapolis Institute of Art",
+        "alt": "Festmény: trónon ülő Krisztus, körülötte szenvedők, rabok és gyászolók.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ary_Scheffer_-_Christus_Consolator_-_Google_Art_Project.jpg",
+        "focus": [
+            48,
+            35
+        ]
+    },
+    "honthorst-pasztorok-nagy": {
+        "file": "honthorst-pasztorok-nagy.jpg",
+        "title": "A pásztorok imádása",
+        "creator": "Gerrit van Honthorst",
+        "date": "1622",
+        "holder": "Wallraf-Richartz-Museum, Köln",
+        "alt": "Festmény: sötétben a fénylő kisgyermek fölé hajolnak Mária, József és a pásztorok.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Adoration_of_the_shepherds,_by_Gerard_van_Honthorst.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "bruegel-nepszamlalas-nagy": {
+        "file": "bruegel-nepszamlalas-nagy.jpg",
+        "title": "A betlehemi népszámlálás",
+        "creator": "Id. Pieter Bruegel",
+        "date": "1566",
+        "holder": "Musées royaux des Beaux-Arts, Brüsszel",
+        "alt": "Festmény: havas falu, balra egy ház ablakánál tolongó emberek, elöl szamáron ülő asszony, a jégen játszó gyerekek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Numbering_at_Bethlehem_-_Google_Art_Project.jpg",
+        "focus": [
+            45,
+            60
+        ]
+    },
+    "millet-akol-nagy": {
+        "file": "millet-akol-nagy.jpg",
+        "title": "Juhakol holdfényben",
+        "creator": "Jean-François Millet",
+        "date": "1856–1860",
+        "holder": "Walters Art Museum, Baltimore",
+        "alt": "Festmény: holdfényes síkságon pásztor tereli be a juhokat a karámba.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Sheepfold,_Moonlight_-_Walters_3730.jpg",
+        "focus": [
+            22,
+            55
+        ]
+    },
+    "dagnan-bouveret-vacsora-nagy": {
+        "file": "dagnan-bouveret-vacsora-nagy.jpg",
+        "title": "Az utolsó vacsora",
+        "creator": "Pascal Dagnan-Bouveret",
+        "date": "1896",
+        "alt": "Festmény: fehér abroszos asztalnál Jézus áll, kezében kehely, körülötte az apostolok, erős fényben.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bouveret_Last_Supper.jpg",
+        "focus": [
+            50,
+            45
+        ]
+    },
+    "van-gogh-voros-szolo-nagy": {
+        "file": "van-gogh-voros-szolo-nagy.jpg",
+        "title": "A vörös szőlőskert",
+        "creator": "Vincent van Gogh",
+        "date": "1888",
+        "holder": "Puskin Múzeum, Moszkva",
+        "alt": "Festmény: vörös levelű szőlőben hajladozó szedők, jobbra csillogó víz és sárga égen a nap.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Red_Vineyard_at_Arles_(1888).jpg",
+        "focus": [
+            45,
+            60
+        ]
+    },
+    "szoloto-ikon": {
+        "file": "szoloto-ikon.jpg",
+        "title": "Krisztus, a szőlőtő, ikon",
+        "date": "16. század",
+        "holder": "Bizánci és Keresztény Múzeum, Athén",
+        "alt": "Ikon arany háttérrel: Krisztus a szőlőtő ágai között, az indákban tizenkét alak.",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "attribution": "Tilemahos Efthimiadis",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Icon_with_Christ_the_Vine_(16th_c.)_(8384468942).jpg",
+        "focus": [
+            50,
+            40
+        ]
+    },
+    "gerome-vertanuk-nagy": {
+        "file": "gerome-vertanuk-nagy.jpg",
+        "title": "Keresztény vértanúk utolsó imája",
+        "creator": "Jean-Léon Gérôme",
+        "date": "1863–1883",
+        "holder": "Walters Art Museum, Baltimore",
+        "alt": "Festmény: római cirkusz porondján imádkozó emberek csoportja, elöl oroszlán, körben keresztek és máglyák.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Christian_Martyrs%27_Last_Prayer_-_Walters_37113.jpg",
+        "focus": [
+            60,
+            55
+        ]
+    },
+    "papirusz-46-romai": {
+        "file": "papirusz-46-romai.jpg",
+        "title": "Pál leveleinek kézirata, Papirusz 46",
+        "date": "Kr. u. 200 körül",
+        "holder": "Chester Beatty Library, Dublin",
+        "alt": "Ókori könyv kettős papiruszlapja görög írással, a szélei töredezettek.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dublin,_Chester_Beatty_Ms_BP_II_fol._15%2690_Bifolio_from_Paul%27s_Letter_to_the_Romans,_the_end_of_Paul%27s_Letter_to_the_Philippians_and_the_beginning_of_Paul%27s_Letter_to_the_Colossians.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "michelangelo-nap-hold": {
+        "file": "michelangelo-nap-hold.jpg",
+        "title": "A Nap, a Hold és a növények teremtése",
+        "creator": "Michelangelo",
+        "date": "1511",
+        "holder": "Sixtus-kápolna, Vatikán",
+        "alt": "Freskó: rózsaszín köpenyes, szakállas Teremtő kitárt karral repül, mögötte a Nap korongja.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_Creation_of_the_Sun,_Moon,_and_Plants_01.jpg",
+        "focus": [
+            70,
+            40
+        ]
+    },
+    "cole-oregkor": {
+        "file": "cole-oregkor.jpg",
+        "title": "Az élet útja: Öregkor",
+        "creator": "Thomas Cole",
+        "date": "1842",
+        "holder": "National Gallery of Art, Washington",
+        "alt": "Festmény: sötét vízen csónakban ülő öregember, fölötte angyal mutat a felhők közti fényre.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_The_Voyage_of_Life_Old_Age,_1842_(National_Gallery_of_Art).jpg",
+        "focus": [
+            60,
+            60
+        ]
+    },
+    "claesz-vanitas": {
+        "file": "claesz-vanitas.jpg",
+        "title": "Vanitas-csendélet",
+        "creator": "Pieter Claesz",
+        "date": "1630 körül",
+        "holder": "Mauritshuis, Hága",
+        "alt": "Festmény: koponya könyveken, mellette kialudt lámpás, felborult pohár, toll és nyitott óra.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Claesz_-_Vanitas_Still_Life_-_943_-_Mauritshuis.jpg",
+        "focus": [
+            55,
+            45
+        ]
+    },
+    "babiloni-oroszlan": {
+        "file": "babiloni-oroszlan.jpg",
+        "title": "Lépdelő oroszlán a babiloni felvonulási útról",
+        "creator": "Babiloni mesterek",
+        "date": "Kr. e. 6. század",
+        "holder": "Louvre, Párizs",
+        "alt": "Mázas tégladombormű: kék mázas téglafalon aranyszínű, tátott szájú oroszlán.",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lion_passant_-_Babylone_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AO_21118.jpg",
+        "focus": [
+            45,
+            50
+        ],
+        "attribution": "Shonagon"
+    },
+    "champaigne-vanitas": {
+        "file": "champaigne-vanitas.jpg",
+        "title": "Vanitas-csendélet",
+        "creator": "Philippe de Champaigne",
+        "date": "1646 körül",
+        "holder": "Musée de Tessé, Le Mans",
+        "alt": "Festmény: kőlapon tulipán, koponya és homokóra egymás mellett.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_Still-Life_with_a_Skull.JPG",
+        "focus": [
+            45,
+            45
+        ]
+    },
+    "babilon-1932": {
+        "file": "babilon-1932.jpg",
+        "title": "Babilon romjai",
+        "date": "1932",
+        "alt": "Kiásott téglafalak széles romterülete",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Babylon,_1932.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "fenykep-jarom": {
+        "file": "fenykep-jarom.jpg",
+        "title": "Szántás igás marhákkal",
+        "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+        "date": "1898–1946",
+        "holder": "Library of Congress, Washington",
+        "alt": "Fénykép: járomba fogott ökrök húzzák az ekét, mögöttük földműves.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peasant_types._Plowing._(With_yoke_of_cattle._Cows_and_oxen_are_both_used)_LOC_matpc.05921.jpg",
+        "focus": [
+            45,
+            55
+        ]
+    },
+    "augustus": {
+        "file": "augustus.jpg",
+        "title": "Augustus szobra Prima Portából",
+        "holder": "Vatikáni Múzeumok",
+        "alt": "Páncélos, jobb karját fölemelő Augustus márványszobra.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Pablordas",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Augustus_from_Prima_Porta.jpg",
+        "focus": [
+            50,
+            25
+        ]
+    },
+    "kojaszol": {
+        "file": "kojaszol.jpg",
+        "title": "Kővályú Megiddóban",
+        "alt": "Téglalap alakú, kivájt kőtömb a romok között.",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "attribution": "Ian Scott",
+        "source_url": "https://commons.wikimedia.org/wiki/File:One_of_the_troughs_from_the_storehouses_at_Megiddo_(20710104922).jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "jo-pasztor-priscilla": {
+        "file": "jo-pasztor-priscilla.jpg",
+        "title": "A jó pásztor",
+        "date": "3. század",
+        "holder": "Priscilla-katakomba, Róma",
+        "alt": "Mennyezetfreskó: kör alakú mezőben férfi, vállán egy állattal, két oldalán juhok.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Good_shepherd_01_small.jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "utolso-vacsora-terme": {
+        "file": "utolso-vacsora-terme.jpg",
+        "title": "Az utolsó vacsora termének épülete",
+        "alt": "Csipkés kőívű kapu, mögötte boltozott átjáró.",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Chris06",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Abendmahlssahl_Cenacle_(Jerusalem)_(01).jpg",
+        "focus": [
+            50,
+            50
+        ]
+    },
+    "durer-szentharomsag": {
+        "file": "durer-szentharomsag.jpg",
+        "title": "A Szentháromság imádása",
+        "creator": "Albrecht Dürer",
+        "date": "1511",
+        "holder": "Kunsthistorisches Museum, Bécs",
+        "alt": "Festmény: az Atya a keresztre feszített Fiút tartja, fölöttük a galamb, körülöttük szentek sokasága.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_003.jpg",
+        "focus": [
+            50,
+            25
+        ]
+    },
+    "tissot-fulop": {
+        "file": "tissot-fulop.jpg",
+        "title": "Fülöphöz szól",
+        "creator": "James Tissot",
+        "date": "1886–1894",
+        "holder": "Brooklyn Museum",
+        "alt": "Festmény: Jézus a tanítványok között egyikük fejére és vállára teszi a kezét.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Address_to_Saint_Philip_(Allocution_%C3%A0_Saint_Philippe)_-_James_Tissot.jpg",
+        "focus": [
+            50,
+            40
+        ]
+    },
+    "millet-szolo": {
+        "file": "millet-szolo.jpg",
+        "title": "A szőlőben",
+        "creator": "Jean-François Millet",
+        "date": "1852–1853",
+        "holder": "Museum of Fine Arts, Boston",
+        "alt": "Festmény: kalapos férfi karóhoz kötözi a szőlőt a zöld tőkék között.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_In_the_Vineyard_-_17.1487_-_Museum_of_Fine_Arts.jpg",
+        "focus": [
+            60,
+            55
+        ]
+    },
+    "fenykep-szuret": {
+        "file": "fenykep-szuret.jpg",
+        "title": "Szőlőszedés",
+        "creator": "American Colony fotórészlege és Matson Photo Service, Jeruzsálem",
+        "date": "1934–1939",
+        "holder": "Library of Congress, Washington",
+        "alt": "Fénykép: fehér ruhás férfi áll a szőlőtőkék közt, mögötte őrtorony.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gathering_grapes_in_a_vineyard_LOC_matpc.04200.jpg",
+        "focus": [
+            55,
+            50
+        ]
+    },
+    "rembrandt-pal-iroasztal": {
+        "file": "rembrandt-pal-iroasztal.jpg",
+        "title": "Pál apostol",
+        "creator": "Rembrandt és műhelye",
+        "date": "1657 körül",
+        "holder": "National Gallery of Art, Washington",
+        "alt": "Festmény: íróasztalánál homlokát kezére támasztó, tollat tartó öregember.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg",
+        "focus": [
+            50,
+            30
+        ]
+    },
+    "caravaggio-izsak": {
+        "file": "caravaggio-izsak.jpg",
+        "title": "Izsák feláldozása",
+        "creator": "Caravaggio",
+        "date": "1603 körül",
+        "holder": "Uffizi Képtár, Firenze",
+        "alt": "Festmény: Ábrahám kést tart a földre szorított fiú fölött, egy angyal megfogja a karját, és a kosra mutat.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sacrifice_of_Isaac-Caravaggio_(Uffizi).jpg",
+        "focus": [
+            55,
+            45
+        ]
+    },
+    "rembrandt-jeremias": {
+        "file": "rembrandt-jeremias.jpg",
+        "title": "Jeremiás siratja Jeruzsálem pusztulását",
+        "creator": "Rembrandt",
+        "date": "1630",
+        "holder": "Rijksmuseum, Amszterdam",
+        "alt": "Festmény: idős próféta könyökére dőlve ül, mellette aranyedények, a távolban ég a város.",
+        "license": "Közkincs",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_Rijksmuseum_SK-A-3276.jpeg",
+        "focus": [
+            55,
+            40
+        ]
     }
 }

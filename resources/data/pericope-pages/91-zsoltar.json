@@ -1,0 +1,98 @@
+{
+    "name": "91. zsoltár",
+    "alternative_names": [
+        "Isten védőszárnya alatt",
+        "Aki a Fölséges védelmében lakik"
+    ],
+    "reference": "Zsolt 91",
+    "key_verse": "Zsolt 91,1",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "cole-gyermekkor-nagy",
+            "reference": "Zsolt 91,11",
+            "excerpt": "Mert elküldi angyalait hozzád, hogy védelmezzenek minden utadon."
+        },
+        {
+            "placement": "after",
+            "picture": "scheffer-megkisertes",
+            "heading": "A megkísértés elbeszélésében",
+            "body": "Máté és Lukács evangéliumában a kísértő ennek a zsoltárnak a 11–12. versét idézi Jézusnak a templom párkányán.\nAry Scheffer képe a magas hegyen játszódó jelenetet ábrázolja.",
+            "reference": "Mt 4,6",
+            "excerpt": "Parancsot adott angyalainak, a kezükön hordoznak majd"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "A 91. és a 90. zsoltár",
+            "verse": "91,1",
+            "phrase": "Aki a Fölséges védelmében lakik",
+            "body": "A héber számozás szerint ez a 91. zsoltár, a Vulgata számozása szerint a 90. Latin kezdőszavai: Qui habitat."
+        },
+        {
+            "kind": "quotation",
+            "title": "Menedékünk",
+            "verse": "91,2",
+            "phrase": "a menedékem",
+            "reference": "Zsolt 46,2",
+            "excerpt": "Isten a menedékünk és az erőnk"
+        },
+        {
+            "kind": "quotation",
+            "title": "A vadász hálója",
+            "verse": "91,3",
+            "phrase": "vadász csapdájából",
+            "reference": "Zsolt 124,7",
+            "excerpt": "Lelkünk megmenekült, mint a madár a vadász hálójából."
+        },
+        {
+            "kind": "quotation",
+            "title": "Mint a sas",
+            "verse": "91,4",
+            "phrase": "Szárnyaival oltalmaz",
+            "reference": "MTörv 32,11",
+            "excerpt": "Mint a sas, amelyik a fészkét védi, ott lebeg a fiókja fölött"
+        },
+        {
+            "kind": "fact",
+            "title": "Esti imádság",
+            "verse": "91,5",
+            "phrase": "az éji kísértettől",
+            "body": "Szent Benedek Regulája (6. század) a 4., a 91. és a 134. zsoltárt írja elő minden napra a befejező imaórára, a kompletóriumra.",
+            "source": "Regula 18"
+        },
+        {
+            "kind": "fact",
+            "title": "Qumráni tekercs",
+            "verse": "91,6",
+            "phrase": "a sötétben terjedő ragálytól",
+            "body": "A 11. qumráni barlangban talált egyik tekercsen (11Q11) a 91. zsoltár gonosz lelkek elleni énekek után áll."
+        },
+        {
+            "kind": "quotation",
+            "title": "Az angyal az úton",
+            "verse": "91,11",
+            "phrase": "elküldi angyalait",
+            "reference": "Kiv 23,20",
+            "excerpt": "Nézd, előtted küldöm angyalomat, hogy őrizzen utaidon"
+        },
+        {
+            "kind": "fact",
+            "title": "Babiloni oroszlán",
+            "verse": "91,13",
+            "phrase": "Oroszlánok",
+            "body": "II. Nebukadnezár idején mázas téglából kirakott oroszlánok sora díszítette a babiloni felvonulási út falait.",
+            "picture": "babiloni-oroszlan"
+        },
+        {
+            "kind": "quotation",
+            "title": "Jézus a hetvenkét tanítványnak",
+            "verse": "91,13",
+            "phrase": "kígyók között lépdelsz",
+            "reference": "Lk 10,19",
+            "excerpt": "Hatalmat adtam nektek, hogy kígyókon és skorpiókon járjatok"
+        }
+    ]
+}

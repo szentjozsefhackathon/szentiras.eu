@@ -1,0 +1,108 @@
+{
+    "name": "Jézus születése",
+    "alternative_names": [
+        "A karácsonyi evangélium"
+    ],
+    "reference": "Lk 2,1-20",
+    "key_verse": "Lk 2,11",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "honthorst-pasztorok-nagy",
+            "reference": "Lk 2,11",
+            "excerpt": "Ma megszületett a Megváltó nektek"
+        },
+        {
+            "placement": "after",
+            "picture": "bruegel-nepszamlalas-nagy",
+            "heading": "Betlehem flamand faluként",
+            "body": "Bruegel téli flamand faluba helyezte a népszámlálást. Balra, a ház ablakánál írják össze az embereket.\nElöl, a tömegben Mária szamáron ül, József fűrésszel a vállán vezeti.",
+            "reference": "Lk 2,3",
+            "excerpt": "Mindenki elment a maga városába, hogy összeírják."
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Augustus császár",
+            "verse": "2,1",
+            "phrase": "Augusztusz császár",
+            "body": "Kr. e. 27 és Kr. u. 14 között uralkodott. A szobrot 1863-ban találták meg a felesége, Livia villájában, Róma mellett.",
+            "picture": "augustus"
+        },
+        {
+            "kind": "fact",
+            "title": "Quirinius összeírása",
+            "verse": "2,2",
+            "phrase": "az első összeírás",
+            "body": "Josephus Flavius Quirinius összeírását Kr. u. 6-ra teszi. Ennek és Jézus születésének az ideje közti kapcsolat vitatott.",
+            "source": "A zsidók története 18,1–2"
+        },
+        {
+            "kind": "quotation",
+            "title": "Dávid szülővárosa",
+            "verse": "2,4",
+            "phrase": "Betlehembe",
+            "reference": "1Sám 16,1",
+            "excerpt": "Menj el Izájhoz Betlehembe, mert a fiai közül szemeltem ki királyt.",
+            "picture": "betlehem-1898"
+        },
+        {
+            "kind": "quotation",
+            "title": "Mikeás próféta Betlehemről",
+            "verse": "2,4",
+            "phrase": "Dávid városába",
+            "reference": "Mik 5,1",
+            "excerpt": "mégis belőled születik majd nekem, aki uralkodni fog Izrael felett"
+        },
+        {
+            "kind": "fact",
+            "title": "Jászol",
+            "verse": "2,7",
+            "phrase": "jászolba fektette",
+            "body": "A képen kőből faragott állatitató vagy jászol látható Megiddóból.",
+            "picture": "kojaszol"
+        },
+        {
+            "kind": "fact",
+            "title": "A szállás",
+            "verse": "2,7",
+            "phrase": "a szálláson",
+            "body": "A görög szó (katalüma) vendégszobát is jelent. Ugyanez áll az utolsó vacsora termére is. Hogy itt fogadóról vagy ház vendégszobájáról van-e szó, vitatott.",
+            "reference": "Lk 22,11"
+        },
+        {
+            "kind": "fact",
+            "title": "Éjszaka a nyájjal",
+            "verse": "2,8",
+            "phrase": "őrizték nyájukat",
+            "body": "A fénykép a 20. század első felében készült a Szentföldön.",
+            "picture": "pasztor-bottal"
+        },
+        {
+            "kind": "quotation",
+            "title": "Nagy fényesség",
+            "verse": "2,9",
+            "phrase": "beragyogta őket",
+            "reference": "Iz 9,1",
+            "excerpt": "A nép, amely sötétben jár, nagy fényességet lát."
+        },
+        {
+            "kind": "quotation",
+            "title": "Gyermek születik",
+            "verse": "2,11",
+            "phrase": "Ma megszületett",
+            "reference": "Iz 9,5",
+            "excerpt": "Mert gyermek születik, fiú adatik nekünk"
+        },
+        {
+            "kind": "quotation",
+            "title": "Jézus bevonulásakor",
+            "verse": "2,14",
+            "phrase": "Dicsőség a magasságban",
+            "reference": "Lk 19,38",
+            "excerpt": "Békesség a mennyben és dicsőség a magasságban!"
+        }
+    ]
+}

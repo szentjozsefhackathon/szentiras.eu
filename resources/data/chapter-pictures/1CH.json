@@ -31,20 +31,6 @@
         "29": "de-vos-felkenes"
     },
     "pictures": {
-        "michelangelo-nap-hold": {
-            "file": "michelangelo-nap-hold.jpg",
-            "title": "A Nap, a Hold és a növények teremtése",
-            "creator": "Michelangelo",
-            "date": "1511",
-            "holder": "Sixtus-kápolna, Vatikán",
-            "alt": "Freskó: rózsaszín köpenyes, szakállas Teremtő kitárt karral repül, mögötte a Nap korongja.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_Creation_of_the_Sun,_Moon,_and_Plants_01.jpg",
-            "focus": [
-                70,
-                40
-            ]
-        },
         "saul-halala": {
             "file": "saul-halala.jpg",
             "title": "Saul halála",

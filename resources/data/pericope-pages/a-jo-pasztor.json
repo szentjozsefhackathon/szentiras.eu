@@ -1,0 +1,100 @@
+{
+    "name": "A jó pásztor",
+    "alternative_names": [
+        "Én vagyok a jó pásztor"
+    ],
+    "reference": "Jn 10,1-18",
+    "key_verse": "Jn 10,11",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "millet-akol-nagy",
+            "reference": "Jn 10,3",
+            "excerpt": "Nevükön szólítja juhait"
+        },
+        {
+            "placement": "after",
+            "picture": "ravenna-jo-pasztor",
+            "heading": "Mozaik Ravennában",
+            "body": "A mozaik Galla Placidia mauzóleumának bejárata fölött van, az 5. századból. Krisztus arany ruhát és bíbor köpenyt visel, pásztorbot helyett aranykeresztet tart.",
+            "reference": "Jn 10,14",
+            "excerpt": "Én vagyok a jó pásztor, ismerem enyéimet, és enyéim is ismernek engem"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "A templomszentelés ünnepe",
+            "verse": "10,1",
+            "phrase": "Bizony, bizony",
+            "body": "A fejezet következő jelenete télen, a jeruzsálemi templomban játszódik.",
+            "reference": "Jn 10,22-23"
+        },
+        {
+            "kind": "fact",
+            "title": "Katakombafreskó",
+            "verse": "10,2",
+            "phrase": "a juhok pásztora",
+            "body": "A 3. századi freskón a pásztor egy kecskét visz a vállán. Két oldalán juh és kecske áll.",
+            "picture": "jo-pasztor-priscilla"
+        },
+        {
+            "kind": "quotation",
+            "title": "Neveden szólítalak",
+            "verse": "10,3",
+            "phrase": "Nevükön szólítja",
+            "reference": "Iz 43,1",
+            "excerpt": "neveden szólítalak: az enyém vagy."
+        },
+        {
+            "kind": "quotation",
+            "title": "Mózes utódot kér",
+            "verse": "10,4",
+            "phrase": "elindul előttük",
+            "reference": "Szám 27,16-17",
+            "excerpt": "rendelj valakit a közösség fölé, aki bevonul az élükön",
+            "picture": "pasztor-bottal"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az Úr kapuja",
+            "verse": "10,7",
+            "phrase": "a kapu",
+            "reference": "Zsolt 118,20",
+            "excerpt": "Ez az Úrhoz vezető kapu, az igazak mennek be rajta."
+        },
+        {
+            "kind": "quotation",
+            "title": "Az Úr a pásztor",
+            "verse": "10,11",
+            "phrase": "Én vagyok a jó pásztor",
+            "reference": "Zsolt 23,1",
+            "excerpt": "Az Úr az én pásztorom, nem szenvedek hiányt"
+        },
+        {
+            "kind": "quotation",
+            "title": "János első levelében",
+            "verse": "10,11",
+            "phrase": "életét adja",
+            "reference": "1Jn 3,16",
+            "excerpt": "A szeretetet arról ismerjük fel, hogy ő életét adta értünk."
+        },
+        {
+            "kind": "quotation",
+            "title": "Magam ügyelek rájuk",
+            "verse": "10,13",
+            "phrase": "nem törődik a juhokkal",
+            "reference": "Ez 34,11",
+            "excerpt": "Nézzétek, magam gondoskodom nyájamról, és magam ügyelek rájuk."
+        },
+        {
+            "kind": "quotation",
+            "title": "Egyetlen pásztor",
+            "verse": "10,16",
+            "phrase": "egy pásztor",
+            "reference": "Ez 34,23",
+            "excerpt": "Egyetlen pásztort rendelek föléjük, aki majd legelteti őket"
+        }
+    ]
+}

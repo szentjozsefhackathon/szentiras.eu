@@ -1,0 +1,102 @@
+{
+    "name": "Én vagyok az út, az igazság és az élet",
+    "alternative_names": [
+        "Ne legyen nyugtalan a szívetek",
+        "János evangéliuma 14. fejezet"
+    ],
+    "reference": "Jn 14",
+    "key_verse": "Jn 14,6",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "dagnan-bouveret-vacsora-nagy",
+            "reference": "Jn 14,1",
+            "excerpt": "Ne legyen nyugtalan a szívetek!"
+        },
+        {
+            "placement": "after",
+            "picture": "durer-szentharomsag",
+            "heading": "Dürer oltárképe",
+            "body": "Matthäus Landauer nürnbergi kereskedő rendelte meg annak az otthonnak a kápolnájába, amelyet tizenkét idős, szegény kézművesnek alapított.",
+            "reference": "Jn 14,10",
+            "excerpt": "Nem hiszed, hogy én az Atyában vagyok, s az Atya bennem?"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "Az utolsó vacsora terme",
+            "verse": "14,2",
+            "phrase": "Azért megyek el",
+            "body": "János evangéliumában Jézus búcsúbeszéde a vacsorán kezdődik. A jeruzsálemi Sion-hegyi termet a hagyomány az utolsó vacsora helyének tartja.",
+            "picture": "utolso-vacsora-terme"
+        },
+        {
+            "kind": "quotation",
+            "title": "Péter kérdése",
+            "verse": "14,5",
+            "phrase": "hova mégy",
+            "reference": "Jn 13,36",
+            "excerpt": "Ahova megyek – válaszolta Jézus –, oda most nem jöhetsz velem, de később követni fogsz."
+        },
+        {
+            "kind": "quotation",
+            "title": "Isten neve",
+            "verse": "14,6",
+            "phrase": "Én vagyok az út",
+            "reference": "Kiv 3,14",
+            "excerpt": "Én vagyok, aki vagyok."
+        },
+        {
+            "kind": "quotation",
+            "title": "Mózes kérése",
+            "verse": "14,8",
+            "phrase": "mutasd meg nekünk az Atyát",
+            "reference": "Kiv 33,18",
+            "excerpt": "Hadd lássam meg dicsőségedet.",
+            "picture": "tissot-fulop"
+        },
+        {
+            "kind": "fact",
+            "title": "Paraklétosz",
+            "verse": "14,16",
+            "phrase": "más vigasztalót",
+            "body": "A „vigasztaló” görög szava paraklétosz. A bíróságon a szószólót, a védőt is így hívták.",
+            "source": "János evangéliumának kézirata, Kr. u. 200 körül",
+            "picture": "papirusz-66"
+        },
+        {
+            "kind": "quotation",
+            "title": "A másik Júdás",
+            "verse": "14,22",
+            "phrase": "nem az iskarióti",
+            "reference": "Lk 6,16",
+            "excerpt": "Júdást, Jakab testvérét"
+        },
+        {
+            "kind": "quotation",
+            "title": "Ezekiel próféta ígérete",
+            "verse": "14,23",
+            "phrase": "benne fogunk lakni",
+            "reference": "Ez 37,27",
+            "excerpt": "Köztük lesz hajlékom, és én az ő Istenük leszek"
+        },
+        {
+            "kind": "quotation",
+            "title": "Húsvét estéjén",
+            "verse": "14,26",
+            "phrase": "a Szentlélek",
+            "reference": "Jn 20,22",
+            "excerpt": "Vegyétek a Szentlelket!"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az ároni áldás",
+            "verse": "14,27",
+            "phrase": "Békességet hagyok rátok",
+            "reference": "Szám 6,26",
+            "excerpt": "Fordítsa feléd arcát az Úr"
+        }
+    ]
+}

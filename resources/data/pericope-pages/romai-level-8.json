@@ -1,0 +1,101 @@
+{
+    "name": "A rómaiaknak írt levél 8. fejezete",
+    "alternative_names": [
+        "Ha Isten velünk, ki ellenünk?",
+        "Akik Istent szeretik, azoknak minden javukra válik"
+    ],
+    "reference": "Róm 8",
+    "key_verse": "Róm 8,28",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "gerome-vertanuk-nagy",
+            "reference": "Róm 8,35",
+            "excerpt": "Ki szakíthat el bennünket Krisztus szeretetétől?"
+        },
+        {
+            "placement": "after",
+            "picture": "papirusz-46-romai",
+            "heading": "Pál leveleinek régi kézirata",
+            "body": "A Papirusz 46 a legrégebbi ismert gyűjtemény Pál leveleiből, 200 körül másolták. A lapjait Dublinban és a Michigani Egyetemen őrzik.\nEzen a kettős lapon a Római levél egy része, a Filippi levél vége és a Kolosszei levél eleje olvasható.",
+            "reference": "Róm 8,31",
+            "excerpt": "Ha Isten velünk, ki ellenünk?"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "A levél",
+            "verse": "8,1",
+            "phrase": "Krisztus Jézusban élnek",
+            "body": "A legtöbb kutató szerint Pál 57 körül, Korintusban írta. Terciusznak diktálta, aki a végén maga is üdvözli a rómaiakat.",
+            "reference": "Róm 16,22",
+            "picture": "rembrandt-pal-iroasztal"
+        },
+        {
+            "kind": "quotation",
+            "title": "Ezekiel próféta ígérete",
+            "verse": "8,9",
+            "phrase": "Isten Lelke lakik",
+            "reference": "Ez 36,26-27",
+            "excerpt": "Az én lelkemet oltom belétek"
+        },
+        {
+            "kind": "fact",
+            "title": "Fogadott fiúság",
+            "verse": "8,15",
+            "phrase": "a fogadott fiúság lelkét",
+            "body": "A görög szó (hüiotheszia) az örökbefogadás jogi kifejezése. Az Ószövetség görög fordításában nem fordul elő."
+        },
+        {
+            "kind": "quotation",
+            "title": "Jézus a Getszemániban",
+            "verse": "8,15",
+            "phrase": "Abba, Atya",
+            "reference": "Mk 14,36",
+            "excerpt": "Abba, Atyám! – fohászkodott –, te mindent megtehetsz."
+        },
+        {
+            "kind": "quotation",
+            "title": "Az ember és a föld",
+            "verse": "8,20",
+            "phrase": "mulandóságnak van alávetve",
+            "reference": "Ter 3,17-18",
+            "excerpt": "a föld átkozott lesz miattad"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az Úr velem van",
+            "verse": "8,31",
+            "phrase": "Ha Isten velünk",
+            "reference": "Zsolt 118,6",
+            "excerpt": "Az Úr velem van, nem félek, ember mit árthatna nekem?"
+        },
+        {
+            "kind": "quotation",
+            "title": "Ábrahám és Izsák",
+            "verse": "8,32",
+            "phrase": "saját Fiát nem kímélte",
+            "reference": "Ter 22,12",
+            "excerpt": "egyetlen fiadat sem tagadtad meg tőlem.",
+            "picture": "caravaggio-izsak"
+        },
+        {
+            "kind": "quotation",
+            "title": "Izajás próféta könyvében",
+            "verse": "8,34",
+            "phrase": "Ki ítél el",
+            "reference": "Iz 50,8-9",
+            "excerpt": "Isten, az Úr siet segítségemre. Ki ítélhet el?"
+        },
+        {
+            "kind": "quotation",
+            "title": "Az idézett zsoltár",
+            "verse": "8,36",
+            "phrase": "vágójuhok módjára",
+            "reference": "Zsolt 44,23",
+            "excerpt": "Úgy néznek ránk, mint áldozatra szánt juhokra."
+        }
+    ]
+}

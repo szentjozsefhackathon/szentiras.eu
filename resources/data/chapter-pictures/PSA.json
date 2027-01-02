@@ -418,20 +418,6 @@
                 6
             ]
         },
-        "claesz-vanitas": {
-            "file": "claesz-vanitas.jpg",
-            "title": "Vanitas-csendélet",
-            "creator": "Pieter Claesz",
-            "date": "1630 körül",
-            "holder": "Mauritshuis, Hága",
-            "alt": "Festmény: koponya könyveken, mellette kialudt lámpás, felborult pohár, toll és nyitott óra.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Claesz_-_Vanitas_Still_Life_-_943_-_Mauritshuis.jpg",
-            "focus": [
-                55,
-                45
-            ]
-        },
         "fildes-orvos": {
             "file": "fildes-orvos.jpg",
             "title": "Az orvos",
@@ -866,20 +852,6 @@
                 30
             ]
         },
-        "michelangelo-nap-hold": {
-            "file": "michelangelo-nap-hold.jpg",
-            "title": "A Nap, a Hold és a növények teremtése",
-            "creator": "Michelangelo",
-            "date": "1511",
-            "holder": "Sixtus-kápolna, Vatikán",
-            "alt": "Freskó: rózsaszín köpenyes, szakállas Teremtő kitárt karral repül, mögötte a Nap korongja.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo,_Creation_of_the_Sun,_Moon,_and_Plants_01.jpg",
-            "focus": [
-                70,
-                40
-            ]
-        },
         "giotto-ferenc": {
             "file": "giotto-ferenc.jpg",
             "title": "Szent Ferenc a madaraknak prédikál",
@@ -1088,20 +1060,6 @@
             "focus": [
                 50,
                 55
-            ]
-        },
-        "cole-oregkor": {
-            "file": "cole-oregkor.jpg",
-            "title": "Az élet útja: Öregkor",
-            "creator": "Thomas Cole",
-            "date": "1842",
-            "holder": "National Gallery of Art, Washington",
-            "alt": "Festmény: sötét vízen csónakban ülő öregember, fölötte angyal mutat a felhők közti fényre.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_The_Voyage_of_Life_Old_Age,_1842_(National_Gallery_of_Art).jpg",
-            "focus": [
-                60,
-                60
             ]
         },
         "cole-gyermekkor": {

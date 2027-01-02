@@ -1,0 +1,92 @@
+{
+    "name": "Az igazi szőlőtő",
+    "alternative_names": [
+        "Én vagyok a szőlőtő, ti a szőlővesszők"
+    ],
+    "reference": "Jn 15,1-17",
+    "key_verse": "Jn 15,5",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "left",
+            "picture": "van-gogh-voros-szolo-nagy",
+            "reference": "Jn 15,5",
+            "excerpt": "Én vagyok a szőlőtő, ti a szőlővesszők."
+        },
+        {
+            "placement": "after",
+            "picture": "szoloto-ikon",
+            "heading": "Krisztus, a szőlőtő",
+            "body": "A képtípust Angelosz Akotantosz krétai ikonfestőtől ismerjük, a 15. századból. Ez az ikon a 16. században készült.\nAz indák között az apostolok ülnek.",
+            "reference": "Jn 15,16",
+            "excerpt": "hanem én választottalak benneteket"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "A templom aranyszőlője",
+            "verse": "15,1",
+            "phrase": "az igazi szőlőtő",
+            "body": "Josephus Flavius szerint a jeruzsálemi templom kapuja fölött arany szőlőtő volt, embernagyságú fürtökkel.",
+            "source": "A zsidó háború 5,210"
+        },
+        {
+            "kind": "quotation",
+            "title": "A szőlő éneke",
+            "verse": "15,1",
+            "phrase": "Atyám a szőlőműves",
+            "reference": "Iz 5,1-2",
+            "excerpt": "Felásta földjét, a köveket kiszedte belőle, és nemes szőlőfajtákkal ültette be.",
+            "picture": "fenykep-szuret"
+        },
+        {
+            "kind": "quotation",
+            "title": "Nemes szőlővessző",
+            "verse": "15,2",
+            "phrase": "nem hoz gyümölcsöt",
+            "reference": "Jer 2,21",
+            "excerpt": "Mint nemes szőlővesszőt, úgy ültettelek el",
+            "picture": "millet-szolo"
+        },
+        {
+            "kind": "quotation",
+            "title": "Szőlőtő Egyiptomból",
+            "verse": "15,4",
+            "phrase": "a szőlőtőn marad",
+            "reference": "Zsolt 80,9",
+            "excerpt": "Kihoztál Egyiptomból egy szőlőtövet"
+        },
+        {
+            "kind": "fact",
+            "title": "A kép eladása",
+            "verse": "15,5",
+            "phrase": "bő termést hoz",
+            "body": "Van Gogh 1888 novemberében, Arles-ban festette A vörös szőlőskertet. 1890-ben a brüsszeli kiállításon Anna Boch festőnő vette meg."
+        },
+        {
+            "kind": "quotation",
+            "title": "Ezekiel a szőlő fájáról",
+            "verse": "15,6",
+            "phrase": "tűzre vetik",
+            "reference": "Ez 15,4",
+            "excerpt": "Nézd, a tűzre vetik, hadd égjen el."
+        },
+        {
+            "kind": "quotation",
+            "title": "Az új parancs",
+            "verse": "15,12",
+            "phrase": "szeressétek egymást",
+            "reference": "Jn 13,34",
+            "excerpt": "Amint én szerettelek benneteket, úgy szeressétek ti is egymást."
+        },
+        {
+            "kind": "quotation",
+            "title": "Mint a barátjával",
+            "verse": "15,15",
+            "phrase": "Barátaimnak mondalak",
+            "reference": "Kiv 33,11",
+            "excerpt": "ahogy az ember a barátjával beszél"
+        }
+    ]
+}

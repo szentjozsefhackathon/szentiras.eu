@@ -7,20 +7,6 @@
         "5": "bida-siratofal"
     },
     "pictures": {
-        "rembrandt-jeremias": {
-            "file": "rembrandt-jeremias.jpg",
-            "title": "Jeremiás siratja Jeruzsálem pusztulását",
-            "creator": "Rembrandt",
-            "date": "1630",
-            "holder": "Rijksmuseum, Amszterdam",
-            "alt": "Festmény: idős próféta könyökére dőlve ül, mellette aranyedények, a távolban ég a város.",
-            "license": "Közkincs",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_Rijksmuseum_SK-A-3276.jpeg",
-            "focus": [
-                55,
-                40
-            ]
-        },
         "bida-siratofal": {
             "file": "bida-siratofal.jpg",
             "title": "Zsidók a siratófalnál",

@@ -1,0 +1,100 @@
+{
+    "name": "90. zsoltár",
+    "alternative_names": [
+        "Az ember mulandósága",
+        "Uram, te voltál menedékünk"
+    ],
+    "reference": "Zsolt 90",
+    "key_verse": "Zsolt 90,12",
+    "scenes": [
+        {
+            "placement": "before",
+            "side": "right",
+            "picture": "friedrich-eletkorok-nagy",
+            "reference": "Zsolt 90,1",
+            "excerpt": "Uram, te voltál menedékünk nemzedékről nemzedékre"
+        },
+        {
+            "placement": "after",
+            "picture": "cole-oregkor",
+            "heading": "Az élet útja",
+            "body": "Thomas Cole négy képen festette meg az ember életét: Gyermekkor, Ifjúkor, Férfikor, Öregkor. Mind a négyen egy csónak halad a vízen; ez az utolsó kép.",
+            "reference": "Zsolt 90,10",
+            "excerpt": "gyorsan elszállnak, hamar végük szakad"
+        }
+    ],
+    "notes": [
+        {
+            "kind": "fact",
+            "title": "A 90. és a 89. zsoltár",
+            "verse": "90,1",
+            "phrase": "Uram, te voltál menedékünk",
+            "body": "A héber számozás szerint ez a 90. zsoltár, a Vulgata számozása szerint a 89."
+        },
+        {
+            "kind": "quotation",
+            "title": "Isten embere",
+            "verse": "90,1",
+            "phrase": "Mózesnek, az Isten emberének",
+            "reference": "MTörv 33,1",
+            "excerpt": "Ez az az áldás, amellyel Mózes, az Isten embere halála előtt megáldotta Izrael fiait."
+        },
+        {
+            "kind": "quotation",
+            "title": "Te megmaradsz",
+            "verse": "90,2",
+            "phrase": "öröktől fogva vagy",
+            "reference": "Zsolt 102,26-27",
+            "excerpt": "Ezek elmúlnak, de te megmaradsz"
+        },
+        {
+            "kind": "quotation",
+            "title": "Por vagy",
+            "verse": "90,3",
+            "phrase": "ismét porrá teszed",
+            "reference": "Ter 3,19",
+            "excerpt": "Mert por vagy, és a porba térsz vissza."
+        },
+        {
+            "kind": "quotation",
+            "title": "Ezer év és egy nap",
+            "verse": "90,4",
+            "phrase": "ezer év előtted",
+            "reference": "2Pét 3,8",
+            "excerpt": "egy nap az Úr előtt annyi, mint ezer év, ezer év pedig annyi, mint egy nap."
+        },
+        {
+            "kind": "quotation",
+            "title": "Az éjszaka őrségei",
+            "verse": "90,4",
+            "phrase": "egy éjjeli őrállás",
+            "reference": "Bír 7,19",
+            "excerpt": "odaért a tábor széléhez az éjféli őrváltás kezdetén",
+            "body": "Izraelben az éjszakát három őrségre osztották."
+        },
+        {
+            "kind": "quotation",
+            "title": "Mint a fű",
+            "verse": "90,5",
+            "phrase": "mint a sarjadó fű",
+            "reference": "Iz 40,6-8",
+            "excerpt": "Kiszárad a fű, elhervad a virág"
+        },
+        {
+            "kind": "fact",
+            "title": "Az idő képe a csendéleten",
+            "verse": "90,12",
+            "phrase": "számba venni napjainkat",
+            "body": "A 17. századi holland vanitas-csendéletek tárgyai a mulandóságra utalnak: koponya, kialudt lámpás, óra.",
+            "picture": "claesz-vanitas"
+        },
+        {
+            "kind": "quotation",
+            "title": "Sirák fia az ember napjairól",
+            "verse": "90,10",
+            "phrase": "Éveinknek száma",
+            "reference": "Sir 18,9",
+            "excerpt": "Az ember napjainak száma száz év, ha sokra megy."
+        }
+    ]
+}
